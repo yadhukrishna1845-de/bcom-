@@ -788,6 +788,7 @@ table td,
 input[type="text"],
 input[type="number"],
 input[type="search"],
+input[type="password"],
 select,
 textarea {
   font: inherit;
@@ -882,7 +883,9 @@ textarea:focus {
   gap: 0.5rem;
 }
 
-.save-btn.saved {
+.save-btn.saved,
+.exp-save-role.saved,
+#modal-save-role.saved {
   background: #fef3c7;
   border-color: #f59e0b;
   color: #92400e;
@@ -1004,6 +1007,12 @@ textarea:focus {
 .lab-subtab .done-tick {
   color: #10b981;
   font-weight: 800;
+}
+
+.jv-row-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 110px;
+  gap: 0.5rem;
 }
 
 .lab-grid-2 {
@@ -1378,6 +1387,9 @@ textarea:focus {
   }
   .lab-workspace {
     padding: 1rem;
+  }
+  .jv-row-grid {
+    grid-template-columns: 1fr;
   }
 }
 

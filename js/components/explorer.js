@@ -141,6 +141,7 @@
       `;
 
       modalBackdrop.hidden = false;
+      modalClose.focus();
 
       modalBody.querySelector("#modal-launch-lab").addEventListener("click", () => {
         modalBackdrop.hidden = true;
@@ -148,7 +149,8 @@
       });
       modalBody.querySelector("#modal-save-role").addEventListener("click", (e) => {
         const added = State.toggleSavedRole(role.id);
-        e.target.textContent = added ? "★ Saved in Dashboard" : "☆ Save Role";
+        e.currentTarget.classList.toggle("saved", added);
+        e.currentTarget.textContent = added ? "★ Saved in Dashboard" : "☆ Save Role";
         window.BComApp.Toast(added ? "Saved to Student Dashboard" : "Removed from Saved Roles");
       });
     }
@@ -159,6 +161,14 @@
     });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && !modalBackdrop.hidden) modalBackdrop.hidden = true;
+    });
+
+    State.subscribe(() => {
+      detailEl.querySelectorAll(".exp-save-role").forEach((b) => {
+        const saved = State.isRoleSaved(b.dataset.save);
+        b.classList.toggle("saved", saved);
+        b.textContent = saved ? "★ Saved" : "☆ Save";
+      });
     });
 
     window.BComApp.openDepartment = renderDepartmentExplorer;

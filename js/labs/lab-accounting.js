@@ -69,7 +69,7 @@
                     <span class="tag">Double Entry</span>
                   </div>
                   <p style="font-size:0.88rem;margin-bottom:0.6rem;">${v.narration}</p>
-                  <div style="display:grid;grid-template-columns:1fr 1fr 110px;gap:0.5rem;">
+                  <div class="jv-row-grid">
                     <div class="field-group">
                       <label>Debit Account (Dr.)</label>
                       <select class="jv-debit" data-idx="${idx}">
@@ -284,27 +284,27 @@
       });
 
       el.querySelector("#btn-grade-tax").addEventListener("click", () => {
-        const gOut = Number(el.querySelector("#gst-output").value);
-        const gItc = Number(el.querySelector("#gst-itc").value);
-        const gNet = Number(el.querySelector("#gst-net").value);
-        const itTaxable = Number(el.querySelector("#it-taxable").value);
-        const itSlab = Number(el.querySelector("#it-slabtax").value);
-        const itTotal = Number(el.querySelector("#it-total").value);
+        const rawOut = el.querySelector("#gst-output").value.trim();
+        const rawItc = el.querySelector("#gst-itc").value.trim();
+        const rawNet = el.querySelector("#gst-net").value.trim();
+        const rawTaxable = el.querySelector("#it-taxable").value.trim();
+        const rawSlab = el.querySelector("#it-slabtax").value.trim();
+        const rawTotal = el.querySelector("#it-total").value.trim();
 
         const checks = [
-          { label: "Total Output GST", got: gOut, exp: 252000, pts: 15 },
-          { label: "Total Eligible ITC", got: gItc, exp: 165000, pts: 15 },
-          { label: "Net Cash GST Payable", got: gNet, exp: 87000, pts: 20 },
-          { label: "Net Taxable Income", got: itTaxable, exp: 1100000, pts: 15 },
-          { label: "Income Tax Before Cess", got: itSlab, exp: 65000, pts: 15 },
-          { label: "Total Tax incl. 4% Cess", got: itTotal, exp: 67600, pts: 20 }
+          { label: "Total Output GST", raw: rawOut, got: Number(rawOut), exp: 252000, pts: 15 },
+          { label: "Total Eligible ITC", raw: rawItc, got: Number(rawItc), exp: 165000, pts: 15 },
+          { label: "Net Cash GST Payable", raw: rawNet, got: Number(rawNet), exp: 87000, pts: 20 },
+          { label: "Net Taxable Income", raw: rawTaxable, got: Number(rawTaxable), exp: 1100000, pts: 15 },
+          { label: "Income Tax Before Cess", raw: rawSlab, got: Number(rawSlab), exp: 65000, pts: 15 },
+          { label: "Total Tax incl. 4% Cess", raw: rawTotal, got: Number(rawTotal), exp: 67600, pts: 20 }
         ];
 
         let score = 0;
         const lines = checks.map((c) => {
-          const pass = Math.abs(c.got - c.exp) <= 10;
+          const pass = c.raw !== "" && Number.isFinite(c.got) && Math.abs(c.got - c.exp) <= 10;
           if (pass) score += c.pts;
-          return `<li>${pass ? "&#10003;" : "&#10007;"} <strong>${c.label}:</strong> You entered ${formatINR(c.got)} | Expected ${formatINR(c.exp)}</li>`;
+          return `<li>${pass ? "&#10003;" : "&#10007;"} <strong>${c.label}:</strong> You entered ${c.raw === "" ? "blank" : formatINR(c.got)} | Expected ${formatINR(c.exp)}</li>`;
         });
 
         State.recordLabResult("acc-tax", "accounting", "GST & Income Tax Workbench", score, 100);
@@ -418,17 +418,18 @@
 
         el.querySelector("#btn-grade-ratios").addEventListener("click", () => {
           const tests = [
-            { label: "Current Ratio", val: Number(el.querySelector("#r-curr").value), exp: expCR, tol: 0.05, pts: 15 },
-            { label: "Quick Ratio", val: Number(el.querySelector("#r-quick").value), exp: expQR, tol: 0.05, pts: 20 },
-            { label: "Debt-to-Equity", val: Number(el.querySelector("#r-de").value), exp: expDE, tol: 0.05, pts: 20 },
-            { label: "Net Profit Margin %", val: Number(el.querySelector("#r-npm").value), exp: expNPM, tol: 0.3, pts: 15 },
-            { label: "ROE %", val: Number(el.querySelector("#r-roe").value), exp: expROE, tol: 0.3, pts: 15 }
+            { label: "Current Ratio", raw: el.querySelector("#r-curr").value.trim(), exp: expCR, tol: 0.05, pts: 15 },
+            { label: "Quick Ratio", raw: el.querySelector("#r-quick").value.trim(), exp: expQR, tol: 0.05, pts: 20 },
+            { label: "Debt-to-Equity", raw: el.querySelector("#r-de").value.trim(), exp: expDE, tol: 0.05, pts: 20 },
+            { label: "Net Profit Margin %", raw: el.querySelector("#r-npm").value.trim(), exp: expNPM, tol: 0.3, pts: 15 },
+            { label: "ROE %", raw: el.querySelector("#r-roe").value.trim(), exp: expROE, tol: 0.3, pts: 15 }
           ];
           let score = 0;
           const rows = tests.map((t) => {
-            const ok = Math.abs(t.val - t.exp) <= t.tol;
+            const val = Number(t.raw);
+            const ok = t.raw !== "" && Number.isFinite(val) && Math.abs(val - t.exp) <= t.tol;
             if (ok) score += t.pts;
-            return `<li>${ok ? "&#10003;" : "&#10007;"} <strong>${t.label}:</strong> Entered ${t.val || 0} | Expected ${t.exp}</li>`;
+            return `<li>${ok ? "&#10003;" : "&#10007;"} <strong>${t.label}:</strong> Entered ${t.raw === "" ? "blank" : val} | Expected ${t.exp}</li>`;
           });
           const healthOk = el.querySelector("#r-health").value === expHealth;
           if (healthOk) score += 15;

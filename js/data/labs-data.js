@@ -2,7 +2,7 @@
   "use strict";
   window.BComApp = window.BComApp || {};
 
-  // Registry of all 17 interactive lab modules across 5 departments
+  // Registry of all 22 lab modules (17 interactive simulators + 5 110-Q banks) across 5 departments
   const LAB_MODULES = [
     // 1. Accounting & Finance (5)
     { id: "acc-ledger", deptId: "accounting", title: "Bookkeeping & Ledger Simulator", short: "Journal & Ledger", maxScore: 100 },

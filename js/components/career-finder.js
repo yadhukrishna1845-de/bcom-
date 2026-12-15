@@ -8,12 +8,15 @@
     const quizPanel = document.getElementById("finder-quiz-panel");
     const filterPanel = document.getElementById("finder-filter-panel");
     const State = window.BComApp.State;
+    const esc = window.BComApp.escapeHtml;
     const QUESTIONS = window.BComApp.QUIZ_QUESTIONS;
     const ALL_ROLES = window.BComApp.ALL_ROLES;
     const DEPARTMENTS = window.BComApp.DEPARTMENTS;
 
     let currentStep = 0;
     let userAnswers = {};
+    let isRetaking = false;
+    let filterInitialized = false;
 
     function setMode(mode) {
       const isQuiz = mode === "quiz";
@@ -66,13 +69,12 @@
 
     function renderQuiz() {
       const savedAssmt = State.getState().assessment;
-      if (savedAssmt.completed && currentStep === -1) {
+      if (savedAssmt.completed && !isRetaking && (currentStep === -1 || Object.keys(userAnswers).length === 0)) {
         renderQuizResults(savedAssmt);
         return;
       }
-      if (savedAssmt.completed && Object.keys(userAnswers).length === 0) {
-        renderQuizResults(savedAssmt);
-        return;
+      if (currentStep < 0 || currentStep >= QUESTIONS.length) {
+        currentStep = 0;
       }
 
       const q = QUESTIONS[currentStep];
@@ -128,6 +130,7 @@
           result.scoredRoles.forEach((s) => { roleScores[s.role.id] = s.matchPct; });
           State.saveAssessment(userAnswers, result.topDeptId, roleScores);
           window.BComApp.Toast("Assessment complete! Personalized B.Com matches saved.");
+          isRetaking = false;
           currentStep = -1;
           renderQuizResults(State.getState().assessment);
         }
@@ -164,6 +167,7 @@
         window.BComApp.openLab(topDept.id);
       });
       quizPanel.querySelector("#btn-retake-quiz").addEventListener("click", () => {
+        isRetaking = true;
         userAnswers = {};
         currentStep = 0;
         renderQuiz();
@@ -174,9 +178,9 @@
     // Filter Explorer across all 28 roles
     let filterState = { search: "", dept: "all", workStyle: "all", minSalary: 0, skill: "all" };
 
-    function renderFilterExplorer() {
-      const workStyles = Array.from(new Set(ALL_ROLES.map((r) => r.workStyle)));
-      const skillOpts = ["MS Excel", "TallyPrime", "GST", "Financial Statements", "Communication", "SAP FICO", "Power BI", "Quantitative Aptitude"];
+    function renderFilterResults() {
+      const resultsWrap = filterPanel.querySelector("#finder-filter-results");
+      if (!resultsWrap) return;
 
       const filtered = ALL_ROLES.filter((r) => {
         if (filterState.dept !== "all" && r.deptId !== filterState.dept) return false;
@@ -192,53 +196,82 @@
       });
 
       const assmt = State.getState().assessment;
-
-      filterPanel.innerHTML = `
-        <div class="filter-toolbar">
-          <div class="field-group">
-            <label for="f-search">Search Role, Skill or Cert</label>
-            <input type="search" id="f-search" value="${filterState.search}" placeholder="e.g. GST, SAP, Analyst, RBI..." />
-          </div>
-          <div class="field-group">
-            <label for="f-dept">Department</label>
-            <select id="f-dept">
-              <option value="all">All 5 Departments (28 Roles)</option>
-              ${DEPARTMENTS.map((d) => `<option value="${d.id}" ${filterState.dept === d.id ? "selected" : ""}>${d.name}</option>`).join("")}
-            </select>
-          </div>
-          <div class="field-group">
-            <label for="f-skill">Core Skill</label>
-            <select id="f-skill">
-              <option value="all">Any Skill</option>
-              ${skillOpts.map((sk) => `<option value="${sk}" ${filterState.skill === sk ? "selected" : ""}>${sk}</option>`).join("")}
-            </select>
-          </div>
-          <div class="field-group">
-            <label for="f-work">Work Style</label>
-            <select id="f-work">
-              <option value="all">All Work Styles</option>
-              ${workStyles.map((w) => `<option value="${w}" ${filterState.workStyle === w ? "selected" : ""}>${w}</option>`).join("")}
-            </select>
-          </div>
-          <div class="field-group">
-            <label for="f-sal">Min Starting Salary: ₹${filterState.minSalary} LPA</label>
-            <input type="range" id="f-sal" min="0" max="8" step="0.5" value="${filterState.minSalary}" />
-          </div>
-        </div>
-
+      resultsWrap.innerHTML = `
         <p class="text-muted" style="margin-bottom:0.85rem;">Showing <strong>${filtered.length}</strong> of ${ALL_ROLES.length} B.Com roles</p>
         <div class="roles-grid">
           ${filtered.length ? filtered.map((r) => renderRoleCardHTML(r, assmt.completed ? assmt.roleScores[r.id] : null)).join("") : `<p>No roles match your filters. Try clearing one filter.</p>`}
         </div>
       `;
+      bindRoleCardEvents(resultsWrap);
+    }
 
-      filterPanel.querySelector("#f-search").addEventListener("input", (e) => { filterState.search = e.target.value; renderFilterExplorer(); });
-      filterPanel.querySelector("#f-dept").addEventListener("change", (e) => { filterState.dept = e.target.value; renderFilterExplorer(); });
-      filterPanel.querySelector("#f-skill").addEventListener("change", (e) => { filterState.skill = e.target.value; renderFilterExplorer(); });
-      filterPanel.querySelector("#f-work").addEventListener("change", (e) => { filterState.workStyle = e.target.value; renderFilterExplorer(); });
-      filterPanel.querySelector("#f-sal").addEventListener("input", (e) => { filterState.minSalary = Number(e.target.value); renderFilterExplorer(); });
+    function renderFilterExplorer() {
+      if (!filterInitialized) {
+        const workStyles = Array.from(new Set(ALL_ROLES.map((r) => r.workStyle)));
+        const skillOpts = ["MS Excel", "TallyPrime", "GST", "Financial Statements", "Communication", "SAP FICO", "Power BI", "Quantitative Aptitude"];
 
-      bindRoleCardEvents(filterPanel);
+        filterPanel.innerHTML = `
+          <div class="filter-toolbar">
+            <div class="field-group">
+              <label for="f-search">Search Role, Skill or Cert</label>
+              <input type="search" id="f-search" value="${esc(filterState.search)}" placeholder="e.g. GST, SAP, Analyst, RBI..." />
+            </div>
+            <div class="field-group">
+              <label for="f-dept">Department</label>
+              <select id="f-dept">
+                <option value="all">All 5 Departments (28 Roles)</option>
+                ${DEPARTMENTS.map((d) => `<option value="${d.id}" ${filterState.dept === d.id ? "selected" : ""}>${esc(d.name)}</option>`).join("")}
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="f-skill">Core Skill</label>
+              <select id="f-skill">
+                <option value="all">Any Skill</option>
+                ${skillOpts.map((sk) => `<option value="${esc(sk)}" ${filterState.skill === sk ? "selected" : ""}>${esc(sk)}</option>`).join("")}
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="f-work">Work Style</label>
+              <select id="f-work">
+                <option value="all">All Work Styles</option>
+                ${workStyles.map((w) => `<option value="${esc(w)}" ${filterState.workStyle === w ? "selected" : ""}>${esc(w)}</option>`).join("")}
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="f-sal">Min Starting Salary: <span id="f-sal-val">₹${filterState.minSalary} LPA</span></label>
+              <input type="range" id="f-sal" min="0" max="8" step="0.5" value="${filterState.minSalary}" />
+            </div>
+          </div>
+          <div id="finder-filter-results"></div>
+        `;
+
+        filterPanel.querySelector("#f-search").addEventListener("input", (e) => {
+          filterState.search = e.target.value;
+          renderFilterResults();
+        });
+        filterPanel.querySelector("#f-dept").addEventListener("change", (e) => {
+          filterState.dept = e.target.value;
+          renderFilterResults();
+        });
+        filterPanel.querySelector("#f-skill").addEventListener("change", (e) => {
+          filterState.skill = e.target.value;
+          renderFilterResults();
+        });
+        filterPanel.querySelector("#f-work").addEventListener("change", (e) => {
+          filterState.workStyle = e.target.value;
+          renderFilterResults();
+        });
+        filterPanel.querySelector("#f-sal").addEventListener("input", (e) => {
+          filterState.minSalary = Number(e.target.value);
+          const lbl = filterPanel.querySelector("#f-sal-val");
+          if (lbl) lbl.textContent = `₹${filterState.minSalary} LPA`;
+          renderFilterResults();
+        });
+
+        filterInitialized = true;
+      }
+
+      renderFilterResults();
     }
 
     function renderRoleCardHTML(role, matchPct) {
@@ -283,6 +316,30 @@
         });
       });
     }
+
+    State.subscribe(() => {
+      if (!State.getState().assessment.completed && !isRetaking && currentStep === -1) {
+        currentStep = 0;
+      }
+      if (!quizPanel.hidden) {
+        if (!State.getState().assessment.completed && currentStep === 0 && Object.keys(userAnswers).length === 0) {
+          renderQuiz();
+        } else {
+          quizPanel.querySelectorAll(".save-btn").forEach((b) => {
+            const saved = State.isRoleSaved(b.dataset.save);
+            b.classList.toggle("saved", saved);
+            b.textContent = saved ? "★ Saved" : "☆ Save";
+          });
+        }
+      }
+      if (!filterPanel.hidden) {
+        filterPanel.querySelectorAll(".save-btn").forEach((b) => {
+          const saved = State.isRoleSaved(b.dataset.save);
+          b.classList.toggle("saved", saved);
+          b.textContent = saved ? "★ Saved" : "☆ Save";
+        });
+      }
+    });
 
     renderQuiz();
   }

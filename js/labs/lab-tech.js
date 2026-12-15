@@ -50,8 +50,78 @@
     function renderBIDashboard(el) {
       let regionFilter = "All";
       let catFilter = "All";
+      let biShellReady = false;
+
+      function ensureBIShell() {
+        if (biShellReady) return;
+        el.innerHTML = `
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:end;margin-bottom:1rem;">
+            <div class="field-group" style="width:180px;">
+              <label for="bi-reg">Filter Region</label>
+              <select id="bi-reg">
+                ${["All", "West", "South", "North", "East"].map((v) => `<option value="${v}" ${v === regionFilter ? "selected" : ""}>${v}</option>`).join("")}
+              </select>
+            </div>
+            <div class="field-group" style="width:180px;">
+              <label for="bi-cat">Filter Category</label>
+              <select id="bi-cat">
+                ${["All", "Electronics", "Apparel", "Home"].map((v) => `<option value="${v}" ${v === catFilter ? "selected" : ""}>${v}</option>`).join("")}
+              </select>
+            </div>
+          </div>
+
+          <div id="bi-kpis"></div>
+
+          <div class="lab-grid-2">
+            <div class="lab-panel" id="bi-chart-panel"></div>
+
+            <div class="lab-panel-white">
+              <h3>Business Analyst Insight Challenge</h3>
+              <p class="text-muted" style="font-size:0.85rem;">Slice the dashboard above (switch filters to 'All' or specific categories) to answer these executive questions:</p>
+              <div style="display:grid;gap:0.75rem;margin-top:0.75rem;">
+                <div class="field-group">
+                  <label for="bi-q1">1. Which region generates the highest total revenue overall?</label>
+                  <select id="bi-q1"><option value="">-- Select --</option><option value="West">West</option><option value="South">South</option><option value="North">North</option><option value="East">East</option></select>
+                </div>
+                <div class="field-group">
+                  <label for="bi-q2">2. Which category delivers the highest Gross Margin % (filter by Category)?</label>
+                  <select id="bi-q2"><option value="">-- Select --</option><option value="Electronics">Electronics</option><option value="Apparel">Apparel (40.0%)</option><option value="Home">Home</option></select>
+                </div>
+                <div class="field-group">
+                  <label for="bi-q3">3. Total Company Revenue across all regions &amp; quarters (₹ Lakhs, approx):</label>
+                  <input type="number" id="bi-q3" placeholder="e.g. 115.29" step="0.1" />
+                </div>
+              </div>
+              <button class="btn btn-primary" id="btn-grade-bi" style="margin-top:1rem;" type="button">Verify BI Insights</button>
+              <div id="bi-feedback"></div>
+            </div>
+          </div>
+        `;
+
+        el.querySelector("#bi-reg").addEventListener("change", (e) => { regionFilter = e.target.value; drawBI(); });
+        el.querySelector("#bi-cat").addEventListener("change", (e) => { catFilter = e.target.value; drawBI(); });
+
+        el.querySelector("#btn-grade-bi").addEventListener("click", () => {
+          let score = 0;
+          if (el.querySelector("#bi-q1").value === "West") score += 35;
+          if (el.querySelector("#bi-q2").value === "Apparel") score += 35;
+          const rawQ3 = el.querySelector("#bi-q3").value.trim();
+          const q3 = Number(rawQ3);
+          if (rawQ3 !== "" && Number.isFinite(q3) && (Math.abs(q3 - 115.29) <= 1.5 || Math.abs(q3 - 11529000) <= 50000)) score += 30;
+          State.recordLabResult("tech-bi", "tech", "Dataset Analysis & KPI Dashboard Builder", score, 100);
+          window.BComApp.Toast(`BI Dashboard Lab scored ${score}/100`);
+          el.querySelector("#bi-feedback").innerHTML = `
+            <div class="feedback-box ${score >= 70 ? "success" : "warning"}">
+              <strong>Analytics Score: ${score} / 100</strong><br/>
+              West leads total revenue (₹53.25L), Apparel achieves the highest Gross Margin (40.0%), and Total Revenue is ₹115.29 Lakhs (₹1,15,29,000).
+            </div>
+          `;
+        });
+        biShellReady = true;
+      }
 
       function drawBI() {
+        ensureBIShell();
         const rows = data.biSales.filter((r) =>
           (regionFilter === "All" || r.region === regionFilter) &&
           (catFilter === "All" || r.category === catFilter)
@@ -70,96 +140,39 @@
         }));
         const maxRegRev = Math.max(...regTotals.map((r) => r.rev), 1);
 
-        el.innerHTML = `
-          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:end;margin-bottom:1rem;">
-            <div class="field-group" style="width:180px;">
-              <label>Filter Region</label>
-              <select id="bi-reg">
-                ${["All", "West", "South", "North", "East"].map((v) => `<option value="${v}" ${v === regionFilter ? "selected" : ""}>${v}</option>`).join("")}
-              </select>
-            </div>
-            <div class="field-group" style="width:180px;">
-              <label>Filter Category</label>
-              <select id="bi-cat">
-                ${["All", "Electronics", "Apparel", "Home"].map((v) => `<option value="${v}" ${v === catFilter ? "selected" : ""}>${v}</option>`).join("")}
-              </select>
-            </div>
-          </div>
-
+        el.querySelector("#bi-kpis").innerHTML = `
           <div class="kpi-strip">
             <div class="kpi-box"><small>Filtered Revenue</small><strong>${formatINR(totalRev)}</strong></div>
             <div class="kpi-box"><small>Gross Profit</small><strong>${formatINR(gp)}</strong></div>
             <div class="kpi-box"><small>Gross Margin %</small><strong>${marginPct}%</strong></div>
             <div class="kpi-box"><small>Avg Revenue / Unit</small><strong>${formatINR(aov)}</strong></div>
           </div>
-
-          <div class="lab-grid-2">
-            <div class="lab-panel">
-              <h3>Regional Revenue Distribution</h3>
-              <div style="display:grid;gap:0.65rem;margin-top:0.85rem;">
-                ${regTotals.map((r) => `
-                  <div>
-                    <div style="display:flex;justify-content:space-between;font-size:0.84rem;font-weight:600;">
-                      <span>${r.reg}</span>
-                      <span class="num">${formatINR(r.rev)}</span>
-                    </div>
-                    <div class="progress-track">
-                      <div class="progress-fill" style="width:${(r.rev / maxRegRev) * 100}%;background:#6d28d9;"></div>
-                    </div>
-                  </div>
-                `).join("")}
-              </div>
-              <table class="data-table" style="margin-top:1rem;">
-                <thead><tr><th>Qtr</th><th>Region</th><th>Category</th><th>Revenue</th></tr></thead>
-                <tbody>
-                  ${rows.slice(0, 6).map((r) => `
-                    <tr><td>${r.quarter}</td><td>${r.region}</td><td>${r.category}</td><td class="num">${formatINR(r.revenue)}</td></tr>
-                  `).join("")}
-                </tbody>
-              </table>
-            </div>
-
-            <div class="lab-panel-white">
-              <h3>Business Analyst Insight Challenge</h3>
-              <p class="text-muted" style="font-size:0.85rem;">Slice the dashboard above (switch filters to 'All' or specific categories) to answer these executive questions:</p>
-              <div style="display:grid;gap:0.75rem;margin-top:0.75rem;">
-                <div class="field-group">
-                  <label>1. Which region generates the highest total revenue overall?</label>
-                  <select id="bi-q1"><option value="">-- Select --</option><option value="West">West</option><option value="South">South</option><option value="North">North</option><option value="East">East</option></select>
-                </div>
-                <div class="field-group">
-                  <label>2. Which category delivers the highest Gross Margin % (filter by Category)?</label>
-                  <select id="bi-q2"><option value="">-- Select --</option><option value="Electronics">Electronics</option><option value="Apparel">Apparel (40.0%)</option><option value="Home">Home</option></select>
-                </div>
-                <div class="field-group">
-                  <label>3. Total Company Revenue across all regions &amp; quarters (₹ Lakhs, approx):</label>
-                  <input type="number" id="bi-q3" placeholder="e.g. 115.29" step="0.1" />
-                </div>
-              </div>
-              <button class="btn btn-primary" id="btn-grade-bi" style="margin-top:1rem;" type="button">Verify BI Insights</button>
-              <div id="bi-feedback"></div>
-            </div>
-          </div>
         `;
 
-        el.querySelector("#bi-reg").addEventListener("change", (e) => { regionFilter = e.target.value; drawBI(); });
-        el.querySelector("#bi-cat").addEventListener("change", (e) => { catFilter = e.target.value; drawBI(); });
-
-        el.querySelector("#btn-grade-bi").addEventListener("click", () => {
-          let score = 0;
-          if (el.querySelector("#bi-q1").value === "West") score += 35;
-          if (el.querySelector("#bi-q2").value === "Apparel") score += 35;
-          const q3 = Number(el.querySelector("#bi-q3").value);
-          if (Math.abs(q3 - 115.29) <= 1.5 || Math.abs(q3 - 11529000) <= 50000) score += 30;
-          State.recordLabResult("tech-bi", "tech", "Dataset Analysis & KPI Dashboard Builder", score, 100);
-          window.BComApp.Toast(`BI Dashboard Lab scored ${score}/100`);
-          el.querySelector("#bi-feedback").innerHTML = `
-            <div class="feedback-box ${score >= 70 ? "success" : "warning"}">
-              <strong>Analytics Score: ${score} / 100</strong><br/>
-              West leads total revenue (₹53.25L), Apparel achieves the highest Gross Margin (40.0%), and Total Revenue is ₹115.29 Lakhs (₹1,15,29,000).
-            </div>
-          `;
-        });
+        el.querySelector("#bi-chart-panel").innerHTML = `
+          <h3>Regional Revenue Distribution</h3>
+          <div style="display:grid;gap:0.65rem;margin-top:0.85rem;">
+            ${regTotals.map((r) => `
+              <div>
+                <div style="display:flex;justify-content:space-between;font-size:0.84rem;font-weight:600;">
+                  <span>${r.reg}</span>
+                  <span class="num">${formatINR(r.rev)}</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width:${(r.rev / maxRegRev) * 100}%;background:#6d28d9;"></div>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+          <table class="data-table" style="margin-top:1rem;">
+            <thead><tr><th>Qtr</th><th>Region</th><th>Category</th><th>Revenue</th></tr></thead>
+            <tbody>
+              ${rows.length ? rows.map((r) => `
+                <tr><td>${r.quarter}</td><td>${r.region}</td><td>${r.category}</td><td class="num">${formatINR(r.revenue)}</td></tr>
+              `).join("") : `<tr><td colspan="4" class="text-muted">No rows for this filter combination.</td></tr>`}
+            </tbody>
+          </table>
+        `;
       }
 
       drawBI();
@@ -432,13 +445,16 @@
 
       el.querySelector("#btn-grade-fm").addEventListener("click", () => {
         // Base case: Y3 Rev = 144, Y1 FCF = 25*0.75 - 5 = 13.75, Y2 FCF = 16.5, Y3 FCF = 19.8 -> EV ≈ 222.74 Cr
-        const q1 = Number(el.querySelector("#fm-q1").value);
-        const q2 = Number(el.querySelector("#fm-q2").value);
-        const q3 = Number(el.querySelector("#fm-q3").value);
+        const r1 = el.querySelector("#fm-q1").value.trim();
+        const r2 = el.querySelector("#fm-q2").value.trim();
+        const r3 = el.querySelector("#fm-q3").value.trim();
+        const q1 = Number(r1);
+        const q2 = Number(r2);
+        const q3 = Number(r3);
         let score = 0;
-        if (Math.abs(q1 - 144) <= 1) score += 30;
-        if (Math.abs(q2 - 13.75) <= 0.25) score += 35;
-        if (Math.abs(q3 - 222.74) <= 3.5) score += 35;
+        if (r1 !== "" && Number.isFinite(q1) && Math.abs(q1 - 144) <= 1) score += 30;
+        if (r2 !== "" && Number.isFinite(q2) && Math.abs(q2 - 13.75) <= 0.25) score += 35;
+        if (r3 !== "" && Number.isFinite(q3) && Math.abs(q3 - 222.74) <= 3.5) score += 35;
         State.recordLabResult("tech-model", "tech", "Live Financial Modeling Spreadsheet", score, 100);
         window.BComApp.Toast(`Financial Modeling Lab scored ${score}/100`);
         el.querySelector("#fm-feedback").innerHTML = `

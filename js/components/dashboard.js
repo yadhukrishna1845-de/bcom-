@@ -6,6 +6,7 @@
     const root = document.getElementById("dashboard-root");
     if (!root) return;
     const State = window.BComApp.State;
+    const esc = window.BComApp.escapeHtml;
     const DEPARTMENTS = window.BComApp.DEPARTMENTS;
     const ALL_ROLES = window.BComApp.ALL_ROLES;
     const MODULES = window.BComApp.LAB_MODULES;
@@ -26,8 +27,8 @@
       <div class="page-banner">
         <div>
           <span class="section-tag">B.Com Student Portfolio &amp; Analytics</span>
-          <h1 id="dashboard-title">${st.profile.name} — Career Readiness Dashboard</h1>
-          <p>${st.profile.semester} &bull; ${st.profile.college} &bull; Track: ${st.profile.targetGoal}</p>
+          <h1 id="dashboard-title">${esc(st.profile.name)} — Career Readiness Dashboard</h1>
+          <p>${esc(st.profile.semester)} &bull; ${esc(st.profile.college)} &bull; Track: ${esc(st.profile.targetGoal)}</p>
         </div>
         <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
           <button class="btn btn-outline btn-sm" id="dash-edit-profile" type="button">Edit Profile</button>
@@ -39,9 +40,9 @@
       <div id="dash-profile-editor" class="lab-panel-white" hidden style="margin-bottom:1.25rem;">
         <h3>Update Student Profile</h3>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.75rem;margin-top:0.65rem;">
-          <div class="field-group"><label>Student Name</label><input type="text" id="prof-name" value="${st.profile.name}" /></div>
-          <div class="field-group"><label>Semester / Stream</label><input type="text" id="prof-sem" value="${st.profile.semester}" /></div>
-          <div class="field-group"><label>Career Target</label><input type="text" id="prof-goal" value="${st.profile.targetGoal}" /></div>
+          <div class="field-group"><label for="prof-name">Student Name</label><input type="text" id="prof-name" value="${esc(st.profile.name)}" /></div>
+          <div class="field-group"><label for="prof-sem">Semester / Stream</label><input type="text" id="prof-sem" value="${esc(st.profile.semester)}" /></div>
+          <div class="field-group"><label for="prof-goal">Career Target</label><input type="text" id="prof-goal" value="${esc(st.profile.targetGoal)}" /></div>
         </div>
         <button class="btn btn-primary btn-sm" id="prof-save" style="margin-top:0.75rem;" type="button">Save Profile</button>
       </div>

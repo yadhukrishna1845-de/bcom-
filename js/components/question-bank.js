@@ -5,6 +5,7 @@
   function renderQuestionBank(container, deptId, deptTitle) {
     const bank = (window.BComApp.QUESTION_BANKS && window.BComApp.QUESTION_BANKS[deptId]) || [];
     const State = window.BComApp.State;
+    const esc = window.BComApp.escapeHtml;
     const topics = ["All", ...Array.from(new Set(bank.map((q) => q.topic)))];
     const diffs = ["All", "Basic", "Intermediate"];
 
@@ -38,6 +39,40 @@
       return { attempted: answeredIds.length, correct, total: bank.length };
     }
 
+    function renderShell() {
+      container.innerHTML = `
+        <div id="qb-kpis"></div>
+        <div class="filter-toolbar" style="margin-bottom:1rem;">
+          <div class="field-group">
+            <label for="qb-topic">Topic Filter</label>
+            <select id="qb-topic">
+              ${topics.map((t) => `<option value="${esc(t)}" ${t === topicFilter ? "selected" : ""}>${t === "All" ? `All Topics (${bank.length})` : esc(t)}</option>`).join("")}
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="qb-diff">Level (Basic &rarr; Intermediate)</label>
+            <select id="qb-diff">
+              ${diffs.map((d) => `<option value="${esc(d)}" ${d === diffFilter ? "selected" : ""}>${d === "All" ? "All Levels (Basic & Intermediate)" : esc(d)}</option>`).join("")}
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="qb-search">Search Questions</label>
+            <input type="search" id="qb-search" value="${esc(searchFilter)}" placeholder="e.g. GST, FOIR, SAP, EOQ..." />
+          </div>
+          <div class="field-group">
+            <label for="qb-page-jump">Jump to Set (${pageSize} / page)</label>
+            <select id="qb-page-jump"></select>
+          </div>
+        </div>
+        <div id="qb-body"></div>
+      `;
+
+      container.querySelector("#qb-topic").addEventListener("change", (e) => { topicFilter = e.target.value; page = 0; draw(); });
+      container.querySelector("#qb-diff").addEventListener("change", (e) => { diffFilter = e.target.value; page = 0; draw(); });
+      container.querySelector("#qb-search").addEventListener("input", (e) => { searchFilter = e.target.value; page = 0; draw(); });
+      container.querySelector("#qb-page-jump").addEventListener("change", (e) => { page = Number(e.target.value); draw(); });
+    }
+
     function draw() {
       const filtered = getFiltered();
       const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
@@ -47,43 +82,31 @@
       const stats = computeStats();
       const accPct = stats.attempted ? Math.round((stats.correct / stats.attempted) * 100) : 0;
 
-      container.innerHTML = `
-        <div class="kpi-strip">
-          <div class="kpi-box"><small>Practical Bank Size</small><strong>${bank.length} Questions</strong></div>
-          <div class="kpi-box"><small>Attempted &amp; Graded</small><strong>${stats.attempted} / ${bank.length}</strong></div>
-          <div class="kpi-box"><small>Live Accuracy</small><strong>${accPct}% (${stats.correct} Correct)</strong></div>
-          <div class="kpi-box"><small>Filtered View</small><strong>${filtered.length} Questions</strong></div>
-        </div>
+      const kpiWrap = container.querySelector("#qb-kpis");
+      if (kpiWrap) {
+        kpiWrap.innerHTML = `
+          <div class="kpi-strip">
+            <div class="kpi-box"><small>Practical Bank Size</small><strong>${bank.length} Questions</strong></div>
+            <div class="kpi-box"><small>Attempted &amp; Graded</small><strong>${stats.attempted} / ${bank.length}</strong></div>
+            <div class="kpi-box"><small>Live Accuracy</small><strong>${accPct}% (${stats.correct} Correct)</strong></div>
+            <div class="kpi-box"><small>Filtered View</small><strong>${filtered.length} Questions</strong></div>
+          </div>
+        `;
+      }
 
-        <div class="filter-toolbar" style="margin-bottom:1rem;">
-          <div class="field-group">
-            <label>Topic Filter</label>
-            <select id="qb-topic">
-              ${topics.map((t) => `<option value="${t}" ${t === topicFilter ? "selected" : ""}>${t === "All" ? `All Topics (${bank.length})` : t}</option>`).join("")}
-            </select>
-          </div>
-          <div class="field-group">
-            <label>Level (Basic &rarr; Intermediate)</label>
-            <select id="qb-diff">
-              ${diffs.map((d) => `<option value="${d}" ${d === diffFilter ? "selected" : ""}>${d === "All" ? "All Levels (Basic & Intermediate)" : d}</option>`).join("")}
-            </select>
-          </div>
-          <div class="field-group">
-            <label>Search Questions</label>
-            <input type="search" id="qb-search" value="${searchFilter}" placeholder="e.g. GST, FOIR, SAP, EOQ..." />
-          </div>
-          <div class="field-group">
-            <label>Jump to Set (${pageSize} / page)</label>
-            <select id="qb-page-jump">
-              ${Array.from({ length: totalPages }, (_, idx) => {
-                const s = idx * pageSize + 1;
-                const e = Math.min(filtered.length, (idx + 1) * pageSize);
-                return `<option value="${idx}" ${idx === page ? "selected" : ""}>Set ${idx + 1} (Q${s}–Q${e})</option>`;
-              }).join("")}
-            </select>
-          </div>
-        </div>
+      const jumpSel = container.querySelector("#qb-page-jump");
+      if (jumpSel) {
+        jumpSel.innerHTML = Array.from({ length: totalPages }, (_, idx) => {
+          const s = filtered.length ? idx * pageSize + 1 : 0;
+          const e = Math.min(filtered.length, (idx + 1) * pageSize);
+          return `<option value="${idx}" ${idx === page ? "selected" : ""}>Set ${idx + 1} (Q${s}–Q${e})</option>`;
+        }).join("");
+      }
 
+      const bodyWrap = container.querySelector("#qb-body");
+      if (!bodyWrap) return;
+
+      bodyWrap.innerHTML = `
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.85rem;">
           <span class="text-muted" style="font-size:0.86rem;">
             Showing questions <strong>${filtered.length ? start + 1 : 0}&ndash;${Math.min(filtered.length, start + pageSize)}</strong> of <strong>${filtered.length}</strong>
@@ -96,7 +119,7 @@
         </div>
 
         <div style="display:grid;gap:0.85rem;">
-          ${slice.map((item, idx) => {
+          ${slice.length ? slice.map((item, idx) => {
             const globalNum = start + idx + 1;
             const chosen = userAnswers[item.id];
             const isChecked = !!checkedMap[item.id];
@@ -131,7 +154,7 @@
                 ` : ""}
               </article>
             `;
-          }).join("")}
+          }).join("") : `<div class="lab-panel-white"><p class="text-muted" style="margin:0;">No questions match your current filters.</p></div>`}
         </div>
 
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-top:1rem;">
@@ -141,26 +164,21 @@
         </div>
       `;
 
-      container.querySelector("#qb-topic").addEventListener("change", (e) => { topicFilter = e.target.value; page = 0; draw(); });
-      container.querySelector("#qb-diff").addEventListener("change", (e) => { diffFilter = e.target.value; page = 0; draw(); });
-      container.querySelector("#qb-search").addEventListener("input", (e) => { searchFilter = e.target.value; page = 0; draw(); });
-      container.querySelector("#qb-page-jump").addEventListener("change", (e) => { page = Number(e.target.value); draw(); });
-
       const goPrev = () => { if (page > 0) { page--; draw(); } };
       const goNext = () => { if (page < totalPages - 1) { page++; draw(); } };
-      container.querySelector("#qb-prev").addEventListener("click", goPrev);
-      container.querySelector("#qb-next").addEventListener("click", goNext);
-      container.querySelector("#qb-prev-btm").addEventListener("click", goPrev);
-      container.querySelector("#qb-next-btm").addEventListener("click", goNext);
+      bodyWrap.querySelector("#qb-prev").addEventListener("click", goPrev);
+      bodyWrap.querySelector("#qb-next").addEventListener("click", goNext);
+      bodyWrap.querySelector("#qb-prev-btm").addEventListener("click", goPrev);
+      bodyWrap.querySelector("#qb-next-btm").addEventListener("click", goNext);
 
-      container.querySelectorAll('input[type="radio"]').forEach((r) => {
+      bodyWrap.querySelectorAll('input[type="radio"]').forEach((r) => {
         r.addEventListener("change", () => {
           const qid = r.name.replace("qb-", "");
           userAnswers[qid] = Number(r.value);
         });
       });
 
-      container.querySelectorAll(".qb-check-one").forEach((btn) => {
+      bodyWrap.querySelectorAll(".qb-check-one").forEach((btn) => {
         btn.addEventListener("click", () => {
           const qid = btn.dataset.qid;
           if (userAnswers[qid] === undefined) {
@@ -173,7 +191,7 @@
         });
       });
 
-      container.querySelector("#qb-grade-page").addEventListener("click", () => {
+      bodyWrap.querySelector("#qb-grade-page").addEventListener("click", () => {
         let gradedNow = 0;
         slice.forEach((item) => {
           if (userAnswers[item.id] !== undefined) {
@@ -197,6 +215,7 @@
       return State.recordLabResult(`${deptId}-qbank`, deptId, `${deptTitle} (${bank.length}-Q Practical Bank)`, pct, 100);
     }
 
+    renderShell();
     draw();
   }
 

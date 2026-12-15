@@ -80,7 +80,8 @@
       if (tokens[pos] === "(") {
         pos++;
         const val = parseExpr();
-        if (tokens[pos] === ")") pos++;
+        if (tokens[pos] !== ")") return NaN;
+        pos++;
         return val;
       }
       const num = Number(tokens[pos++]);
@@ -97,115 +98,7 @@
     return matches ? matches.map(Number) : [];
   }
 
-  // Built-in Unlimited B.Com AI Knowledge & Solver Engine
-  function runBuiltinAssistant(query) {
-    const q = query.trim();
-    const low = q.toLowerCase();
-    const nums = extractNumbers(q);
-
-    // 1. Direct math expression if user typed e.g. "= 200 * 1.18" or "calculate (90-30)/45"
-    const mathCandidate = q.replace(/^(=|calc|calculate|solve|compute)\s*/i, "").trim();
-    if (/^[\d+\-*/().^\s,]+$/.test(mathCandidate) && /[\+\-\*\/\^]/.test(mathCandidate)) {
-      const val = safeEvalMath(mathCandidate);
-      if (val !== null) {
-        return `**Exact Calculation Result**\n- Expression: \`${mathCandidate}\`\n- Output: **${Number(val.toFixed(4)).toLocaleString("en-IN")}**`;
-      }
-    }
-
-    // 2. GST Calculation Solver
-    if (low.includes("gst") && nums.length >= 1) {
-      if (low.includes("itc") && nums.length >= 2) {
-        const outGst = nums[0];
-        const itc = nums[1];
-        const net = Math.max(0, outGst - itc);
-        return `**GSTR-3B Net Cash GST Computation**\n- Output GST Liability: **${fmtINR(outGst)}**\n- Eligible GSTR-2B ITC: **${fmtINR(itc)}**\n- Net Cash Payable = Output − ITC = **${fmtINR(net)}**`;
-      }
-      const amount = nums.reduce((a, b) => Math.max(a, b), 0);
-      const rate = nums.find((x) => [5, 12, 18, 28].includes(x)) || 18;
-      const gst = (amount * rate) / 100;
-      return `**GST Breakdown (@ ${rate}%)**\n- Taxable Value: **${fmtINR(amount)}**\n- Total GST (${rate}%): **${fmtINR(gst)}** *(CGST ${fmtINR(gst / 2)} + SGST ${fmtINR(gst / 2)} for Intra-State, or IGST ${fmtINR(gst)} for Inter-State)*\n- Total Invoice Value: **${fmtINR(amount + gst)}**`;
-    }
-
-    // 3. Income Tax (New Regime Sec 115BAC FY 2024-25) Solver
-    if ((low.includes("income tax") || low.includes("taxable") || low.includes("115bac") || low.includes("salary tax")) && nums.length >= 1) {
-      const gross = Math.max(...nums);
-      const stdDed = low.includes("salaried") || low.includes("salary") ? 75000 : 0;
-      const taxable = Math.max(0, gross - stdDed);
-      let slabTax = 0;
-      if (taxable > 300000) slabTax += Math.min(400000, taxable - 300000) * 0.05;
-      if (taxable > 700000) slabTax += Math.min(300000, taxable - 700000) * 0.10;
-      if (taxable > 1000000) slabTax += Math.min(200000, taxable - 1000000) * 0.15;
-      if (taxable > 1200000) slabTax += Math.min(300000, taxable - 1200000) * 0.20;
-      if (taxable > 1500000) slabTax += (taxable - 1500000) * 0.30;
-      if (taxable <= 700000) slabTax = 0; // Sec 87A rebate
-      const cess = slabTax * 0.04;
-      const total = slabTax + cess;
-      return `**Income Tax Computation (New Regime Sec 115BAC, FY 2024-25)**\n- Gross Income: **${fmtINR(gross)}**${stdDed ? ` (Less Standard Deduction: ${fmtINR(stdDed)})` : ""}\n- Net Taxable Income: **${fmtINR(taxable)}**\n- Slab Tax${taxable <= 700000 ? " (Sec 87A Rebate Applied)" : ""}: **${fmtINR(slabTax)}**\n- Health & Education Cess (4%): **${fmtINR(cess)}**\n- **Total Tax Payable: ${fmtINR(total)}**`;
-    }
-
-    // 4. EMI / Loan / FOIR Solver
-    if ((low.includes("emi") || low.includes("foir")) && nums.length >= 2) {
-      if (low.includes("foir")) {
-        const inc = Math.max(...nums);
-        const emis = nums.filter((n) => n !== inc).reduce((a, b) => a + b, 0);
-        const foir = (emis / inc) * 100;
-        return `**FOIR Credit Appraisal**\n- Net Monthly Income: **${fmtINR(inc)}**\n- Total Monthly EMIs: **${fmtINR(emis)}**\n- **FOIR = ${foir.toFixed(2)}%** (${foir <= 50 ? "Within standard 50% bank norm — Healthy" : "Exceeds 50% threshold — High leverage risk"})`;
-      }
-      const P = Math.max(...nums);
-      const rate = nums.find((x) => x > 1 && x <= 30 && x !== P) || 9.0;
-      const months = nums.find((x) => x >= 12 && x <= 360 && x !== P && x !== rate) || 60;
-      const r = rate / 12 / 100;
-      const emi = (P * r * Math.pow(1 + r, months)) / (Math.pow(1 + r, months) - 1);
-      return `**Loan EMI Computation**\n- Principal: **${fmtINR(P)}** | Rate: **${rate}% p.a.** | Tenure: **${months} months**\n- **Monthly EMI = ${fmtINR(emi)}**\n- Total Interest Outgo: **${fmtINR(emi * months - P)}**`;
-    }
-
-    // 5. EOQ / Break-Even Solver
-    if (low.includes("eoq") && nums.length >= 3) {
-      const [D, S, H] = nums;
-      const eoq = Math.sqrt((2 * D * S) / H);
-      return `**Economic Order Quantity (EOQ)**\n- Formula: \`√(2 × D × S / H)\`\n- Inputs: Demand D = ${D.toLocaleString("en-IN")}, Ordering Cost S = ₹${S}, Holding Cost H = ₹${H}\n- **Optimal EOQ = ${Math.round(eoq).toLocaleString("en-IN")} units**`;
-    }
-
-    // 6. Reference Companies Lookup (all 26 companies & 6 sectors) — skip if query is an Input Tax Credit / GST question
-    const isTaxCreditQuestion = low.includes("input tax credit") || low.includes("gstr") || (low.includes("gst") && /\bitc\b/.test(low));
-    const refSectors = window.BComApp.REFERENCE_COMPANIES || [];
-    const matchedSector = !isTaxCreditQuestion && refSectors.find((s) =>
-      s.sector.toLowerCase().includes(low) ||
-      s.companies.some((c) => {
-        const full = c.toLowerCase();
-        const short = full.replace(/\s*ltd\.?|\(.*?\)/g, "").trim();
-        return low.includes(short) ||
-          (full.includes("tcs") && /\btcs\b/.test(low)) ||
-          (full.includes("hul") && /\bhul\b/.test(low)) ||
-          (full.includes("itc") && /\bitc\b/.test(low)) ||
-          (full.includes("sbi") && /\bsbi\b/.test(low)) ||
-          (full.includes("ntpc") && /\bntpc\b/.test(low)) ||
-          (full.includes("ril") && (low.includes("reliance") || /\bril\b/.test(low))) ||
-          (full.includes("l&t") && (low.includes("l&t") || low.includes("larsen")));
-      })
-    );
-    if (matchedSector) {
-      const sc = matchedSector.sampleCase;
-      const cr = (sc.ca / sc.cl).toFixed(2);
-      const qr = ((sc.ca - sc.inv) / sc.cl).toFixed(2);
-      const de = (sc.debt / sc.eq).toFixed(2);
-      const npm = ((sc.pat / sc.rev) * 100).toFixed(1);
-      const roe = ((sc.pat / sc.eq) * 100).toFixed(1);
-      return `**Sector Reference: ${matchedSector.sector}**\n- **Peer Group:** ${matchedSector.companies.join(", ")}\n- **Key Analytical Focus:** ${matchedSector.focus}\n- **Educational Case (${sc.company}):**\n  - Current Ratio: **${cr}x** | Quick Ratio: **${qr}x** | Debt/Equity: **${de}x**\n  - Net Profit Margin: **${npm}%** | ROE: **${roe}%**\n- *Insight:* ${sc.note}`;
-    }
-
-    // 7. Job Role Lookup (all 28 B.Com Roles)
-    const roles = window.BComApp.ALL_ROLES || [];
-    const isConceptQuery = /\b(t-?codes?|posting|journal|gst|tax|audit|ratio|formula|section|sec\s*\d+)\b/.test(low);
-    const matchedRole = !isConceptQuery && roles.find((r) => {
-      const words = r.title.toLowerCase().split(/[\s/()]+/).filter((w) => w.length > 2);
-      return words.some((w) => low.includes(w) && !["and", "the", "for", "officer", "executive"].includes(w));
-    });
-    if (matchedRole && (low.includes("role") || low.includes("career") || low.includes("salary") || low.includes("cert") || low.includes("roadmap") || low.includes("skill") || low.includes("become") || low.includes("job") || q.split(" ").length <= 4)) {
-      return `**B.Com Role Guide: ${matchedRole.title}** (${matchedRole.deptName})\n- **Summary:** ${matchedRole.summary}\n- **Entry Pay:** **${matchedRole.salaryRange}** | **Work Style:** ${matchedRole.workStyle}\n- **Core Skills:** ${matchedRole.skills.join(", ")}\n- **Top Certifications / Exams:** ${matchedRole.certifications.join(" • ")}\n- **Career Roadmap:**\n${matchedRole.roadmap.map((s) => `  - *${s.stage}:* ${s.role} (**${s.pay}**)`).join("\n")}`;
-    }
-
-    // 8. Search across all 550 Practical Questions + Interactive Lab Scenarios and return ONE best correct answer
+  function buildSearchPool() {
     const labItems = [];
     (window.BComApp.ACCOUNTING_DATA?.auditItems || []).forEach((a) => {
       labItems.push({ topic: "Audit Challenge", difficulty: "Intermediate", q: a.entry, ansText: a.correctFix, exp: a.explanation });
@@ -237,8 +130,144 @@
       ansText: item.opts[item.ans],
       exp: item.exp
     }));
-    const searchPool = [...bankItems, ...labItems];
+    return [...bankItems, ...labItems];
+  }
 
+  function formatSearchAnswer(item) {
+    return `**Correct Answer:** ${item.ansText}\n- **Topic:** ${item.topic} (${item.difficulty})\n- **Explanation:** ${item.exp}`;
+  }
+
+  // Built-in Unlimited B.Com AI Knowledge & Solver Engine
+  function runBuiltinAssistant(query) {
+    const q = query.trim();
+    const low = q.toLowerCase();
+    const searchPool = buildSearchPool();
+
+    // 0. Exact / direct question-bank match takes top priority so pasted questions are never hijacked
+    const directMatch = low.length >= 16 && searchPool.find((item) => {
+      const qLow = item.q.toLowerCase();
+      return qLow === low || qLow.includes(low) || (qLow.length >= 20 && low.includes(qLow));
+    });
+    if (directMatch) {
+      return formatSearchAnswer(directMatch);
+    }
+
+    // 1. Direct math expression if user typed e.g. "= 200 * 1.18" or "calculate (90-30)/45"
+    const mathCandidate = q.replace(/^(=|calc|calculate|solve|compute)\s*/i, "").trim();
+    if (/^[\d+\-*/().^\s,]+$/.test(mathCandidate) && /[\+\-\*\/\^]/.test(mathCandidate)) {
+      const val = safeEvalMath(mathCandidate);
+      if (val !== null) {
+        return `**Exact Calculation Result**\n- Expression: \`${mathCandidate}\`\n- Output: **${Number(val.toFixed(4)).toLocaleString("en-IN")}**`;
+      }
+    }
+
+    const sanitizedForNums = q
+      .replace(/\b(fy\s*\d{4}(?:-\d{2,4})?|sec(?:tion)?\s*\d+[a-z]*(?:\(\d+\))?|gstr-?\d+[a-z]*|article\s*\d+|115bac|194[a-z]+|80[a-z]+|17\(5\))\b/gi, " ");
+    const nums = extractNumbers(sanitizedForNums).filter((n) => Number.isFinite(n) && n > 0);
+    const isStatutoryOrConceptQ = /\b(section|sec\s*\d+|gstr-?[1239]|article|which|stands?\s+for|not\s+allowed|penalty\s+applies|mandates?|exceeds|e-way\s+bill)\b/i.test(low) &&
+      !/^(calc|calculate|compute|solve)\b/i.test(low);
+
+    // 2. GST Calculation Solver
+    if (low.includes("gst") && nums.length >= 1 && !isStatutoryOrConceptQ) {
+      if (low.includes("itc") && nums.length >= 2) {
+        const outGst = nums[0];
+        const itc = nums[1];
+        const net = Math.max(0, outGst - itc);
+        return `**GSTR-3B Net Cash GST Computation**\n- Output GST Liability: **${fmtINR(outGst)}**\n- Eligible GSTR-2B ITC: **${fmtINR(itc)}**\n- Net Cash Payable = Output − ITC = **${fmtINR(net)}**`;
+      }
+      const amount = nums.reduce((a, b) => Math.max(a, b), 0);
+      const rate = nums.find((x) => [5, 12, 18, 28].includes(x) && x !== amount) || 18;
+      const gst = (amount * rate) / 100;
+      return `**GST Breakdown (@ ${rate}%)**\n- Taxable Value: **${fmtINR(amount)}**\n- Total GST (${rate}%): **${fmtINR(gst)}** *(CGST ${fmtINR(gst / 2)} + SGST ${fmtINR(gst / 2)} for Intra-State, or IGST ${fmtINR(gst)} for Inter-State)*\n- Total Invoice Value: **${fmtINR(amount + gst)}**`;
+    }
+
+    // 3. Income Tax (New Regime Sec 115BAC FY 2024-25) Solver
+    if ((low.includes("income tax") || low.includes("taxable") || low.includes("115bac") || low.includes("salary tax")) && nums.length >= 1 && !isStatutoryOrConceptQ) {
+      const gross = Math.max(...nums);
+      const stdDed = low.includes("salaried") || low.includes("salary") ? 75000 : 0;
+      const taxable = Math.max(0, gross - stdDed);
+      let slabTax = 0;
+      if (taxable > 300000) slabTax += Math.min(400000, taxable - 300000) * 0.05;
+      if (taxable > 700000) slabTax += Math.min(300000, taxable - 700000) * 0.10;
+      if (taxable > 1000000) slabTax += Math.min(200000, taxable - 1000000) * 0.15;
+      if (taxable > 1200000) slabTax += Math.min(300000, taxable - 1200000) * 0.20;
+      if (taxable > 1500000) slabTax += (taxable - 1500000) * 0.30;
+      if (taxable <= 700000) slabTax = 0; // Sec 87A rebate
+      const cess = slabTax * 0.04;
+      const total = slabTax + cess;
+      return `**Income Tax Computation (New Regime Sec 115BAC, FY 2024-25)**\n- Gross Income: **${fmtINR(gross)}**${stdDed ? ` (Less Standard Deduction: ${fmtINR(stdDed)})` : ""}\n- Net Taxable Income: **${fmtINR(taxable)}**\n- Slab Tax${taxable <= 700000 ? " (Sec 87A Rebate Applied)" : ""}: **${fmtINR(slabTax)}**\n- Health & Education Cess (4%): **${fmtINR(cess)}**\n- **Total Tax Payable: ${fmtINR(total)}**`;
+    }
+
+    // 4. EMI / Loan / FOIR Solver
+    if ((low.includes("emi") || low.includes("foir")) && nums.length >= 2) {
+      if (low.includes("foir")) {
+        const inc = Math.max(...nums);
+        const emis = nums.filter((n) => n !== inc).reduce((a, b) => a + b, 0);
+        const foir = (emis / inc) * 100;
+        return `**FOIR Credit Appraisal**\n- Net Monthly Income: **${fmtINR(inc)}**\n- Total Monthly EMIs: **${fmtINR(emis)}**\n- **FOIR = ${foir.toFixed(2)}%** (${foir <= 50 ? "Within standard 50% bank norm — Healthy" : "Exceeds 50% threshold — High leverage risk"})`;
+      }
+      const P = Math.max(...nums);
+      const rate = nums.find((x) => x > 1 && x <= 30 && x !== P) || 9.0;
+      const months = nums.find((x) => x >= 12 && x <= 360 && x !== P && x !== rate) || 60;
+      const r = rate / 12 / 100;
+      const emi = r > 0 ? (P * r * Math.pow(1 + r, months)) / (Math.pow(1 + r, months) - 1) : P / months;
+      return `**Loan EMI Computation**\n- Principal: **${fmtINR(P)}** | Rate: **${rate}% p.a.** | Tenure: **${months} months**\n- **Monthly EMI = ${fmtINR(emi)}**\n- Total Interest Outgo: **${fmtINR(emi * months - P)}**`;
+    }
+
+    // 5. EOQ / Break-Even Solver
+    if (low.includes("eoq") && nums.length >= 3) {
+      const [D, S, H] = nums;
+      if (D > 0 && S > 0 && H > 0) {
+        const eoq = Math.sqrt((2 * D * S) / H);
+        return `**Economic Order Quantity (EOQ)**\n- Formula: \`√(2 × D × S / H)\`\n- Inputs: Demand D = ${D.toLocaleString("en-IN")}, Ordering Cost S = ₹${S}, Holding Cost H = ₹${H}\n- **Optimal EOQ = ${Math.round(eoq).toLocaleString("en-IN")} units**`;
+      }
+    }
+
+    // 6. Reference Companies Lookup (only when asking about ratios, CAMEL, sector/company analysis, or short company query)
+    const isTaxCreditQuestion = low.includes("input tax credit") || low.includes("gstr") || (low.includes("gst") && /\bitc\b/.test(low));
+    const isCompanyAnalysisQuery = /\b(ratio|ratios|camel|working capital|leverage|analyze|analyse|sector|peer|balance sheet|fundamentals)\b/i.test(low) || q.split(/\s+/).length <= 5;
+    const refSectors = window.BComApp.REFERENCE_COMPANIES || [];
+    const matchedSector = !isTaxCreditQuestion && isCompanyAnalysisQuery && refSectors.find((s) =>
+      s.sector.toLowerCase().includes(low) ||
+      s.companies.some((c) => {
+        const full = c.toLowerCase();
+        const short = full.replace(/\s*ltd\.?|\(.*?\)/g, "").trim();
+        return low.includes(short) ||
+          (full.includes("tcs") && /\btcs\b/.test(low)) ||
+          (full.includes("hul") && /\bhul\b/.test(low)) ||
+          (full.includes("itc") && /\bitc\b/.test(low)) ||
+          (full.includes("sbi") && /\bsbi\b/.test(low)) ||
+          (full.includes("ntpc") && /\bntpc\b/.test(low)) ||
+          (full.includes("ril") && (low.includes("reliance") || /\bril\b/.test(low))) ||
+          (full.includes("l&t") && (low.includes("l&t") || low.includes("larsen")));
+      })
+    );
+    if (matchedSector) {
+      const sc = matchedSector.sampleCase;
+      const cr = (sc.ca / sc.cl).toFixed(2);
+      const qr = ((sc.ca - sc.inv) / sc.cl).toFixed(2);
+      const de = (sc.debt / sc.eq).toFixed(2);
+      const npm = ((sc.pat / sc.rev) * 100).toFixed(1);
+      const roe = ((sc.pat / sc.eq) * 100).toFixed(1);
+      return `**Sector Reference: ${matchedSector.sector}**\n- **Peer Group:** ${matchedSector.companies.join(", ")}\n- **Key Analytical Focus:** ${matchedSector.focus}\n- **Educational Case (${sc.company}):**\n  - Current Ratio: **${cr}x** | Quick Ratio: **${qr}x** | Debt/Equity: **${de}x**\n  - Net Profit Margin: **${npm}%** | ROE: **${roe}%**\n- *Insight:* ${sc.note}`;
+    }
+
+    // 7. Job Role Lookup (all 28 B.Com Roles)
+    const roles = window.BComApp.ALL_ROLES || [];
+    const isConceptQuery = /\b(t-?codes?|posting|journal|gst|tax|audit|ratio|formula|section|sec\s*\d+|credit risk|cost accounting|data analytics|eoq|roas|fcff|dcf)\b/.test(low);
+    const hasRoleIntent = /\b(role|career|salary|cert|certification|roadmap|skill|become|job|pay|lpa|scope)\b/.test(low);
+    const roleStopWords = new Set(["and", "the", "for", "officer", "executive", "manager", "assistant", "analyst", "specialist", "consultant", "trainee", "data", "bank", "cost", "credit", "business", "operations", "supply", "chain", "digital", "income"]);
+    const matchedRole = !isConceptQuery && hasRoleIntent && roles.find((r) => {
+      const titleLow = r.title.toLowerCase();
+      if (low.includes(titleLow.split("(")[0].trim())) return true;
+      const words = titleLow.split(/[\s/()]+/).filter((w) => w.length > 2 && !roleStopWords.has(w));
+      return words.some((w) => new RegExp(`\\b${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(low));
+    });
+    if (matchedRole) {
+      return `**B.Com Role Guide: ${matchedRole.title}** (${matchedRole.deptName})\n- **Summary:** ${matchedRole.summary}\n- **Entry Pay:** **${matchedRole.salaryRange}** | **Work Style:** ${matchedRole.workStyle}\n- **Core Skills:** ${matchedRole.skills.join(", ")}\n- **Top Certifications / Exams:** ${matchedRole.certifications.join(" • ")}\n- **Career Roadmap:**\n${matchedRole.roadmap.map((s) => `  - *${s.stage}:* ${s.role} (**${s.pay}**)`).join("\n")}`;
+    }
+
+    // 8. Search across all 550 Practical Questions + Interactive Lab Scenarios and return ONE best correct answer
     const stop = new Set(["what", "is", "the", "in", "for", "how", "to", "a", "an", "of", "on", "and", "or", "with", "explain", "tell", "me", "about", "give", "correct", "answer", "compute", "calculate", "one"]);
     const tokens = low.replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((t) => t.length >= 2 && !stop.has(t));
     if (tokens.length > 0) {
@@ -264,7 +293,7 @@
         }
       });
       if (bestItem && bestScore >= Math.min(3, tokens.length * 2)) {
-        return `**Correct Answer:** ${bestItem.ansText}\n- **Topic:** ${bestItem.topic} (${bestItem.difficulty})\n- **Explanation:** ${bestItem.exp}`;
+        return formatSearchAnswer(bestItem);
       }
     }
 
@@ -318,6 +347,7 @@
   function initAIAssistant() {
     const root = document.getElementById("ai-assistant-root");
     if (!root) return;
+    const esc = window.BComApp.escapeHtml || ((s) => String(s || ""));
 
     let settings = loadAISettings();
     let isOpen = false;
@@ -341,7 +371,7 @@
           <div class="ai-drawer-head">
             <div>
               <strong>SANTA &mdash; Open AI Assistant</strong>
-              <small>${settings.mode === "openai" ? `API: ${settings.model}` : "SANTA Unlimited Commerce AI"}</small>
+              <small>${settings.mode === "openai" ? `API: ${esc(settings.model)}` : "SANTA Unlimited Commerce AI"}</small>
             </div>
             <div style="display:flex;gap:0.35rem;">
               <button class="btn btn-sm btn-outline" id="ai-toggle-settings" type="button">${showSettings ? "Chat" : "API Settings"}</button>
@@ -355,23 +385,23 @@
               <h3>AI Provider Configuration</h3>
               <p class="text-muted" style="font-size:0.83rem;">Use Built-in Unlimited Commerce AI (zero limits, offline-ready), or connect OpenAI / any open-source OpenAI-compatible server (Ollama, LM Studio, Groq, OpenRouter).</p>
               <div class="field-group" style="margin-top:0.75rem;">
-                <label>Assistant Engine</label>
+                <label for="ai-cfg-mode">Assistant Engine</label>
                 <select id="ai-cfg-mode">
                   <option value="builtin" ${settings.mode === "builtin" ? "selected" : ""}>Built-in Unlimited Commerce AI (Instant &amp; Free)</option>
                   <option value="openai" ${settings.mode === "openai" ? "selected" : ""}>OpenAI / Open-Compatible API Endpoint</option>
                 </select>
               </div>
               <div class="field-group" style="margin-top:0.65rem;">
-                <label>API Base URL</label>
-                <input type="text" id="ai-cfg-url" value="${settings.baseUrl}" placeholder="https://api.openai.com/v1 or http://localhost:11434/v1" />
+                <label for="ai-cfg-url">API Base URL</label>
+                <input type="text" id="ai-cfg-url" value="${esc(settings.baseUrl)}" placeholder="https://api.openai.com/v1 or http://localhost:11434/v1" />
               </div>
               <div class="field-group" style="margin-top:0.65rem;">
-                <label>Model Name</label>
-                <input type="text" id="ai-cfg-model" value="${settings.model}" placeholder="gpt-4o-mini or llama3.1" />
+                <label for="ai-cfg-model">Model Name</label>
+                <input type="text" id="ai-cfg-model" value="${esc(settings.model)}" placeholder="gpt-4o-mini or llama3.1" />
               </div>
               <div class="field-group" style="margin-top:0.65rem;">
-                <label>API Key (Stored locally in your browser only)</label>
-                <input type="password" id="ai-cfg-key" value="${settings.apiKey}" placeholder="sk-... (optional for local Ollama)" />
+                <label for="ai-cfg-key">API Key (Stored locally in your browser only)</label>
+                <input type="password" id="ai-cfg-key" value="${esc(settings.apiKey)}" placeholder="sk-... (optional for local Ollama)" />
               </div>
               <button class="btn btn-primary" id="ai-cfg-save" style="margin-top:0.9rem;width:100%;" type="button">Save AI Settings</button>
             </div>
@@ -495,6 +525,8 @@
         isOpen = true;
         showSettings = false;
         render();
+        const inp = root.querySelector("#ai-prompt-input");
+        if (inp) inp.focus();
       });
     }
 

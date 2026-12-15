@@ -33,9 +33,11 @@
     const mobileNav = document.getElementById("mobile-nav");
     let activeView = "home";
     let activeLabDept = "accounting";
+    let labRendered = false;
 
-    function navigate(viewName) {
+    function navigate(viewName, options) {
       if (!views[viewName]) return;
+      const opts = options || {};
       activeView = viewName;
       Object.entries(views).forEach(([key, sec]) => {
         const isCurrent = key === viewName;
@@ -50,15 +52,19 @@
 
       if (viewName === "dashboard") {
         window.BComApp.renderDashboard();
-      } else if (viewName === "labs") {
-        renderLabHub(activeLabDept);
+      } else if (viewName === "labs" && !opts.skipLabRender) {
+        if (!labRendered) {
+          renderLabHub(activeLabDept);
+        } else {
+          syncLabBadges();
+        }
       }
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function openLab(deptId, subTabId) {
       activeLabDept = deptId || "accounting";
-      navigate("labs");
+      navigate("labs", { skipLabRender: true });
       renderLabHub(activeLabDept, subTabId);
     }
 
@@ -119,9 +125,35 @@
       });
     }
 
+    function syncLabBadges() {
+      const doneMap = State.getState().completedLabs;
+      const switcher = document.getElementById("lab-dept-switcher");
+      if (switcher) {
+        switcher.querySelectorAll(".dept-tab").forEach((btn) => {
+          const dept = DEPARTMENTS.find((d) => d.id === btn.dataset.dept);
+          if (!dept) return;
+          const prog = State.getDeptProgress(dept.id);
+          const labelSpan = btn.querySelector("span:last-child");
+          if (labelSpan) labelSpan.textContent = `${dept.shortName} (${prog.done}/${prog.total})`;
+        });
+      }
+      const workspace = document.getElementById("lab-workspace");
+      if (workspace) {
+        workspace.querySelectorAll(".lab-subtab").forEach((b) => {
+          const tick = b.querySelector(".done-tick");
+          if (doneMap[b.dataset.sub]) {
+            if (!tick) b.insertAdjacentHTML("afterbegin", '<span class="done-tick">&#10003; </span>');
+          } else if (tick) {
+            tick.remove();
+          }
+        });
+      }
+    }
+
     // Practice Lab Hub Switcher
     function renderLabHub(deptId, subTabId) {
       activeLabDept = deptId || activeLabDept;
+      labRendered = true;
       const switcher = document.getElementById("lab-dept-switcher");
       const workspace = document.getElementById("lab-workspace");
       const summaryEl = document.getElementById("lab-completed-summary");
@@ -171,6 +203,7 @@
       document.getElementById("nav-saved-count").textContent = String(done + st.savedRoleIds.length);
       const summaryEl = document.getElementById("lab-completed-summary");
       if (summaryEl) summaryEl.textContent = `${done} / ${MODULES.length} Modules`;
+      syncLabBadges();
     }
 
     State.subscribe(syncHeaderStats);

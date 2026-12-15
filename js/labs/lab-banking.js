@@ -104,10 +104,10 @@
       `;
 
       function recalcEmi() {
-        const P = Number(el.querySelector("#calc-p").value) || 0;
-        const annualR = Number(el.querySelector("#calc-r").value) || 0;
-        const N = Number(el.querySelector("#calc-n").value) || 1;
-        const inc = Number(el.querySelector("#calc-inc").value) || 1;
+        const P = Math.max(0, Number(el.querySelector("#calc-p").value) || 0);
+        const annualR = Math.max(0, Number(el.querySelector("#calc-r").value) || 0);
+        const N = Math.max(1, Number(el.querySelector("#calc-n").value) || 1);
+        const inc = Math.max(1, Number(el.querySelector("#calc-inc").value) || 1);
         const r = annualR / 12 / 100;
         const emi = r > 0 ? (P * r * Math.pow(1 + r, N)) / (Math.pow(1 + r, N) - 1) : P / N;
         const foir = ((emi / inc) * 100).toFixed(1);
@@ -232,8 +232,8 @@
       `;
 
       function calcUW() {
-        const age = Number(el.querySelector("#uw-age").value) || 30;
-        const sumL = Number(el.querySelector("#uw-sum").value) || 50;
+        const age = Math.max(18, Number(el.querySelector("#uw-age").value) || 30);
+        const sumL = Math.max(1, Number(el.querySelector("#uw-sum").value) || 50);
         const smoke = el.querySelector("#uw-smoke").value === "yes" ? 40 : 0;
         const bmi = Number(el.querySelector("#uw-bmi").value) || 0;
         const occ = Number(el.querySelector("#uw-occ").value) || 0;
@@ -245,7 +245,11 @@
         el.querySelector("#uw-prem-out").textContent = formatINR(finalPrem);
         el.querySelector("#uw-class-out").textContent = totalLoad === 0 ? "Standard" : totalLoad <= 50 ? "Rated-Up" : "Sub-Standard";
       }
-      ["#uw-age", "#uw-sum", "#uw-smoke", "#uw-bmi", "#uw-occ"].forEach((s) => el.querySelector(s).addEventListener("input", calcUW));
+      ["#uw-age", "#uw-sum", "#uw-smoke", "#uw-bmi", "#uw-occ"].forEach((s) => {
+        const node = el.querySelector(s);
+        node.addEventListener("input", calcUW);
+        node.addEventListener("change", calcUW);
+      });
       calcUW();
 
       el.querySelector("#btn-grade-uw").addEventListener("click", () => {

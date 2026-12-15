@@ -111,6 +111,10 @@
               stopTimer();
               return;
             }
+            const labsView = document.getElementById("view-labs");
+            if (labsView && labsView.hidden) {
+              return;
+            }
             secondsLeft--;
             const clockEl = el.querySelector("#exam-clock");
             if (clockEl) clockEl.textContent = formatClock(secondsLeft);

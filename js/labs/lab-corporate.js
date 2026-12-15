@@ -72,7 +72,7 @@
             <p class="text-muted" style="font-size:0.84rem;">Compute Net Take-Home Pay for an employee with Monthly Gross CTC = <strong>₹35,000</strong> (Basic ₹18,000, HRA ₹9,000, Special Allowance ₹8,000). Employee PF = 12% of Basic; Professional Tax = ₹200.</p>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.65rem;margin-top:0.75rem;">
               <div class="field-group"><label>Employee PF @ 12% of Basic (₹)</label><input type="number" id="pay-pf" placeholder="12% of 18,000" /></div>
-              <div class="field-group"><label>Professional Tax (₹)</label><input type="number" id="pay-pt" value="200" /></div>
+              <div class="field-group"><label>Professional Tax (₹)</label><input type="number" id="pay-pt" value="200" readonly /></div>
               <div class="field-group"><label>Total Deductions (₹)</label><input type="number" id="pay-ded" placeholder="PF + PT" /></div>
               <div class="field-group"><label>Net Take-Home Salary (₹)</label><input type="number" id="pay-net" placeholder="Gross - Deductions" /></div>
             </div>
