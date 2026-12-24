@@ -1,0 +1,104 @@
+{
+  "id": "uoc-2024-25__COM1MN109",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM1MN109",
+  "normalizedCourseCode": "COM1MN109",
+  "printedCourseCode": "COM1MN109",
+  "altMinorCode": null,
+  "officialCourseTitle": "ESSENTIAL STATISTICS FOR BUSINESS ANALYTICS",
+  "titleComparison": {
+    "syllabusHeaderTitle": "ESSENTIAL STATISTICS FOR BUSINESS ANALYTICS",
+    "structureCatalogTitle": "Essential Statistics for Business Analytics",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "printedTypeOfCourse": "Minor",
+  "specializationOrGroup": "Group E: BUSINESS ANALYTICS AND INTELLIGENCE / E1: BUSINESS ANALYTICS",
+  "semester": 1,
+  "printedSemester": "I",
+  "academicLevel": "100-199",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": null,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details per week per week per week | 4 3 - 2 75",
+    "moduleHoursSum": null,
+    "openEndedHours": null
+  },
+  "prerequisites": "Understanding of basic statistics and business mathematics",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course contains fundamental statistical concepts and techniques that are crucial for analyzing and interpreting data in a business context.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop an understanding of fundamental statistical concepts such as sampling, sample estimation, hypothesis testing, and regression analysis",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Analyze business data using statistical techniques",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Examinations/Quizzes/ Assignment/Practicum"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Critically evaluate data and make informed decisions based on statistical analysis.",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Project"
+    }
+  ],
+  "modules": [],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [],
+    "coEvaluationTools": [
+      "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations",
+      "Examinations/Quizzes/ Assignment/Practicum",
+      "Assignment Project"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [],
+    "sectionHeading": null
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 292,
+    "pdfPageEnd": 294,
+    "printedPageStart": 290,
+    "printedPageEnd": 292
+  },
+  "extractionQuality": {
+    "status": "incomplete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)",
+      "modules",
+      "references"
+    ],
+    "flags": [],
+    "needsManualReview": true
+  }
+}

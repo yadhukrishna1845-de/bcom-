@@ -1,0 +1,1796 @@
+{
+  "sbi": [
+    {
+      "id": "sbi-q1",
+      "type": "mcq",
+      "question": "In SBI's educational model, Total Income grew 29.96% from FY 2022-23 to FY 2024-25 while Gross NPA fell from 2.78% to 2.34%. What does falling Gross NPA indicate?",
+      "options": [
+        "Stronger asset quality & lower credit stress on advances",
+        "Higher borrower defaults across deposits",
+        "Declining CASA liquidity",
+        "Falling capital adequacy buffer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gross NPA ratio measures non-performing loans as a % of gross advances; a declining trend shows stronger underwriting and recoveries."
+    },
+    {
+      "id": "sbi-q2",
+      "type": "mcq",
+      "question": "Look at FY 2024-25 Banking Indicators: CASA ratio is 43%. Why do banks prioritise high CASA deposits?",
+      "options": [
+        "Savings and current accounts carry low or zero interest cost, supporting Net Interest Margin (NIM)",
+        "CASA deposits never count in Balance Sheet liabilities",
+        "RBI mandates 90% CASA for all banks",
+        "CASA eliminates provisions cleanly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Current Accounts earn 0% and Savings Accounts pay modest rates, keeping Cost of Funds low and protecting NIM."
+    },
+    {
+      "id": "sbi-q3",
+      "type": "numeric",
+      "question": "Using SBI's FY 2024-25 sample figures (Interest Earned ₹4,31,467 Cr, Interest Expended ₹2,41,622 Cr), calculate Net Interest Income (NII) in ₹ Crore.",
+      "expectedNumeric": 189845,
+      "tolerance": 20,
+      "options": [
+        "₹1,89,845 Cr",
+        "₹1,51,876 Cr",
+        "₹2,37,306 Cr",
+        "₹5,00,502 Cr"
+      ],
+      "correctIndex": 0,
+      "explanation": "NII = Interest Earned (431467) - Interest Expended (241622) = ₹1,89,845 Cr."
+    },
+    {
+      "id": "sbi-q4",
+      "type": "mcq",
+      "question": "Which Balance Sheet item represents SBI's primary earning asset on a bank Balance Sheet?",
+      "options": [
+        "Advances / Loans & Investments",
+        "Deposits & Borrowings",
+        "Reserves and Surplus",
+        "Issued Share Capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deposits are customer liabilities; Advances (loans given) and Investments generate interest income."
+    },
+    {
+      "id": "sbi-q5",
+      "type": "mcq",
+      "question": "With Capital Adequacy Ratio (CRAR) at 15.1%, what key risk should an analyst monitor alongside CRAR?",
+      "options": [
+        "Credit-to-Deposit growth pace, Net NPA slippage, and deposit repricing compression on NIM",
+        "Inventory Days Outstanding",
+        "Raw material wheat inflation",
+        "Plant Load Factor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Banks do not carry physical inventory; analysts track deposit repricing, Net NPA trends, Provision Coverage Ratio, and CAR."
+    }
+  ],
+  "hdfc-bank": [
+    {
+      "id": "hdfc-bank-q1",
+      "type": "mcq",
+      "question": "In HDFC Bank's educational model, Total Income grew 48.84% from FY 2022-23 to FY 2024-25 while Gross NPA fell from 1.24% to 0.9%. What does falling Gross NPA indicate?",
+      "options": [
+        "Stronger asset quality & lower credit stress on advances",
+        "Higher borrower defaults across deposits",
+        "Declining CASA liquidity",
+        "Falling capital adequacy buffer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gross NPA ratio measures non-performing loans as a % of gross advances; a declining trend shows stronger underwriting and recoveries."
+    },
+    {
+      "id": "hdfc-bank-q2",
+      "type": "mcq",
+      "question": "Look at FY 2024-25 Banking Indicators: CASA ratio is 37.4%. Why do banks prioritise high CASA deposits?",
+      "options": [
+        "Savings and current accounts carry low or zero interest cost, supporting Net Interest Margin (NIM)",
+        "CASA deposits never count in Balance Sheet liabilities",
+        "RBI mandates 90% CASA for all banks",
+        "CASA eliminates provisions cleanly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Current Accounts earn 0% and Savings Accounts pay modest rates, keeping Cost of Funds low and protecting NIM."
+    },
+    {
+      "id": "hdfc-bank-q3",
+      "type": "numeric",
+      "question": "Using HDFC Bank's FY 2024-25 sample figures (Interest Earned ₹3,03,634 Cr, Interest Expended ₹1,70,035 Cr), calculate Net Interest Income (NII) in ₹ Crore.",
+      "expectedNumeric": 133599,
+      "tolerance": 20,
+      "options": [
+        "₹1,33,599 Cr",
+        "₹1,06,879 Cr",
+        "₹1,66,999 Cr",
+        "₹3,52,215 Cr"
+      ],
+      "correctIndex": 0,
+      "explanation": "NII = Interest Earned (303634) - Interest Expended (170035) = ₹1,33,599 Cr."
+    },
+    {
+      "id": "hdfc-bank-q4",
+      "type": "mcq",
+      "question": "Which Balance Sheet item represents HDFC Bank's primary earning asset on a bank Balance Sheet?",
+      "options": [
+        "Advances / Loans & Investments",
+        "Deposits & Borrowings",
+        "Reserves and Surplus",
+        "Issued Share Capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deposits are customer liabilities; Advances (loans given) and Investments generate interest income."
+    },
+    {
+      "id": "hdfc-bank-q5",
+      "type": "mcq",
+      "question": "With Capital Adequacy Ratio (CRAR) at 19.3%, what key risk should an analyst monitor alongside CRAR?",
+      "options": [
+        "Credit-to-Deposit growth pace, Net NPA slippage, and deposit repricing compression on NIM",
+        "Inventory Days Outstanding",
+        "Raw material wheat inflation",
+        "Plant Load Factor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Banks do not carry physical inventory; analysts track deposit repricing, Net NPA trends, Provision Coverage Ratio, and CAR."
+    }
+  ],
+  "icici-bank": [
+    {
+      "id": "icici-bank-q1",
+      "type": "mcq",
+      "question": "In ICICI Bank's educational model, Total Income grew 39.24% from FY 2022-23 to FY 2024-25 while Gross NPA fell from 2.38% to 1.94%. What does falling Gross NPA indicate?",
+      "options": [
+        "Stronger asset quality & lower credit stress on advances",
+        "Higher borrower defaults across deposits",
+        "Declining CASA liquidity",
+        "Falling capital adequacy buffer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gross NPA ratio measures non-performing loans as a % of gross advances; a declining trend shows stronger underwriting and recoveries."
+    },
+    {
+      "id": "icici-bank-q2",
+      "type": "mcq",
+      "question": "Look at FY 2024-25 Banking Indicators: CASA ratio is 41.8%. Why do banks prioritise high CASA deposits?",
+      "options": [
+        "Savings and current accounts carry low or zero interest cost, supporting Net Interest Margin (NIM)",
+        "CASA deposits never count in Balance Sheet liabilities",
+        "RBI mandates 90% CASA for all banks",
+        "CASA eliminates provisions cleanly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Current Accounts earn 0% and Savings Accounts pay modest rates, keeping Cost of Funds low and protecting NIM."
+    },
+    {
+      "id": "icici-bank-q3",
+      "type": "numeric",
+      "question": "Using ICICI Bank's FY 2024-25 sample figures (Interest Earned ₹1,68,480 Cr, Interest Expended ₹94,349 Cr), calculate Net Interest Income (NII) in ₹ Crore.",
+      "expectedNumeric": 74131,
+      "tolerance": 20,
+      "options": [
+        "₹74,131 Cr",
+        "₹59,305 Cr",
+        "₹92,664 Cr",
+        "₹1,95,437 Cr"
+      ],
+      "correctIndex": 0,
+      "explanation": "NII = Interest Earned (168480) - Interest Expended (94349) = ₹74,131 Cr."
+    },
+    {
+      "id": "icici-bank-q4",
+      "type": "mcq",
+      "question": "Which Balance Sheet item represents ICICI Bank's primary earning asset on a bank Balance Sheet?",
+      "options": [
+        "Advances / Loans & Investments",
+        "Deposits & Borrowings",
+        "Reserves and Surplus",
+        "Issued Share Capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deposits are customer liabilities; Advances (loans given) and Investments generate interest income."
+    },
+    {
+      "id": "icici-bank-q5",
+      "type": "mcq",
+      "question": "With Capital Adequacy Ratio (CRAR) at 16.8%, what key risk should an analyst monitor alongside CRAR?",
+      "options": [
+        "Credit-to-Deposit growth pace, Net NPA slippage, and deposit repricing compression on NIM",
+        "Inventory Days Outstanding",
+        "Raw material wheat inflation",
+        "Plant Load Factor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Banks do not carry physical inventory; analysts track deposit repricing, Net NPA trends, Provision Coverage Ratio, and CAR."
+    }
+  ],
+  "axis-bank": [
+    {
+      "id": "axis-bank-q1",
+      "type": "mcq",
+      "question": "In Axis Bank's educational model, Total Income grew 34.56% from FY 2022-23 to FY 2024-25 while Gross NPA fell from 1.72% to 1.28%. What does falling Gross NPA indicate?",
+      "options": [
+        "Stronger asset quality & lower credit stress on advances",
+        "Higher borrower defaults across deposits",
+        "Declining CASA liquidity",
+        "Falling capital adequacy buffer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gross NPA ratio measures non-performing loans as a % of gross advances; a declining trend shows stronger underwriting and recoveries."
+    },
+    {
+      "id": "axis-bank-q2",
+      "type": "mcq",
+      "question": "Look at FY 2024-25 Banking Indicators: CASA ratio is 42.2%. Why do banks prioritise high CASA deposits?",
+      "options": [
+        "Savings and current accounts carry low or zero interest cost, supporting Net Interest Margin (NIM)",
+        "CASA deposits never count in Balance Sheet liabilities",
+        "RBI mandates 90% CASA for all banks",
+        "CASA eliminates provisions cleanly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Current Accounts earn 0% and Savings Accounts pay modest rates, keeping Cost of Funds low and protecting NIM."
+    },
+    {
+      "id": "axis-bank-q3",
+      "type": "numeric",
+      "question": "Using Axis Bank's FY 2024-25 sample figures (Interest Earned ₹1,23,795 Cr, Interest Expended ₹69,325 Cr), calculate Net Interest Income (NII) in ₹ Crore.",
+      "expectedNumeric": 54470,
+      "tolerance": 20,
+      "options": [
+        "₹54,470 Cr",
+        "₹43,576 Cr",
+        "₹68,088 Cr",
+        "₹1,43,602 Cr"
+      ],
+      "correctIndex": 0,
+      "explanation": "NII = Interest Earned (123795) - Interest Expended (69325) = ₹54,470 Cr."
+    },
+    {
+      "id": "axis-bank-q4",
+      "type": "mcq",
+      "question": "Which Balance Sheet item represents Axis Bank's primary earning asset on a bank Balance Sheet?",
+      "options": [
+        "Advances / Loans & Investments",
+        "Deposits & Borrowings",
+        "Reserves and Surplus",
+        "Issued Share Capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deposits are customer liabilities; Advances (loans given) and Investments generate interest income."
+    },
+    {
+      "id": "axis-bank-q5",
+      "type": "mcq",
+      "question": "With Capital Adequacy Ratio (CRAR) at 17.1%, what key risk should an analyst monitor alongside CRAR?",
+      "options": [
+        "Credit-to-Deposit growth pace, Net NPA slippage, and deposit repricing compression on NIM",
+        "Inventory Days Outstanding",
+        "Raw material wheat inflation",
+        "Plant Load Factor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Banks do not carry physical inventory; analysts track deposit repricing, Net NPA trends, Provision Coverage Ratio, and CAR."
+    }
+  ],
+  "kotak-mahindra-bank": [
+    {
+      "id": "kotak-mahindra-bank-q1",
+      "type": "mcq",
+      "question": "In Kotak Bank's educational model, Total Income grew 36.89% from FY 2022-23 to FY 2024-25 while Gross NPA fell from 1.54% to 1.1%. What does falling Gross NPA indicate?",
+      "options": [
+        "Stronger asset quality & lower credit stress on advances",
+        "Higher borrower defaults across deposits",
+        "Declining CASA liquidity",
+        "Falling capital adequacy buffer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gross NPA ratio measures non-performing loans as a % of gross advances; a declining trend shows stronger underwriting and recoveries."
+    },
+    {
+      "id": "kotak-mahindra-bank-q2",
+      "type": "mcq",
+      "question": "Look at FY 2024-25 Banking Indicators: CASA ratio is 44.7%. Why do banks prioritise high CASA deposits?",
+      "options": [
+        "Savings and current accounts carry low or zero interest cost, supporting Net Interest Margin (NIM)",
+        "CASA deposits never count in Balance Sheet liabilities",
+        "RBI mandates 90% CASA for all banks",
+        "CASA eliminates provisions cleanly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Current Accounts earn 0% and Savings Accounts pay modest rates, keeping Cost of Funds low and protecting NIM."
+    },
+    {
+      "id": "kotak-mahindra-bank-q3",
+      "type": "numeric",
+      "question": "Using Kotak Bank's FY 2024-25 sample figures (Interest Earned ₹62,969 Cr, Interest Expended ₹35,263 Cr), calculate Net Interest Income (NII) in ₹ Crore.",
+      "expectedNumeric": 27706,
+      "tolerance": 20,
+      "options": [
+        "₹27,706 Cr",
+        "₹22,165 Cr",
+        "₹34,633 Cr",
+        "₹73,044 Cr"
+      ],
+      "correctIndex": 0,
+      "explanation": "NII = Interest Earned (62969) - Interest Expended (35263) = ₹27,706 Cr."
+    },
+    {
+      "id": "kotak-mahindra-bank-q4",
+      "type": "mcq",
+      "question": "Which Balance Sheet item represents Kotak Bank's primary earning asset on a bank Balance Sheet?",
+      "options": [
+        "Advances / Loans & Investments",
+        "Deposits & Borrowings",
+        "Reserves and Surplus",
+        "Issued Share Capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deposits are customer liabilities; Advances (loans given) and Investments generate interest income."
+    },
+    {
+      "id": "kotak-mahindra-bank-q5",
+      "type": "mcq",
+      "question": "With Capital Adequacy Ratio (CRAR) at 21%, what key risk should an analyst monitor alongside CRAR?",
+      "options": [
+        "Credit-to-Deposit growth pace, Net NPA slippage, and deposit repricing compression on NIM",
+        "Inventory Days Outstanding",
+        "Raw material wheat inflation",
+        "Plant Load Factor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Banks do not carry physical inventory; analysts track deposit repricing, Net NPA trends, Provision Coverage Ratio, and CAR."
+    }
+  ],
+  "tcs": [
+    {
+      "id": "tcs-q1",
+      "type": "mcq",
+      "question": "TCS's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "tcs-q2",
+      "type": "mcq",
+      "question": "Why could TCS's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "tcs-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹50,011 Cr, Revenue ₹2,60,478 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 19.2,
+      "tolerance": 0.5,
+      "options": [
+        "19.20%",
+        "26.88%",
+        "9.60%",
+        "22.80%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (50011 / 260478) × 100 = 19.20%."
+    },
+    {
+      "id": "tcs-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹56,263 Cr) to Net Profit (₹50,011 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "tcs-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for TCS (IT & Technology)?",
+      "options": [
+        "Operating margin sustainability, receivables collection days, and free cash flow conversion",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "infosys": [
+    {
+      "id": "infosys-q1",
+      "type": "mcq",
+      "question": "Infosys's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "infosys-q2",
+      "type": "mcq",
+      "question": "Why could Infosys's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "infosys-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹28,205 Cr, Revenue ₹1,64,944 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 17.1,
+      "tolerance": 0.5,
+      "options": [
+        "17.10%",
+        "23.94%",
+        "8.55%",
+        "20.00%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (28205 / 164944) × 100 = 17.10%."
+    },
+    {
+      "id": "infosys-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹33,483 Cr) to Net Profit (₹28,205 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "infosys-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Infosys (IT & Technology)?",
+      "options": [
+        "Operating margin sustainability, receivables collection days, and free cash flow conversion",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "wipro": [
+    {
+      "id": "wipro-q1",
+      "type": "mcq",
+      "question": "Wipro's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "wipro-q2",
+      "type": "mcq",
+      "question": "Why could Wipro's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "wipro-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹12,012 Cr, Revenue ₹95,905 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 12.52,
+      "tolerance": 0.5,
+      "options": [
+        "12.52%",
+        "17.53%",
+        "6.26%",
+        "14.50%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (12012 / 95905) × 100 = 12.52%."
+    },
+    {
+      "id": "wipro-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹15,849 Cr) to Net Profit (₹12,012 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "wipro-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Wipro (IT & Technology)?",
+      "options": [
+        "Operating margin sustainability, receivables collection days, and free cash flow conversion",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "hcltech": [
+    {
+      "id": "hcltech-q1",
+      "type": "mcq",
+      "question": "HCLTech's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "hcltech-q2",
+      "type": "mcq",
+      "question": "Why could HCLTech's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "hcltech-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹17,653 Cr, Revenue ₹1,18,273 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 14.93,
+      "tolerance": 0.5,
+      "options": [
+        "14.93%",
+        "20.90%",
+        "7.47%",
+        "17.20%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (17653 / 118273) × 100 = 14.93%."
+    },
+    {
+      "id": "hcltech-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹22,443 Cr) to Net Profit (₹17,653 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "hcltech-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for HCLTech (IT & Technology)?",
+      "options": [
+        "Operating margin sustainability, receivables collection days, and free cash flow conversion",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "tech-mahindra": [
+    {
+      "id": "tech-mahindra-q1",
+      "type": "mcq",
+      "question": "TechM's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "tech-mahindra-q2",
+      "type": "mcq",
+      "question": "Why could TechM's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "tech-mahindra-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹4,654 Cr, Revenue ₹55,893 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 8.33,
+      "tolerance": 0.5,
+      "options": [
+        "8.33%",
+        "11.66%",
+        "4.17%",
+        "8.60%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (4654 / 55893) × 100 = 8.33%."
+    },
+    {
+      "id": "tech-mahindra-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹6,750 Cr) to Net Profit (₹4,654 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "tech-mahindra-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for TechM (IT & Technology)?",
+      "options": [
+        "Operating margin sustainability, receivables collection days, and free cash flow conversion",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "hul": [
+    {
+      "id": "hul-q1",
+      "type": "mcq",
+      "question": "HUL's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "hul-q2",
+      "type": "mcq",
+      "question": "Why could HUL's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "hul-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹12,240 Cr, Revenue ₹66,068 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 18.53,
+      "tolerance": 0.5,
+      "options": [
+        "18.53%",
+        "25.94%",
+        "9.27%",
+        "22.00%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (12240 / 66068) × 100 = 18.53%."
+    },
+    {
+      "id": "hul-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹13,726 Cr) to Net Profit (₹12,240 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "hul-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for HUL (FMCG)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "itc": [
+    {
+      "id": "itc-q1",
+      "type": "mcq",
+      "question": "ITC's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "itc-q2",
+      "type": "mcq",
+      "question": "Why could ITC's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "itc-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹21,613 Cr, Revenue ₹81,173 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 26.63,
+      "tolerance": 0.5,
+      "options": [
+        "26.63%",
+        "37.28%",
+        "13.32%",
+        "32.50%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (21613 / 81173) × 100 = 26.63%."
+    },
+    {
+      "id": "itc-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹23,723 Cr) to Net Profit (₹21,613 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "itc-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for ITC (FMCG)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "nestle-india": [
+    {
+      "id": "nestle-india-q1",
+      "type": "mcq",
+      "question": "Nestlé India's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "nestle-india-q2",
+      "type": "mcq",
+      "question": "Why could Nestlé India's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "nestle-india-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹4,489 Cr, Revenue ₹23,656 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 18.98,
+      "tolerance": 0.5,
+      "options": [
+        "18.98%",
+        "26.57%",
+        "9.49%",
+        "22.80%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (4489 / 23656) × 100 = 18.98%."
+    },
+    {
+      "id": "nestle-india-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹5,092 Cr) to Net Profit (₹4,489 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "nestle-india-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Nestlé India (FMCG)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "britannia-industries": [
+    {
+      "id": "britannia-industries-q1",
+      "type": "mcq",
+      "question": "Britannia's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "britannia-industries-q2",
+      "type": "mcq",
+      "question": "Why could Britannia's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "britannia-industries-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹2,801 Cr, Revenue ₹18,488 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 15.15,
+      "tolerance": 0.5,
+      "options": [
+        "15.15%",
+        "21.21%",
+        "7.58%",
+        "18.00%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (2801 / 18488) × 100 = 15.15%."
+    },
+    {
+      "id": "britannia-industries-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹3,264 Cr) to Net Profit (₹2,801 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "britannia-industries-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Britannia (FMCG)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "maruti-suzuki": [
+    {
+      "id": "maruti-suzuki-q1",
+      "type": "mcq",
+      "question": "Maruti Suzuki's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "maruti-suzuki-q2",
+      "type": "mcq",
+      "question": "Why could Maruti Suzuki's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "maruti-suzuki-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹15,463 Cr, Revenue ₹1,53,873 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 10.05,
+      "tolerance": 0.5,
+      "options": [
+        "10.05%",
+        "14.07%",
+        "5.03%",
+        "10.40%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (15463 / 153873) × 100 = 10.05%."
+    },
+    {
+      "id": "maruti-suzuki-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹19,618 Cr) to Net Profit (₹15,463 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "maruti-suzuki-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Maruti Suzuki (Automobile & Manufacturing)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "tata-motors": [
+    {
+      "id": "tata-motors-q1",
+      "type": "mcq",
+      "question": "Tata Motors's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "tata-motors-q2",
+      "type": "mcq",
+      "question": "Why could Tata Motors's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "tata-motors-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹27,495 Cr, Revenue ₹4,41,680 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 6.23,
+      "tolerance": 0.5,
+      "options": [
+        "6.23%",
+        "8.72%",
+        "3.12%",
+        "7.50%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (27495 / 441680) × 100 = 6.23%."
+    },
+    {
+      "id": "tata-motors-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹61,504 Cr) to Net Profit (₹27,495 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "tata-motors-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Tata Motors (Automobile & Manufacturing)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "mahindra-and-mahindra": [
+    {
+      "id": "mahindra-and-mahindra-q1",
+      "type": "mcq",
+      "question": "M&M's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "mahindra-and-mahindra-q2",
+      "type": "mcq",
+      "question": "Why could M&M's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "mahindra-and-mahindra-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹13,797 Cr, Revenue ₹1,52,033 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 9.08,
+      "tolerance": 0.5,
+      "options": [
+        "9.08%",
+        "12.71%",
+        "4.54%",
+        "12.40%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (13797 / 152033) × 100 = 9.08%."
+    },
+    {
+      "id": "mahindra-and-mahindra-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹21,931 Cr) to Net Profit (₹13,797 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "mahindra-and-mahindra-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for M&M (Automobile & Manufacturing)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "larsen-and-toubro": [
+    {
+      "id": "larsen-and-toubro-q1",
+      "type": "mcq",
+      "question": "L&T's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "larsen-and-toubro-q2",
+      "type": "mcq",
+      "question": "Why could L&T's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "larsen-and-toubro-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹19,608 Cr, Revenue ₹2,46,648 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 7.95,
+      "tolerance": 0.5,
+      "options": [
+        "7.95%",
+        "11.13%",
+        "3.98%",
+        "9.20%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (19608 / 246648) × 100 = 7.95%."
+    },
+    {
+      "id": "larsen-and-toubro-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹26,268 Cr) to Net Profit (₹19,608 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "larsen-and-toubro-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for L&T (Automobile & Manufacturing)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "sun-pharmaceutical": [
+    {
+      "id": "sun-pharmaceutical-q1",
+      "type": "mcq",
+      "question": "Sun Pharma's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "sun-pharmaceutical-q2",
+      "type": "mcq",
+      "question": "Why could Sun Pharma's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "sun-pharmaceutical-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹10,016 Cr, Revenue ₹52,998 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 18.9,
+      "tolerance": 0.5,
+      "options": [
+        "18.90%",
+        "26.46%",
+        "9.45%",
+        "22.50%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (10016 / 52998) × 100 = 18.90%."
+    },
+    {
+      "id": "sun-pharmaceutical-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹13,064 Cr) to Net Profit (₹10,016 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "sun-pharmaceutical-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Sun Pharma (Pharmaceuticals)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "dr-reddys": [
+    {
+      "id": "dr-reddys-q1",
+      "type": "mcq",
+      "question": "Dr. Reddy's's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "dr-reddys-q2",
+      "type": "mcq",
+      "question": "Why could Dr. Reddy's's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "dr-reddys-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹5,341 Cr, Revenue ₹30,310 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 17.62,
+      "tolerance": 0.5,
+      "options": [
+        "17.62%",
+        "24.67%",
+        "8.81%",
+        "21.00%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (5341 / 30310) × 100 = 17.62%."
+    },
+    {
+      "id": "dr-reddys-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹6,963 Cr) to Net Profit (₹5,341 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "dr-reddys-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Dr. Reddy's (Pharmaceuticals)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "cipla": [
+    {
+      "id": "cipla-q1",
+      "type": "mcq",
+      "question": "Cipla's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "cipla-q2",
+      "type": "mcq",
+      "question": "Why could Cipla's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "cipla-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹4,307 Cr, Revenue ₹26,970 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 15.97,
+      "tolerance": 0.5,
+      "options": [
+        "15.97%",
+        "22.36%",
+        "7.99%",
+        "18.49%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (4307 / 26970) × 100 = 15.97%."
+    },
+    {
+      "id": "cipla-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹5,575 Cr) to Net Profit (₹4,307 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "cipla-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Cipla (Pharmaceuticals)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "divis-laboratories": [
+    {
+      "id": "divis-laboratories-q1",
+      "type": "mcq",
+      "question": "Divi's Labs's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "divis-laboratories-q2",
+      "type": "mcq",
+      "question": "Why could Divi's Labs's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "divis-laboratories-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹1,935 Cr, Revenue ₹9,051 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 21.38,
+      "tolerance": 0.5,
+      "options": [
+        "21.38%",
+        "29.93%",
+        "10.69%",
+        "25.40%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (1935 / 9051) × 100 = 21.38%."
+    },
+    {
+      "id": "divis-laboratories-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹2,356 Cr) to Net Profit (₹1,935 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "divis-laboratories-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Divi's Labs (Pharmaceuticals)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "reliance-industries": [
+    {
+      "id": "reliance-industries-q1",
+      "type": "mcq",
+      "question": "Reliance's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "reliance-industries-q2",
+      "type": "mcq",
+      "question": "Why could Reliance's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "reliance-industries-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹1,08,471 Cr, Revenue ₹9,97,437 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 10.87,
+      "tolerance": 0.5,
+      "options": [
+        "10.87%",
+        "15.22%",
+        "5.44%",
+        "13.80%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (108471 / 997437) × 100 = 10.87%."
+    },
+    {
+      "id": "reliance-industries-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹1,72,806 Cr) to Net Profit (₹1,08,471 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "reliance-industries-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Reliance (Conglomerate, Energy & Telecom)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "adani-enterprises": [
+    {
+      "id": "adani-enterprises-q1",
+      "type": "mcq",
+      "question": "Adani Ent.'s sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "adani-enterprises-q2",
+      "type": "mcq",
+      "question": "Why could Adani Ent.'s Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "adani-enterprises-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹10,420 Cr, Revenue ₹1,59,680 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 6.53,
+      "tolerance": 0.5,
+      "options": [
+        "6.53%",
+        "9.14%",
+        "3.27%",
+        "8.70%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (10420 / 159680) × 100 = 6.53%."
+    },
+    {
+      "id": "adani-enterprises-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹17,446 Cr) to Net Profit (₹10,420 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "adani-enterprises-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Adani Ent. (Conglomerate, Energy & Telecom)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "ntpc": [
+    {
+      "id": "ntpc-q1",
+      "type": "mcq",
+      "question": "NTPC's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "ntpc-q2",
+      "type": "mcq",
+      "question": "Why could NTPC's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "ntpc-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹31,775 Cr, Revenue ₹1,97,978 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 16.05,
+      "tolerance": 0.5,
+      "options": [
+        "16.05%",
+        "22.47%",
+        "8.03%",
+        "24.70%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (31775 / 197978) × 100 = 16.05%."
+    },
+    {
+      "id": "ntpc-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹55,038 Cr) to Net Profit (₹31,775 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "ntpc-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for NTPC (Conglomerate, Energy & Telecom)?",
+      "options": [
+        "Working capital cycle, Debt-to-Equity leverage, capex intensity, and operating margin stability",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ],
+  "bharti-airtel": [
+    {
+      "id": "bharti-airtel-q1",
+      "type": "mcq",
+      "question": "Airtel's sample Revenue from Operations expanded consistently from FY 2022-23 to FY 2024-25. What does sustained 3-year top-line expansion indicate?",
+      "options": [
+        "Growing customer demand and expanding market scale",
+        "Automatic elimination of operating costs",
+        "Guarantee of zero debt",
+        "Mandatory rise in share capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Three-year revenue growth indicates demand traction, pricing/volume growth, though cost & cash conversion still determine quality."
+    },
+    {
+      "id": "bharti-airtel-q2",
+      "type": "mcq",
+      "question": "Why could Airtel's Net Profit fall in a period even if Revenue from Operations grows?",
+      "options": [
+        "Higher input/employee costs, finance interest charges, or depreciation eroding margins",
+        "Increase in Cash Flows from Operations",
+        "Lower tax rates automatically reduce Net Profit",
+        "Cash sales exceeding credit sales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit equals Operating Profit + Other Income - Finance Costs - Taxes; expense inflation or debt interest can compress net margins."
+    },
+    {
+      "id": "bharti-airtel-q3",
+      "type": "numeric",
+      "question": "Using FY 2024-25 sample figures (Net Profit ₹17,481 Cr, Revenue ₹1,71,385 Cr), what is Net Profit Margin (%)?",
+      "expectedNumeric": 10.2,
+      "tolerance": 0.5,
+      "options": [
+        "10.20%",
+        "14.28%",
+        "5.10%",
+        "24.90%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Net Profit Margin = (Net Profit / Revenue from Operations) × 100 = (17481 / 171385) × 100 = 10.20%."
+    },
+    {
+      "id": "bharti-airtel-q4",
+      "type": "mcq",
+      "question": "Comparing Operating Cash Flow (₹75,324 Cr) to Net Profit (₹17,481 Cr), why is OCF higher?",
+      "options": [
+        "Non-cash depreciation add-backs increase cash generated from core operations",
+        "Dividends paid are added to OCF",
+        "Share buybacks boost OCF",
+        "Borrowings count as revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depreciation reduces accounting Net Profit without consuming cash, so it is added back in Operating Cash Flow."
+    },
+    {
+      "id": "bharti-airtel-q5",
+      "type": "mcq",
+      "question": "Which key financial metric should an analyst review closely for Airtel (Conglomerate, Energy & Telecom)?",
+      "options": [
+        "Operating margin sustainability, receivables collection days, and free cash flow conversion",
+        "Statutory CASA ratio and RBI CRR",
+        "Gross NPA ratio per branch",
+        "Regulatory SLR bond holding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Corporate analysts examine operating margins, leverage, working capital efficiency, and cash conversion rather than banking ratios."
+    }
+  ]
+}

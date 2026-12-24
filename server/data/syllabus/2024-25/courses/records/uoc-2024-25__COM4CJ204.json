@@ -1,0 +1,142 @@
+{
+  "id": "uoc-2024-25__COM4CJ204",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM4CJ204",
+  "normalizedCourseCode": "COM4CJ204",
+  "printedCourseCode": "COM4CJ204",
+  "altMinorCode": null,
+  "officialCourseTitle": "APPLIED COSTING AND CONTROL",
+  "titleComparison": {
+    "syllabusHeaderTitle": "APPLIED COSTING AND CONTROL",
+    "structureCatalogTitle": "Applied Costing and Control",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "printedTypeOfCourse": "Major",
+  "specializationOrGroup": null,
+  "semester": 4,
+  "printedSemester": "IV",
+  "academicLevel": "200-299",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 - 2 75",
+    "moduleHoursSum": null,
+    "openEndedHours": null
+  },
+  "prerequisites": "A basic understanding about the concept of cost accounting.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course aims to equip students with practical skills in applying cost accounting concepts to real-world business situations. Various applied cost accounting techniques such as job costing, batch costing, process costing and standard costing etc are included.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop a comprehensive understanding of fundamental cost concepts and costing techniques",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations Practical exercises"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Demonstrate proficiency in various costing methods",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Seminar Assignment Examination"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Evaluate the effectiveness of cost control measures and identify opportunities for cost reduction and process improvement. Communicate and present various statements related to cost and enhancing the strategic decision-making skills.",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Project Assignment Examinations Assignments Examinations Project"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Demonstrate the analytical and critical thinking ability with regard to cost accounting",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Case study Examinations"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Overview of Cost Accounting 1 Cost Accounting: Basic Concepts, Objectives, Scope, Relevance, Limitations 2 Elements of Cost: Material, Labour, Overheads 3 Cost Unit, Composite Cost Unit, Cost Object, Cost Centre, Profit Centre, Investment Centre 4 Cost sheet, its purpose, and step-by-step procedure for its preparation. Specific Order Costing 5 Job Costing: Concepts, Accounting Procedure 6 Batch Costing: Concepts, Accounting Procedure 7 Economic Batch Quantity 8 Contract Costing: Concepts, Determination of Profit or Loss on Contracts 9 Cost plus contracts - Escalation Clause -Sub-contracts. Process Costing 10 Process Costing: Features, Treatment of Process Losses and Abnormal Gain, Computation 11 Joint Products and By-Products 12 Methods of Apportioning Joint Costs, Equivalent Production 13 Service Costing: Concept, Features, Composite Cost Unit, Service Costing applied on Transport Cost Control 14 Standard Costing: Concept, Difference between Standard Cost and Estimated Cost 15 Historical Costing Vs. Standard Costing, Constituents of Standard Cost 16 Analysis of Variance (Materials only – Quantity, Price, Cost, Mix, and Yield) 17 Types of Budget: Flexible Budget and Master Budget, Performance Budgeting and Zero-based Budgeting (Theory only) Practicum: It is recommended to conduct the following practical exercises Recommended to conduct the following: 1 Practical assignments based on the first four modules of the course 2 Organizing field visits to manufacturing units to allow students to observe costing and control practices in action and prepare a report about it. 3 Conduct a case study related to the course: Example: Present a case study involving a process manufacturing industry and direct students to prepare a process cost report. 4 Use Excel software to calculate costs, conduct variance analysis, and create financial reports. 5 Problem based learning: Present students with business cases that require them to apply cost accounting principles to solve specific challenges and encourage students to work through the problems collaboratively, discuss their solutions, and justify their reasoning. 6 Group Project: Assign group projects that require students to analyze cost structures, propose cost-saving initiatives for hypothetical companies.",
+      "hours": null,
+      "marks": 2,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Overview of Cost Accounting 1 Cost Accounting: Basic Concepts, Objectives, Scope, Relevance, Limitations 2 Elements of Cost: Material, Labour, Overheads 3 Cost Unit, Composite Cost Unit, Cost Object, Cost Centre, Profit Centre, Investment Centre 4 Cost sheet, its purpose, and step-by-step procedure for its preparation. Specific Order Costing 5 Job Costing: Concepts, Accounting Procedure 6 Batch Costing: Concepts, Accounting Procedure 7 Economic Batch Quantity 8 Contract Costing: Concepts, Determination of Profit or Loss on Contracts 9 Cost plus contracts - Escalation Clause -Sub-contracts. Process Costing 10 Process Costing: Features, Treatment of Process Losses and Abnormal Gain, Computation 11 Joint Products and By-Products 12 Methods of Apportioning Joint Costs, Equivalent Production 13 Service Costing: Concept, Features, Composite Cost Unit, Service Costing applied on Transport Cost Control 14 Standard Costing: Concept, Difference between Standard Cost and Estimated Cost 15 Historical Costing Vs. Standard Costing, Constituents of Standard Cost 16 Analysis of Variance (Materials only – Quantity, Price, Cost, Mix, and Yield) 17 Types of Budget: Flexible Budget and Master Budget, Performance Budgeting and Zero-based Budgeting (Theory only) Practicum: It is recommended to conduct the following practical exercises Recommended to conduct the following: 1 Practical assignments based on the first four modules of the course 2 Organizing field visits to manufacturing units to allow students to observe costing and control practices in action and prepare a report about it. 3 Conduct a case study related to the course: Example: Present a case study involving a process manufacturing industry and direct students to prepare a process cost report. 4 Use Excel software to calculate costs, conduct variance analysis, and create financial reports. 5 Problem based learning: Present students with business cases that require them to apply cost accounting principles to solve specific challenges and encourage students to work through the problems collaboratively, discuss their solutions, and justify their reasoning. 6 Group Project: Assign group projects that require students to analyze cost structures, propose cost-saving initiatives for hypothetical companies.",
+        "marks": 2
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Practical exercises",
+      "Seminar Assignment Examination",
+      "Project Project Assignment Examinations Assignments Examinations Project",
+      "Project Case study Examinations"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1.Catherine Stenzel& Joe Stenzel, Essential of Cost Management, John Wiley and sons, Latest Edition.",
+      "2. Roman I wiel& Michael W mahr Hand book of Cost Management, John Wiley and Sons, Latest Edition.",
+      "3. Lianabel Oliver, The cost management tool box. AMA Publication, Latest Edition.",
+      "4. John K. Shank & Vijay Govindarajan, Strategic Cost management: The new tool for competitive advantage, The free press, Latest Edition.",
+      "5. K.P. Gupta, Cost Management: Measuring, monitoring and motivating performance, Global India Publications, Latest Edition.",
+      "6. Strategic Cost Management- Ravi M. Kishore, Taxman Publications"
+    ],
+    "sectionHeading": "References:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 69,
+    "pdfPageEnd": 72,
+    "printedPageStart": 67,
+    "printedPageEnd": 70
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (2) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "stage": "2B",
+  "status": "verified_with_official_pdf_anomalies_flagged",
+  "checkedAt": "2026-12-23",
+  "issues": [
+    {
+      "severity": "warning",
+      "location": "PDF Page 4 (INDEX, printed page 2)",
+      "field": "Item 21 Model Question Paper page number",
+      "finding": "Official INDEX table prints page '368' for Model Question Paper, colliding with Item 18 (Value Added Courses: 368). Stage 2C must locate sections by heading scanning in pages.jsonl."
+    },
+    {
+      "severity": "info",
+      "location": "PDF Page 3 (Cover)",
+      "field": "Double-rendered glyph layer",
+      "finding": "Cover PDF uses duplicated overlapping text layers ('UNIVERSITY OF CALICUTUNIVERSITY OF CALICUT', '2026-2727'). Handled cleanly in structured metadata."
+    },
+    {
+      "severity": "info",
+      "location": "PDF Page 27 (SEC table)",
+      "field": "COM5FS112(3) title",
+      "finding": "Official PDF spells course title as 'Basics of Phython for Finance' (typo for 'Python'). Preserved verbatim."
+    },
+    {
+      "severity": "warning",
+      "location": "PDF Page 38 (Section 6.7.2 vs 6.7.3 — Internship)",
+      "field": "Continuous evaluation marks",
+      "finding": "Table 6.7.2 lists Continuous Evaluation = 20 marks (40%) + Institutional Visit = 5 (10%) + Viva = 17 + Report = 8 (Total 50), whereas rubric 6.7.3 sums to 25 marks (5+5+5+10). Flagged for manual verification."
+    },
+    {
+      "severity": "warning",
+      "location": "PDF Page 41 (Section 7.4 — Optional Project)",
+      "field": "Column header credits/marks",
+      "finding": "Column header reads 'Optional Project (Honours) 8 Credits / 200 Marks', while surrounding prose, Sem 8 matrix (p.12), and table total row state 12 Credits / 300 Marks (90 + 150 + 60). Recorded as 12 Credits / 300 Marks with anomaly flag."
+    },
+    {
+      "severity": "info",
+      "location": "PDF Pages 21–25 vs 2024-25",
+      "field": "Minor groups expansion & eligibility",
+      "finding": "Confirmed official 2026-27 changes: Added Minor Group F ('Business and Financial Studies': F1 Business Studies, F2 Accounting and Finance); re-lettered Vocational Minor Tourism Management from Group F to Group G; changed eligibility header to 'For students from all disciplines other than the major discipline'."
+    },
+    {
+      "severity": "info",
+      "location": "PDF Page 459",
+      "field": "Low-text trailing page",
+      "finding": "Only 1 low-text page (page 459, 3 chars). All curriculum pages extracted cleanly."
+    }
+  ]
+}

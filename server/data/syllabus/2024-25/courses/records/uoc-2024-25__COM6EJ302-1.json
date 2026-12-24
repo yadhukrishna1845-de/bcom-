@@ -1,0 +1,168 @@
+{
+  "id": "uoc-2024-25__COM6EJ302-1",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ302(1)",
+  "normalizedCourseCode": "COM6EJ302(1)",
+  "printedCourseCode": "COM6EJ302 (1)",
+  "altMinorCode": null,
+  "officialCourseTitle": "FINANCIAL MANAGEMENT",
+  "titleComparison": {
+    "syllabusHeaderTitle": "FINANCIAL MANAGEMENT",
+    "structureCatalogTitle": "Financial Management",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "printedTypeOfCourse": "Major (Elective)",
+  "specializationOrGroup": "FINANCE",
+  "semester": 6,
+  "printedSemester": "VI",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 4,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
+    "moduleHoursSum": 70,
+    "openEndedHours": null
+  },
+  "prerequisites": "Studying financial management typically requires a foundation in various areas of finance, business, and quantitative skills",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course provides a comprehensive study of financial management principles, practices, and techniques.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U Ap",
+      "knowledgeCategory": "C P",
+      "evaluationTools": "Examinations Assignment Examinations"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Project"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "p",
+      "evaluationTools": "Exam Assignments"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "",
+      "cognitiveLevel": "C",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Examination Case study Project"
+    },
+    {
+      "coCode": "CO5",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "Exam"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Content Hours Marks e NATURE & SCOPE OF FINANCIAL MANAGEMENT 10 1 Nature & Scope of Financial Management - Objectives 2 Primary Objective of Corporate Management 3 Principle – Agency problem 4 Organisation of Finance Function 5 Emerging Role of Finance Managers WORKING CAPITAL MANAGEMENT 14 6 Factors Affecting Composition of Working Capital 7 Management of Cash & Marketable Securities 8 Receivables Management – Inventory Management 9 Float Management – Operating Cycle 10 Working Capital Financing FINANCE& INVESTMENT DECISIONS 12 11 Time value of Money 12 Practical Applications of Compounding and Present Value Techniques 13 Conceptual Framework of Risk and Return 14 Cost of Capital, Cost of Different Sources of Finance Weighted Average Cost of Capital 15 Leverage, Operating Leverage, Application of operating leverage, Financial Leverage, Combined Leverage 16 Capital Budgeting Decisions and Techniques CAPITAL STRUCTURE AND DIVIDEND DECISIONS 12 17 Capital Structure, Factors Affecting Capital Structure 18. Theories of Capital Structure 19 Dividend Decisions, Dividend Policies, Dividend & its Forms –Objectives of Dividend Policy – Dividend Payout Ratio 20 Dividend Yield – Stock Split, Reverse Split, Buyback of Share",
+      "hours": 70,
+      "marks": null,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open ended module 12",
+      "hours": null,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "Suggested topics Advanced tools in financial management"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open ended module 12",
+      "hours": null,
+      "content": "Suggested topics Advanced tools in financial management"
+    },
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Content Hours Marks e NATURE & SCOPE OF FINANCIAL MANAGEMENT 10 1 Nature & Scope of Financial Management - Objectives 2 Primary Objective of Corporate Management 3 Principle – Agency problem 4 Organisation of Finance Function 5 Emerging Role of Finance Managers WORKING CAPITAL MANAGEMENT 14 6 Factors Affecting Composition of Working Capital 7 Management of Cash & Marketable Securities 8 Receivables Management – Inventory Management 9 Float Management – Operating Cycle 10 Working Capital Financing FINANCE& INVESTMENT DECISIONS 12 11 Time value of Money 12 Practical Applications of Compounding and Present Value Techniques 13 Conceptual Framework of Risk and Return 14 Cost of Capital, Cost of Different Sources of Finance Weighted Average Cost of Capital 15 Leverage, Operating Leverage, Application of operating leverage, Financial Leverage, Combined Leverage 16 Capital Budgeting Decisions and Techniques CAPITAL STRUCTURE AND DIVIDEND DECISIONS 12 17 Capital Structure, Factors Affecting Capital Structure 18. Theories of Capital Structure 19 Dividend Decisions, Dividend Policies, Dividend & its Forms –Objectives of Dividend Policy – Dividend Payout Ratio 20 Dividend Yield – Stock Split, Reverse Split, Buyback of Share",
+        "marks": null
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Assignment Examinations",
+      "Assignment Project",
+      "Exam Assignments",
+      "Examination Case study Project",
+      "Exam"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Home,J.C.Van:\"Financial Management and Policy\".Prentice Hall of India, New Delhi.",
+      "2. Khan and Jain:\"Financial Management Textand Problems\",Tata Mc GrawHill,New Delhi.",
+      "3. Pandey, I.M:\"Financial Management\", Vikas Publications.",
+      "4. Bhalla,V.K.:\"Financial Management &Policy,\"Anmol Publications.Delhi.",
+      "5. Chandra,P:\"FinancialManagement-TheoryandPractice\",Tata McGraw Hill.",
+      "6. Singh,J.K.:\"FinancialManagement-Text and Problems\".DhanpatRaiandCompany.Delhi.",
+      "7. R.S.Kulshrestha: Financial Management, Sahitya Bhawan.",
+      "8. R.P.Rastogi: Fundamentals of Financial Management, Galgotia Publications. NewDelhi.",
+      "9. Ravi M Kishore: Fundamentals of Financial Management. Tax man Publications.).",
+      "10.Battacharya, Hrishikas: Working Capital Management- Strategies and Techniques ,Prentice Hall of India, New Delhi"
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 127,
+    "pdfPageEnd": 129,
+    "printedPageStart": 125,
+    "printedPageEnd": 127
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (70) + Open-ended hrs (0) = 70 != totalHours (60)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "metadata": {
+    "sourceLabel": "sample-data",
+    "note": "Synthetic consultative B2B/B2C sales objection scenarios evaluating listening, empathy, ethics, and closing."
+  },
+  "scenarios": [
+    {
+      "id": "SAL-01",
+      "difficulty": "easy",
+      "category": "Accounting software",
+      "persona": "Price-conscious customer",
+      "buyerName": "Mr. Prakash Rao — Hardware Store Owner",
+      "objection": "Your cloud GST software costs ₹6,000/year — that feels too expensive for our small shop.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acknowledge budget concern, ask how many hours he currently spends reconciling GSTR-2B manually, and show time/penalty savings vs ₹500/month.",
+          "score": 100,
+          "ethical": true,
+          "feedback": "Best response: Validates concern with empathy, diagnoses cost-of-delay via open question, and reframes price around monthly value."
+        },
+        {
+          "id": "b",
+          "text": "Promise immediately that the government makes manual accounting illegal next month if he doesn't buy today.",
+          "score": 0,
+          "ethical": false,
+          "feedback": "Unethical/misleading fear tactic. Never fabricate statutory mandates to pressure a buyer."
+        },
+        {
+          "id": "c",
+          "text": "Say it is fixed price and repeat brochure features without asking about his store workflow.",
+          "score": 45,
+          "ethical": true,
+          "feedback": "Honest but skips discovery/listening and fails to connect cost to the customer's concrete pain points."
+        }
+      ]
+    },
+    {
+      "id": "SAL-02",
+      "difficulty": "easy",
+      "category": "Banking service",
+      "persona": "Hesitant customer",
+      "buyerName": "Mrs. Kavitha Nair — Boutique Proprietor",
+      "objection": "I need more time to decide before opening a business current account here.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Respect her timeline, clarify what exact point feels unclear (e.g., minimum balance or NEFT fees), send a transparent fee sheet, and schedule a 10-minute follow-up.",
+          "score": 100,
+          "ethical": true,
+          "feedback": "Best response: Isolates the real hesitation respectfully and sets a concrete, low-pressure next step."
+        },
+        {
+          "id": "b",
+          "text": "Tell her the KYC form stays open only for 30 minutes and push her to sign right now.",
+          "score": 10,
+          "ethical": false,
+          "feedback": "Artificial urgency erodes banking trust."
+        },
+        {
+          "id": "c",
+          "text": "Simply say 'Okay, call whenever you want' without clarifying doubts or setting follow-up.",
+          "score": 50,
+          "ethical": true,
+          "feedback": "Polite, yet misses the chance to uncover unasked questions and maintain CRM follow-up hygiene."
+        }
+      ]
+    },
+    {
+      "id": "SAL-03",
+      "difficulty": "easy",
+      "category": "Insurance product",
+      "persona": "Customer with limited product knowledge",
+      "buyerName": "Mr. Deepak Verma — First-Time Earner",
+      "objection": "I don't understand why term insurance gives zero maturity money back — isn't that a waste?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Explain clearly that pure term cover maximizes family financial protection per rupee paid, whereas savings plans split rupees across protection and investment; verify his protection goal honestly.",
+          "score": 100,
+          "ethical": true,
+          "feedback": "Best response: Transparent educational distinction without mis-selling high-commission endowment plans."
+        },
+        {
+          "id": "b",
+          "text": "Agree quickly and pitch a ULIP saying returns are 'guaranteed like Fixed Deposits'.",
+          "score": 0,
+          "ethical": false,
+          "feedback": "Severe mis-selling risk: ULIP returns are market-linked and never FD-guaranteed."
+        },
+        {
+          "id": "c",
+          "text": "Send a 40-page policy PDF without answering in plain words.",
+          "score": 40,
+          "ethical": true,
+          "feedback": "Leaves a first-time buyer confused rather than building clarity."
+        }
+      ]
+    },
+    {
+      "id": "SAL-04",
+      "difficulty": "medium",
+      "category": "Digital marketing service",
+      "persona": "Competitor-focused customer",
+      "buyerName": "Ms. Ritu Jain — D2C Bakery Founder",
+      "objection": "Another agency offered us a cheaper retainer with 'guaranteed 1 lakh followers in 30 days'. Can you match that?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Explain why legitimate paid/organic campaigns optimize qualified orders and CPA rather than artificial follower counts, share benchmark metrics, and offer a transparent 30-day pilot with measurable KPIs.",
+          "score": 100,
+          "ethical": true,
+          "feedback": "Best response: Protects client ROI and contrasts real business metrics against vanity/bot metrics ethically."
+        },
+        {
+          "id": "b",
+          "text": "Match their claim and promise 1.5 lakh followers knowing bot traffic will be used.",
+          "score": 0,
+          "ethical": false,
+          "feedback": "Deceptive commitment damages brand credibility and wastes ad spend."
+        },
+        {
+          "id": "c",
+          "text": "Criticize the competitor harshly using unverified rumours.",
+          "score": 30,
+          "ethical": false,
+          "feedback": "Attacking competitors without focusing on client value sounds defensive."
+        }
+      ]
+    },
+    {
+      "id": "SAL-05",
+      "difficulty": "medium",
+      "category": "Business product",
+      "persona": "Customer concerned about reliability",
+      "buyerName": "Mr. Harish Patel — Wholesale Distributor",
+      "objection": "I don't trust cloud/online billing portals — what if internet drops during peak billing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Validate operational risk, demonstrate offline-sync capability and local backup export, and invite his billing clerk to test a 7-day parallel trial.",
+          "score": 100,
+          "ethical": true,
+          "feedback": "Best response: Directly addresses reliability anxiety with technical proof + low-risk proof-of-concept."
+        },
+        {
+          "id": "b",
+          "text": "Claim that cloud servers achieve 100.00% uptime and internet failures never happen anymore.",
+          "score": 10,
+          "ethical": false,
+          "feedback": "Overpromising unrealistic technical guarantees damages credibility."
+        },
+        {
+          "id": "c",
+          "text": "Tell him everyone else uses it so he is just behind the times.",
+          "score": 25,
+          "ethical": true,
+          "feedback": "Dismissive tone alienates traditional SME buyers."
+        }
+      ]
+    },
+    {
+      "id": "SAL-06",
+      "difficulty": "medium",
+      "category": "Financial service",
+      "persona": "Customer requesting discounts",
+      "buyerName": "Ms. Sunita Kapoor — Interior Design Studio",
+      "objection": "Give us a flat 40% discount on annual advisory fees or we will stay with our current vendor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Politely explain fee integrity across clients, ask which scope item matters most right now, and propose a phased Essential tier fitting her immediate cash budget.",
+          "score": 100,
+          "ethical": true,
+          "feedback": "Best response: Preserves pricing integrity via scope-adjustment instead of arbitrary margin erosion."
+        },
+        {
+          "id": "b",
+          "text": "Cut the fee by 40% silently and omit quarterly reviews without telling her.",
+          "score": 0,
+          "ethical": false,
+          "feedback": "Hidden scope reductions create disputes and breach client trust."
+        },
+        {
+          "id": "c",
+          "text": "Say 'No discounts allowed' and end the conversation abruptly.",
+          "score": 45,
+          "ethical": true,
+          "feedback": "Maintains price, yet misses consultative trade-off negotiation."
+        }
+      ]
+    },
+    {
+      "id": "SAL-07",
+      "difficulty": "medium",
+      "category": "Educational product",
+      "persona": "First-time buyer",
+      "buyerName": "Arvind S. — Final-Year B.Com Student",
+      "objection": "I am not sure if this Excel + Tally certification fits me — what if I already use another free video playlist?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acknowledge free playlists are great for theory, show how graded hands-on datasets and mentor rubric checks differ, and let him audit one sample module before deciding.",
+          "score": 100,
+          "ethical": true,
+          "feedback": "Best response: Respects existing learning habits while clarifying distinct applied value."
+        },
+        {
+          "id": "b",
+          "text": "Guarantee a 100% ₹6 LPA Big-4 placement immediately after finishing the course.",
+          "score": 0,
+          "ethical": false,
+          "feedback": "Prohibited deceptive job-guarantee claim."
+        },
+        {
+          "id": "c",
+          "text": "Say free playlists are completely useless.",
+          "score": 30,
+          "ethical": true,
+          "feedback": "Dismissive and inaccurate."
+        }
+      ]
+    },
+    {
+      "id": "SAL-08",
+      "difficulty": "hard",
+      "category": "Accounting software",
+      "persona": "Competitor-focused customer",
+      "buyerName": "Mr. Sanjay Gupta — Textile Exporter",
+      "objection": "We already use Legacy DeskPro for 8 years and switching costs look messy — not interested.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thank him for his candour, ask one diagnostic question about e-invoicing/multi-GSTIN reconciliation bottlenecks, and offer a risk-free migration checklist if he ever evaluates alternatives.",
+          "score": 100,
+          "ethical": true,
+          "feedback": "Best response: Respects switching friction, keeps dialogue open around high-value pain points, zero pressure."
+        },
+        {
+          "id": "b",
+          "text": "Keep calling every morning until he agrees to a demo.",
+          "score": 0,
+          "ethical": false,
+          "feedback": "Aggressive spamming violates professional sales etiquette."
+        },
+        {
+          "id": "c",
+          "text": "Claim our tool imports any database automatically in 5 minutes with zero review needed.",
+          "score": 15,
+          "ethical": false,
+          "feedback": "Migration always needs opening-balance reconciliation; hiding that causes failed onboarding."
+        }
+      ]
+    },
+    {
+      "id": "SAL-09",
+      "difficulty": "hard",
+      "category": "Banking service",
+      "persona": "Customer concerned about reliability",
+      "buyerName": "Mrs. Rekha Pillai — Logistics Fleet Owner",
+      "objection": "What makes your merchant settlement account different from every other private bank, and what happens if settlements delay?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Specify documented T+1 settlement SLA, explain transparent dispute escalation & RBI Ombudsman turnaround standards, and match features directly to her daily driver-payout timing.",
+          "score": 100,
+          "ethical": true,
+          "feedback": "Best response: Differentiates via verifiable SLA & transparent grievance recourse."
+        },
+        {
+          "id": "b",
+          "text": "Say 'Our bank never has delays' and avoid discussing escalation procedures.",
+          "score": 20,
+          "ethical": false,
+          "feedback": "Evasiveness on downside protection lowers trust with commercial clients."
+        },
+        {
+          "id": "c",
+          "text": "Offer an unapproved cash-back gift out of pocket if she signs up today.",
+          "score": 0,
+          "ethical": false,
+          "feedback": "Unauthorized inducement violates banking compliance."
+        }
+      ]
+    },
+    {
+      "id": "SAL-10",
+      "difficulty": "hard",
+      "category": "Business product",
+      "persona": "Hesitant customer",
+      "buyerName": "Mr. Vikram Malhotra — Pharma Distributor",
+      "objection": "What happens if your batch-expiry tracking module does not fit our warehouse workflow after payment?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Clarify exact sandbox UAT acceptance criteria before billing, detail the written 30-day onboarding exit/refund terms, and walk through two pharma dispatch edge cases live.",
+          "score": 100,
+          "ethical": true,
+          "feedback": "Best response: De-risks purchase fairly with clear UAT milestones and contractual transparency."
+        },
+        {
+          "id": "b",
+          "text": "Tell him verbally 'Full refund anytime, don't worry about the fine print' even though contract says non-refundable.",
+          "score": 0,
+          "ethical": false,
+          "feedback": "Contradicting written terms verbally is unethical and creates legal exposure."
+        },
+        {
+          "id": "c",
+          "text": "Remind him that all software sales are final once activated.",
+          "score": 40,
+          "ethical": true,
+          "feedback": "Honest, though offering sandbox validation first would responsibly address risk."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": "uoc-2024-25__COM6EJ313-7",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ313(7)",
+  "normalizedCourseCode": "COM6EJ313(7)",
+  "printedCourseCode": "COM6EJ313 (7)",
+  "altMinorCode": null,
+  "officialCourseTitle": "CORPORATE TAXATION AND TAX PLANNING",
+  "titleComparison": {
+    "syllabusHeaderTitle": "CORPORATE TAXATION AND TAX PLANNING",
+    "structureCatalogTitle": "Corporate Taxation and Tax Planning",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "printedTypeOfCourse": "Major",
+  "specializationOrGroup": "TAXATION",
+  "semester": 6,
+  "printedSemester": "VI",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 4,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
+    "moduleHoursSum": 48,
+    "openEndedHours": 12
+  },
+  "prerequisites": "Studying corporate taxation and tax planning involves an understanding of tax laws, financial principles, and business structures.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course gives an overview of corporate taxation and tax treatment of different business entities.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop a comprehensive understanding of corporate taxation principles, regulations, and compliance requirements. Apply analytical and critical",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations Assignment"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "thinking skills to analyze corporate tax structures and evaluate their implications on financial performance.",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Examinations Assignment"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Calculate corporate tax liabilities accurately, considering applicable deductions, credits, exemptions, and tax rates.",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Examinations Assignment Project"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Evaluate the impact of tax planning strategies on corporate financial decision-making and overall tax efficiency",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Case study"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Assessment of Companies 1 Introduction to corporate taxation-Definition of Company- types of companies 2 Residential status of companies and Incidence of tax 3 Carry forward and set off of losses in the case of companies 4 Deduction available to Corporate Assesse",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Computation of Taxable Income and Tax liability 5 Introduction-Computation of GTI of company 6 Special provisions applicable to assessment of Total Income of companies 7 Computation of total Income of Companies 8 Determination of amount of Corporate Tax liability- Minimum Alternate Tax 9 Tax on distributed profits of domestic companies – Tax on amount distributed to unit holders",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Tax Planning 10 Introduction to Tax Planning-Tax Planning and Management 11 Tax evasion and Tax avoidance 12 Nature and scope of tax planning and management in the corporate sector 13 Justification of Corporate Tax Planning and Management",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Corporate Tax Planning 14 Tax Planning for Specific Management Decisions 15 Tax planning with capital structure decisions- 16 dividend policy – bonus shares 17 investments and Capital Gains 18 Owning or Leasing of an asset- make or buy, repair/replace. 19 Export or domestic sales, shut down or continue.",
+      "hours": 15,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "VI",
+      "title": "Open Ended Module",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "Emerging topics in corporate taxation"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "VI",
+      "title": "Open Ended Module",
+      "hours": 12,
+      "content": "Emerging topics in corporate taxation"
+    },
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "Assessment of Companies 1 Introduction to corporate taxation-Definition of Company- types of companies 2 Residential status of companies and Incidence of tax 3 Carry forward and set off of losses in the case of companies 4 Deduction available to Corporate Assesse",
+        "marks": 15
+      },
+      {
+        "moduleNo": "III",
+        "title": "Computation of Taxable Income and Tax liability 5 Introduction-Computation of GTI of company 6 Special provisions applicable to assessment of Total Income of companies 7 Computation of total Income of Companies 8 Determination of amount of Corporate Tax liability- Minimum Alternate Tax 9 Tax on distributed profits of domestic companies – Tax on amount distributed to unit holders",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Tax Planning 10 Introduction to Tax Planning-Tax Planning and Management 11 Tax evasion and Tax avoidance 12 Nature and scope of tax planning and management in the corporate sector 13 Justification of Corporate Tax Planning and Management",
+        "marks": 20
+      },
+      {
+        "moduleNo": "V",
+        "title": "Corporate Tax Planning 14 Tax Planning for Specific Management Decisions 15 Tax planning with capital structure decisions- 16 dividend policy – bonus shares 17 investments and Capital Gains 18 Owning or Leasing of an asset- make or buy, repair/replace. 19 Export or domestic sales, shut down or continue.",
+        "marks": 15
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Assignment",
+      "Examinations Assignment Project",
+      "Project Case study"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [],
+    "sectionHeading": null
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 177,
+    "pdfPageEnd": 179,
+    "printedPageStart": 175,
+    "printedPageEnd": 177
+  },
+  "extractionQuality": {
+    "status": "partial",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)",
+      "references"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (140) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

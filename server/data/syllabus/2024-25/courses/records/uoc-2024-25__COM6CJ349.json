@@ -1,0 +1,137 @@
+{
+  "id": "uoc-2024-25__COM6CJ349",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "internship",
+  "officialCourseCode": "COM6CJ349",
+  "normalizedCourseCode": "COM6CJ349",
+  "printedCourseCode": "COM6CJ349",
+  "altMinorCode": null,
+  "officialCourseTitle": "Internship in Major (Credit awarded only at end of Semester 6)",
+  "titleComparison": {
+    "syllabusHeaderTitle": "Internship in Major",
+    "structureCatalogTitle": "Internship in Major (Credit awarded only at end of Semester 6)",
+    "exactMatchCaseInsensitive": false
+  },
+  "courseCategory": "INTERNSHIP",
+  "courseCategoryLabel": "Internship",
+  "printedTypeOfCourse": "Internship",
+  "specializationOrGroup": null,
+  "semester": 6,
+  "printedSemester": "VI",
+  "academicLevel": "300-399",
+  "credits": 2,
+  "teachingHours": {
+    "lecturePerWeek": null,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": null,
+    "totalHours": 60,
+    "moduleHoursSum": null,
+    "openEndedHours": null,
+    "facultyGuidanceHoursPerWeek": null,
+    "rawDetailsText": "Must be completed before commencement of Sixth Semester classes (summer vacations/holidays permitted); credits and marks awarded only at the end of Semester 6."
+  },
+  "prerequisites": null,
+  "courseObjectives": null,
+  "courseObjectivesNote": "Guideline-based component; detailed rules and rubrics are stored in guidelines.json.",
+  "courseSummary": "Must be completed before commencement of Sixth Semester classes (summer vacations/holidays permitted); credits and marks awarded only at the end of Semester 6.",
+  "courseOutcomes": [],
+  "modules": [],
+  "practicalComponentsAndActivities": {
+    "stages": null,
+    "eligibleOrganizations": [
+      "Industries and business organizations",
+      "Marketing firms, banks, investment firms, co-operatives, financial institutions, insurance companies",
+      "Hospitality, e-commerce, accounting, tax, consultancy firms",
+      "Government departments/agencies, NGOs, non-profits, research centres, media/advertising, startups"
+    ],
+    "mandatoryStudyTour": "Institute/Industry Visit or Study Tour visiting at least one nationally recognized institute, business organization, industrial site, or significant commerce location; report with photos and analysis required (Department Council may exempt eligible students with valid reasons and assign alternative project work).",
+    "reportFormat": {
+      "font": "Times New Roman",
+      "bodySize": 12,
+      "lineSpacing": 1.5,
+      "chapterHeadingSize": "14 bold",
+      "mainHeadingSize": "12 bold",
+      "subHeadingSize": "12",
+      "submissionRule": "Weekly online Internship Diary inspection; submit diary within 1 week after end of internship; submit final report at least 2 weeks before presentation and viva."
+    },
+    "supervisorRule": null,
+    "monthlyReview": null,
+    "pairedMandatoryCourse": null,
+    "externalInstitutionOption": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": null,
+    "externalMarks": null,
+    "totalMarks": 50,
+    "passRequirement": null,
+    "components": [
+      {
+        "component": "Continuous evaluation via interim presentations & reports",
+        "weightagePct": 40,
+        "marks": 20
+      },
+      {
+        "component": "Institutional Visit",
+        "weightagePct": 10,
+        "marks": 5
+      },
+      {
+        "component": "End-semester viva-voce (internal committee)",
+        "weightagePct": 35,
+        "marks": 17
+      },
+      {
+        "component": "Day-to-day records and final report",
+        "weightagePct": 15,
+        "marks": 8
+      }
+    ],
+    "internalCriteria": null,
+    "vivaCriteria": [
+      {
+        "criterion": "Quality of work",
+        "marks": 6
+      },
+      {
+        "criterion": "Application of Knowledge",
+        "marks": 6
+      },
+      {
+        "criterion": "Problem-Solving and critical thinking",
+        "marks": 5
+      }
+    ],
+    "externalReportCriteria": null
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [],
+    "sectionHeading": null
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 35,
+    "pdfPageEnd": 38,
+    "printedPageStart": 33,
+    "printedPageEnd": 36
+  },
+  "extractionQuality": {
+    "status": "guideline_component",
+    "missingFields": [
+      "courseObjectives",
+      "courseOutcomes",
+      "modules",
+      "references (not applicable to guideline-based internship/project components)"
+    ],
+    "flags": [
+      {
+        "code": "GUIDELINE_MARK_DISCREPANCY",
+        "detail": "PDF section 6.7.3 lists Timeliness (5) + Quality of work (5) + Adaptability (5) + Problem solving skill (10) = 25 marks (flagged in verification_report.json against the 20-mark row above)."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

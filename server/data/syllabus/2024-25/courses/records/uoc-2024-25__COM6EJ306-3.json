@@ -1,0 +1,221 @@
+{
+  "id": "uoc-2024-25__COM6EJ306-3",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ306(3)",
+  "normalizedCourseCode": "COM6EJ306(3)",
+  "printedCourseCode": "COM6EJ306 (3)",
+  "altMinorCode": null,
+  "officialCourseTitle": "CO-OPERATIVE MANAGEMENT AND ADMINISTRATION",
+  "titleComparison": {
+    "syllabusHeaderTitle": "CO-OPERATIVE MANAGEMENT AND ADMINISTRATION",
+    "structureCatalogTitle": "Co-operative Management and Administration",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "printedTypeOfCourse": "Major (Electives)",
+  "specializationOrGroup": "CO OPERATION",
+  "semester": 6,
+  "printedSemester": "VI",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 4,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
+    "moduleHoursSum": 35,
+    "openEndedHours": 12
+  },
+  "prerequisites": "Familiarity with the fundamental principles of cooperation are essential",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course provides a comprehensive exploration of the principles, practices, and challenges associated with managing and administering cooperative organizations.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U U",
+      "knowledgeCategory": "C C",
+      "evaluationTools": "Examinations Assignment Instructor-created exams"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Seminar Project"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Exam Project"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "Exam"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "MANAGEMENT OF SOCIETIES 1 General body-Representative general body-Election-Supersession 2 Properties and funds of co-operatives-Disposal of net profit-Co- operative education fund 3 Winding up and cancellation of registration-Execution-Appeals- Revision and Review",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "ROLE OF MANAGEMENT IN THE DEVELOPMENT OF CO- OPERATIVE ORGANIZATIONS 4 Co-operative management - Unique features of co-operative management –Integrating the principles of co-operation and principles of management 5 Professional management for co-operatives-Meaning-Importance and evaluation criteria 6 Organizational structure of a co-operative-Designing organization structure for cooperatives.",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "FINANCIAL MANAGEMENT IN COOPERATIVES 7 An overview of financial management of Co-operatives 8 Financing sources and capital management- Owned and borrowed- State aid to co-operatives 9 Long-term financial planning and growth strategies",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "10 Ethical considerations in cooperative financial management CO-OPERATIVE AUDIT 11 Features - Difference between co-operative audit and general audit, financial audit and administrative audit 12 Auditor - Duties, rights and responsibilities 13 Stages of audit work-Preparation of audit programs- Vouching - Verification & valuation of assets &liabilities 14 Auditing of reserves & provisions -Audit memorandum - Audit classification –Audit certificate-Audit fees. 15 Code of cooperative governance",
+      "hours": 2,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "1 This module is intended to engage students in self-directed exploration and practical applications to enhance their skills in leading and administering cooperative enterprises. It is recommended to prepare syllabus of this module as a capstone project of this course. 1. Practical problems on Preparation of Receipts and Disbursement Statement of Primary Societies. 2. Hands-on training on Statutory Forms used by cooperatives 3. Discussion on the assessment and Levy of Audit Fees in case of cooperatives"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 12,
+      "content": "1 This module is intended to engage students in self-directed exploration and practical applications to enhance their skills in leading and administering cooperative enterprises. It is recommended to prepare syllabus of this module as a capstone project of this course. 1. Practical problems on Preparation of Receipts and Disbursement Statement of Primary Societies. 2. Hands-on training on Statutory Forms used by cooperatives 3. Discussion on the assessment and Levy of Audit Fees in case of cooperatives"
+    },
+    "practicumMentions": [],
+    "activities": [
+      "Module V (Open-Ended): 1 This module is intended to engage students in self-directed exploration and practical applications to enhance their skills in leading and administering cooperative enterprises. It is recommended to prepare syllabus of this module as a capstone project of this course. 1. Practical problems on Preparation of Receipts and Disbursement Statement of Primary Societies. 2. Hands-on training on Statutory Forms used by cooperatives 3. Discussion on the assessment and Levy of Audit Fees in case of cooperatives"
+    ],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "MANAGEMENT OF SOCIETIES 1 General body-Representative general body-Election-Supersession 2 Properties and funds of co-operatives-Disposal of net profit-Co- operative education fund 3 Winding up and cancellation of registration-Execution-Appeals- Revision and Review",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "ROLE OF MANAGEMENT IN THE DEVELOPMENT OF CO- OPERATIVE ORGANIZATIONS 4 Co-operative management - Unique features of co-operative management –Integrating the principles of co-operation and principles of management 5 Professional management for co-operatives-Meaning-Importance and evaluation criteria 6 Organizational structure of a co-operative-Designing organization structure for cooperatives.",
+        "marks": 20
+      },
+      {
+        "moduleNo": "III",
+        "title": "FINANCIAL MANAGEMENT IN COOPERATIVES 7 An overview of financial management of Co-operatives 8 Financing sources and capital management- Owned and borrowed- State aid to co-operatives 9 Long-term financial planning and growth strategies",
+        "marks": 15
+      },
+      {
+        "moduleNo": "V",
+        "title": "10 Ethical considerations in cooperative financial management CO-OPERATIVE AUDIT 11 Features - Difference between co-operative audit and general audit, financial audit and administrative audit 12 Auditor - Duties, rights and responsibilities 13 Stages of audit work-Preparation of audit programs- Vouching - Verification & valuation of assets &liabilities 14 Auditing of reserves & provisions -Audit memorandum - Audit classification –Audit certificate-Audit fees. 15 Code of cooperative governance",
+        "marks": 20
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Assignment Instructor-created exams",
+      "Assignment Seminar Project",
+      "Exam Project",
+      "Exam"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Home,J.C.Van:\"Financial Management and Policy\".Prentice Hall of India,New Delhi.",
+      "2. KhanandJain:\"Financial Management Text and Problems\",TataMcGrawHill, New Delhi.",
+      "3. Pandey,I.M:\"Financial Management\", Vikas Publications.",
+      "4. Bhalla,V.K.:\"Financial Management &Policy,\"Anmol Publications. Delhi.",
+      "5. Chandra,P:\"Financial Management-Theory and Practice\",Tata Me GrawHill.",
+      "6.Singh,J.K.:\"FinancialManagement- TextandProblems\".DhanpatRaiandCompany.Delhi.",
+      "7.R.S.Kulshrestha: Financial Management. Sahitya Bhawan.",
+      "8.R.P.Rastogi: Fundamentals of Financial Management, Galgotia Publications .New Delhi.",
+      "9.Ravi M Kishore: Fundamentals of Financial Management. Tax man Publications.). 10Battacharya,Hrishikas:Working Capital Management-Strategies and Techniques, Prentice Hall of India,New Delhi"
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 146,
+    "pdfPageEnd": 149,
+    "printedPageStart": 144,
+    "printedPageEnd": 147
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (140) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (35) + Open-ended hrs (12) = 47 != totalHours (60)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

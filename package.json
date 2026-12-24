@@ -1,0 +1,30 @@
+{
+  "name": "bcom-career-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "npm --prefix server run dev",
+    "start:server": "npm --prefix server start",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/tests/*.test.js",
+    "test:server": "npm --prefix server test",
+    "eval:santa": "node evals/run_santa_eval.mjs",
+    "test:all": "npm test && npm --prefix server test"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.29.0",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17"
+  }
+}

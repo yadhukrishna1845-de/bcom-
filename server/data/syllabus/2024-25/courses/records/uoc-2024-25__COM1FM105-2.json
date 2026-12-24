@@ -1,0 +1,218 @@
+{
+  "id": "uoc-2024-25__COM1FM105-2",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM1FM105(2)",
+  "normalizedCourseCode": "COM1FM105(2)",
+  "printedCourseCode": "COM1FM105 (2)",
+  "altMinorCode": null,
+  "officialCourseTitle": "STOCK MARKET FUNDAMENTALS",
+  "titleComparison": {
+    "syllabusHeaderTitle": "STOCK MARKET FUNDAMENTALS",
+    "structureCatalogTitle": "Stock Market Fundamentals",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MDC",
+  "courseCategoryLabel": "Multi-Disciplinary Course (MDC)",
+  "printedTypeOfCourse": "MDC",
+  "specializationOrGroup": null,
+  "semester": 1,
+  "printedSemester": "I",
+  "academicLevel": "100-199",
+  "credits": 3,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 3 3 45",
+    "moduleHoursSum": 36,
+    "openEndedHours": 9
+  },
+  "prerequisites": "A foundational understanding of financial concepts such as assets, liabilities, income, expenses, and financial statements is essential for comprehending stock market fundamentals.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "Stock Market Fundamentals is a foundational course designed to provide students with a comprehensive understanding of the basic principles, concepts, and mechanics of the stock market. Through theoretical learning, practical examples, and hands-on activities, students will explore key topics such as stock exchanges, investment instruments, trading strategies, market analysis, and portfolio management.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U Ap",
+      "knowledgeCategory": "C C",
+      "evaluationTools": "Instructor- created exams / Quiz Instructor-"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "C",
+      "evaluationTools": "created exams / project Instructor-"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "created exams / project Instructor-"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "created exams / project"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": 50,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Securities Market 1 Stock Market – Primary market and Secondary market 2 Pre-requisite to invest in stock Market- Bank Account, Demat Account and Trading account, Demonstration of Opening demat and trading account, BSDA 3 KYC documents, CKYC, Power of attorney & DDPI, Nomination 4 Modes of investment - Mutual fund & Direct equity 5 Trading- Intra-day trading, swing trading & derivative trading (F& O)- Online trading 6 SEBI, Scores",
+      "hours": 8,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Primary Market and Secondary Market 7 Types of public issues, Initial Public Offer, Modes of pricing, 8 Application for IPO, ASBA, UPI and offline methods 9 Prospectus, Evaluation of IPO, allotment and listing 10 Investment in secondary market, Stock exchanges and indices 11 Market watch, LTP, OHLC, Upper and lower circuits, volume, Modes of placing orders, types of orders, Demonstration of market watch and order placing. 12 settlement, Contract note, Charges in demat and trading account, AMC, Margin pledge, Leverage.",
+      "hours": 10,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Fundamental and Technical Analysis 13 Stock Selection, Security Analysis, Fundamental Analysis – EIC analysis 14 Tools for company analysis- Business of company, promoters holding & pledge, Sales and profit growth, Major liquidity, profitability, leverage, valuation and other Ratios and its interpretations 15 Technical analysis, Basic tools of technical analysis 16 Portfolio, Portfolio diversification & Portfolio revision 17 Dividend, Taxation on stock market investment and trading",
+      "hours": 11,
+      "marks": 14,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Mutual fund investment 18 Structure and working of mutual funds 19 Types of funds based on structure, objective and investment style 20 Ways of investing in mutual fund, NFO, NAV, Direct and regular mutual funds, Lump sum and SIP investment, Dividend options, Benefits of SIP 21 Redemption, SWP, Risk-o-meter, Fund fact sheet and its utility",
+      "hours": 7,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 9,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "5. Analysis of the risk return of nifty for the last 20 years 6. Demonstration of fundamental analysis by using screener applications 7. Practical assignment on fundamental analysis of selected shares 8. Trading using simulative apps 9. Evaluation of the 10 year cumulative return of mutual funds"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 9,
+      "content": "5. Analysis of the risk return of nifty for the last 20 years 6. Demonstration of fundamental analysis by using screener applications 7. Practical assignment on fundamental analysis of selected shares 8. Trading using simulative apps 9. Evaluation of the 10 year cumulative return of mutual funds"
+    },
+    "practicumMentions": [],
+    "activities": [
+      "Module V (Open-Ended): 5. Analysis of the risk return of nifty for the last 20 years 6. Demonstration of fundamental analysis by using screener applications 7. Practical assignment on fundamental analysis of selected shares 8. Trading using simulative apps 9. Evaluation of the 10 year cumulative return of mutual funds"
+    ],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 25,
+    "externalMarks": 50,
+    "totalMarks": 75,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": 50
+      },
+      {
+        "moduleNo": "I",
+        "title": "Introduction to Securities Market 1 Stock Market – Primary market and Secondary market 2 Pre-requisite to invest in stock Market- Bank Account, Demat Account and Trading account, Demonstration of Opening demat and trading account, BSDA 3 KYC documents, CKYC, Power of attorney & DDPI, Nomination 4 Modes of investment - Mutual fund & Direct equity 5 Trading- Intra-day trading, swing trading & derivative trading (F& O)- Online trading 6 SEBI, Scores",
+        "marks": 12
+      },
+      {
+        "moduleNo": "II",
+        "title": "Primary Market and Secondary Market 7 Types of public issues, Initial Public Offer, Modes of pricing, 8 Application for IPO, ASBA, UPI and offline methods 9 Prospectus, Evaluation of IPO, allotment and listing 10 Investment in secondary market, Stock exchanges and indices 11 Market watch, LTP, OHLC, Upper and lower circuits, volume, Modes of placing orders, types of orders, Demonstration of market watch and order placing. 12 settlement, Contract note, Charges in demat and trading account, AMC, Margin pledge, Leverage.",
+        "marks": 12
+      },
+      {
+        "moduleNo": "III",
+        "title": "Fundamental and Technical Analysis 13 Stock Selection, Security Analysis, Fundamental Analysis – EIC analysis 14 Tools for company analysis- Business of company, promoters holding & pledge, Sales and profit growth, Major liquidity, profitability, leverage, valuation and other Ratios and its interpretations 15 Technical analysis, Basic tools of technical analysis 16 Portfolio, Portfolio diversification & Portfolio revision 17 Dividend, Taxation on stock market investment and trading",
+        "marks": 14
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Mutual fund investment 18 Structure and working of mutual funds 19 Types of funds based on structure, objective and investment style 20 Ways of investing in mutual fund, NFO, NAV, Direct and regular mutual funds, Lump sum and SIP investment, Dividend options, Benefits of SIP 21 Redemption, SWP, Risk-o-meter, Fund fact sheet and its utility",
+        "marks": 12
+      }
+    ],
+    "coEvaluationTools": [
+      "Instructor- created exams / Quiz Instructor-",
+      "created exams / project Instructor-",
+      "created exams / project"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (25 internal + 50 external = 75 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1.Kohn,Meir: Financial Institutions and Markets,Tata McGrawHill.",
+      "2.BholeL.M: Financial Institutions and Markets,Tata McGrawHill.",
+      "3.Desai,Vasantha:The Indian Financial System,Himalaya Publishing House.",
+      "4.Machiraju.R.H: Indian Financial System,Vikas Publishing House.",
+      "5.KhanM.Y:Indian Financial System,Tata Mc Graw Hill.",
+      "6.Donald E. Fisher and Ronald J. Jordan: Securities Analysis and Portfolio Management, Prentice Hall, New Delhi.",
+      "7.S.Kevin: Security Analysis and Portfolio Management.",
+      "8.GuptaL.C.:Stock Exchange Trading in India, Society for Capital Market Research and Development, Delhi.",
+      "9.MachiRaju,H.R.:WorkingofStockExchangesinIndia,WileyEasternLtd,NewDelhi. 10Sundar Sankaran, Indian Mutual Funds Handbook, Vision books, New Delhi",
+      "11.Ankit Gala & Jitendra Gala, Guide to Indian Mutual Fund, Buzzing stock Publishing house",
+      "12.NISM-Series-XII: Securities Markets Foundation Certification Examination (Study material of NISM for their certificate course)"
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 354,
+    "pdfPageEnd": 357,
+    "printedPageStart": 352,
+    "printedPageEnd": 355
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (100) != expected external marks (50)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "uoc-2024-25__COM8CJ407",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8CJ407",
+  "normalizedCourseCode": "COM8CJ407",
+  "printedCourseCode": "COM8CJ407/COM8MN407",
+  "altMinorCode": "COM8MN407",
+  "officialCourseTitle": "BUSINESS VALUATION STRATEGIES",
+  "titleComparison": {
+    "syllabusHeaderTitle": "BUSINESS VALUATION STRATEGIES",
+    "structureCatalogTitle": "Business Valuation Strategies",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "printedTypeOfCourse": "Major",
+  "specializationOrGroup": null,
+  "semester": 8,
+  "printedSemester": "VIII",
+  "academicLevel": "400-499",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 4,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week | per week per week | 4 4 - 60",
+    "moduleHoursSum": 48,
+    "openEndedHours": 12
+  },
+  "prerequisites": "Familiarity with corporate finance principles, including capital budgeting, capital structure, dividend policy, and financial decision- making, provides a framework for valuing businesses and evaluating investment opportunities.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This is a comprehensive course which explores the core concepts of Business Valuation and its strategies. Beginning with the conceptual framework of Mergers, acquisitions and takeovers, the course goes on to discuss corporate valuation, Valuing Synergy, the concept of corporate strategy. The key issues relating to business valuation is discussed. This course will also be discussing the Leverage Buy-outs and post-merger issues.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U An",
+      "knowledgeCategory": "C P",
+      "evaluationTools": "Examinations Assignment Examinations Project"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Project Assignment"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Exam Project Exam"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "Case analysis"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction 1 Introduction - Meaning of Merger, amalgamation, acquisition, takeover - Types of Mergers, reverse merger - Motives and Benefits of Mergers - theories of mergers - value creation in horizontal, vertical and conglomerate mergers 2 Internal and external change forces contributing to M&A activities- understanding cross border acquisitions - divestiture, de merger, Diversification etc - Reasons for failure of M & A – Process of M & A- Trends in M&A in India and Abroad",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Corporate Valuation 3 Basics of Value, Various Expressions of Value - Relationship among different types of value - Purposes of Valuation and Impacts on the Value estimates - Methods of Valuation - Principles of Business Valuation 4 Valuation as a cause of M & A Failure - Right Valuation to determine Right Price - Approaches to Corporate Valuation - Economic Gains and Costs of M & A - The Share Exchange Ratio - Problems and Cases on Valuation of firm 5 Valuing Synergy - Benefits from Synergy - Types of Synergy - Synergy and Value Creation in M &A - Synergy and Merger Success",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Valuation of Assets and Liabilities 6 Valuation of Intellectual property – Traditional accounting for intangible assets- General approaches-Intellectual capital- definition, classification and components-valuation methods- Market to book values- Tobins Q-CIV-Real options based approach- Economic value Added-Human resources Accounting-Intangible asset monitor-The Skandia Navigator- Balanced Scorecard- Performance Prism 7 Valuation of Fixed Assets- determining book value-measuring asset value- adjusting book value- tangible assets-factors in fixed asset valuation- (Simple Problems to be worked out)- Valuation of Inventory- Valuation of Investments; financial investments and marketable securities Valuation of goodwill, patents and copyrights (Theory only) 8 Valuation of Liabilities- categorisation of liabilities-current liability- long-term debt-other long-term liabilities; lease- employee benefits- deferred taxes",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Corporate Strategy & Organizing for M & A 9 Corporate Restructuring Strategies - Strategies for entering a New Market - Tools for Strategy Analysis –- industry life cycle and product life cycleanalysisinM&Adecision,strategicapproachestoM&A- SWOTanalysis, BCG matrix,Porter’sFiveforcesmodel - Framework for M & A Strategies - Formulating Strategies for M & A 10 Alternative perspectives on mergers, sources and limits of value creation in different forms of mergers - Strategic Alliance - Cross- border acquisitions – Needs, Benefits and difficulties in Cross Border Acquisitions - Strategic alliances as an alternative to M & A 11 Leveraged buyouts (LBO) & LBO Sponsors and Mode of LBO - Criteria for Selecting LBO candidate - Concept of Financial Leverage and risk - Theories of LBO - Exit Strategies for LBO 12 Re-designing Post Merger Cultural Process- Post-Merger Growth Strategies- Re-designing Post Merger Cultural Process- Meeting the challenges of M& A- Strategies for Post- Merger success.",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open ended",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": " Discuss advanced topics relating to the course 1  Discuss of advanced valuation approaches in corporate valuation  Case studies illustrating the application of advanced valuation methodologies in different contexts. 2  Case studies on Post acquisition Integration 3 Preparation of a report on Corporate culture and Due Diligence 4 A study on strategies of Post-merger success of important cases of mergers"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open ended",
+      "hours": 12,
+      "content": " Discuss advanced topics relating to the course 1  Discuss of advanced valuation approaches in corporate valuation  Case studies illustrating the application of advanced valuation methodologies in different contexts. 2  Case studies on Post acquisition Integration 3 Preparation of a report on Corporate culture and Due Diligence 4 A study on strategies of Post-merger success of important cases of mergers"
+    },
+    "practicumMentions": [],
+    "activities": [
+      "Module V (Open-Ended):  Discuss advanced topics relating to the course 1  Discuss of advanced valuation approaches in corporate valuation  Case studies illustrating the application of advanced valuation methodologies in different contexts. 2  Case studies on Post acquisition Integration 3 Preparation of a report on Corporate culture and Due Diligence 4 A study on strategies of Post-merger success of important cases of mergers"
+    ],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": 70,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Introduction 1 Introduction - Meaning of Merger, amalgamation, acquisition, takeover - Types of Mergers, reverse merger - Motives and Benefits of Mergers - theories of mergers - value creation in horizontal, vertical and conglomerate mergers 2 Internal and external change forces contributing to M&A activities- understanding cross border acquisitions - divestiture, de merger, Diversification etc - Reasons for failure of M & A – Process of M & A- Trends in M&A in India and Abroad",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "Corporate Valuation 3 Basics of Value, Various Expressions of Value - Relationship among different types of value - Purposes of Valuation and Impacts on the Value estimates - Methods of Valuation - Principles of Business Valuation 4 Valuation as a cause of M & A Failure - Right Valuation to determine Right Price - Approaches to Corporate Valuation - Economic Gains and Costs of M & A - The Share Exchange Ratio - Problems and Cases on Valuation of firm 5 Valuing Synergy - Benefits from Synergy - Types of Synergy - Synergy and Value Creation in M &A - Synergy and Merger Success",
+        "marks": 20
+      },
+      {
+        "moduleNo": "III",
+        "title": "Valuation of Assets and Liabilities 6 Valuation of Intellectual property – Traditional accounting for intangible assets- General approaches-Intellectual capital- definition, classification and components-valuation methods- Market to book values- Tobins Q-CIV-Real options based approach- Economic value Added-Human resources Accounting-Intangible asset monitor-The Skandia Navigator- Balanced Scorecard- Performance Prism 7 Valuation of Fixed Assets- determining book value-measuring asset value- adjusting book value- tangible assets-factors in fixed asset valuation- (Simple Problems to be worked out)- Valuation of Inventory- Valuation of Investments; financial investments and marketable securities Valuation of goodwill, patents and copyrights (Theory only) 8 Valuation of Liabilities- categorisation of liabilities-current liability- long-term debt-other long-term liabilities; lease- employee benefits- deferred taxes",
+        "marks": 15
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Corporate Strategy & Organizing for M & A 9 Corporate Restructuring Strategies - Strategies for entering a New Market - Tools for Strategy Analysis –- industry life cycle and product life cycleanalysisinM&Adecision,strategicapproachestoM&A- SWOTanalysis, BCG matrix,Porter’sFiveforcesmodel - Framework for M & A Strategies - Formulating Strategies for M & A 10 Alternative perspectives on mergers, sources and limits of value creation in different forms of mergers - Strategic Alliance - Cross- border acquisitions – Needs, Benefits and difficulties in Cross Border Acquisitions - Strategic alliances as an alternative to M & A 11 Leveraged buyouts (LBO) & LBO Sponsors and Mode of LBO - Criteria for Selecting LBO candidate - Concept of Financial Leverage and risk - Theories of LBO - Exit Strategies for LBO 12 Re-designing Post Merger Cultural Process- Post-Merger Growth Strategies- Re-designing Post Merger Cultural Process- Meeting the challenges of M& A- Strategies for Post- Merger success.",
+        "marks": 20
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Assignment Examinations Project",
+      "Assignment Project Assignment",
+      "Exam Project Exam",
+      "Case analysis"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. MERGERS AND ACQUISITIONS –Strategy, Valuation, Leveraged Buyouts, and Financing by Sheeba Kapil, Kanwal N. Kapil, Wiley India Pvt. Ltd., New Delhi",
+      "2. MERGERS AND ACQUISITIONS –Strategy, Valuation and Integration by Kamal Ghosh Ray, Published by PHI Learning Pvt., Ltd., New Delhi.",
+      "3. Mergers & Acquisitons by Rajinder S. Aurora, Kavita Shetty from Oxford Higher Educaiton",
+      "4. “Creating Value from Mergers and Acquisitions” by Sudi Sudarsanam (Pearson Education)",
+      "5. Mergers, Acquisitions, and Other Restructuring Activities : An Integrated Approach to Process, Tools, Cases and Solutions, by Donald Depamphilis, (London, Academic Press, 2001)",
+      "6. Mergers & Acquisitions : A Guide to creating value for stakeholders, by Michael A. Hitt, Jeffrey S. Harrison and Duane R. Ireland., (New York, Oxford, 2011)",
+      "7. Journals/ Magazines:  Business Today  Business World  Business India"
+    ],
+    "sectionHeading": "References:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 112,
+    "pdfPageEnd": 115,
+    "printedPageStart": 110,
+    "printedPageEnd": 113
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

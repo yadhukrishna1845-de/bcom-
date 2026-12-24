@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "sourceLabel": "educational-simulation",
+    "disclaimer": "Independent educational Procure-to-Pay (P2P) ERP simulation teaching SAP FICO accounting flow concepts. Not connected to live SAP S/4HANA."
+  },
+  "scenarios": [
+    {
+      "id": "sap-easy",
+      "difficulty": "easy",
+      "companyCode": "1000 — Malabar Manufacturing Ltd (Sample)",
+      "vendorRef": "V-2041 — Kaveri Steel Suppliers",
+      "material": "MAT-108 — Cold Rolled Steel Sheets",
+      "department": "Production",
+      "requiredDate": "2026-12-28",
+      "orderedQty": 100,
+      "unitPrice": 1200,
+      "gstRatePct": 18,
+      "receivedQty": 100,
+      "invoiceQty": 100,
+      "invoiceUnitPrice": 1200,
+      "note": "Clean 3-way match case: PO qty 100 = GR qty 100 = Invoice qty 100."
+    },
+    {
+      "id": "sap-medium",
+      "difficulty": "medium",
+      "companyCode": "1000 — Malabar Manufacturing Ltd (Sample)",
+      "vendorRef": "V-3092 — Apex Packaging Systems",
+      "material": "MAT-315 — Corrugated Export Cartons",
+      "department": "Warehouse",
+      "requiredDate": "2026-12-26",
+      "orderedQty": 500,
+      "unitPrice": 80,
+      "gstRatePct": 12,
+      "receivedQty": 420,
+      "invoiceQty": 500,
+      "invoiceUnitPrice": 80,
+      "note": "Partial delivery alert: Vendor delivered 420 units in GR, yet invoiced all 500 units! Check 3-way matching."
+    },
+    {
+      "id": "sap-hard",
+      "difficulty": "hard",
+      "companyCode": "2000 — Deccan Precision Tools (Sample)",
+      "vendorRef": "V-5110 — Trident Industrial Fluids",
+      "material": "MAT-890 — CNC Coolant Drums",
+      "department": "Plant Maintenance",
+      "requiredDate": "2026-12-24",
+      "orderedQty": 40,
+      "unitPrice": 4500,
+      "gstRatePct": 18,
+      "receivedQty": 38,
+      "invoiceQty": 40,
+      "invoiceUnitPrice": 4900,
+      "note": "Dual variance: GR received 38 units (2 damaged) AND vendor billed ₹4,900/unit vs PO ₹4,500/unit."
+    }
+  ]
+}

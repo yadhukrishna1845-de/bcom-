@@ -1,0 +1,180 @@
+{
+  "id": "uoc-2024-25__E-FILINGOFTAXRETURNS",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "E-FILINGOFTAXRETURNS",
+  "normalizedCourseCode": "E-FILINGOFTAXRETURNS",
+  "printedCourseCode": "E-FILING OF TAX RETURNS",
+  "altMinorCode": null,
+  "officialCourseTitle": "COM6FS113 (2)",
+  "titleComparison": {
+    "syllabusHeaderTitle": "COM6FS113 (2)",
+    "structureCatalogTitle": null,
+    "exactMatchCaseInsensitive": null
+  },
+  "courseCategory": "UNCLASSIFIED",
+  "courseCategoryLabel": "SEC",
+  "printedTypeOfCourse": "SEC",
+  "specializationOrGroup": null,
+  "semester": 6,
+  "printedSemester": "VI",
+  "academicLevel": null,
+  "credits": 3,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 3 3 - - 45",
+    "moduleHoursSum": 36,
+    "openEndedHours": 9
+  },
+  "prerequisites": "A basic understanding of the direct and indirect taxes, tax rates, deductions, exemptions, and credits applicable to individuals or entities.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course helps students to engage in practical exercises to reinforce their understanding of e-filing concepts and procedures. Familiarizing learners with e-filing, including their features, interface, and functionalities. CO CO Statement Cognitive Knowledge Evaluation Level* Category# Tools used CO Demonstrates a thorough Ap P Instructor- 1 understanding of the e-filing created exams / process, including the steps Quiz involved, the required Assignment documentation, and the submission methods CO Demonstrates the ability to Ap P Instructor- 2 accurately enter financial created exams / information into tax preparation assignment software and report income, Project deductions, and credits in compliance with tax regulations CO Acquire skills to ensure the Ap P Practical 3 accuracy and integrity of data Assignment / entered into electronic tax forms, discussion minimizing errors and discrepancies in tax filings. CO Gain proficiency in using Ap P Project 4 electronic filing systems provided Assignment by tax authorities, including navigating interfaces, entering data, and submitting tax returns securely online. * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive Knowledge (M)",
+  "courseOutcomes": [],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": 50,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Taxation Mechanism 1 Direct and Indirect Tax 2 Basic concepts of direct taxation 3 Types of Assessee 4 Income Tax under different heads, Deductions available from Gross Total Income 5 Basics of Computation of total income and tax liability 6 Types of Assessments 7 Application for PAN Card -Due date of filing return",
+      "hours": 8,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Income Tax E-Filing 6 Meaning of E-Filing- Difference between E-Filing and manual filing of returns – Benefits and limitations of E- filing 7 Income Tax Registration- PAN- Types of E- Filing –Faceless Assessment Scheme 8 Types of returns – DS ( Digital Signature)-AIS ,TIS- Introduction to TDS – 26AS 9 Provisions relating to Advance Payment of Tax 10 Schedule of deposit of TDS – Schedule for submission of TDS returns 11 Prescribed forms for filing TDS returns-ITR Filing 12 Online Tax Payment- E-Verification.",
+      "hours": 8,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "GST Law and Return 13 GST Registration 14 Output tax liability of CGST, SGST, UTGST, IGST- GSTR 1,GSTR 3B, Filing 15 HSN summary preparation 16 Different rates of GST-HSN Code 17 GSTR 2A,GSTR2B- 18 GST Online Tax Payment 19 Cash Ledger 20 Credit Ledger.",
+      "hours": 10,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "GST Composition and E Way Bill 20 Composition Scheme 21 CMP08 Filing- GSTR-4 Filing- GSTR 9, GSTR 9C Filing 22 GST Cancellation 23 GSTR 10 Filing 24 Clarification on filing notices-Amendments 25 E way Bill Registration- E way bill generation cancellation",
+      "hours": 10,
+      "marks": 14,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 9,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "Recommendations 1. Assign group projects where students collaborate to prepare and file tax returns electronically. 2. Provide access to tax preparation software and allow students to practice e-filing tax returns in a simulated environment. 3. Use online platforms that replicate the e-filing process, allowing students to practice completing tax forms, entering data, and submitting returns in a virtual environment."
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 9,
+      "content": "Recommendations 1. Assign group projects where students collaborate to prepare and file tax returns electronically. 2. Provide access to tax preparation software and allow students to practice e-filing tax returns in a simulated environment. 3. Use online platforms that replicate the e-filing process, allowing students to practice completing tax forms, entering data, and submitting returns in a virtual environment."
+    },
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": null,
+    "externalMarks": null,
+    "totalMarks": null,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": 50
+      },
+      {
+        "moduleNo": "I",
+        "title": "Taxation Mechanism 1 Direct and Indirect Tax 2 Basic concepts of direct taxation 3 Types of Assessee 4 Income Tax under different heads, Deductions available from Gross Total Income 5 Basics of Computation of total income and tax liability 6 Types of Assessments 7 Application for PAN Card -Due date of filing return",
+        "marks": 12
+      },
+      {
+        "moduleNo": "II",
+        "title": "Income Tax E-Filing 6 Meaning of E-Filing- Difference between E-Filing and manual filing of returns – Benefits and limitations of E- filing 7 Income Tax Registration- PAN- Types of E- Filing –Faceless Assessment Scheme 8 Types of returns – DS ( Digital Signature)-AIS ,TIS- Introduction to TDS – 26AS 9 Provisions relating to Advance Payment of Tax 10 Schedule of deposit of TDS – Schedule for submission of TDS returns 11 Prescribed forms for filing TDS returns-ITR Filing 12 Online Tax Payment- E-Verification.",
+        "marks": 12
+      },
+      {
+        "moduleNo": "IV",
+        "title": "GST Law and Return 13 GST Registration 14 Output tax liability of CGST, SGST, UTGST, IGST- GSTR 1,GSTR 3B, Filing 15 HSN summary preparation 16 Different rates of GST-HSN Code 17 GSTR 2A,GSTR2B- 18 GST Online Tax Payment 19 Cash Ledger 20 Credit Ledger.",
+        "marks": 12
+      },
+      {
+        "moduleNo": "IV",
+        "title": "GST Composition and E Way Bill 20 Composition Scheme 21 CMP08 Filing- GSTR-4 Filing- GSTR 9, GSTR 9C Filing 22 GST Cancellation 23 GSTR 10 Filing 24 Clarification on filing notices-Amendments 25 E way Bill Registration- E way bill generation cancellation",
+        "marks": 14
+      }
+    ],
+    "coEvaluationTools": [],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (? internal + ? external = ? total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1.Students’ Guide to Income Tax by Dr. Vinod Singhania",
+      "2. Students’ handbook on Income Tax by CA T Manoharan",
+      "3. Income Tax Ready Reckoner by Dr. V.G.Mehta",
+      "4. https://www.incometaxindia.gov.in for relevant provisions of Act and Rules applicable to concerned assessment year.",
+      "5. https:/www/incometaxindiaefiling.gov.in for registration on portal, viewing 26AS (tax credits), e-filing and other relevant procedures",
+      "6. How to File Salary Income Tax, AY 2019-2020 by CA Rahul Gupta",
+      "7. Tax Saving & Investment guide : Income Tax of India by CA Shammi Prabhakar Singh"
+    ],
+    "sectionHeading": "Reference Books"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 341,
+    "pdfPageEnd": 343,
+    "printedPageStart": 339,
+    "printedPageEnd": 341
+  },
+  "extractionQuality": {
+    "status": "partial",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)",
+      "courseOutcomes"
+    ],
+    "flags": [
+      {
+        "code": "NOT_IN_STAGE2B_STRUCTURE",
+        "detail": "Course code E-FILINGOFTAXRETURNS found in official PDF syllabus body but not listed in structure.json."
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

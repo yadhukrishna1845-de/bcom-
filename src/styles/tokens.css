@@ -1,0 +1,47 @@
+:root {
+  /* Modern BrightMinds EdTech Palette */
+  --ed-navy: #080B35;
+  --ed-white: #FFFFFF;
+  --ed-outer-bg: #E8E8ED;
+  --ed-cyan: #15D4D9;
+  --ed-blue: #1A7DF0;
+  --ed-mint: #7BF2C0;
+  --ed-lime: #C9F77B;
+  --ed-purple: #7957F5;
+  --ed-magenta: #D92BEA;
+  --ed-red: #F04450;
+  --ed-yellow: #F4EC00;
+  --ed-text: #10122F;
+  --ed-text-secondary: #626879;
+
+  /* Semantic Design Variables */
+  --color-bg: #E8E8ED;
+  --color-surface: #FFFFFF;
+  --color-soft-surface: #F7F8FC;
+  --color-secondary-bg: #F3F4F8;
+  --color-text: #10122F;
+  --color-text-secondary: #626879;
+  --color-text-muted: #626879;
+  --color-border: rgba(8, 11, 53, 0.10);
+  --color-border-strong: rgba(8, 11, 53, 0.22);
+
+  /* Elevation & Shape */
+  --shadow-card: 0 8px 28px rgba(8, 11, 53, 0.06), 0 1px 3px rgba(8, 11, 53, 0.04);
+  --shadow-elevated: 0 22px 48px -12px rgba(8, 11, 53, 0.14), 0 6px 18px -4px rgba(121, 87, 245, 0.10);
+  --radius-card: 28px;
+  --radius-control: 16px;
+}
+
+html.dark {
+  --color-bg: #080B35;
+  --color-surface: #111648;
+  --color-soft-surface: #171D58;
+  --color-secondary-bg: #1B2264;
+  --color-text: #FFFFFF;
+  --color-text-secondary: #D4D7E5;
+  --color-text-muted: #B6BBD0;
+  --color-border: rgba(255, 255, 255, 0.14);
+  --color-border-strong: rgba(21, 212, 217, 0.45);
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-elevated: 0 20px 44px rgba(0, 0, 0, 0.55);
+}

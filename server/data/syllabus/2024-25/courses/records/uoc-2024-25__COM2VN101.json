@@ -1,0 +1,192 @@
+{
+  "id": "uoc-2024-25__COM2VN101",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2VN101",
+  "normalizedCourseCode": "COM2VN101",
+  "printedCourseCode": "COM2VN101",
+  "altMinorCode": null,
+  "officialCourseTitle": "TOURISM BUSINESS",
+  "titleComparison": {
+    "syllabusHeaderTitle": "TOURISM BUSINESS",
+    "structureCatalogTitle": "Tourism Business",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "VOCATIONAL_MINOR",
+  "courseCategoryLabel": "Vocational Minor",
+  "printedTypeOfCourse": "Vocational Minor",
+  "specializationOrGroup": "Group F: TOURISM MANAGEMENT / F1: TRAVEL AND TOURISM MANAGEMENT",
+  "semester": 2,
+  "printedSemester": "II",
+  "academicLevel": "100-199",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
+    "moduleHoursSum": 45,
+    "openEndedHours": null
+  },
+  "prerequisites": "A basic knowledge about various fundamental principles of tourism",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "Tourism Business course is designed to provide students with a comprehensive understanding of the business side of the tourism industry",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U An",
+      "knowledgeCategory": "C P",
+      "evaluationTools": "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination Seminar Presentation /"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "/Assignments/ Discussions Instructor-created exams /"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "/Seminar/Debate Project"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Tourism Industry 1 Introduction and Concepts of tourism industry 2 Business Environment 3 Components of tourism industry 4 Destination and Attractions 5 Government Organizations- National Tourism Organization (NTO) 6 Intermediaries and Travel distribution channels 7 Transportation- Importance and Modes 8 Accommodation and Hospitality- - 9 Food & Beverages-Entertainment & Recreation 10 Shopping-Infrastructure- general and tourist specific infrastructure",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Travel Business 13 Travel Business or Industry- Meaning and Related Concept- 14 Travel agency and tour operator- Definition -differences 15 Types of Travel agency and Tour operator - role, functions, and responsibilities 16 E-intermediaries",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Tourism Destination 17 Tourism Destination: Definition- Concept and Common Characteristics - 18 Components of destinations 19 Types of destinations 20 Core and Periphery Attractions 21 Seasonality 22 Tourism Destination Life Cycle (TALC) -Case Study 23 Strategies for Destination Marketing & Promotion",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Benefits & Impacts of Tourism on Destinations 24 Benefits of Tourism: An overview of Economic, Social, Cultural and Environmental Benefits 25 Economic Benefits: Economic growth and diversification, Local entrepreneurship development, Redistribution of wealth, Direct, Indirect, and Induced benefits, Multiplier Effect 26 Social benefits of tourism and Positive cultural impacts 27 Environmental benefits of tourism. 28 Negative impacts of Tourism: An overview of Economic, Social, Cultural and Environmental impacts 29 Economic impacts 30 Social impacts 31 Environmental impact 32 Cultural Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following: Present real-world case studies that require students to analyze and solve problems relevant to tourism businesses. After visiting the following places, prepare a report: Kappad Beach, Wayanad, Fort Kochi, Bekal, Silent Valley Park, etc. 2 Conduct a field visit to any of the nearby tourist destination and prepare a report about the visit. 3 Organize visits to tourism-related businesses, such as hotels, travel agencies, tour operators, or attractions. 4 Assign projects that require students to investigate current trends, challenges, and opportunities in the tourism business. 5 Conduct role-playing activities to simulate real-world interactions in tourism business scenarios.",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "Tourism Industry 1 Introduction and Concepts of tourism industry 2 Business Environment 3 Components of tourism industry 4 Destination and Attractions 5 Government Organizations- National Tourism Organization (NTO) 6 Intermediaries and Travel distribution channels 7 Transportation- Importance and Modes 8 Accommodation and Hospitality- - 9 Food & Beverages-Entertainment & Recreation 10 Shopping-Infrastructure- general and tourist specific infrastructure",
+        "marks": 20
+      },
+      {
+        "moduleNo": "II",
+        "title": "Travel Business 13 Travel Business or Industry- Meaning and Related Concept- 14 Travel agency and tour operator- Definition -differences 15 Types of Travel agency and Tour operator - role, functions, and responsibilities 16 E-intermediaries",
+        "marks": 15
+      },
+      {
+        "moduleNo": "III",
+        "title": "Tourism Destination 17 Tourism Destination: Definition- Concept and Common Characteristics - 18 Components of destinations 19 Types of destinations 20 Core and Periphery Attractions 21 Seasonality 22 Tourism Destination Life Cycle (TALC) -Case Study 23 Strategies for Destination Marketing & Promotion",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Benefits & Impacts of Tourism on Destinations 24 Benefits of Tourism: An overview of Economic, Social, Cultural and Environmental Benefits 25 Economic Benefits: Economic growth and diversification, Local entrepreneurship development, Redistribution of wealth, Direct, Indirect, and Induced benefits, Multiplier Effect 26 Social benefits of tourism and Positive cultural impacts 27 Environmental benefits of tourism. 28 Negative impacts of Tourism: An overview of Economic, Social, Cultural and Environmental impacts 29 Economic impacts 30 Social impacts 31 Environmental impact 32 Cultural Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following: Present real-world case studies that require students to analyze and solve problems relevant to tourism businesses. After visiting the following places, prepare a report: Kappad Beach, Wayanad, Fort Kochi, Bekal, Silent Valley Park, etc. 2 Conduct a field visit to any of the nearby tourist destination and prepare a report about the visit. 3 Organize visits to tourism-related businesses, such as hotels, travel agencies, tour operators, or attractions. 4 Assign projects that require students to investigate current trends, challenges, and opportunities in the tourism business. 5 Conduct role-playing activities to simulate real-world interactions in tourism business scenarios.",
+        "marks": 15
+      }
+    ],
+    "coEvaluationTools": [
+      "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination Seminar Presentation /",
+      "/Assignments/ Discussions Instructor-created exams /",
+      "/Seminar/Debate Project"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1.Goeldner, C., & Ritchie, J.R. (2011). Tourism, Principles, Practices, Philosophies. New Jersey: John Wiley.",
+      "2.Swain, S.K. & Mishra, J.M. (2011). Tourism Principles and Practices. New Delhi: Oxford University Press.",
+      "3.M.R. Dileep, (2018). Tourism-Concept, Theory and Practice, IK International, New Delhi. Sunetra Roday, Archana Biwal& Vandana Joshi(2009) ,TOURISM OPERATIONS AND MANAGEMENT, Oxford University",
+      "4.Venu Vasudevan, Vijayakumar B, Saroop Roy BR (2017), An Introduction to the Business of Tourism, Sage Publications"
+    ],
+    "sectionHeading": "References:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 313,
+    "pdfPageEnd": 316,
+    "printedPageStart": 311,
+    "printedPageEnd": 314
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (140) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

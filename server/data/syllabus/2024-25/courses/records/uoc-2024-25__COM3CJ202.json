@@ -1,0 +1,213 @@
+{
+  "id": "uoc-2024-25__COM3CJ202",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3CJ202",
+  "normalizedCourseCode": "COM3CJ202",
+  "printedCourseCode": "COM3CJ202",
+  "altMinorCode": "COM3MN200",
+  "officialCourseTitle": "Corporate Accounting",
+  "titleComparison": {
+    "syllabusHeaderTitle": "Corporate Accounting",
+    "structureCatalogTitle": "Corporate Accounting",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "printedTypeOfCourse": "Major",
+  "specializationOrGroup": null,
+  "semester": 3,
+  "printedSemester": "III",
+  "academicLevel": "200-299",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
+    "moduleHoursSum": 45,
+    "openEndedHours": null
+  },
+  "prerequisites": "A basic understanding about various aspects of the preparation and presentation of financial statements of joint stock companies.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course explores the accounting entries relating to the issue of shares and debentures of Companies. It also provides the process of issuing bonus shares, right issue, buyback and redemption of shares. A brief outline of accounting for Banking and Life insurance companies are also covered.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Provide an in-depth knowledge in theories, principles, practices and regulatory framework of",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations / Quiz/assignment"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "corporate accounting Applying the learned knowledge about accounting of shares, debentures, preparation of final accounts of companies and its consolidation",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Examinations / Assignments/ Project / case study"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Exhibit the skill to carry out the functions of business, solve problems and help in managerial decision- making using the",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project work Case analysis Examination"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "acquired knowledge in corporate accounting Efficiently illustrate accounting data to communicate effectively with all",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project work Assignment examination"
+    },
+    {
+      "coCode": "CO5",
+      "statement": "stakeholders Demonstrate analytical and critical thinking required for the preparation of final accounts of companies",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Mini Project / Seminar Presentation/examination"
+    },
+    {
+      "coCode": "CO6",
+      "statement": "for corporate decision- making Quantitatively analyse and present the business data, plans and programmes",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Project"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "e",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Accounting of Shares and Debentures 1 Shares – Introduction - Issue of Shares - Equity Shares - Preference Shares – Issue at Par, Premium and Discount 2 Calls in Arrears- Calls in Advance– Forfeiture (theory only) 3 Debentures – Introduction -Types- Issue of Debentures",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Accounting of bonus and rights issue- Buyback of shares- Redemption of preference shares 4 Redemption of Preference Shares–Provisions of Companies Act 5 Capital Redemption Reserve – Minimum Fresh Issue 6 Bonus issue – Rights issue",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Consolidated Financial Statements (Ind AS 110) 7 Group Companies and Group Structures– need for consolidation – Calculation of pre-acquisition Calculation of profit- post-acquisition profit-) 8 Calculation of Non-Controlling Interest – Calculation of Cost of Control (Goodwill) or Capital Reserve 9 Preparation of Consolidated Balance Sheet (simple problems only)",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Accounting of Banking and Life Insurance Companies 10 Meaning of banking- Slip system of ledger posting- Important terms used- Revenue recognition in banks- Rebate on bills discounted with problems- Interest on doubtful debts with problems- Non-Performing Assets- Classification- Provisions for NPA (simple problems) 11 Meaning of life insurance- Features- Types of life insurance- Important terms used- Calculation of Life fund with problems- Valuation balance sheet. Practicum: It is recommended to conduct the following practical exercises 1 Recommended to conduct the following: Seminar / Group discussions / Assignments on practical problems related to the first four modules of the course 2 Using excel to perform hands-on exercises and analyse financial data 3 Conduct at least two Case Studies relating to the Course 4 Assign group projects where students work together to analyse a company’s financial statements, evaluate its financial performance and make recommendations. 5 Course Project Example: 1. Prepare a report about the non-performing assets of banks 2. Examine the real consolidated balance sheets of various companies and prepare a report about it. Implement regular quizzes, assignments, and exams to assess students understanding of corporate accounting concepts The practical exercises may cover a range of corporate accounting topics, allowing students to apply their knowledge to real-world situations",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": 70,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "e",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "Accounting of Shares and Debentures 1 Shares – Introduction - Issue of Shares - Equity Shares - Preference Shares – Issue at Par, Premium and Discount 2 Calls in Arrears- Calls in Advance– Forfeiture (theory only) 3 Debentures – Introduction -Types- Issue of Debentures",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "Accounting of bonus and rights issue- Buyback of shares- Redemption of preference shares 4 Redemption of Preference Shares–Provisions of Companies Act 5 Capital Redemption Reserve – Minimum Fresh Issue 6 Bonus issue – Rights issue",
+        "marks": 15
+      },
+      {
+        "moduleNo": "III",
+        "title": "Consolidated Financial Statements (Ind AS 110) 7 Group Companies and Group Structures– need for consolidation – Calculation of pre-acquisition Calculation of profit- post-acquisition profit-) 8 Calculation of Non-Controlling Interest – Calculation of Cost of Control (Goodwill) or Capital Reserve 9 Preparation of Consolidated Balance Sheet (simple problems only)",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Accounting of Banking and Life Insurance Companies 10 Meaning of banking- Slip system of ledger posting- Important terms used- Revenue recognition in banks- Rebate on bills discounted with problems- Interest on doubtful debts with problems- Non-Performing Assets- Classification- Provisions for NPA (simple problems) 11 Meaning of life insurance- Features- Types of life insurance- Important terms used- Calculation of Life fund with problems- Valuation balance sheet. Practicum: It is recommended to conduct the following practical exercises 1 Recommended to conduct the following: Seminar / Group discussions / Assignments on practical problems related to the first four modules of the course 2 Using excel to perform hands-on exercises and analyse financial data 3 Conduct at least two Case Studies relating to the Course 4 Assign group projects where students work together to analyse a company’s financial statements, evaluate its financial performance and make recommendations. 5 Course Project Example: 1. Prepare a report about the non-performing assets of banks 2. Examine the real consolidated balance sheets of various companies and prepare a report about it. Implement regular quizzes, assignments, and exams to assess students understanding of corporate accounting concepts The practical exercises may cover a range of corporate accounting topics, allowing students to apply their knowledge to real-world situations",
+        "marks": 20
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations / Quiz/assignment",
+      "Examinations / Assignments/ Project / case study",
+      "Project work Case analysis Examination",
+      "Project work Assignment examination",
+      "Mini Project / Seminar Presentation/examination",
+      "Assignment Project"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1, S.P. Jain and N.L. Narang, Advanced Accounting Vol I, Kalyani Publication, New Delhi. 2 R.L. Gupta and M. Radhaswamy, Advanced Accounts Vol I, Sultan Chand, New Delhi. 3 Broman, Corporate Accounting, Taxmann, New Delhi. 4 Shukla, Grewal and Gupta- Advanced Accounts VolI,S.Chand, New Delhi. 5 M.C.Shukla, Advanced accounting Vol I, S.Chand, New Delhi."
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 63,
+    "pdfPageEnd": 65,
+    "printedPageStart": 61,
+    "printedPageEnd": 63
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (140) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

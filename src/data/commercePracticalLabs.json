@@ -1,0 +1,1435 @@
+{
+  "schemaVersion": "2.0.0",
+  "programmeId": "uoc-bcom-honours-cufyugp-2024",
+  "tiers": [
+    {
+      "id": "beginner",
+      "order": 1,
+      "title": "Level 1 – Beginner Practical Labs",
+      "shortTitle": "Beginner",
+      "badge": "Level 1 • Available",
+      "keyName": null,
+      "nextKeyField": "intermediateKey",
+      "nextKeyLabel": "Intermediate Key",
+      "unlockRequirement": "Available by default. Solve and verify every required practical step in all 6 Beginner labs to automatically unlock Intermediate.",
+      "description": "Hands-on foundational exercises across Management, Single Entry/NPO Accounting, Business Law, Share Issues, Order Costing, and Business Statistics."
+    },
+    {
+      "id": "intermediate",
+      "order": 2,
+      "title": "Level 2 – Intermediate Practical Labs",
+      "shortTitle": "Intermediate",
+      "badge": "Level 2 • Locked",
+      "keyName": "intermediateKey",
+      "keyLabel": "Intermediate Key",
+      "nextKeyField": "advancedKey",
+      "nextKeyLabel": "Advanced Key",
+      "unlockRequirement": "Complete and verify 100% (6/6) of Beginner labs by solving all practical exercises to unlock automatically.",
+      "description": "Apply Ind AS / AS reporting standards, Branch & Consolidated Accounting, Process Costing & Budgets, Income Tax heads, and Management Accounting tools."
+    },
+    {
+      "id": "advanced",
+      "order": 3,
+      "title": "Level 3 – Advanced Practical Labs",
+      "shortTitle": "Advanced",
+      "badge": "Level 3 • Locked",
+      "keyName": "advancedKey",
+      "keyLabel": "Advanced Key",
+      "nextKeyField": null,
+      "nextKeyLabel": null,
+      "unlockRequirement": "Complete and verify 100% (6/6) of Intermediate labs by solving all practical exercises to unlock automatically.",
+      "description": "Master Honours-level GST/ITC reconciliation, Audit Planning, Business Research design, M&A & Forensic Red-Flags, WACC/DCF Valuation, and Capstone Strategy."
+    }
+  ],
+  "labs": [
+    {
+      "id": "beg-mgmt-org",
+      "tier": "beginner",
+      "code": "COM1CJ101",
+      "altCode": "COM1MN100",
+      "semester": 1,
+      "title": "Management Principles & Organization Chart Design",
+      "summary": "Calculate optimal span of control, classify line-and-staff authority, and quantify attrition and shrinkage control KPIs.",
+      "estimatedMinutes": 35,
+      "difficulty": "Beginner",
+      "syllabusLink": "/syllabus?q=COM1CJ101",
+      "relatedPortalLabId": "corporate-sales-crm",
+      "dataset": {
+        "scenario": "Malabar Fresh Retail Ltd. is expanding to 12 stores with 110 total staff (1 Founder, 5 Functional Heads, Regional Heads, 12 Store Managers, and frontline staff). Current frontline attrition is 28%/yr (target: 15%/yr). Monthly store sales total ₹1,20,00,000 with 2.5% shrinkage (target: 1.0%).",
+        "inputs": [
+          { "label": "Stores & Regional Span", "value": "12 stores | max 6 Store Managers per Regional Head" },
+          { "label": "Leadership Roles", "value": "1 Founder + 5 Functional Heads + Regional Heads + 12 Store Managers" },
+          { "label": "Attrition Baseline / Target", "value": "28% current vs 15% target on frontline staff" },
+          { "label": "Shrinkage Baseline / Target", "value": "2.5% vs 1.0% on ₹1,20,00,000 monthly sales" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Span of Control & Workforce Split",
+          "prompt": "With a maximum span of 6 stores per Regional Head, calculate the number of Regional Heads needed, total remaining frontline staff out of 110, and average frontline staff per store.",
+          "hint": "12 stores ÷ 6 = Regional Heads. Subtract (1 + 5 + Regional Heads + 12) from 110 to find frontline staff, then divide by 12.",
+          "explanation": "2 Regional Heads oversee 6 stores each (respecting the 5–7 span of control), leaving 110 − 20 = 90 frontline staff (7.5 per store).",
+          "fields": [
+            { "name": "regionalHeads", "label": "Regional Heads Required", "type": "number", "expected": 2, "tolerance": 0, "placeholder": "e.g. 2" },
+            { "name": "frontlineStaff", "label": "Total Frontline Staff", "type": "number", "expected": 90, "tolerance": 0, "placeholder": "e.g. 90" },
+            { "name": "avgPerStore", "label": "Avg Frontline Staff / Store", "type": "number", "expected": 7.5, "tolerance": 0.05, "placeholder": "e.g. 7.5" }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Line vs Staff Authority Classification",
+          "prompt": "Classify each role according to classical management authority structure (Line commands core operations; Staff advises).",
+          "hint": "Store Managers hold direct chain-of-command over sales staff. HR and Internal Audit advise and monitor without commanding daily store sales.",
+          "explanation": "Unity of Command keeps Store Managers in the line hierarchy while positioning HR and Internal Audit as staff advisory functions.",
+          "fields": [
+            { "name": "storeMgrAuth", "label": "Store Manager", "type": "select", "options": ["Line", "Staff"], "expected": "Line" },
+            { "name": "hrAuth", "label": "HR Advisor", "type": "select", "options": ["Line", "Staff"], "expected": "Staff" },
+            { "name": "auditAuth", "label": "Internal Audit", "type": "select", "options": ["Line", "Staff"], "expected": "Staff" }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Attrition Control Target",
+          "prompt": "Calculate approximate annual exits on 90 frontline staff at 28% baseline attrition, at 15% target attrition, and annual exits prevented (nearest whole employee).",
+          "hint": "90 × 0.28 = 25.2 (≈ 25 exits). 90 × 0.15 = 13.5 (≈ 14 exits). Difference ≈ 11 exits saved.",
+          "explanation": "Cutting attrition from 28% to 15% retains roughly 11 trained frontline employees annually, lowering hiring and onboarding costs.",
+          "fields": [
+            { "name": "currentExits", "label": "Current Annual Exits (approx.)", "type": "number", "expected": 25, "tolerance": 0.5, "placeholder": "e.g. 25" },
+            { "name": "targetExits", "label": "Target Annual Exits (approx.)", "type": "number", "expected": 14, "tolerance": 0.5, "placeholder": "e.g. 14" },
+            { "name": "exitsSaved", "label": "Annual Exits Prevented", "type": "number", "expected": 11, "tolerance": 1, "placeholder": "e.g. 11" }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Shrinkage Control KPI (₹)",
+          "prompt": "On ₹1,20,00,000 monthly sales, compute current monthly shrinkage (2.5%), target monthly shrinkage (1.0%), and annualized savings (× 12 months).",
+          "hint": "2.5% of ₹1.2 Cr = ₹3,00,000. 1.0% = ₹1,20,000. Monthly saving × 12 = annualized saving.",
+          "explanation": "Tight inventory controls cut shrinkage from ₹3,00,000/mo to ₹1,20,000/mo, saving ₹1,80,000/mo (₹21,60,000/year).",
+          "fields": [
+            { "name": "currentShrinkage", "label": "Current Monthly Shrinkage (₹)", "type": "number", "unit": "₹", "expected": 300000, "tolerance": 1 },
+            { "name": "targetShrinkage", "label": "Target Monthly Shrinkage (₹)", "type": "number", "unit": "₹", "expected": 120000, "tolerance": 1 },
+            { "name": "annualSavings", "label": "Annualized Savings (₹)", "type": "number", "unit": "₹", "expected": 2160000, "tolerance": 1 }
+          ]
+        }
+      ],
+      "hint": "Separate line operations from staff advisory units and quantify every controlling KPI in concrete numbers.",
+      "rubric": [
+        "Accurate span-of-control headcount math",
+        "Correct Line vs Staff classification",
+        "Quantified attrition & shrinkage controlling KPIs"
+      ],
+      "deliverable": "Verified Org Span & Controlling KPI Sheet"
+    },
+    {
+      "id": "beg-single-entry-npo",
+      "tier": "beginner",
+      "code": "COM2CJ101",
+      "altCode": "COM2MN100",
+      "semester": 2,
+      "title": "Single Entry Conversion & Not-for-Profit Statements",
+      "summary": "Convert incomplete records using the Total Debtors A/c (U.O. 3843/2025/Admn), compute Trading Gross Profit, and prepare NPO Income & Expenditure figures.",
+      "estimatedMinutes": 45,
+      "difficulty": "Beginner",
+      "syllabusLink": "/syllabus?q=COM2CJ101",
+      "relatedPortalLabId": "accounting-journal-ledger",
+      "dataset": {
+        "scenario": "Use the 2024–25 U.O. 3843/2025/Admn full conversion method (no 'Theory Only' restriction) plus a Sports Club NPO statement.",
+        "inputs": [
+          { "label": "Debtors & Sales", "value": "Opening Debtors ₹1,20,000 | Cash Recd ₹6,80,000 | Closing Debtors ₹1,45,000 | Cash Sales ₹1,95,000" },
+          { "label": "Trading Data", "value": "Opening Stock ₹80,000 | Total Purchases ₹5,50,000 | Closing Stock ₹1,10,000" },
+          { "label": "NPO Subscriptions", "value": "Cash Recd ₹2,40,000 (incl. ₹15,000 prior yr arrears & ₹10,000 next yr advance) | Current Yr Outstanding ₹22,000" },
+          { "label": "NPO Expenses", "value": "Sports Material: Op ₹18,000 + Purch ₹42,000 − Cl ₹12,000 | Other Operating Exp ₹1,12,000" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Total Debtors A/c — Credit Sales",
+          "prompt": "Compute Credit Sales for the year by reconstructing the Total Debtors Account.",
+          "hint": "Credit Sales = Cash Received from Debtors + Closing Debtors − Opening Debtors.",
+          "explanation": "₹6,80,000 + ₹1,45,000 − ₹1,20,000 = ₹7,05,000 total credit sales.",
+          "fields": [
+            { "name": "creditSales", "label": "Credit Sales (₹)", "type": "number", "unit": "₹", "expected": 705000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Total Sales, COGS & Gross Profit",
+          "prompt": "Add Cash Sales (₹1,95,000) to Credit Sales, then calculate Cost of Goods Sold (COGS) and Gross Profit.",
+          "hint": "COGS = Opening Stock + Total Purchases − Closing Stock. Gross Profit = Total Sales − COGS.",
+          "explanation": "Total Sales = ₹9,00,000; COGS = ₹80k + ₹550k − ₹110k = ₹5,20,000; Gross Profit = ₹3,80,000.",
+          "fields": [
+            { "name": "totalSales", "label": "Total Sales (₹)", "type": "number", "unit": "₹", "expected": 900000, "tolerance": 1 },
+            { "name": "cogs", "label": "Cost of Goods Sold (₹)", "type": "number", "unit": "₹", "expected": 520000, "tolerance": 1 },
+            { "name": "grossProfit", "label": "Gross Profit (₹)", "type": "number", "unit": "₹", "expected": 380000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "NPO Subscriptions Income (Accrual Basis)",
+          "prompt": "Compute Subscriptions Income to be credited to the Income & Expenditure Account for the current year.",
+          "hint": "Cash Received − Prior Yr Arrears − Advance for Next Yr + Current Yr Outstanding.",
+          "explanation": "₹2,40,000 − ₹15,000 − ₹10,000 + ₹22,000 = ₹2,37,000 accrual subscription income.",
+          "fields": [
+            { "name": "subIncome", "label": "Subscriptions Income (₹)", "type": "number", "unit": "₹", "expected": 237000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Sports Material Consumed & NPO Surplus",
+          "prompt": "Calculate Sports Material consumed during the year and the resulting Surplus (Income − Total Expenses).",
+          "hint": "Material Consumed = Opening + Purchases − Closing. Surplus = Subscriptions Income − (Material Consumed + ₹1,12,000).",
+          "explanation": "Material Consumed = ₹48,000; Total Expenses = ₹1,60,000; Surplus = ₹2,37,000 − ₹1,60,000 = ₹77,000.",
+          "fields": [
+            { "name": "materialConsumed", "label": "Sports Material Consumed (₹)", "type": "number", "unit": "₹", "expected": 48000, "tolerance": 1 },
+            { "name": "surplus", "label": "NPO Surplus (₹)", "type": "number", "unit": "₹", "expected": 77000, "tolerance": 1 }
+          ]
+        }
+      ],
+      "hint": "Strip out prior-year receipts and next-year advances before adding current-year outstanding dues.",
+      "rubric": [
+        "Balanced Total Debtors reconstruction",
+        "Accurate COGS & Gross Profit calculation",
+        "Proper NPO accrual adjustments"
+      ],
+      "deliverable": "Verified Conversion & NPO Surplus Working"
+    },
+    {
+      "id": "beg-contract-sale",
+      "tier": "beginner",
+      "code": "COM3CJ201",
+      "semester": 3,
+      "title": "Indian Contract Act & Sale of Goods Case Analysis",
+      "summary": "Quantify ordinary breach damages, identify statutory remedies under Sale of Goods Act 1930, and evaluate e-contract validity under IT Act 2000.",
+      "estimatedMinutes": 35,
+      "difficulty": "Beginner",
+      "syllabusLink": "/syllabus?q=COM3CJ201",
+      "relatedPortalLabId": null,
+      "dataset": {
+        "scenario": "Resolve three commercial disputes raised by a Kerala spice exporter and a wholesale electronics buyer.",
+        "inputs": [
+          { "label": "Case A (Contract Act 1872)", "value": "500 kg spice agreed at ₹400/kg; supplier refuses delivery when market price hits ₹520/kg." },
+          { "label": "Case B (Sale of Goods Act 1930)", "value": "10 'waterproof beach speakers' (invoice ₹85,000) fail in light rain." },
+          { "label": "Case C (IT Act 2000)", "value": "Buyer sends email acceptance before offer expires; it lands in seller's spam folder." }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Case A — Ordinary Damages Math",
+          "prompt": "Compute total contract value, market value on breach date, and ordinary damages recoverable by the buyer.",
+          "hint": "Contract = 500 × ₹400; Market = 500 × ₹520; Ordinary Damages = Market − Contract.",
+          "explanation": "Under breach of sale contract, buyer recovers ₹2,60,000 − ₹2,00,000 = ₹60,000 ordinary damages.",
+          "fields": [
+            { "name": "contractValue", "label": "Contract Value (₹)", "type": "number", "unit": "₹", "expected": 200000, "tolerance": 1 },
+            { "name": "marketValue", "label": "Market Value on Breach Date (₹)", "type": "number", "unit": "₹", "expected": 260000, "tolerance": 1 },
+            { "name": "damages", "label": "Ordinary Damages Claim (₹)", "type": "number", "unit": "₹", "expected": 60000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Case A — Governing Section & Remedy",
+          "prompt": "Identify the section of the Indian Contract Act 1872 governing ordinary damages and the primary monetary remedy.",
+          "hint": "Compensation for loss or damage caused by breach is covered in Section 73.",
+          "explanation": "Section 73 entitles the aggrieved party to ordinary damages naturally arising from the breach.",
+          "fields": [
+            { "name": "sectionRule", "label": "Contract Act Section", "type": "select", "options": ["Section 10", "Section 56", "Section 73", "Section 124"], "expected": "Section 73" },
+            { "name": "remedyType", "label": "Primary Remedy", "type": "select", "options": ["Ordinary Damages", "Restitution Only", "No Remedy"], "expected": "Ordinary Damages" }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Case B — Sale of Goods Act 1930",
+          "prompt": "Classify the breached term, select the applicable Caveat Emptor exception, and enter the full refund claim amount for the 10 defective speakers.",
+          "hint": "A breach going to the root of the contract (rejectable) is a Condition; buyers relying on seller skill invoke Implied Condition of Fitness for Purpose (Sec 16).",
+          "explanation": "Breach of Condition under Sec 16(1) lets the buyer repudiate the contract and claim the full ₹85,000 refund.",
+          "fields": [
+            { "name": "termType", "label": "Term Classification", "type": "select", "options": ["Condition", "Warranty"], "expected": "Condition" },
+            { "name": "exceptionRule", "label": "Caveat Emptor Exception", "type": "select", "options": ["Fitness for Purpose", "Sale by Sample", "No Exception"], "expected": "Fitness for Purpose" },
+            { "name": "refundClaim", "label": "Full Refund Claim (₹)", "type": "number", "unit": "₹", "expected": 85000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Case C — IT Act 2000 E-Contract Validity",
+          "prompt": "Select the IT Act 2000 section validating electronic contracts and confirm whether the acceptance entering the designated email system forms a valid contract.",
+          "hint": "Section 10A gives statutory recognition to contracts formed through electronic means.",
+          "explanation": "Section 10A validates e-contracts; once email acceptance enters the seller's designated mail server, receipt is legally effective.",
+          "fields": [
+            { "name": "itSection", "label": "IT Act 2000 Section", "type": "select", "options": ["Section 10A", "Section 43", "Section 66A", "Section 79"], "expected": "Section 10A" },
+            { "name": "isValid", "label": "Valid E-Contract Formed?", "type": "select", "options": ["Yes", "No"], "expected": "Yes" }
+          ]
+        }
+      ],
+      "hint": "Apply Sec 73 (Contract Act), Sec 12 & 16 (Sale of Goods Act), and Sec 10A (IT Act).",
+      "rubric": [
+        "Accurate damages math under Sec 73",
+        "Correct Condition vs Warranty distinction",
+        "Valid e-contract analysis under IT Act"
+      ],
+      "deliverable": "Verified Commercial Law Case Memo"
+    },
+    {
+      "id": "beg-share-issue",
+      "tier": "beginner",
+      "code": "COM3CJ202",
+      "altCode": "COM3MN200",
+      "semester": 3,
+      "title": "Share Issue, Pro-Rata Allotment & Forfeiture Ledger",
+      "summary": "Calculate pro-rata excess adjustments, allotment cash receipts, forfeiture postings, and proportionate Capital Reserve transfer on reissue.",
+      "estimatedMinutes": 45,
+      "difficulty": "Beginner",
+      "syllabusLink": "/syllabus?q=COM3CJ202",
+      "relatedPortalLabId": "accounting-journal-ledger",
+      "dataset": {
+        "scenario": "Sahyadri Foods Ltd. issues 50,000 Equity Shares of ₹10 each at ₹2 premium (App ₹3, Allot ₹5 incl. ₹2 prem, First & Final Call ₹4). 75,000 shares applied (pro-rata 3:2). A holder of 600 allotted shares defaults on Call and shares are forfeited; 400 are reissued @ ₹8 fully paid.",
+        "inputs": [
+          { "label": "Offer & Subscription", "value": "50,000 issued | 75,000 applied (pro-rata excess adjusted to Allotment)" },
+          { "label": "Installments", "value": "App ₹3 | Allot ₹5 (₹3 cap + ₹2 prem) | Call ₹4" },
+          { "label": "Forfeiture", "value": "600 allotted shares forfeited (Call unpaid)" },
+          { "label": "Reissue", "value": "400 forfeited shares reissued @ ₹8/share fully paid" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Application Money & Excess Adjustment",
+          "prompt": "Compute total application money received, amount transferred to Share Capital, and excess adjusted toward Allotment.",
+          "hint": "Received = 75,000 × ₹3; Capital = 50,000 × ₹3; Excess = 25,000 × ₹3.",
+          "explanation": "₹2,25,000 received − ₹1,50,000 transferred to Share Capital = ₹75,000 adjusted against Allotment.",
+          "fields": [
+            { "name": "appReceived", "label": "Total App Money Received (₹)", "type": "number", "unit": "₹", "expected": 225000, "tolerance": 1 },
+            { "name": "appToCapital", "label": "Transfer to Share Capital (₹)", "type": "number", "unit": "₹", "expected": 150000, "tolerance": 1 },
+            { "name": "excessToAllot", "label": "Excess Adjusted to Allotment (₹)", "type": "number", "unit": "₹", "expected": 75000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Allotment Due, Premium & Net Cash",
+          "prompt": "Compute total Allotment amount due, Securities Premium credited, and net cash received on Allotment (after excess adjustment).",
+          "hint": "Allotment Due = 50,000 × ₹5; Premium = 50,000 × ₹2; Cash = Due − ₹75,000 excess.",
+          "explanation": "Allotment Due ₹2,50,000 (incl. ₹1,00,000 Securities Premium) minus ₹75,000 excess = ₹1,75,000 net cash.",
+          "fields": [
+            { "name": "allotDue", "label": "Total Allotment Due (₹)", "type": "number", "unit": "₹", "expected": 250000, "tolerance": 1 },
+            { "name": "secPremium", "label": "Securities Premium Cr (₹)", "type": "number", "unit": "₹", "expected": 100000, "tolerance": 1 },
+            { "name": "allotCash", "label": "Net Cash Recd on Allotment (₹)", "type": "number", "unit": "₹", "expected": 175000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Forfeiture Entry (600 Shares)",
+          "prompt": "Enter the amounts for forfeiting 600 shares (Share Capital Dr, Calls-in-Arrears Cr, Share Forfeiture Cr, and Securities Premium Dr).",
+          "hint": "Premium already received on allotment cannot be debited on forfeiture (Sec 52). Paid toward capital = ₹3 App + ₹3 Allot = ₹6/share.",
+          "explanation": "Dr Share Capital ₹6,000 | Cr Calls-in-Arrears ₹2,400 | Cr Share Forfeiture ₹3,600 (Premium Dr = ₹0).",
+          "fields": [
+            { "name": "forfeitCapitalDr", "label": "Share Capital Dr (₹)", "type": "number", "unit": "₹", "expected": 6000, "tolerance": 1 },
+            { "name": "callsInArrears", "label": "Calls-in-Arrears Cr (₹)", "type": "number", "unit": "₹", "expected": 2400, "tolerance": 1 },
+            { "name": "shareForfeiture", "label": "Share Forfeiture Cr (₹)", "type": "number", "unit": "₹", "expected": 3600, "tolerance": 1 },
+            { "name": "premiumDr", "label": "Securities Premium Dr (₹)", "type": "number", "unit": "₹", "expected": 0, "tolerance": 0 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Reissue (400 Shares) & Capital Reserve",
+          "prompt": "Compute Bank Dr (400 × ₹8), reissue discount from Share Forfeiture, proportionate forfeiture on 400 shares, and transfer to Capital Reserve.",
+          "hint": "Proportionate forfeiture = 400 × ₹6 = ₹2,400. Subtract ₹800 discount (400 × ₹2) → Capital Reserve.",
+          "explanation": "Bank ₹3,200 + Discount ₹800 = ₹4,000 Capital. Net gain ₹2,400 − ₹800 = ₹1,600 transferred to Capital Reserve.",
+          "fields": [
+            { "name": "reissueBank", "label": "Bank Dr on Reissue (₹)", "type": "number", "unit": "₹", "expected": 3200, "tolerance": 1 },
+            { "name": "reissueDiscount", "label": "Reissue Discount Dr (₹)", "type": "number", "unit": "₹", "expected": 800, "tolerance": 1 },
+            { "name": "propForfeiture", "label": "Proportionate Forfeiture (400 sh) (₹)", "type": "number", "unit": "₹", "expected": 2400, "tolerance": 1 },
+            { "name": "capitalReserve", "label": "Transfer to Capital Reserve (₹)", "type": "number", "unit": "₹", "expected": 1600, "tolerance": 1 }
+          ]
+        }
+      ],
+      "hint": "Never reverse Securities Premium once collected, and compute Capital Reserve only for reissued shares.",
+      "rubric": [
+        "Accurate pro-rata adjustment",
+        "Balanced forfeiture journal amounts",
+        "Exact proportionate Capital Reserve"
+      ],
+      "deliverable": "Verified Share Issue & Forfeiture Ledger"
+    },
+    {
+      "id": "beg-order-cost-sheet",
+      "tier": "beginner",
+      "code": "COM4CJ204",
+      "semester": 4,
+      "title": "Job / Order Cost Sheet & Quotation Builder",
+      "summary": "Build a complete Job Cost Sheet step by step from Direct Costs through Prime Cost, Factory Cost, Cost of Production, Cost of Sales, and Target Selling Price.",
+      "estimatedMinutes": 40,
+      "difficulty": "Beginner",
+      "syllabusLink": "/syllabus?q=COM4CJ204",
+      "relatedPortalLabId": "corporate-inventory-cash-cycle",
+      "dataset": {
+        "scenario": "Prepare a Job Cost Sheet and quotation for Job #407 at Periyar Engineering Works.",
+        "inputs": [
+          { "label": "Direct Materials", "value": "₹1,80,000" },
+          { "label": "Direct Labour", "value": "₹1,20,000 | Direct Expenses: ₹20,000" },
+          { "label": "Overheads", "value": "Factory: 60% of Direct Labour | Admin: 10% of Factory Cost | Selling: ₹25,000 flat" },
+          { "label": "Target Profit Margin", "value": "20% on Selling Price" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Direct Costs & Prime Cost",
+          "prompt": "Enter Direct Materials, Direct Labour, and Direct Expenses from the case data, then calculate Prime Cost.",
+          "hint": "Prime Cost = Direct Materials + Direct Labour + Direct Expenses.",
+          "explanation": "₹1,80,000 + ₹1,20,000 + ₹20,000 = ₹3,20,000 Prime Cost.",
+          "fields": [
+            { "name": "directMaterials", "label": "Direct Materials (₹)", "type": "number", "unit": "₹", "expected": 180000, "tolerance": 1 },
+            { "name": "directLabour", "label": "Direct Labour (₹)", "type": "number", "unit": "₹", "expected": 120000, "tolerance": 1 },
+            { "name": "directExpenses", "label": "Direct Expenses (₹)", "type": "number", "unit": "₹", "expected": 20000, "tolerance": 1 },
+            { "name": "primeCost", "label": "Prime Cost (₹)", "type": "number", "unit": "₹", "expected": 320000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Factory Overheads & Factory Cost",
+          "prompt": "Calculate Factory Overheads (60% of Direct Labour) and Works/Factory Cost.",
+          "hint": "Factory OH = 60% × ₹1,20,000. Factory Cost = Prime Cost + Factory OH.",
+          "explanation": "Factory OH = ₹72,000; Factory Cost = ₹3,20,000 + ₹72,000 = ₹3,92,000.",
+          "fields": [
+            { "name": "factoryOverhead", "label": "Factory Overheads (₹)", "type": "number", "unit": "₹", "expected": 72000, "tolerance": 1 },
+            { "name": "factoryCost", "label": "Factory / Works Cost (₹)", "type": "number", "unit": "₹", "expected": 392000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Administration Overheads & Cost of Production",
+          "prompt": "Calculate Administration Overheads (10% of Factory Cost) and Cost of Production.",
+          "hint": "Admin OH = 10% × ₹3,92,000. Cost of Production = Factory Cost + Admin OH.",
+          "explanation": "Admin OH = ₹39,200; Cost of Production = ₹3,92,000 + ₹39,200 = ₹4,31,200.",
+          "fields": [
+            { "name": "adminOverhead", "label": "Administration Overheads (₹)", "type": "number", "unit": "₹", "expected": 39200, "tolerance": 1 },
+            { "name": "costOfProduction", "label": "Cost of Production (₹)", "type": "number", "unit": "₹", "expected": 431200, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Selling Overheads & Cost of Sales",
+          "prompt": "Enter Selling Overheads (₹25,000) and compute total Cost of Sales.",
+          "hint": "Cost of Sales = Cost of Production + Selling Overheads.",
+          "explanation": "₹4,31,200 + ₹25,000 = ₹4,56,200 total Cost of Sales.",
+          "fields": [
+            { "name": "sellingOverhead", "label": "Selling Overheads (₹)", "type": "number", "unit": "₹", "expected": 25000, "tolerance": 1 },
+            { "name": "costOfSales", "label": "Cost of Sales (₹)", "type": "number", "unit": "₹", "expected": 456200, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s5",
+          "title": "Target Profit & Selling Price Quotation",
+          "prompt": "Target profit is 20% on Selling Price (i.e., 25% markup on cost). Calculate Target Profit and final Target Selling Price.",
+          "hint": "Selling Price = Cost of Sales ÷ (1 − 0.20) = ₹4,56,200 ÷ 0.80. Profit = Selling Price − Cost of Sales.",
+          "explanation": "Target Selling Price = ₹5,70,250; Profit = ₹1,14,050 (which is exactly 20% of ₹5,70,250!).",
+          "fields": [
+            { "name": "targetProfit", "label": "Target Profit (₹)", "type": "number", "unit": "₹", "expected": 114050, "tolerance": 1 },
+            { "name": "sellingPrice", "label": "Target Selling Price (₹)", "type": "number", "unit": "₹", "expected": 570250, "tolerance": 1 }
+          ]
+        }
+      ],
+      "hint": "Remember margin on sales ≠ markup on cost. Divide Cost of Sales by 0.80 for a 20% profit margin.",
+      "rubric": [
+        "Accurate Prime, Factory & Production Costs",
+        "Correct Cost of Sales total",
+        "Exact 20%-on-sales quotation"
+      ],
+      "deliverable": "Verified Job #407 Cost Sheet & Quotation"
+    },
+    {
+      "id": "beg-corr-regression",
+      "tier": "beginner",
+      "code": "COM4CJ205",
+      "semester": 4,
+      "title": "Correlation & Regression Sales Forecast Worksheet",
+      "summary": "Compute means, squared deviations, Karl Pearson's r, regression equation (Y on X), and forecast sales from ad spend.",
+      "estimatedMinutes": 40,
+      "difficulty": "Beginner",
+      "syllabusLink": "/syllabus?q=COM4CJ205",
+      "relatedPortalLabId": "tech-kpi-dashboard",
+      "dataset": {
+        "scenario": "Quarterly Advertising Spend (X, ₹ lakhs) vs Sales Revenue (Y, ₹ lakhs).",
+        "inputs": [
+          { "label": "X (Ad Spend, ₹L)", "value": "2, 4, 6, 8, 10" },
+          { "label": "Y (Sales, ₹L)", "value": "15, 21, 29, 35, 40" },
+          { "label": "Forecast Target", "value": "Predict Sales (Y) when Ad Spend X = ₹12 lakhs" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Means & Deviation Sums",
+          "prompt": "Compute arithmetic means X̄ and Ȳ, plus deviation sums Σdx², Σdy², and Σdx·dy (where dx = X − X̄, dy = Y − Ȳ).",
+          "hint": "dx = [-4,-2,0,2,4]; dy = [-13,-7,1,7,12]. Check 169+49+1+49+144 for Σdy².",
+          "explanation": "X̄ = 6, Ȳ = 28, Σdx² = 40, Σdy² = 412, and Σdx·dy = 128.",
+          "fields": [
+            { "name": "meanX", "label": "Mean X̄", "type": "number", "expected": 6, "tolerance": 0.01 },
+            { "name": "meanY", "label": "Mean Ȳ", "type": "number", "expected": 28, "tolerance": 0.01 },
+            { "name": "sumDxSq", "label": "Σdx²", "type": "number", "expected": 40, "tolerance": 0.1 },
+            { "name": "sumDySq", "label": "Σdy²", "type": "number", "expected": 412, "tolerance": 0.1 },
+            { "name": "sumDxDy", "label": "Σdx·dy", "type": "number", "expected": 128, "tolerance": 0.1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Karl Pearson's Correlation Coefficient (r)",
+          "prompt": "Compute r = Σdx·dy ÷ √(Σdx² × Σdy²) rounded to 3 decimals and classify the association.",
+          "hint": "128 ÷ √(40 × 412) = 128 ÷ 128.374.",
+          "explanation": "r ≈ 0.997 indicates a near-perfect positive linear correlation between ad spend and sales.",
+          "fields": [
+            { "name": "pearsonR", "label": "Correlation (r)", "type": "number", "expected": 0.997, "tolerance": 0.005 },
+            { "name": "direction", "label": "Association Strength", "type": "select", "options": ["Strong Positive", "Weak Positive", "No Correlation", "Negative"], "expected": "Strong Positive" }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Regression Line (Y on X)",
+          "prompt": "Calculate regression slope b_yx = Σdx·dy ÷ Σdx² and intercept a = Ȳ − b_yx·X̄.",
+          "hint": "b_yx = 128 ÷ 40. Intercept a = 28 − (b_yx × 6).",
+          "explanation": "The fitted regression line is Y = 3.2X + 8.8.",
+          "fields": [
+            { "name": "slopeByx", "label": "Slope (b_yx)", "type": "number", "expected": 3.2, "tolerance": 0.02 },
+            { "name": "interceptA", "label": "Intercept (a)", "type": "number", "expected": 8.8, "tolerance": 0.05 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Sales Forecast",
+          "prompt": "Predict Sales Revenue (Ŷ in ₹ lakhs) when Ad Spend X = ₹12 lakhs.",
+          "hint": "Substitute X = 12 into Y = 3.2X + 8.8.",
+          "explanation": "Ŷ = 3.2(12) + 8.8 = ₹47.2 lakhs (note: monitor diminishing returns outside observed X range).",
+          "fields": [
+            { "name": "forecastSales", "label": "Forecasted Sales Ŷ (₹ Lakhs)", "type": "number", "unit": "₹L", "expected": 47.2, "tolerance": 0.1 }
+          ]
+        }
+      ],
+      "hint": "Double-check squared deviations before plugging into Pearson r and b_yx.",
+      "rubric": [
+        "Accurate deviation table sums",
+        "Exact r and regression coefficients",
+        "Verified forecast calculation"
+      ],
+      "deliverable": "Verified Correlation & Regression Forecast"
+    },
+    {
+      "id": "int-branch-indas1",
+      "tier": "intermediate",
+      "code": "COM2CJ101",
+      "altCode": "COM2MN100",
+      "semester": 2,
+      "title": "Dependent Branch Accounts & Ind AS 1 Presentation",
+      "summary": "Eliminate invoice-price loading, compute abnormal loss split and Branch Net Profit, and classify line items under Ind AS 1.",
+      "estimatedMinutes": 50,
+      "difficulty": "Intermediate",
+      "syllabusLink": "/syllabus?q=COM2CJ101",
+      "relatedPortalLabId": "accounting-ratio-analyzer",
+      "dataset": {
+        "scenario": "Calicut HO invoices goods to Kannur Branch at Cost + 25% (20% loading on invoice price). Cash Sales = ₹2,30,000; Branch Expenses paid by HO = ₹28,000.",
+        "inputs": [
+          { "label": "Opening Stock (IP)", "value": "₹50,000" },
+          { "label": "Goods Sent to Branch (IP)", "value": "₹2,50,000" },
+          { "label": "Closing Stock (IP)", "value": "₹60,000 | Abnormal Loss (IP): ₹10,000" },
+          { "label": "Cash Sales & Expenses", "value": "Cash Sales ₹2,30,000 | Branch Expenses ₹28,000" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Invoice-Price Loading Reserve (20% of IP)",
+          "prompt": "Calculate the unrealized loading element (25/125 = 20% of Invoice Price) in Opening Stock, Goods Sent, and Closing Stock.",
+          "hint": "Multiply each Invoice Price figure by 0.20.",
+          "explanation": "Loadings: Opening Stock ₹10,000, Goods Sent ₹50,000, Closing Stock ₹12,000.",
+          "fields": [
+            { "name": "opLoading", "label": "Opening Stock Loading (₹)", "type": "number", "unit": "₹", "expected": 10000, "tolerance": 1 },
+            { "name": "gsbLoading", "label": "Goods Sent Loading (₹)", "type": "number", "unit": "₹", "expected": 50000, "tolerance": 1 },
+            { "name": "clLoading", "label": "Closing Stock Loading (₹)", "type": "number", "unit": "₹", "expected": 12000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Abnormal Loss Split",
+          "prompt": "Split Abnormal Loss (₹10,000 at Invoice Price) into actual Cost (debited to Branch P&L) and Loading (debited to Stock Adjustment).",
+          "hint": "Loading = 20% of ₹10,000; Cost = 80% of ₹10,000.",
+          "explanation": "Only the actual cost (₹8,000) hits Branch P&L; ₹2,000 loading reverses in Branch Stock Adjustment A/c.",
+          "fields": [
+            { "name": "abnLossCost", "label": "Abnormal Loss — Cost (₹)", "type": "number", "unit": "₹", "expected": 8000, "tolerance": 1 },
+            { "name": "abnLossLoading", "label": "Abnormal Loss — Loading (₹)", "type": "number", "unit": "₹", "expected": 2000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Branch Gross Profit & Net Profit",
+          "prompt": "Calculate Branch Gross Profit (Sales ₹2,30,000 − Cost of Goods Sold) and Net Profit after Abnormal Loss cost and Branch Expenses (₹28,000).",
+          "hint": "COGS at cost = (₹40k + ₹200k − ₹48k − ₹8k) = ₹1,84,000. Net Profit = GP − ₹8,000 − ₹28,000.",
+          "explanation": "Gross Profit = ₹46,000; Net Profit = ₹46,000 − ₹8,000 − ₹28,000 = ₹10,000.",
+          "fields": [
+            { "name": "branchGP", "label": "Branch Gross Profit (₹)", "type": "number", "unit": "₹", "expected": 46000, "tolerance": 1 },
+            { "name": "branchNetProfit", "label": "Branch Net Profit (₹)", "type": "number", "unit": "₹", "expected": 10000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Ind AS 1 Classification",
+          "prompt": "Classify each item per Ind AS 1 / Schedule III Division II.",
+          "hint": "Debts due within 12 months are Current; PPE is Non-Current; revaluation gains route to OCI.",
+          "explanation": "Short-term debt maturities are Current Liabilities, machinery is a Non-Current Asset, and revaluation surplus is reported in OCI.",
+          "fields": [
+            { "name": "loanClass", "label": "Bank Loan due in 8 months", "type": "select", "options": ["Current Liability", "Non-Current Liability", "Equity"], "expected": "Current Liability" },
+            { "name": "machClass", "label": "Machinery (10-yr useful life)", "type": "select", "options": ["Current Asset", "Non-Current Asset", "OCI"], "expected": "Non-Current Asset" },
+            { "name": "revalClass", "label": "PPE Revaluation Surplus", "type": "select", "options": ["Profit or Loss", "Other Comprehensive Income (OCI)", "Current Liability"], "expected": "Other Comprehensive Income (OCI)" }
+          ]
+        }
+      ],
+      "hint": "Cost + 25% equals 20% loading on Invoice Price (25 ÷ 125).",
+      "rubric": [
+        "Exact stock loading elimination",
+        "Accurate abnormal loss split & Net Profit",
+        "Compliant Ind AS 1 classification"
+      ],
+      "deliverable": "Verified Branch Accounts & Ind AS 1 Mapping"
+    },
+    {
+      "id": "int-indas16-as36",
+      "tier": "intermediate",
+      "code": "COM2MN103",
+      "altCode": "COM3MN203",
+      "semester": 2,
+      "title": "Ind AS 16 (PPE) & AS 36 (Impairment of Assets) Lab",
+      "summary": "Compute component depreciation under Ind AS 16 (replaces AS 6) and execute an AS 36 impairment test with revised depreciation.",
+      "estimatedMinutes": 50,
+      "difficulty": "Intermediate",
+      "syllabusLink": "/syllabus?q=COM2MN103",
+      "relatedPortalLabId": "tech-three-statement-model",
+      "dataset": {
+        "scenario": "Aligned with U.O. 3843/2025/Admn (Ind AS 16 replaces AS 6 in COM2MN103; AS 36 added in COM3MN203). Zero salvage value; SLM.",
+        "inputs": [
+          { "label": "Machinery Cost (₹20,00,000)", "value": "Engine ₹6,00,000 (5 yrs) + Frame ₹14,00,000 (10 yrs)" },
+          { "label": "AS 36 Test at End of Yr 3", "value": "Fair Value less Cost to Sell ₹9,80,000 | Value in Use ₹10,50,000" },
+          { "label": "Post-Impairment Life", "value": "Remaining combined CGU useful life = 5 years (zero salvage)" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Ind AS 16 Component Depreciation",
+          "prompt": "Compute annual SLM depreciation separately for Engine and Frame, plus total annual depreciation.",
+          "hint": "Engine = ₹6,00,000 ÷ 5; Frame = ₹14,00,000 ÷ 10.",
+          "explanation": "Component accounting yields Engine ₹1,20,000 + Frame ₹1,40,000 = ₹2,60,000 annual depreciation.",
+          "fields": [
+            { "name": "engineDep", "label": "Engine Annual Dep (₹)", "type": "number", "unit": "₹", "expected": 120000, "tolerance": 1 },
+            { "name": "frameDep", "label": "Frame Annual Dep (₹)", "type": "number", "unit": "₹", "expected": 140000, "tolerance": 1 },
+            { "name": "totalAnnualDep", "label": "Total Annual Dep (₹)", "type": "number", "unit": "₹", "expected": 260000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Carrying Amount at Year 3 End",
+          "prompt": "Compute 3-year accumulated depreciation and the Carrying Amount before impairment testing.",
+          "hint": "Accumulated = 3 × ₹2,60,000. Carrying Amount = ₹20,00,000 − Accumulated.",
+          "explanation": "Accumulated Dep = ₹7,80,000; Carrying Amount = ₹12,20,000.",
+          "fields": [
+            { "name": "accumDep3Yr", "label": "3-Year Accumulated Dep (₹)", "type": "number", "unit": "₹", "expected": 780000, "tolerance": 1 },
+            { "name": "carryingAmount", "label": "Carrying Amount Yr 3 (₹)", "type": "number", "unit": "₹", "expected": 1220000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "AS 36 Recoverable Amount & Impairment Loss",
+          "prompt": "Determine Recoverable Amount and calculate Impairment Loss (Carrying Amount − Recoverable Amount).",
+          "hint": "Recoverable Amount = HIGHER of FV less Costs to Sell (₹9,80,000) and Value in Use (₹10,50,000).",
+          "explanation": "Recoverable Amount = ₹10,50,000; Impairment Loss = ₹12,20,000 − ₹10,50,000 = ₹1,70,000.",
+          "fields": [
+            { "name": "recoverableAmount", "label": "Recoverable Amount (₹)", "type": "number", "unit": "₹", "expected": 1050000, "tolerance": 1 },
+            { "name": "impairmentLoss", "label": "Impairment Loss (₹)", "type": "number", "unit": "₹", "expected": 170000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Revised Annual Depreciation (Yr 4 Onwards)",
+          "prompt": "With a revised carrying amount of ₹10,50,000 and 5 years remaining combined useful life (zero salvage), compute revised annual depreciation.",
+          "hint": "Revised Dep = ₹10,50,000 ÷ 5 years.",
+          "explanation": "Revised annual depreciation from Year 4 onwards is ₹2,10,000/yr.",
+          "fields": [
+            { "name": "revisedAnnualDep", "label": "Revised Annual Dep (₹)", "type": "number", "unit": "₹", "expected": 210000, "tolerance": 1 }
+          ]
+        }
+      ],
+      "hint": "Recoverable Amount = max(FV less Cost to Sell, Value in Use).",
+      "rubric": [
+        "Ind AS 16 component depreciation accuracy",
+        "Correct AS 36 Recoverable Amount & Loss",
+        "Exact revised prospective depreciation"
+      ],
+      "deliverable": "Verified PPE & Impairment Schedule"
+    },
+    {
+      "id": "int-bonus-indas110",
+      "tier": "intermediate",
+      "code": "COM3CJ202",
+      "altCode": "COM3MN200",
+      "semester": 3,
+      "title": "Bonus Issue & Ind AS 110 Consolidation Lab",
+      "summary": "Compute 1:4 bonus capitalization, Goodwill on acquisition, Non-Controlling Interest (NCI), and downstream unrealized inventory profit elimination.",
+      "estimatedMinutes": 55,
+      "difficulty": "Intermediate",
+      "syllabusLink": "/syllabus?q=COM3CJ202",
+      "relatedPortalLabId": "tech-three-statement-model",
+      "dataset": {
+        "scenario": "Parent Ltd. (4,00,000 equity shares @ ₹10) announces a 1:4 Bonus Issue. Parent also acquired 80% of Sub Ltd. for ₹9,00,000 when Sub had Capital ₹7,00,000 and Pre-acq Reserves ₹3,00,000. Sub earned ₹2,00,000 post-acquisition; downstream unrealized stock profit = ₹25,000.",
+        "inputs": [
+          { "label": "Bonus Ratio", "value": "1 bonus share for every 4 shares held (4,00,000 shares @ ₹10 FV)" },
+          { "label": "Acquisition Consideration", "value": "₹9,00,000 for 80% equity | Pre-acq Net Assets = ₹10,00,000" },
+          { "label": "Post-Acq & Inter-Co Profit", "value": "Sub Post-acq Profit ₹2,00,000 | Downstream Unrealized Profit ₹25,000" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Parent 1:4 Bonus Issue",
+          "prompt": "Compute number of bonus shares issued and total face-value reserve capitalized.",
+          "hint": "4,00,000 ÷ 4 = bonus shares. Multiply by ₹10 face value.",
+          "explanation": "1,00,000 bonus shares issued, capitalizing ₹10,00,000 of free reserves/CRR/Securities Premium.",
+          "fields": [
+            { "name": "bonusShares", "label": "Bonus Shares Issued", "type": "number", "expected": 100000, "tolerance": 0 },
+            { "name": "bonusAmount", "label": "Reserves Capitalized (₹)", "type": "number", "unit": "₹", "expected": 1000000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Goodwill at Acquisition",
+          "prompt": "Calculate Parent's 80% share of pre-acquisition net assets (₹10,00,000) and resulting Goodwill.",
+          "hint": "Goodwill = Cost of Investment (₹9,00,000) − 80% × ₹10,00,000.",
+          "explanation": "Parent's share = ₹8,00,000; Goodwill = ₹1,00,000.",
+          "fields": [
+            { "name": "parentAcqShare", "label": "Parent 80% Pre-Acq Share (₹)", "type": "number", "unit": "₹", "expected": 800000, "tolerance": 1 },
+            { "name": "goodwill", "label": "Goodwill on Consolidation (₹)", "type": "number", "unit": "₹", "expected": 100000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Non-Controlling Interest (Closing)",
+          "prompt": "Calculate Sub's closing Net Assets (pre-acq + post-acq profit) and 20% NCI share.",
+          "hint": "Closing Net Assets = ₹10,00,000 + ₹2,00,000. NCI = 20%.",
+          "explanation": "Closing Net Assets = ₹12,00,000; NCI = ₹2,40,000 (unaffected by Parent's downstream sale).",
+          "fields": [
+            { "name": "closingNetAssets", "label": "Sub Closing Net Assets (₹)", "type": "number", "unit": "₹", "expected": 1200000, "tolerance": 1 },
+            { "name": "nci", "label": "Closing NCI (20%) (₹)", "type": "number", "unit": "₹", "expected": 240000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Post-Acquisition Profit & Unrealized Elimination",
+          "prompt": "Compute Parent's 80% share of Sub's post-acquisition profit and net addition to Consolidated Retained Earnings after eliminating ₹25,000 downstream unrealized profit.",
+          "hint": "Parent share = 80% × ₹2,00,000 = ₹1,60,000. Subtract full ₹25,000 downstream unrealized profit.",
+          "explanation": "₹1,60,000 − ₹25,000 = ₹1,35,000 net addition to Consolidated Retained Earnings.",
+          "fields": [
+            { "name": "parentPostAcq", "label": "Parent 80% Post-Acq Profit (₹)", "type": "number", "unit": "₹", "expected": 160000, "tolerance": 1 },
+            { "name": "netAddedToRE", "label": "Net Added to Consol RE (₹)", "type": "number", "unit": "₹", "expected": 135000, "tolerance": 1 }
+          ]
+        }
+      ],
+      "hint": "Downstream unrealized profit eliminates 100% against Parent's Consolidated Retained Earnings.",
+      "rubric": [
+        "Exact Bonus capitalization",
+        "Accurate Goodwill & NCI",
+        "Proper downstream unrealized profit elimination"
+      ],
+      "deliverable": "Verified Ind AS 110 Consolidation Notes"
+    },
+    {
+      "id": "int-process-flex-budget",
+      "tier": "intermediate",
+      "code": "COM4CJ204",
+      "semester": 4,
+      "title": "Process Costing & Flexible Budget Variance",
+      "summary": "Value normal loss, abnormal loss, and process transfers in Process A, then construct flexible budgets at 80% and 120% capacity.",
+      "estimatedMinutes": 45,
+      "difficulty": "Intermediate",
+      "syllabusLink": "/syllabus?q=COM4CJ204",
+      "relatedPortalLabId": "corporate-inventory-cash-cycle",
+      "dataset": {
+        "scenario": "Process A receives 1,000 units @ ₹50, Wages ₹30,000, Factory OH ₹20,000. Normal loss 10% (scrap @ ₹10/unit). Actual output = 880 units. Flexible Budget base (1,000 u): Variable ₹60/u, Semi-Variable ₹20,000 + ₹10/u, Fixed ₹40,000.",
+        "inputs": [
+          { "label": "Process A Costs", "value": "Material ₹50,000 + Wages ₹30,000 + OH ₹20,000" },
+          { "label": "Losses & Output", "value": "Normal Loss 10% @ ₹10 scrap | Actual Output 880 units" },
+          { "label": "Flex Budget Formula", "value": "Var ₹60/u | Semi-Var ₹20k + ₹10/u | Fixed ₹40k" },
+          { "label": "Actual Cost @ 1,200 u", "value": "₹1,48,000" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Process A Normal Unit Cost",
+          "prompt": "Compute Total Process Cost, Normal Loss units, Normal Scrap recovery, Normal Output units, and Cost per Normal Unit.",
+          "hint": "Cost/Unit = (Total Cost − Normal Scrap) ÷ (Input − Normal Loss).",
+          "explanation": "(₹1,00,000 − ₹1,000) ÷ 900 = ₹110/unit.",
+          "fields": [
+            { "name": "totalProcessCost", "label": "Total Process Cost (₹)", "type": "number", "unit": "₹", "expected": 100000, "tolerance": 1 },
+            { "name": "normalLossUnits", "label": "Normal Loss Units", "type": "number", "expected": 100, "tolerance": 0 },
+            { "name": "normalScrapValue", "label": "Normal Scrap Value (₹)", "type": "number", "unit": "₹", "expected": 1000, "tolerance": 1 },
+            { "name": "costPerUnit", "label": "Cost per Normal Unit (₹)", "type": "number", "unit": "₹", "expected": 110, "tolerance": 0.1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Abnormal Loss & Process B Transfer",
+          "prompt": "Calculate Abnormal Loss units, Abnormal Loss value, and total value of 880 good units transferred to Process B.",
+          "hint": "Both Abnormal Loss and good output are valued at ₹110/unit.",
+          "explanation": "20 × ₹110 = ₹2,200 Abnormal Loss; 880 × ₹110 = ₹96,800 transferred to Process B.",
+          "fields": [
+            { "name": "abnormalLossUnits", "label": "Abnormal Loss Units", "type": "number", "expected": 20, "tolerance": 0 },
+            { "name": "abnormalLossValue", "label": "Abnormal Loss Value (₹)", "type": "number", "unit": "₹", "expected": 2200, "tolerance": 1 },
+            { "name": "transferToProcessB", "label": "Transfer to Process B (₹)", "type": "number", "unit": "₹", "expected": 96800, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Flexible Budget at 800 Units (80%)",
+          "prompt": "Calculate Variable, Semi-Variable, Fixed, and Total budgeted cost at 800 units.",
+          "hint": "Var = 800×60; Semi-Var = 20,000 + 800×10; Fixed = 40,000.",
+          "explanation": "₹48,000 + ₹28,000 + ₹40,000 = ₹1,16,000 total budget at 800 units.",
+          "fields": [
+            { "name": "var800", "label": "Variable Cost @ 800 u (₹)", "type": "number", "unit": "₹", "expected": 48000, "tolerance": 1 },
+            { "name": "semiVar800", "label": "Semi-Variable @ 800 u (₹)", "type": "number", "unit": "₹", "expected": 28000, "tolerance": 1 },
+            { "name": "budget800", "label": "Total Budget @ 800 u (₹)", "type": "number", "unit": "₹", "expected": 116000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Flexible Budget at 1,200 Units & Variance",
+          "prompt": "Compute total budget at 1,200 units, compare against actual cost (₹1,48,000), and classify the variance.",
+          "hint": "Budget @ 1,200 = (1200×60) + (20,000 + 1200×10) + 40,000. Actual > Budget → Adverse.",
+          "explanation": "Budget = ₹1,44,000 vs Actual ₹1,48,000 → ₹4,000 Adverse variance.",
+          "fields": [
+            { "name": "budget1200", "label": "Total Budget @ 1,200 u (₹)", "type": "number", "unit": "₹", "expected": 144000, "tolerance": 1 },
+            { "name": "varianceAmount", "label": "Variance Amount (₹)", "type": "number", "unit": "₹", "expected": 4000, "tolerance": 1 },
+            { "name": "varianceType", "label": "Variance Type", "type": "select", "options": ["Favourable", "Adverse"], "expected": "Adverse" }
+          ]
+        }
+      ],
+      "hint": "Never value abnormal loss at scrap price; always use cost per normal unit.",
+      "rubric": [
+        "Accurate Process A cost per unit",
+        "Exact flexible budget columns",
+        "Correct Favourable/Adverse variance"
+      ],
+      "deliverable": "Verified Process A & Flexible Budget Sheet"
+    },
+    {
+      "id": "int-income-tax",
+      "tier": "intermediate",
+      "code": "COM5CJ301",
+      "semester": 5,
+      "title": "Salaries, House Property & PGBP Tax Computation",
+      "summary": "Compute taxable income across Salaries, House Property, and PGBP and compare Old vs New Regime (Sec 115BAC, FY 2024–25 educational slab table).",
+      "estimatedMinutes": 55,
+      "difficulty": "Intermediate",
+      "syllabusLink": "/syllabus?q=COM5CJ301",
+      "relatedPortalLabId": "accounting-tax-workbench",
+      "dataset": {
+        "scenario": "Individual (<60 yrs, non-metro) — FY 2024–25 educational simulation. Always verify latest AY slabs against Finance Act notifications.",
+        "inputs": [
+          { "label": "Salaries", "value": "Basic ₹8,40,000 | HRA ₹2,40,000 (Rent ₹18k/mo) | Std Ded: ₹50k Old / ₹75k New" },
+          { "label": "House Property (Let Out)", "value": "GAV ₹3,00,000 | Municipal Tax ₹20,000 | Interest ₹1,10,000" },
+          { "label": "PGBP (Consultancy)", "value": "Receipts ₹6,50,000 | Allowable Exp ₹2,10,000 | Depr ₹40,000" },
+          { "label": "Chapter VI-A (Old Only)", "value": "80C ₹1,50,000 | 80D ₹25,000" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Salaries — HRA & Both Regimes",
+          "prompt": "Calculate HRA exemption (non-metro: min of Actual HRA, 40% Basic, Rent − 10% Basic), Taxable Salary (Old), and Taxable Salary (New Sec 115BAC).",
+          "hint": "Rent − 10% Basic = ₹2,16,000 − ₹84,000 = ₹1,32,000. Old deducts HRA + ₹50k; New deducts ₹75k only.",
+          "explanation": "HRA Exempt = ₹1,32,000. Old Salary = ₹8,98,000; New Salary = ₹10,05,000.",
+          "fields": [
+            { "name": "hraExempt", "label": "HRA Exempt (Old Regime) (₹)", "type": "number", "unit": "₹", "expected": 132000, "tolerance": 1 },
+            { "name": "salaryOld", "label": "Taxable Salary — Old (₹)", "type": "number", "unit": "₹", "expected": 898000, "tolerance": 1 },
+            { "name": "salaryNew", "label": "Taxable Salary — New (₹)", "type": "number", "unit": "₹", "expected": 1005000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "House Property & PGBP",
+          "prompt": "Compute Net Annual Value (NAV), Income from House Property (after 30% std ded & interest), and net PGBP profits.",
+          "hint": "NAV = ₹3,00,000 − ₹20,000. Subtract 30% of NAV and ₹1,10,000 interest. PGBP = Receipts − Exp − Depr.",
+          "explanation": "NAV = ₹2,80,000; HP Income = ₹86,000; PGBP = ₹4,00,000.",
+          "fields": [
+            { "name": "nav", "label": "House Property NAV (₹)", "type": "number", "unit": "₹", "expected": 280000, "tolerance": 1 },
+            { "name": "hpIncome", "label": "Income from House Property (₹)", "type": "number", "unit": "₹", "expected": 86000, "tolerance": 1 },
+            { "name": "pgbpIncome", "label": "Net PGBP Income (₹)", "type": "number", "unit": "₹", "expected": 400000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Total Taxable Income",
+          "prompt": "Sum all three heads and deduct Chapter VI-A (₹1,75,000) for Old Regime only. Enter Total Taxable Income for Old and New Regimes.",
+          "hint": "Old = (898k + 86k + 400k) − 175k. New = 1005k + 86k + 400k.",
+          "explanation": "Old Total Income = ₹12,09,000; New Total Income = ₹14,91,000.",
+          "fields": [
+            { "name": "totalIncomeOld", "label": "Total Income — Old Regime (₹)", "type": "number", "unit": "₹", "expected": 1209000, "tolerance": 1 },
+            { "name": "totalIncomeNew", "label": "Total Income — New Regime (₹)", "type": "number", "unit": "₹", "expected": 1491000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Tax Payable (incl. 4% Cess) & Optimal Regime",
+          "prompt": "Apply FY 2024–25 slabs (Old: 0/5%/20%/30%; New 115BAC: 0–3L nil, 3–7L 5%, 7–10L 10%, 10–12L 15%, 12–15L 20%) + 4% cess.",
+          "hint": "Old slab tax = ₹1,75,200 × 1.04. New slab tax = ₹1,38,200 × 1.04.",
+          "explanation": "Old Tax = ₹1,82,208 vs New Tax = ₹1,43,728 — New Regime saves ₹38,480!",
+          "fields": [
+            { "name": "taxOld", "label": "Old Regime Tax Payable (₹)", "type": "number", "unit": "₹", "expected": 182208, "tolerance": 5 },
+            { "name": "taxNew", "label": "New Regime Tax Payable (₹)", "type": "number", "unit": "₹", "expected": 143728, "tolerance": 5 },
+            { "name": "betterRegime", "label": "Optimal Regime", "type": "select", "options": ["Old Regime", "New Regime"], "expected": "New Regime" }
+          ]
+        }
+      ],
+      "hint": "Check FY 2024–25 Sec 115BAC slabs: 0–3L 0%, 3–7L 5%, 7–10L 10%, 10–12L 15%, 12–15L 20%.",
+      "rubric": [
+        "Accurate Salary & HRA calculation",
+        "Correct HP & PGBP computation",
+        "Exact Old vs New tax comparison + Cess"
+      ],
+      "deliverable": "Verified Old vs New Tax Computation"
+    },
+    {
+      "id": "int-ratios-cf-cvp",
+      "tier": "intermediate",
+      "code": "COM5CJ302",
+      "semester": 5,
+      "title": "Ratio Analysis, Cash Flow Statement & CVP Lab",
+      "summary": "Compute liquidity/solvency ratios, prepare indirect Operating & Investing Cash Flows, and solve Break-Even and Margin of Safety.",
+      "estimatedMinutes": 50,
+      "difficulty": "Intermediate",
+      "syllabusLink": "/syllabus?q=COM5CJ302",
+      "relatedPortalLabId": "accounting-ratio-analyzer",
+      "dataset": {
+        "scenario": "Financial & CVP snapshot for Vembanad Plastics Ltd. (FY 2024–25).",
+        "inputs": [
+          { "label": "Balance Sheet", "value": "CA ₹6,00,000 (Inv ₹2,00,000) | CL ₹3,00,000 | Debt ₹5,00,000 | Equity ₹10,00,000" },
+          { "label": "Cash Flow Data", "value": "Net Profit ₹2,20,000 | Depr ₹60,000 | ΔAR +₹30,000 | ΔAP +₹20,000 | CapEx −₹1,50,000" },
+          { "label": "CVP Data", "value": "Selling Price ₹50/u | Variable Cost ₹30/u | Fixed Cost ₹2,40,000 | Current Sales 18,000 u" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Liquidity, Solvency & Profitability Ratios",
+          "prompt": "Compute Current Ratio, Quick Ratio, Debt-to-Equity Ratio, and Return on Equity (ROE %).",
+          "hint": "Quick Assets = CA − Inventory. ROE = (Net Profit ÷ Equity) × 100.",
+          "explanation": "CR = 2.0x, QR = 1.33x, D/E = 0.5x, ROE = 22%.",
+          "fields": [
+            { "name": "currentRatio", "label": "Current Ratio (x)", "type": "number", "expected": 2, "tolerance": 0.02 },
+            { "name": "quickRatio", "label": "Quick Ratio (x)", "type": "number", "expected": 1.33, "tolerance": 0.02 },
+            { "name": "debtToEquity", "label": "Debt-to-Equity (x)", "type": "number", "expected": 0.5, "tolerance": 0.02 },
+            { "name": "roe", "label": "ROE (%)", "type": "number", "unit": "%", "expected": 22, "tolerance": 0.1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Indirect Cash Flow Statement",
+          "prompt": "Calculate Operating Cash Flow, Investing Cash Flow, and net cash change before financing.",
+          "hint": "OCF = NP + Depr − ΔAR + ΔAP. Use a minus sign for outflows (CapEx).",
+          "explanation": "OCF = ₹2,70,000; Investing CF = −₹1,50,000; Net Cash Change = ₹1,20,000.",
+          "fields": [
+            { "name": "operatingCF", "label": "Operating Cash Flow (₹)", "type": "number", "unit": "₹", "expected": 270000, "tolerance": 1 },
+            { "name": "investingCF", "label": "Investing Cash Flow (₹)", "type": "number", "unit": "₹", "expected": -150000, "tolerance": 1 },
+            { "name": "netChangeBeforeFin", "label": "Net Change Before Fin (₹)", "type": "number", "unit": "₹", "expected": 120000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "CVP Break-Even Point",
+          "prompt": "Calculate Contribution/unit, P/V Ratio (%), Break-Even Units, and Break-Even Sales Value (₹).",
+          "hint": "Contribution = ₹50 − ₹30. BEP Units = Fixed Cost ÷ Contribution/unit.",
+          "explanation": "C/u = ₹20, P/V = 40%, BEP = 12,000 units (₹6,00,000 sales).",
+          "fields": [
+            { "name": "contribPerUnit", "label": "Contribution / Unit (₹)", "type": "number", "unit": "₹", "expected": 20, "tolerance": 0.1 },
+            { "name": "pvRatio", "label": "P/V Ratio (%)", "type": "number", "unit": "%", "expected": 40, "tolerance": 0.1 },
+            { "name": "bepUnits", "label": "Break-Even Units", "type": "number", "expected": 12000, "tolerance": 1 },
+            { "name": "bepValue", "label": "Break-Even Sales (₹)", "type": "number", "unit": "₹", "expected": 600000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Margin of Safety & Target Profit",
+          "prompt": "Compute Margin of Safety (units & %) at 18,000 units sold and total operating profit.",
+          "hint": "MOS = Actual Sales − BEP Sales. Profit = MOS Units × Contribution/unit.",
+          "explanation": "MOS = 6,000 units (33.33%); Profit at 18,000 units = ₹1,20,000.",
+          "fields": [
+            { "name": "mosUnits", "label": "Margin of Safety (Units)", "type": "number", "expected": 6000, "tolerance": 1 },
+            { "name": "mosPct", "label": "Margin of Safety (%)", "type": "number", "unit": "%", "expected": 33.33, "tolerance": 0.1 },
+            { "name": "profitAt18k", "label": "Profit @ 18,000 Units (₹)", "type": "number", "unit": "₹", "expected": 120000, "tolerance": 1 }
+          ]
+        }
+      ],
+      "hint": "Increase in current assets deducts cash; increase in current liabilities adds cash.",
+      "rubric": [
+        "All 4 ratios exact",
+        "Correct indirect Cash Flow signs",
+        "Verified BEP & Margin of Safety"
+      ],
+      "deliverable": "Verified Ratios, Cash Flow & CVP Report"
+    },
+    {
+      "id": "adv-gst-itc",
+      "tier": "advanced",
+      "code": "COM6CJ305",
+      "altCode": "COM8MN321",
+      "semester": 6,
+      "title": "GST Return & Input Tax Credit (ITC) Reconciliation",
+      "summary": "Reconcile eligible ITC vs Sec 17(5) blocked credit and GSTR-2B mismatches, then apply Rule 88A IGST-first set-off.",
+      "estimatedMinutes": 55,
+      "difficulty": "Advanced",
+      "syllabusLink": "/syllabus?q=COM6CJ305",
+      "relatedPortalLabId": "accounting-tax-workbench",
+      "dataset": {
+        "scenario": "Kochi Tech Distributors Pvt. Ltd. (Regular Taxpayer, Kerala) — Monthly GST working.",
+        "inputs": [
+          { "label": "Outward Supplies (18%)", "value": "Intra ₹10L (CGST ₹90k + SGST ₹90k) | Inter ₹5L (IGST ₹90k)" },
+          { "label": "Eligible ITC Pool", "value": "IGST ₹1,20,000 | CGST ₹45,000 | SGST ₹45,000" },
+          { "label": "Blocked / Unmatched", "value": "MD Passenger Car GST ₹1,40,000 (Sec 17(5)) | Missing in GSTR-2B: ₹12,000" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Eligible ITC Pool vs Disallowed Amounts",
+          "prompt": "Compute total eligible ITC available for claim, blocked credit amount, and GSTR-2B deferred amount.",
+          "hint": "Eligible = ₹1,20,000 + ₹45,000 + ₹45,000. Exclude passenger car & unmatched invoices.",
+          "explanation": "Total Eligible ITC = ₹2,10,000; Blocked = ₹1,40,000; Deferred (2B mismatch) = ₹12,000.",
+          "fields": [
+            { "name": "eligibleTotalITC", "label": "Total Eligible ITC (₹)", "type": "number", "unit": "₹", "expected": 210000, "tolerance": 1 },
+            { "name": "blockedITC", "label": "Sec 17(5) Blocked ITC (₹)", "type": "number", "unit": "₹", "expected": 140000, "tolerance": 1 },
+            { "name": "deferred2B", "label": "GSTR-2B Deferred Amount (₹)", "type": "number", "unit": "₹", "expected": 12000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Rule 88A IGST-First Utilization",
+          "prompt": "Offset IGST output (₹90,000) using IGST ITC (₹1,20,000). Enter remaining IGST credit and reduced CGST output liability (apply surplus to CGST first).",
+          "hint": "Surplus IGST = ₹1,20,000 − ₹90,000. Reduced CGST = ₹90,000 − Surplus.",
+          "explanation": "₹30,000 surplus IGST credit brings CGST output down from ₹90,000 to ₹60,000.",
+          "fields": [
+            { "name": "igstCreditRemaining", "label": "Surplus IGST ITC (₹)", "type": "number", "unit": "₹", "expected": 30000, "tolerance": 1 },
+            { "name": "reducedCgstOut", "label": "CGST Output After IGST (₹)", "type": "number", "unit": "₹", "expected": 60000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Electronic Cash Ledger Payable",
+          "prompt": "Apply CGST ITC (₹45,000) against remaining CGST output and SGST ITC (₹45,000) against SGST output (₹90,000). Enter net cash payable.",
+          "hint": "CGST cash = ₹60k − ₹45k; SGST cash = ₹90k − ₹45k.",
+          "explanation": "CGST Cash = ₹15,000, SGST Cash = ₹45,000 → Total Cash Payable = ₹60,000.",
+          "fields": [
+            { "name": "cgstCash", "label": "Net CGST Cash Payable (₹)", "type": "number", "unit": "₹", "expected": 15000, "tolerance": 1 },
+            { "name": "sgstCash", "label": "Net SGST Cash Payable (₹)", "type": "number", "unit": "₹", "expected": 45000, "tolerance": 1 },
+            { "name": "totalCash", "label": "Total Cash Payable (₹)", "type": "number", "unit": "₹", "expected": 60000, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Statutory Cross-Utilization Compliance",
+          "prompt": "Confirm whether CGST ITC can offset SGST output and identify the section blocking personal/executive passenger car credit.",
+          "hint": "CGST and SGST credits never cross-utilize against each other. Motor vehicles are blocked under Section 17(5).",
+          "explanation": "No CGST-to-SGST cross-utilization is allowed; executive passenger cars are blocked under Sec 17(5) of CGST Act.",
+          "fields": [
+            { "name": "crossUtil", "label": "Can CGST ITC offset SGST?", "type": "select", "options": ["Yes", "No"], "expected": "No" },
+            { "name": "blockSec", "label": "Blocked Credit Section", "type": "select", "options": ["Sec 17(5)", "Sec 16(2)", "Sec 54", "Rule 88A"], "expected": "Sec 17(5)" }
+          ]
+        }
+      ],
+      "hint": "Exhaust IGST ITC completely before applying CGST/SGST credit pools.",
+      "rubric": [
+        "Accurate blocked & GSTR-2B exclusions",
+        "Strict Rule 88A set-off",
+        "Correct Cash Ledger total & statutory rules"
+      ],
+      "deliverable": "Verified GSTR-3B & ITC Set-Off Sheet"
+    },
+    {
+      "id": "adv-audit-plan",
+      "tier": "advanced",
+      "code": "COM6CJ304",
+      "altCode": "COM8MN320",
+      "semester": 6,
+      "title": "Audit Plan, Materiality & Auditor Report Draft",
+      "summary": "Compute audit materiality benchmarks (SA 320), evaluate an inventory misstatement, and determine the compliant SA 705 audit opinion.",
+      "estimatedMinutes": 55,
+      "difficulty": "Advanced",
+      "syllabusLink": "/syllabus?q=COM6CJ304",
+      "relatedPortalLabId": "accounting-audit-challenge",
+      "dataset": {
+        "scenario": "Statutory audit of Malabar Agro Exports Ltd.: Revenue ₹50 Cr, PBT ₹4 Cr (₹400 Lakhs), Total Assets ₹30 Cr.",
+        "inputs": [
+          { "label": "Materiality Policy", "value": "Overall = 5% of PBT | Performance = 75% of Overall | Clearly Trivial = 5% of Overall" },
+          { "label": "Audit Finding", "value": "Inventory overvalued by ₹28 Lakhs (no warehouse access; material, NOT pervasive)" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Audit Materiality Thresholds (₹ Lakhs)",
+          "prompt": "Compute Overall Materiality, Performance Materiality, and Clearly Trivial threshold in ₹ Lakhs.",
+          "hint": "Overall = 5% of 400L = 20L. Performance = 75% of 20L. Clearly Trivial = 5% of 20L.",
+          "explanation": "Overall = ₹20L, Performance = ₹15L, Clearly Trivial = ₹1L.",
+          "fields": [
+            { "name": "overallMateriality", "label": "Overall Materiality (₹ Lakhs)", "type": "number", "unit": "₹L", "expected": 20, "tolerance": 0.1 },
+            { "name": "performanceMateriality", "label": "Performance Materiality (₹ Lakhs)", "type": "number", "unit": "₹L", "expected": 15, "tolerance": 0.1 },
+            { "name": "clearlyTrivial", "label": "Clearly Trivial Threshold (₹ Lakhs)", "type": "number", "unit": "₹L", "expected": 1, "tolerance": 0.1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Misstatement Evaluation",
+          "prompt": "Compare the ₹28L inventory misstatement against Overall Materiality (₹20L). Compute the excess amount and confirm materiality.",
+          "hint": "Excess = ₹28L − ₹20L.",
+          "explanation": "₹28L exceeds Overall Materiality by ₹8L — it is clearly material.",
+          "fields": [
+            { "name": "excessAmount", "label": "Exceeds Materiality By (₹ Lakhs)", "type": "number", "unit": "₹L", "expected": 8, "tolerance": 0.1 },
+            { "name": "isMaterial", "label": "Is Finding Material?", "type": "select", "options": ["Yes", "No"], "expected": "Yes" }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "SA 705 Audit Opinion Selection",
+          "prompt": "Given the finding is material but NOT pervasive, confirm pervasiveness and select the appropriate modified audit opinion.",
+          "hint": "Material + NOT Pervasive = Qualified Opinion ('Except For').",
+          "explanation": "Because the limitation affects inventory without making the entire financials misleading, a Qualified Opinion is required.",
+          "fields": [
+            { "name": "isPervasive", "label": "Is Finding Pervasive?", "type": "select", "options": ["Yes", "No"], "expected": "No" },
+            { "name": "opinion", "label": "Required Audit Opinion", "type": "select", "options": ["Unmodified Opinion", "Qualified Opinion", "Adverse Opinion", "Disclaimer of Opinion"], "expected": "Qualified Opinion" }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Standards on Auditing Reference",
+          "prompt": "Match the Standards on Auditing governing Materiality in Planning and Modifications to the Independent Auditor's Report.",
+          "hint": "SA 320 covers Materiality; SA 705 covers Modified Opinions.",
+          "explanation": "SA 320 drives materiality thresholds while SA 705 defines Qualified, Adverse, and Disclaimer opinions.",
+          "fields": [
+            { "name": "stdMat", "label": "Materiality Standard", "type": "select", "options": ["SA 230", "SA 320", "SA 500", "SA 705"], "expected": "SA 320" },
+            { "name": "stdMod", "label": "Modified Opinion Standard", "type": "select", "options": ["SA 315", "SA 320", "SA 700", "SA 705"], "expected": "SA 705" }
+          ]
+        }
+      ],
+      "hint": "Material + NOT Pervasive = Qualified Opinion under SA 705.",
+      "rubric": [
+        "Exact SA 320 materiality thresholds",
+        "Accurate misstatement assessment",
+        "Compliant SA 705 opinion & citations"
+      ],
+      "deliverable": "Verified Audit Strategy & Opinion Memo"
+    },
+    {
+      "id": "adv-research-codebook",
+      "tier": "advanced",
+      "code": "COM6CJ306",
+      "altCode": "COM8MN322",
+      "semester": 6,
+      "title": "Research Design, Sampling & SPSS Codebook",
+      "summary": "Calculate Cochran and finite-population sample sizes, classify measurement scales, and set reliability/coding rules (aligned with COM8CJ489).",
+      "estimatedMinutes": 60,
+      "difficulty": "Advanced",
+      "syllabusLink": "/syllabus?q=COM6CJ306",
+      "relatedPortalLabId": "tech-kpi-dashboard",
+      "dataset": {
+        "scenario": "Honours research study on UPI adoption among N = 18,000 registered micro-retailers in Kozhikode (95% confidence Z = 1.96, p = 0.5, e = 0.05).",
+        "inputs": [
+          { "label": "Cochran Formula", "value": "n₀ = Z²·p·(1−p) ÷ e²" },
+          { "label": "Finite Population Correction", "value": "n = n₀ ÷ (1 + (n₀ − 1) ÷ N), N = 18,000" },
+          { "label": "Questionnaire", "value": "5-point Likert items (1=Strongly Disagree … 5=Strongly Agree); 99=Missing" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Cochran Infinite Sample Size (n₀)",
+          "prompt": "Compute Z²·p·q ÷ e² for Z = 1.96, p = 0.5, e = 0.05 (round up to nearest integer).",
+          "hint": "(3.8416 × 0.25) ÷ 0.0025 = 384.16 → 385.",
+          "explanation": "Cochran's infinite-population sample size is 384.16 (conservatively rounded up to 385 respondents).",
+          "fields": [
+            { "name": "cochranN0", "label": "Cochran Sample Size (n₀)", "type": "number", "expected": 385, "tolerance": 1 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Finite Population Corrected Sample (n)",
+          "prompt": "Apply the finite population correction for N = 18,000 retailers.",
+          "hint": "384.16 ÷ (1 + 383.16 ÷ 18000) ≈ 376.",
+          "explanation": "Adjusting for the finite population of 18,000 lowers the target sample slightly to ~376 retailers.",
+          "fields": [
+            { "name": "finiteN", "label": "Corrected Sample Size (n)", "type": "number", "expected": 376, "tolerance": 2 }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "SPSS/R Codebook & Scale Classification",
+          "prompt": "Classify each questionnaire variable's measurement scale and enter the standard numeric missing-value code.",
+          "hint": "Unordered categories = Nominal; ranked brackets = Ordinal; equal-spaced Likert constructs = Interval.",
+          "explanation": "District Zone is Nominal, Revenue Bracket is Ordinal, Likert Score is Interval, and 99 denotes missing data.",
+          "fields": [
+            { "name": "zoneScale", "label": "District Zone", "type": "select", "options": ["Nominal", "Ordinal", "Interval", "Ratio"], "expected": "Nominal" },
+            { "name": "revScale", "label": "Monthly Revenue Bracket", "type": "select", "options": ["Nominal", "Ordinal", "Interval", "Ratio"], "expected": "Ordinal" },
+            { "name": "likertScale", "label": "5-pt Likert Adoption Score", "type": "select", "options": ["Nominal", "Ordinal", "Interval", "Ratio"], "expected": "Interval" },
+            { "name": "missingCode", "label": "Missing Value Code", "type": "number", "expected": 99, "tolerance": 0 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Reliability Benchmark & Reverse Coding",
+          "prompt": "Enter the standard minimum acceptable Cronbach's Alpha (α) for internal consistency and the reverse-coded value for raw response '5' on a 5-point Likert item.",
+          "hint": "Standard reliability cutoff is 0.70. On a 1–5 scale, reverse(x) = 6 − x.",
+          "explanation": "Cronbach's α ≥ 0.70 confirms construct reliability; reverse-coding turns 5 into 1.",
+          "fields": [
+            { "name": "cronbachMin", "label": "Minimum Cronbach's Alpha (α)", "type": "number", "expected": 0.7, "tolerance": 0.01 },
+            { "name": "reverse5", "label": "Reverse Code of '5'", "type": "number", "expected": 1, "tolerance": 0 }
+          ]
+        }
+      ],
+      "hint": "Check Z² = 3.8416 and apply 6 − x for reverse-coded 5-point Likert items.",
+      "rubric": [
+        "Accurate Cochran & finite sample math",
+        "Correct measurement scale taxonomy",
+        "Valid reliability & reverse-coding rules"
+      ],
+      "deliverable": "Verified Sampling Plan & SPSS Codebook"
+    },
+    {
+      "id": "adv-ma-forensic",
+      "tier": "advanced",
+      "code": "COM7CJ402",
+      "altCode": "COM7CJ403",
+      "semester": 7,
+      "title": "M&A Synergy Valuation & Forensic Red-Flags / Benford",
+      "summary": "Compute post-merger EPS accretion/dilution (COM7CJ402) and run Benford's Law first-digit anomaly screening for vendor fraud (COM7CJ403).",
+      "estimatedMinutes": 60,
+      "difficulty": "Advanced",
+      "syllabusLink": "/syllabus?q=COM7CJ402",
+      "relatedPortalLabId": "government-finance-audit",
+      "dataset": {
+        "scenario": "Acquirer Ltd. (10L shares, EPS ₹20, P/E 15x → Price ₹300) merges with Target Ltd. (4L shares, EPS ₹10, P/E 12x → Price ₹120) at exchange ratio 0.40. Synergy = ₹25L. Forensic scan shows digit '9' at 22% vs Benford expected 4.6% (approval cap ₹1,00,000).",
+        "inputs": [
+          { "label": "Acquirer / Target", "value": "Acq: 10L sh × ₹20 EPS = ₹200L | Tgt: 4L sh × ₹10 EPS = ₹40L" },
+          { "label": "Swap Ratio & Synergy", "value": "0.40 Acq sh / Tgt sh | Synergy ₹25L" },
+          { "label": "Benford Digit '9'", "value": "P(9) = log10(1 + 1/9) ≈ 4.58% vs Observed 22%" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Exchange Ratio & New Share Count",
+          "prompt": "Calculate new Acquirer shares issued (lakhs), post-merger total shares (lakhs), and implied offer value per Target share (₹).",
+          "hint": "New = 4L × 0.40. Offer Value = 0.40 × ₹300.",
+          "explanation": "1.6L new shares bring total shares to 11.6L; implied offer = ₹120/Target share.",
+          "fields": [
+            { "name": "newSharesLakhs", "label": "New Shares Issued (Lakhs)", "type": "number", "expected": 1.6, "tolerance": 0.02 },
+            { "name": "totalSharesLakhs", "label": "Total Post-Merger Shares (Lakhs)", "type": "number", "expected": 11.6, "tolerance": 0.02 },
+            { "name": "purchasePricePerTarget", "label": "Implied Price / Target Share (₹)", "type": "number", "unit": "₹", "expected": 120, "tolerance": 0.5 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Post-Merger EPS (Accretion / Dilution)",
+          "prompt": "Compute post-merger EPS without synergy (₹240L ÷ 11.6L) and with ₹25L synergy (₹265L ÷ 11.6L). Classify vs Acquirer's pre-deal EPS (₹20).",
+          "hint": "Compare post-merger EPS against ₹20. Higher = Accretive.",
+          "explanation": "EPS jumps to ₹20.69 (zero synergy) and ₹22.84 (with synergy) — strongly Accretive.",
+          "fields": [
+            { "name": "epsNoSynergy", "label": "EPS — No Synergy (₹)", "type": "number", "unit": "₹", "expected": 20.69, "tolerance": 0.05 },
+            { "name": "epsWithSynergy", "label": "EPS — With ₹25L Synergy (₹)", "type": "number", "unit": "₹", "expected": 22.84, "tolerance": 0.05 },
+            { "name": "dealImpact", "label": "Impact on Acquirer EPS", "type": "select", "options": ["Accretive", "Dilutive", "Neutral"], "expected": "Accretive" }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Benford's Law First-Digit Anomaly",
+          "prompt": "Compute Benford's expected frequency (%) for leading digit '9' (log10(1 + 1/9) × 100) and the excess spike vs Observed 22%.",
+          "hint": "Expected ≈ 4.58% (or 4.6%). Deviation = 22 − 4.6.",
+          "explanation": "Observed 22% exceeds Benford's 4.58% by ~17.4 percentage points — a severe forensic anomaly.",
+          "fields": [
+            { "name": "expectedDigit9", "label": "Expected Digit '9' (%)", "type": "number", "unit": "%", "expected": 4.58, "tolerance": 0.2 },
+            { "name": "deviationDigit9", "label": "Excess Spike (pct pts)", "type": "number", "expected": 17.4, "tolerance": 0.3 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Forensic Fraud Pattern & Evidence Control",
+          "prompt": "Identify the likely fraud scheme causing digit-'9' invoice spikes just below a ₹1,00,000 approval cap, and the first litigation-readiness control.",
+          "hint": "Clustering invoices at ₹94k–₹99k circumvents authorization limits (Threshold Splitting). Preserve digital evidence via Chain of Custody.",
+          "explanation": "Threshold Splitting evades sign-off controls; rigorous Chain of Custody keeps evidence admissible in litigation.",
+          "fields": [
+            { "name": "fraudPattern", "label": "Likely Fraud Scheme", "type": "select", "options": ["Threshold Splitting", "Revenue Timing", "Depreciation Error"], "expected": "Threshold Splitting" },
+            { "name": "firstControl", "label": "Litigation Evidence Control", "type": "select", "options": ["Delete Logs", "Chain of Custody", "Casual Verbal Warning"], "expected": "Chain of Custody" }
+          ]
+        }
+      ],
+      "hint": "Benford formula: P(d) = log10(1 + 1/d). Check clustering below approval limits.",
+      "rubric": [
+        "Accurate post-merger EPS math",
+        "Correct Benford deviation check",
+        "Sound forensic scheme & control selection"
+      ],
+      "deliverable": "Verified M&A & Forensic Red-Flag Brief"
+    },
+    {
+      "id": "adv-wacc-dcf-lease",
+      "tier": "advanced",
+      "code": "COM8CJ407",
+      "altCode": "COM8CJ408",
+      "semester": 8,
+      "title": "WACC / DCF Valuation & Lease-vs-Buy Strategy",
+      "summary": "Calculate WACC, explicit & terminal DCF Enterprise Value (COM8CJ407), and evaluate after-tax Lease-vs-Buy NPV at Kd(1−T) (COM8CJ408).",
+      "estimatedMinutes": 60,
+      "difficulty": "Advanced",
+      "syllabusLink": "/syllabus?q=COM8CJ407",
+      "relatedPortalLabId": "banking-wealth-portfolio-builder",
+      "dataset": {
+        "scenario": "Wayanad Renewable Grid Ltd. (Tax rate = 25%). Equity 60% (Ke 14%), Debt 40% (Pre-tax Kd 10%). Projected FCFF (Yrs 1–3): ₹40L, ₹48L, ₹55L; g = 4%. Equipment: Cost ₹10L (4 yrs SLM depr ₹2.5L/yr) vs Lease ₹3.1L/yr pre-tax.",
+        "inputs": [
+          { "label": "Capital Structure", "value": "60% Equity (Ke 14%) | 40% Debt (Pre-tax Kd 10%, Tax 25%)" },
+          { "label": "FCFF & Growth", "value": "Yr1 ₹40L, Yr2 ₹48L, Yr3 ₹55L | Terminal g = 4%" },
+          { "label": "Lease vs Buy (4 yrs)", "value": "Buy ₹10L (depr ₹2.5L/yr) vs Lease ₹3.1L/yr pre-tax | PVAF(7.5%, 4) = 3.3493" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "After-Tax Cost of Debt & WACC",
+          "prompt": "Compute After-tax Cost of Debt Kd(1−T) and Weighted Average Cost of Capital (WACC %).",
+          "hint": "Kd(1−T) = 10 × 0.75. WACC = 0.60(14) + 0.40(7.5).",
+          "explanation": "After-tax Kd = 7.5%; WACC = 8.4% + 3.0% = 11.4%.",
+          "fields": [
+            { "name": "afterTaxKd", "label": "After-Tax Cost of Debt (%)", "type": "number", "unit": "%", "expected": 7.5, "tolerance": 0.05 },
+            { "name": "wacc", "label": "WACC (%)", "type": "number", "unit": "%", "expected": 11.4, "tolerance": 0.05 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "PV of Explicit Period FCFF (Yrs 1–3)",
+          "prompt": "Discount ₹40L, ₹48L, and ₹55L at WACC = 11.4% and enter their combined Present Value (₹ Lakhs).",
+          "hint": "40/1.114 + 48/1.114² + 55/1.114³ = 35.91 + 38.68 + 39.78.",
+          "explanation": "Present value of the 3-year explicit forecast period is ₹114.37 Lakhs.",
+          "fields": [
+            { "name": "pvExplicit", "label": "PV of Explicit FCFF (₹ Lakhs)", "type": "number", "unit": "₹L", "expected": 114.37, "tolerance": 0.6 }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Terminal Value & Enterprise Value",
+          "prompt": "Compute Terminal Value at Yr 3 using Gordon Growth (FCFF₃(1+g)/(WACC−g)), discount it to Yr 0, and add Explicit PV to get Enterprise Value.",
+          "hint": "TV = (55 × 1.04) ÷ (0.114 − 0.04) ≈ 772.97L. PV(TV) = TV ÷ 1.114³.",
+          "explanation": "TV = ₹772.97L; PV(TV) = ₹559.12L; Enterprise Value = ₹673.49L.",
+          "fields": [
+            { "name": "terminalValue", "label": "Terminal Value at Yr 3 (₹L)", "type": "number", "unit": "₹L", "expected": 772.97, "tolerance": 1.5 },
+            { "name": "pvTerminal", "label": "PV of Terminal Value (₹L)", "type": "number", "unit": "₹L", "expected": 559.12, "tolerance": 2 },
+            { "name": "enterpriseValue", "label": "Enterprise Value (₹L)", "type": "number", "unit": "₹L", "expected": 673.49, "tolerance": 2.5 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Lease vs Buy NPV Decision @ 7.5%",
+          "prompt": "Calculate annual after-tax Lease payment, annual Depr tax shield, PV of Lease cost, PV of Buy net cost (PVAF 3.3493), and recommend the cheaper option.",
+          "hint": "After-tax Lease = 3.1×0.75. Depr Shield = 2.5×0.25. PV(Buy) = 10 − (0.625×3.3493).",
+          "explanation": "PV(Lease) = ₹7.79L vs PV(Buy) = ₹7.91L — Leasing saves ₹0.12L in PV terms!",
+          "fields": [
+            { "name": "afterTaxLease", "label": "After-Tax Lease / Yr (₹L)", "type": "number", "unit": "₹L", "expected": 2.325, "tolerance": 0.02 },
+            { "name": "deprTaxShield", "label": "Depr Tax Shield / Yr (₹L)", "type": "number", "unit": "₹L", "expected": 0.625, "tolerance": 0.02 },
+            { "name": "pvLease", "label": "PV of Lease Cost (₹L)", "type": "number", "unit": "₹L", "expected": 7.79, "tolerance": 0.15 },
+            { "name": "pvBuy", "label": "PV of Buy Net Cost (₹L)", "type": "number", "unit": "₹L", "expected": 7.91, "tolerance": 0.15 },
+            { "name": "recommendation", "label": "Cheaper Financing Option", "type": "select", "options": ["Lease", "Buy"], "expected": "Lease" }
+          ]
+        }
+      ],
+      "hint": "Use WACC (11.4%) for DCF operating cash flows, and Kd(1−T) (7.5%) for Lease-vs-Buy financing decisions.",
+      "rubric": [
+        "Exact WACC & DCF Enterprise Value",
+        "Accurate after-tax Lease vs Buy PVs",
+        "Correct financing recommendation"
+      ],
+      "deliverable": "Verified DCF & Lease-vs-Buy Model"
+    },
+    {
+      "id": "adv-strategy-capstone",
+      "tier": "advanced",
+      "code": "COM8CJ406",
+      "altCode": "COM6CJ349",
+      "semester": 8,
+      "title": "Strategic Management Plan & Capstone Readiness",
+      "summary": "Score a weighted Balanced Scorecard, apply Porter/TOWS strategy frameworks, and verify COM6CJ349 Internship & COM8CJ449/499 Project credit/mark compliance.",
+      "estimatedMinutes": 50,
+      "difficulty": "Advanced",
+      "syllabusLink": "/syllabus?q=COM8CJ406",
+      "relatedPortalLabId": "government-mock-exam",
+      "dataset": {
+        "scenario": "Final Honours strategic evaluation & CUFYUGP 2024 capstone compliance check.",
+        "inputs": [
+          { "label": "Balanced Scorecard", "value": "Financial 35% (score 80) | Customer 25% (90) | Internal 25% (76) | Learning 15% (84)" },
+          { "label": "Competitive Landscape", "value": "Low switching costs & abundant cheap substitutes" },
+          { "label": "CUFYUGP Compliance", "value": "Verify COM6CJ349 Internship & COM8CJ449/499 Project hours/credits/marks" }
+        ]
+      },
+      "steps": [
+        {
+          "id": "s1",
+          "title": "Weighted Balanced Scorecard Score",
+          "prompt": "Compute the weighted score for each perspective and the overall composite Balanced Scorecard score (out of 100).",
+          "hint": "Fin = 0.35×80; Cust = 0.25×90; Int = 0.25×76; Learn = 0.15×84.",
+          "explanation": "28.0 + 22.5 + 19.0 + 12.6 = 82.1 composite strategic execution score.",
+          "fields": [
+            { "name": "finWeighted", "label": "Financial Weighted", "type": "number", "expected": 28, "tolerance": 0.1 },
+            { "name": "custWeighted", "label": "Customer Weighted", "type": "number", "expected": 22.5, "tolerance": 0.1 },
+            { "name": "intWeighted", "label": "Internal Weighted", "type": "number", "expected": 19, "tolerance": 0.1 },
+            { "name": "learnWeighted", "label": "Learning Weighted", "type": "number", "expected": 12.6, "tolerance": 0.1 },
+            { "name": "totalBsc", "label": "Total BSC Score", "type": "number", "expected": 82.1, "tolerance": 0.2 }
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Porter's Five Forces & TOWS Matrix",
+          "prompt": "Rate Threat of Substitutes when switching costs are low and substitutes are abundant, and identify the TOWS strategy pairing internal Strengths with external Threats.",
+          "hint": "Easy switching + cheap alternatives = High threat. Strengths + Threats = ST Strategy.",
+          "explanation": "Threat of Substitutes is High; ST Strategy uses core internal strengths to neutralize external threats.",
+          "fields": [
+            { "name": "subThreat", "label": "Threat of Substitutes", "type": "select", "options": ["Low", "Moderate", "High"], "expected": "High" },
+            { "name": "towsType", "label": "Strengths + Threats Pairing", "type": "select", "options": ["SO Strategy", "WO Strategy", "ST Strategy", "WT Strategy"], "expected": "ST Strategy" }
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "COM6CJ349 Internship Compliance",
+          "prompt": "Enter official CUFYUGP 2024 figures for COM6CJ349 (Internship in Major): required hours, credits, total marks, and external exam marks.",
+          "hint": "Internships carry 2 credits, 60 hours, 50 total marks evaluated purely via Internal/Viva.",
+          "explanation": "COM6CJ349 requires 60 hours, 2 credits, 50 internal/viva marks, and 0 external written exam marks.",
+          "fields": [
+            { "name": "intHours", "label": "Required Hours", "type": "number", "expected": 60, "tolerance": 0 },
+            { "name": "intCredits", "label": "Credits", "type": "number", "expected": 2, "tolerance": 0 },
+            { "name": "intTotalMarks", "label": "Total Marks", "type": "number", "expected": 50, "tolerance": 0 },
+            { "name": "intExtMarks", "label": "External Exam Marks", "type": "number", "expected": 0, "tolerance": 0 }
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "COM8CJ449 / COM8CJ499 Project Compliance",
+          "prompt": "Enter official CUFYUGP 2024 figures for the Honours / Research Project: hours, credits, Internal marks (30%), and External marks (70%).",
+          "hint": "12 credits × 30h = 360h; 300 total marks split 90 Internal + 210 External.",
+          "explanation": "COM8CJ449/499 requires 360 hours, 12 credits, 90 Internal marks, and 210 External marks (300 total).",
+          "fields": [
+            { "name": "projHours", "label": "Required Hours", "type": "number", "expected": 360, "tolerance": 0 },
+            { "name": "projCredits", "label": "Credits", "type": "number", "expected": 12, "tolerance": 0 },
+            { "name": "projIntMarks", "label": "Internal Marks", "type": "number", "expected": 90, "tolerance": 0 },
+            { "name": "projExtMarks", "label": "External Marks", "type": "number", "expected": 210, "tolerance": 0 }
+          ]
+        }
+      ],
+      "hint": "Double-check weights sum to 100% and CUFYUGP 2024 project split is 30% Internal / 70% External.",
+      "rubric": [
+        "Accurate weighted Balanced Scorecard",
+        "Correct Porter & TOWS diagnosis",
+        "Verified CUFYUGP Internship & Project specs"
+      ],
+      "deliverable": "Verified Strategic Plan & Capstone Checklist"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "uoc-2024-25__COM6EJ308-4",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ308(4)",
+  "normalizedCourseCode": "COM6EJ308(4)",
+  "printedCourseCode": "COM6EJ308(4)",
+  "altMinorCode": null,
+  "officialCourseTitle": "COMPUTERIZED ACCOUNTING WITH TALLY",
+  "titleComparison": {
+    "syllabusHeaderTitle": "COMPUTERIZED ACCOUNTING WITH TALLY",
+    "structureCatalogTitle": "Computerized Accounting with Tally",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "printedTypeOfCourse": "Major-elective",
+  "specializationOrGroup": "COMPUTER APPLICATIONS",
+  "semester": 6,
+  "printedSemester": "VI",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": null,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details per week per week per week Hours | 4 4 - 60",
+    "moduleHoursSum": 48,
+    "openEndedHours": 12
+  },
+  "prerequisites": "Students should have a foundational understanding of accounting principles, concepts, and practices. Computerized Accounting with Tally is a specialized course designed to Course provide students with comprehensive knowledge and practical skills in Summary using Tally software for accounting and financial management purposes.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Demonstrate fundamental understanding regarding the concepts Computerized Accounting",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations Assignment"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Shows the skill to use Tally software for Accounting",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Practical examinations Project Exam"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Critically analyses and appreciates the technological advantages of Tally",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Exam"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "e",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Computerized accounting fundamentals 1 Introduction to Tally-Tally interface–f 11features–f 12configuration- Companycreation-Accounting groups-Accounting ledgers-. 2 Accounting vouchers-Vouchers entry. InventoryManagementwithTally-Stockgroups-Stockitems- Stockcategory-Unitofmeasures-Godown -Inventory vouchers",
+      "hours": 15,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Integration of Accounting with Inventory 3 Bill wise details - Invoicing - Costcentre-Costcategory- Budgetandcontrol-Bankreconciliation-Interestcalculation–Order Processing - Bill of material 4 Accounting and Inventory Reports - Trading, Profit and loss A/c - Balance Sheet -Ledgers -Cost centre and budget reports 5 Cash book and bank book - Inventory reports – Decision supporting tools - Ratio analysis - Cash flows - Fund flow",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Tax Application in Tally 6 Introduction to GST - GST activation and classification – GST computation - Composite GST 7 Input Tax credit - Tax Invoice, Credit and Debit Notes -Returns- Transfer of Input Tax Credit – Recent features",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Technology Advantage of Tally 8 Technology Advantage of Tally - Tally audit - Tally vault - Back up, restore, merge and split of database 9 ODBC interface - Export and import of data - web enabled reporting - On line support of software",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "Practical applications for Tally – Generation of various reports in tally and preparation of financial statements using actual financial data of business enterprises 1. A.K. Nadhani and K.K. Nadhani,Implementing Tally 6.3, 1/e BPB Publications, New Delhi. 2. Namrata Agarwal, Tally 6.3 , 2004 Edition , Dream Tech., New Delhi. 3. Sridharan,,Narmadha Publications, May 2003. MAJOR ELECTIVE COURSES: 5 TRAVEL AND TOURISM"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 12,
+      "content": "Practical applications for Tally – Generation of various reports in tally and preparation of financial statements using actual financial data of business enterprises 1. A.K. Nadhani and K.K. Nadhani,Implementing Tally 6.3, 1/e BPB Publications, New Delhi. 2. Namrata Agarwal, Tally 6.3 , 2004 Edition , Dream Tech., New Delhi. 3. Sridharan,,Narmadha Publications, May 2003. MAJOR ELECTIVE COURSES: 5 TRAVEL AND TOURISM"
+    },
+    "practicumMentions": [],
+    "activities": [
+      "Module V (Open-Ended): Practical applications for Tally – Generation of various reports in tally and preparation of financial statements using actual financial data of business enterprises 1. A.K. Nadhani and K.K. Nadhani,Implementing Tally 6.3, 1/e BPB Publications, New Delhi. 2. Namrata Agarwal, Tally 6.3 , 2004 Edition , Dream Tech., New Delhi. 3. Sridharan,,Narmadha Publications, May 2003. MAJOR ELECTIVE COURSES: 5 TRAVEL AND TOURISM"
+    ],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": 70,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "e",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "Computerized accounting fundamentals 1 Introduction to Tally-Tally interface–f 11features–f 12configuration- Companycreation-Accounting groups-Accounting ledgers-. 2 Accounting vouchers-Vouchers entry. InventoryManagementwithTally-Stockgroups-Stockitems- Stockcategory-Unitofmeasures-Godown -Inventory vouchers",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "Integration of Accounting with Inventory 3 Bill wise details - Invoicing - Costcentre-Costcategory- Budgetandcontrol-Bankreconciliation-Interestcalculation–Order Processing - Bill of material 4 Accounting and Inventory Reports - Trading, Profit and loss A/c - Balance Sheet -Ledgers -Cost centre and budget reports 5 Cash book and bank book - Inventory reports – Decision supporting tools - Ratio analysis - Cash flows - Fund flow",
+        "marks": 20
+      },
+      {
+        "moduleNo": "III",
+        "title": "Tax Application in Tally 6 Introduction to GST - GST activation and classification – GST computation - Composite GST 7 Input Tax credit - Tax Invoice, Credit and Debit Notes -Returns- Transfer of Input Tax Credit – Recent features",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Technology Advantage of Tally 8 Technology Advantage of Tally - Tally audit - Tally vault - Back up, restore, merge and split of database 9 ODBC interface - Export and import of data - web enabled reporting - On line support of software",
+        "marks": 15
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Assignment",
+      "Practical examinations Project Exam",
+      "Project Exam"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [],
+    "sectionHeading": null
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 155,
+    "pdfPageEnd": 156,
+    "printedPageStart": 153,
+    "printedPageEnd": 154
+  },
+  "extractionQuality": {
+    "status": "partial",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)",
+      "courseSummary",
+      "references"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (140) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

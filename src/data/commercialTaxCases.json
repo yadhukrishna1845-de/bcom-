@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "sourceLabel": "educational-simulation",
+    "frameworkNote": "Historical state-level VAT (pre-July 2017, where CST applied to inter-state sales without seamless cross-state ITC) is distinct from India's current Goods & Services Tax (GST: CGST+SGST intra-state, IGST inter-state destination-based ITC). Educational training dataset only; discrepancies do not prove fraud."
+  },
+  "cases": [
+    {
+      "id": "CTAX-01",
+      "difficulty": "easy",
+      "category": "Retail",
+      "taxpayer": "Kochi Home Appliances Retail (Sample)",
+      "period": "Q3 FY25-26",
+      "reportedSales": 1850000,
+      "verifiedInvoicesSales": 2120000,
+      "reportedITC": 240000,
+      "eligibleITC": 240000,
+      "gstRatePct": 18,
+      "details": "POS billing dump shows ₹21,20,000 taxable B2C sales, but GSTR-3B reported only ₹18,50,000.",
+      "expectedIssue": "Under-reported output taxable turnover",
+      "taxGapExpected": 48600,
+      "recommendedStep": "Issue educational reconciliation notice seeking explanation for ₹2,70,000 POS-vs-GSTR3B variance."
+    },
+    {
+      "id": "CTAX-02",
+      "difficulty": "medium",
+      "category": "Wholesaler",
+      "taxpayer": "Deccan FMCG Distributors (Sample)",
+      "period": "Q3 FY25-26",
+      "reportedSales": 4200000,
+      "verifiedInvoicesSales": 4200000,
+      "reportedITC": 610000,
+      "eligibleITC": 525000,
+      "gstRatePct": 12,
+      "details": "Claimed ₹6,10,000 Input Tax Credit in GSTR-3B, but auto-drafted GSTR-2B reflects ₹5,25,000 supplier-filed credit.",
+      "expectedIssue": "Excess ITC claimed vs GSTR-2B",
+      "taxGapExpected": 85000,
+      "recommendedStep": "Request supplier-wise invoice & GSTR-2B reconciliation before disallowing unconfirmed ₹85,000 ITC."
+    },
+    {
+      "id": "CTAX-03",
+      "difficulty": "hard",
+      "category": "Manufacturer",
+      "taxpayer": "Bharati Steel Craftworks (Sample)",
+      "period": "Q3 FY25-26",
+      "reportedSales": 5500000,
+      "verifiedInvoicesSales": 6100000,
+      "reportedITC": 840000,
+      "eligibleITC": 790000,
+      "gstRatePct": 18,
+      "details": "E-way bill portal shows ₹61,00,000 goods dispatched out of factory gate while GSTR-1 reflects ₹55,00,000; ₹50,000 ITC claimed on blocked personal vehicle.",
+      "expectedIssue": "E-way bill mismatch & blocked credit claim",
+      "taxGapExpected": 158000,
+      "recommendedStep": "Verify outward gate registers for ₹6,00,000 dispatch gap (tax ₹1,08,000) and reverse ₹50,000 Section 17(5) blocked ITC."
+    }
+  ]
+}

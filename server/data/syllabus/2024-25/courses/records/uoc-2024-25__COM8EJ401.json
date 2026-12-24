@@ -1,0 +1,207 @@
+{
+  "id": "uoc-2024-25__COM8EJ401",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8EJ401",
+  "normalizedCourseCode": "COM8EJ401",
+  "printedCourseCode": "COM8EJ401",
+  "altMinorCode": null,
+  "officialCourseTitle": "CONTEMPORARY HR LEADERSHIP",
+  "titleComparison": {
+    "syllabusHeaderTitle": "CONTEMPORARY HR LEADERSHIP",
+    "structureCatalogTitle": "Contemporary HR Leadership",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective (No Specialization)",
+  "printedTypeOfCourse": "Major (Elective)",
+  "specializationOrGroup": "Courses Without Specialization",
+  "semester": 8,
+  "printedSemester": "VIII",
+  "academicLevel": "400-499",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 4,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
+    "moduleHoursSum": 48,
+    "openEndedHours": 12
+  },
+  "prerequisites": null,
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course equips students with the knowledge, skills, and tools necessary to effectively manage human capital in today's dynamic business environment.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U An",
+      "knowledgeCategory": "C C",
+      "evaluationTools": "Examinations Seminar Examinations"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Assignment Examinations"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Exam"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "Case studies Capstone Project"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Module Content Hours",
+      "hours": null,
+      "marks": null,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "INTRODUCTION TO HUMAN RESOURCES MANAGEMENT 1 Human Resources Management – Line & Staff Aspects of HR – Trends Shaping HRM 2 Line Managers’ HR Management Responsibilities 3 Roles and Skills of New Human Resources Manager 4 HR and Strategy – Business Integrated HRM",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "RECRUITMENT, PLACEMENT AND TALENT MANAGEMENT 5 Talent Management Process – Job Analysis – Uses of Job Analysis 6Writing Job Descriptions & Job Specifications (Practical Exercises) 7 HR Planning – Recruitment – Sources – Recruiting Yield Pyramid – Succession Planning 8 Employee Testing – Type of Tests – Selection – Trends in Employee Background Investigation 9 Interviewing Candidates – Types of Interviews",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "TRAINING AND DEVELOPMENT,PERFORMANCE MANAGEMENT 10 Employee Orientation / On boarding 11 Training – ADDIE Training Process – Training Need Analysis (TNA) 12 Designing a Training Programme – An Overview of Types of Training – Evaluation of Training Programmes 13 An Overview of Management Development Programme 14 Performance Appraisal Process – Techniques for Appraising Performance 15 Performance Management – Elements – Career Planning – Employee Life Cycle Management; Promotion, Transfer & Retirement",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "COMPENSATION MANAGEMENT 16 Compensation – Factors Determining Pay Rates 17 Job Evaluation Methods – Ranking, Job Classification, Point Method, Computerized Job Evaluation 18 Market Competitive Pay Plan – Pricing Managerial & Professional Jobs – Broad banding 19 Brief Outline of Employee Incentives & Recognition Programmes 20 Statutory & Non-Statutory Benefits – Insurance & Retirement benefits – Quality of Worklife (QWL)",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "OPEN ENDED MODULE",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "Contemporary themes in HRM Strategic HRM HRM Analytics"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "OPEN ENDED MODULE",
+      "hours": 12,
+      "content": "Contemporary themes in HRM Strategic HRM HRM Analytics"
+    },
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Module Content Hours",
+        "marks": null
+      },
+      {
+        "moduleNo": "I",
+        "title": "INTRODUCTION TO HUMAN RESOURCES MANAGEMENT 1 Human Resources Management – Line & Staff Aspects of HR – Trends Shaping HRM 2 Line Managers’ HR Management Responsibilities 3 Roles and Skills of New Human Resources Manager 4 HR and Strategy – Business Integrated HRM",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "RECRUITMENT, PLACEMENT AND TALENT MANAGEMENT 5 Talent Management Process – Job Analysis – Uses of Job Analysis 6Writing Job Descriptions & Job Specifications (Practical Exercises) 7 HR Planning – Recruitment – Sources – Recruiting Yield Pyramid – Succession Planning 8 Employee Testing – Type of Tests – Selection – Trends in Employee Background Investigation 9 Interviewing Candidates – Types of Interviews",
+        "marks": 20
+      },
+      {
+        "moduleNo": "III",
+        "title": "TRAINING AND DEVELOPMENT,PERFORMANCE MANAGEMENT 10 Employee Orientation / On boarding 11 Training – ADDIE Training Process – Training Need Analysis (TNA) 12 Designing a Training Programme – An Overview of Types of Training – Evaluation of Training Programmes 13 An Overview of Management Development Programme 14 Performance Appraisal Process – Techniques for Appraising Performance 15 Performance Management – Elements – Career Planning – Employee Life Cycle Management; Promotion, Transfer & Retirement",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "COMPENSATION MANAGEMENT 16 Compensation – Factors Determining Pay Rates 17 Job Evaluation Methods – Ranking, Job Classification, Point Method, Computerized Job Evaluation 18 Market Competitive Pay Plan – Pricing Managerial & Professional Jobs – Broad banding 19 Brief Outline of Employee Incentives & Recognition Programmes 20 Statutory & Non-Statutory Benefits – Insurance & Retirement benefits – Quality of Worklife (QWL)",
+        "marks": 15
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Seminar Examinations",
+      "Assignment Examinations",
+      "Project Exam",
+      "Case studies Capstone Project"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Dessler Gary, Varkkey Biju –HUMAN RESOURCE MANAGEMENT – Pearson11thedition",
+      "2. Aswathappa K. – Human Resources Management: Text & Cases – Tata McGraw Hill",
+      "3. V.S.P. Rao – Human Resources Management: Text & Cases – Excel Books",
+      "4. Robert L. Mathis, John H. Jackson – Human Resource Management – Thomson South Western",
+      "5. R. Wayne Mondy – Human Resource Management – Pearson"
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 200,
+    "pdfPageEnd": 202,
+    "printedPageStart": 198,
+    "printedPageEnd": 200
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "stage": "2B",
+  "status": "verified_with_official_pdf_anomalies_flagged",
+  "checkedAt": "2026-12-23",
+  "issues": [
+    {
+      "severity": "info",
+      "location": "PDF Page 27 (SEC table)",
+      "field": "COM5FS112(3) title",
+      "finding": "Official PDF spells course title as 'Basics of Phython for Finance' (typo for 'Python'). Preserved verbatim; do not alter silently without verification note."
+    },
+    {
+      "severity": "warning",
+      "location": "PDF Page 38 (Section 6.7.2 vs 6.7.3 — Internship)",
+      "field": "Continuous evaluation marks",
+      "finding": "Table 6.7.2 lists Continuous Evaluation = 20 marks (40%) + Institutional Visit = 5 marks (10%) + Viva = 17 + Report = 8 (Total 50), whereas rubric 6.7.3 sums to 25 marks (5+5+5+10). Flagged for manual verification against college/University circular."
+    },
+    {
+      "severity": "warning",
+      "location": "PDF Page 41 (Section 7.4 — Optional Project)",
+      "field": "Column header credits/marks",
+      "finding": "Column header reads 'Optional Project (Honours) 8 Credits / 200 Marks', while surrounding prose, Sem 8 matrix (p.12), and table total row clearly state 12 Credits / 300 Marks (90 + 150 + 60). Recorded as 12 Credits / 300 Marks with anomaly flag."
+    },
+    {
+      "severity": "info",
+      "location": "PDF Page 14 vs Page 10 (COM1CJ101 title)",
+      "field": "Course title singular/plural",
+      "finding": "Page 10 matrix prints 'Management Principles and Application' (singular); Page 14 major distribution prints 'Management Principles and Applications' (plural). Verify exact syllabus header in Stage 2C."
+    },
+    {
+      "severity": "info",
+      "location": "PDF Page 438",
+      "field": "Low-text trailing page",
+      "finding": "Only 1 low-text page (page 438, 19 chars). All curriculum pages extracted cleanly with full text."
+    }
+  ]
+}

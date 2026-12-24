@@ -1,0 +1,86 @@
+{
+  "sourceLabel": "sample-data",
+  "disclaimer": "Synthetic educational profiles only. Classifications are learning exercises, not real underwriting or credit decisions.",
+  "insuranceProfiles": [
+    {
+      "id": "ins-prof-1",
+      "difficulty": "easy",
+      "name": "Synthetic Profile A (Software Analyst)",
+      "age": 27,
+      "productCategory": "Term Life",
+      "coverageLakhs": 100,
+      "termYears": 30,
+      "occupationRisk": "low",
+      "smoking": false,
+      "healthDeclaration": "complete",
+      "notes": "Non-smoker, desk occupation, complete disclosures."
+    },
+    {
+      "id": "ins-prof-2",
+      "difficulty": "medium",
+      "name": "Synthetic Profile B (Field Logistics Driver)",
+      "age": 41,
+      "productCategory": "Term Life",
+      "coverageLakhs": 75,
+      "termYears": 20,
+      "occupationRisk": "high",
+      "smoking": true,
+      "healthDeclaration": "complete",
+      "notes": "Regular tobacco use + high-hazard commercial driving occupation."
+    },
+    {
+      "id": "ins-prof-3",
+      "difficulty": "hard",
+      "name": "Synthetic Profile C (Incomplete Disclosure)",
+      "age": 48,
+      "productCategory": "Health & Term Combo",
+      "coverageLakhs": 150,
+      "termYears": 15,
+      "occupationRisk": "moderate",
+      "smoking": false,
+      "healthDeclaration": "incomplete",
+      "notes": "High sum assured relative to declared income; medical questionnaire items left blank."
+    }
+  ],
+  "loanProfiles": [
+    {
+      "id": "loan-prof-1",
+      "difficulty": "easy",
+      "name": "Synthetic Borrower X (Salaried Home Loan)",
+      "monthlyIncome": 135000,
+      "existingDebt": 15000,
+      "loanAmount": 3500000,
+      "annualRatePct": 8.8,
+      "tenureMonths": 240,
+      "propertyValue": 4800000,
+      "employmentType": "Salaried MNC",
+      "creditHistory": "strong"
+    },
+    {
+      "id": "loan-prof-2",
+      "difficulty": "medium",
+      "name": "Synthetic Borrower Y (Self-Employed MSME)",
+      "monthlyIncome": 95000,
+      "existingDebt": 28000,
+      "loanAmount": 2500000,
+      "annualRatePct": 11.2,
+      "tenureMonths": 120,
+      "propertyValue": 2900000,
+      "employmentType": "Self-Employed",
+      "creditHistory": "good"
+    },
+    {
+      "id": "loan-prof-3",
+      "difficulty": "hard",
+      "name": "Synthetic Borrower Z (Over-Leveraged Profile)",
+      "monthlyIncome": 65000,
+      "existingDebt": 26000,
+      "loanAmount": 1200000,
+      "annualRatePct": 15.0,
+      "tenureMonths": 48,
+      "propertyValue": 1300000,
+      "employmentType": "Contract",
+      "creditHistory": "weak"
+    }
+  ]
+}

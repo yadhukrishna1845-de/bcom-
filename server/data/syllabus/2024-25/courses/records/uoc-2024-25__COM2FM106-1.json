@@ -1,0 +1,214 @@
+{
+  "id": "uoc-2024-25__COM2FM106-1",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2FM106(1)",
+  "normalizedCourseCode": "COM2FM106(1)",
+  "printedCourseCode": "COM2FM106 (1)",
+  "altMinorCode": null,
+  "officialCourseTitle": "FINANCIAL LITERACY",
+  "titleComparison": {
+    "syllabusHeaderTitle": "FINANCIAL LITERACY",
+    "structureCatalogTitle": "Financial Literacy",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MDC",
+  "courseCategoryLabel": "Multi-Disciplinary Course (MDC)",
+  "printedTypeOfCourse": "MDC",
+  "specializationOrGroup": null,
+  "semester": 2,
+  "printedSemester": "II",
+  "academicLevel": "100-199",
+  "credits": 3,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 3 3 45",
+    "moduleHoursSum": 36,
+    "openEndedHours": 9
+  },
+  "prerequisites": "There are no formal prerequisites for this course. However, students with a basic understanding of mathematics, economics, or personal finance may find the material easier to grasp.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course is designed to equip students with the knowledge, skills, and attitudes necessary to make informed financial decisions throughout their lives.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U An",
+      "knowledgeCategory": "C C",
+      "evaluationTools": "Instructor- created exams / Quiz Test & Practical"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "assignments t Test and"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "C",
+      "evaluationTools": "practical assignment Project"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": 50,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Financial Literacy 1 Concept of Financial literacy-Financial Goals 2 Components of financial literacy - Financial Knowledge, Financial Planning, budgeting -financial discipline 3 Saving and investment- Inflation and time value of money - Guidelines for savings and investment 4 50-30-20 principle, compounding and benefits, Rule of 72 5 Debt management-CIBIL Score",
+      "hours": 9,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Banking and Insurance 6 Need of bank accounts, types of accounts – savings, current, fixed deposit and recurring 7 Basic savings bank deposit account (BSBDA) and PMJDY, features 8 Modes of operating accounts – Deposit and withdrawal, traditional and digital payment methods, Cheque, Bank cards, Internet banking, Mobile banking, UPI & digital Wallet. 9 Electronic fund transfer – Basic concepts of NEFT, RTGS, IMPS, NUUP & AEPS. 10 Need for insurance, Life and non-life insurance, Types of insurance",
+      "hours": 10,
+      "marks": 14,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Investment Avenues in India 11 Various investment avenues and its risk return payoff, Term Deposit, Gold, Real estate and Equity 12 Fixed interest-bearing schemes & its features – PPF, NSC, Sukanya Samridhi Yojana, Post office schemes, 13 Gold – ETF, Sovereign gold bond 14 Stock market – concept, risk, direct equity and mutual funds, Importance of SIP mode of investment. 15 Retirement planning – NPS, APY, Pension schemes of mutual fund 16 Construction of an investment portfolio, Portfolio evaluation and revision.",
+      "hours": 11,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Financial Frauds and Security measures 17 Banking frauds, Phishing, card frauds, ATM frauds etc. 18 Investment frauds - Ponzi schemes, How to identify ponzi schemes 19 Security measures to avoid banking frauds 20 Precautions against investment frauds",
+      "hours": 6,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 9,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "1. Provide real-life scenarios and task them with creating personal budgets based on given income, expenses, and financial goals. 2. Demonstration of filling forms – cheque, withdrawal slip, draft, account opening form, proposal form of insurance etc. 3. Evaluation of the 10 year cumulative return of mutual funds 4. Assignment on various ponzi schemes reported in India"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 9,
+      "content": "1. Provide real-life scenarios and task them with creating personal budgets based on given income, expenses, and financial goals. 2. Demonstration of filling forms – cheque, withdrawal slip, draft, account opening form, proposal form of insurance etc. 3. Evaluation of the 10 year cumulative return of mutual funds 4. Assignment on various ponzi schemes reported in India"
+    },
+    "practicumMentions": [],
+    "activities": [
+      "Module V (Open-Ended): 1. Provide real-life scenarios and task them with creating personal budgets based on given income, expenses, and financial goals. 2. Demonstration of filling forms – cheque, withdrawal slip, draft, account opening form, proposal form of insurance etc. 3. Evaluation of the 10 year cumulative return of mutual funds 4. Assignment on various ponzi schemes reported in India"
+    ],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 25,
+    "externalMarks": 50,
+    "totalMarks": 75,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": 50
+      },
+      {
+        "moduleNo": "I",
+        "title": "Financial Literacy 1 Concept of Financial literacy-Financial Goals 2 Components of financial literacy - Financial Knowledge, Financial Planning, budgeting -financial discipline 3 Saving and investment- Inflation and time value of money - Guidelines for savings and investment 4 50-30-20 principle, compounding and benefits, Rule of 72 5 Debt management-CIBIL Score",
+        "marks": 12
+      },
+      {
+        "moduleNo": "II",
+        "title": "Banking and Insurance 6 Need of bank accounts, types of accounts – savings, current, fixed deposit and recurring 7 Basic savings bank deposit account (BSBDA) and PMJDY, features 8 Modes of operating accounts – Deposit and withdrawal, traditional and digital payment methods, Cheque, Bank cards, Internet banking, Mobile banking, UPI & digital Wallet. 9 Electronic fund transfer – Basic concepts of NEFT, RTGS, IMPS, NUUP & AEPS. 10 Need for insurance, Life and non-life insurance, Types of insurance",
+        "marks": 14
+      },
+      {
+        "moduleNo": "III",
+        "title": "Investment Avenues in India 11 Various investment avenues and its risk return payoff, Term Deposit, Gold, Real estate and Equity 12 Fixed interest-bearing schemes & its features – PPF, NSC, Sukanya Samridhi Yojana, Post office schemes, 13 Gold – ETF, Sovereign gold bond 14 Stock market – concept, risk, direct equity and mutual funds, Importance of SIP mode of investment. 15 Retirement planning – NPS, APY, Pension schemes of mutual fund 16 Construction of an investment portfolio, Portfolio evaluation and revision.",
+        "marks": 12
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Financial Frauds and Security measures 17 Banking frauds, Phishing, card frauds, ATM frauds etc. 18 Investment frauds - Ponzi schemes, How to identify ponzi schemes 19 Security measures to avoid banking frauds 20 Precautions against investment frauds",
+        "marks": 12
+      }
+    ],
+    "coEvaluationTools": [
+      "Instructor- created exams / Quiz Test & Practical",
+      "assignments t Test and",
+      "practical assignment Project"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (25 internal + 50 external = 75 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Abhishek Kumar, The Richest Engineer, Manjul Publishing House, 2016.",
+      "2. Dave Ramsey, The Total Money Makeover: Classic Edition: A Proven Plan for Financial Fitness, Thomson Nelson, 2013,",
+      "3. David Bach, Smart Women Finish Rich, Expanded and Updated, Finish Rich Media LLC, 2021.",
+      "4. John C Bogle, The Little Book of Common Sense Investing: The Only Way to Guarantee Your Fair Share of Stock Market Returns, 2017.",
+      "5. Kara Ross, Personal Finance For Teens and College Students, Marketing Forte, LLC, 2021",
+      "6. P V Subramanyam, Retire Rich: Invest Rs 40 a Day, Network 18 Publications, 2013.",
+      "7. Ramit Sethi, I Will teach You to be Rich, Ramit Seth ji, 2023."
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 359,
+    "pdfPageEnd": 361,
+    "printedPageStart": 357,
+    "printedPageEnd": 359
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (100) != expected external marks (50)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

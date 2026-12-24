@@ -1,0 +1,27 @@
+{
+  "name": "bcom-career-lab-santa-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Express + Google Gemini backend proxy for SANTA AI (B.Com Career & Practice Labs Portal)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "ingest": "node src/rag/ingestCli.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "compression": "^1.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^6.5.438"
+  }
+}

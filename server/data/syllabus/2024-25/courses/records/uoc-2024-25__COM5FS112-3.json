@@ -1,0 +1,386 @@
+{
+  "id": "uoc-2024-25__COM5FS112-3",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5FS112(3)",
+  "normalizedCourseCode": "COM5FS112(3)",
+  "printedCourseCode": "COM5FS112 (3)",
+  "altMinorCode": null,
+  "officialCourseTitle": "BASICS OF PYTHON FOR FINANCE",
+  "titleComparison": {
+    "syllabusHeaderTitle": "BASICS OF PYTHON FOR FINANCE",
+    "structureCatalogTitle": "Basics of Phython for Finance",
+    "exactMatchCaseInsensitive": false
+  },
+  "courseCategory": "SEC",
+  "courseCategoryLabel": "Skill Enhancement Course (SEC)",
+  "printedTypeOfCourse": "SEC",
+  "specializationOrGroup": null,
+  "semester": 5,
+  "printedSemester": "V",
+  "academicLevel": null,
+  "credits": 3,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 3 3 45",
+    "moduleHoursSum": 36,
+    "openEndedHours": 9
+  },
+  "prerequisites": "Understanding of basic spreadsheet functions and familiarity with data entry, basic formulas, and common features in spreadsheet software. Basic knowledge of business concepts is recommended but not mandatory.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course explores application of spreadsheet functions, formulas, Pivot Tables and Pivot Charts, Macros and Automation, Data visualization techniques and Efficient data entry techniques.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "programming",
+      "cognitiveLevel": "U Ap",
+      "knowledgeCategory": "C Instructor created exams/practical assignments P",
+      "evaluationTools": "Instructor-created exams /"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "C",
+      "knowledgeCategory": "Quiz Project P",
+      "evaluationTools": "Practical Assignment /"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "Observation of Practical Skills Examinations P Practical",
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": "assignment/Examinations",
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": 50,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Introduction to Python Programming",
+      "hours": 16,
+      "marks": 14,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction to computer programing language, low level and high level languages,algorithm, flowchart,syntax rules, exceptions and debugging, Assembler, Compilers-Interpreters.",
+          "hours": 1,
+          "topics": [
+            "Introduction to computer programing language, low level and high level languages,algorithm, flowchart,syntax rules, exceptions and debugging, Assembler, Compilers",
+            "Interpreters."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "History and salient features of python, Python IDEs and Code Editors installation of python, Python virtual machine(PVM), Byte code, working of a python code, code portability and platform independence",
+          "hours": 1,
+          "topics": [
+            "History and salient features of python, Python IDEs and Code Editors installation of python, Python virtual machine(PVM), Byte code, working of a python code, code portability and platform independence"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Interactive mode and calculator mode, variables, flag variable, statically typed vs dynamically typed variables Python keywords, indentation and block of code, writing and execution of simple python programs. Input and output statements, type conversions(implicit and explicit type conversion), data type checking, Python comments",
+          "hours": 2,
+          "topics": [
+            "Interactive mode and calculator mode, variables, flag variable, statically typed vs dynamically typed variables Python keywords, indentation and block of code, writing and execution of simple python programs. Input and output statements, type conversions(implicit and explicit type conversion), data type checking, Python comments"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Operators and Precedence: Arithmetic operators, Relational operators, Logical operators, Assignment operator, Membership operator, Expressions and Statements , formatted output",
+          "hours": 2,
+          "topics": [
+            "Operators and Precedence: Arithmetic operators, Relational operators, Logical operators, Assignment operator, Membership operator, Expressions and Statements , formatted output"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Function definition, built-in functions and user defined functions, Function argument, range function, print vs return statement",
+          "hours": 3,
+          "topics": [
+            "Function definition, built-in functions and user defined functions, Function argument, range function, print vs return statement"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Data types in Python: Numeric (Integer, complex number, float),Sequence (Strings, list, tuple), Set, Dictionary Boolean, Binary Types.",
+          "hours": 1,
+          "topics": [
+            "Data types in Python: Numeric (Integer, complex number, float),Sequence (Strings, list, tuple), Set, Dictionary Boolean, Binary Types."
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Functions/operations associated with data structures, String(slicing, indexing, concatenation), List(append, remove, insert, count, sort, index, reverse, pop, slice, min& max, clear concatenate, copy), Set (add, remove, intersection, union, in, not in, difference, symmetric difference)",
+          "hours": 1,
+          "topics": [
+            "Functions/operations associated with data structures, String(slicing, indexing, concatenation), List(append, remove, insert, count, sort, index, reverse, pop, slice, min& max, clear concatenate, copy), Set (add, remove, intersection, union, in, not in, difference, symmetric difference)"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Python modules and packages, file handling/instructions in python, reading and writing to a file, pickle module",
+          "hours": 2,
+          "topics": [
+            "Python modules and packages, file handling/instructions in python, reading and writing to a file, pickle module"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Object-oriented Programming (OOPs) approach in Python: Basic concepts",
+          "hours": 3,
+          "topics": [
+            "Object-oriented Programming (OOPs) approach in Python: Basic concepts"
+          ]
+        }
+      ],
+      "rawContent": "Unit 1: Introduction to computer programing language, low level and high level languages,algorithm, flowchart,syntax rules, exceptions and debugging, Assembler, Compilers-Interpreters.\nUnit 2: History and salient features of python, Python IDEs and Code Editors installation of python, Python virtual machine(PVM), Byte code, working of a python code, code portability and platform independence\nUnit 3: Interactive mode and calculator mode, variables, flag variable, statically typed vs dynamically typed variables Python keywords, indentation and block of code, writing and execution of simple python programs. Input and output statements, type conversions(implicit and explicit type conversion), data type checking, Python comments\nUnit 4: Operators and Precedence: Arithmetic operators, Relational operators, Logical operators, Assignment operator, Membership operator, Expressions and Statements , formatted output\nUnit 5: Function definition, built-in functions and user defined functions, Function argument, range function, print vs return statement\nUnit 6: Data types in Python: Numeric (Integer, complex number, float),Sequence (Strings, list, tuple), Set, Dictionary Boolean, Binary Types.\nUnit 7: Functions/operations associated with data structures, String(slicing, indexing, concatenation), List(append, remove, insert, count, sort, index, reverse, pop, slice, min& max, clear concatenate, copy), Set (add, remove, intersection, union, in, not in, difference, symmetric difference)\nUnit 8: Python modules and packages, file handling/instructions in python, reading and writing to a file, pickle module\nUnit 9: Object-oriented Programming (OOPs) approach in Python: Basic concepts"
+    },
+    {
+      "moduleNo": "II",
+      "title": "Flow Control in Python",
+      "hours": 5,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Concept of flow control statements in python, sequential construct",
+          "hours": 1,
+          "topics": [
+            "Concept of flow control statements in python, sequential construct"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Selective construct (simple if..else, nested if, ladder if,)",
+          "hours": 1,
+          "topics": [
+            "Selective construct (simple if..else, nested if, ladder if,)"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Iteration construct (for loop and while loop)",
+          "hours": 2,
+          "topics": [
+            "Iteration construct (for loop and while loop)"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Loop control statements (break, continue and pass)",
+          "hours": 1,
+          "topics": [
+            "Loop control statements (break, continue and pass)"
+          ]
+        }
+      ],
+      "rawContent": "Unit 1: Concept of flow control statements in python, sequential construct\nUnit 2: Selective construct (simple if..else, nested if, ladder if,)\nUnit 3: Iteration construct (for loop and while loop)\nUnit 4: Loop control statements (break, continue and pass)"
+    },
+    {
+      "moduleNo": "III",
+      "title": "Data visualization in Python",
+      "hours": 7,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Numpy library, arrays, array creation functions, Numpy array attributes, indexing and slicing of array, printing of array, array modification instructions",
+          "hours": 2,
+          "topics": [
+            "Numpy library, arrays, array creation functions, Numpy array attributes, indexing and slicing of array, printing of array, array modification instructions"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Installation of plotting libraries, Data visualization using matplotlib module, graph plotting functions, bar chart, pie chart, histogram",
+          "hours": 1,
+          "topics": [
+            "Installation of plotting libraries, Data visualization using matplotlib module, graph plotting functions, bar chart, pie chart, histogram"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Analyzing Data Using Pandas, Pandas Data Frame",
+          "hours": 2,
+          "topics": [
+            "Analyzing Data Using Pandas, Pandas Data Frame"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Statistical graphics using seaborn",
+          "hours": 2,
+          "topics": [
+            "Statistical graphics using seaborn"
+          ]
+        }
+      ],
+      "rawContent": "Unit 1: Numpy library, arrays, array creation functions, Numpy array attributes, indexing and slicing of array, printing of array, array modification instructions\nUnit 2: Installation of plotting libraries, Data visualization using matplotlib module, graph plotting functions, bar chart, pie chart, histogram\nUnit 3: Analyzing Data Using Pandas, Pandas Data Frame\nUnit 4: Statistical graphics using seaborn"
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Python for financial data analysis",
+      "hours": 8,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Calculating and Comparing Rates of Return in Python: Calculating a Security’s Rate of Return in Python, Simple Returns and Logarithmic Returns, Calculating a Portfolio of Securities' Rate of Return in Python",
+          "hours": 2,
+          "topics": [
+            "Calculating and Comparing Rates of Return in Python: Calculating a Security’s Rate of Return in Python, Simple Returns and Logarithmic Returns, Calculating a Portfolio of Securities' Rate of Return in Python"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Measuring Investment Risk in Python: Calculating Covariance and Correlation, , Calculating Portfolio Risk, Understanding Systematic vs. Idiosyncratic risk, Calculating Diversifiable and Non-Diversifiable Risk of a Portfolio",
+          "hours": 2,
+          "topics": [
+            "Measuring Investment Risk in Python: Calculating Covariance and Correlation, , Calculating Portfolio Risk, Understanding Systematic vs. Idiosyncratic risk, Calculating Diversifiable and Non",
+            "Diversifiable Risk of a Portfolio"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Using regressions for Financial Analysis in Python: The fundamentals of simple Regression Analysis, running a Regression in Python, Computing Alpha, Beta, and R Squared in Python",
+          "hours": 2,
+          "topics": [
+            "Using regressions for Financial Analysis in Python: The fundamentals of simple Regression Analysis, running a Regression in Python, Computing Alpha, Beta, and R Squared in Python"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Capital Asset Pricing Model (CAPM) in Python: Understanding and Calculating a Security's Beta, The CAPM formula, Calculating the Expected Return of a Stock (CAPM) in Python, Introduction to Sharpe ratio, Obtaining the Sharpe Ratio in Python, Measuring Alpha",
+          "hours": 2,
+          "topics": [
+            "Capital Asset Pricing Model (CAPM) in Python: Understanding and Calculating a Security's Beta, The CAPM formula, Calculating the Expected Return of a Stock (CAPM) in Python, Introduction to Sharpe ratio, Obtaining the Sharpe Ratio in Python, Measuring Alpha"
+          ]
+        }
+      ],
+      "rawContent": "Unit 1: Calculating and Comparing Rates of Return in Python: Calculating a Security’s Rate of Return in Python, Simple Returns and Logarithmic Returns, Calculating a Portfolio of Securities' Rate of Return in Python\nUnit 2: Measuring Investment Risk in Python: Calculating Covariance and Correlation, , Calculating Portfolio Risk, Understanding Systematic vs. Idiosyncratic risk, Calculating Diversifiable and Non-Diversifiable Risk of a Portfolio\nUnit 3: Using regressions for Financial Analysis in Python: The fundamentals of simple Regression Analysis, running a Regression in Python, Computing Alpha, Beta, and R Squared in Python\nUnit 4: Capital Asset Pricing Model (CAPM) in Python: Understanding and Calculating a Security's Beta, The CAPM formula, Calculating the Expected Return of a Stock (CAPM) in Python, Introduction to Sharpe ratio, Obtaining the Sharpe Ratio in Python, Measuring Alpha"
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 9,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": " Create a Python calculator capable of performing arithmetic operations like addition, subtraction, multiplication, and division. Achieve this by integrating functions and employing flow control statements. Start the development process by establishing functions for fundamental operations  Create a Hangman Game using Python in which participants attempt to guess a secret word by proposing letters. The game persists until the player accurately uncovers the entire word or exhausts their allotted attempts  Generate a graphical representation of item sales in a shop using Python, employing the matplotlib library.  Create a Python code for managing bank account details in Python, applying object-oriented programming principles. The code should include methods for depositing money, withdrawing funds, and checking the account balance  Obtain stock data for top companies per industry/sector/ (NIFTY 50/BSE SESNSEX Companies) for multiple years in Python  Calculate stock returns for top companies per industry/sector/ (NIFTY 50/BSE SESNSEX Companies) for multiple years in Python  Calculate the Beta of top listed companies (NIFTY 50/BSE SESNSEX) in Python  Use the yfinance library to obtain financial market data, such as stock prices, beta, earnings per share (EPS), balance sheets, and income statements."
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 9,
+      "content": " Create a Python calculator capable of performing arithmetic operations like addition, subtraction, multiplication, and division. Achieve this by integrating functions and employing flow control statements. Start the development process by establishing functions for fundamental operations  Create a Hangman Game using Python in which participants attempt to guess a secret word by proposing letters. The game persists until the player accurately uncovers the entire word or exhausts their allotted attempts  Generate a graphical representation of item sales in a shop using Python, employing the matplotlib library.  Create a Python code for managing bank account details in Python, applying object-oriented programming principles. The code should include methods for depositing money, withdrawing funds, and checking the account balance  Obtain stock data for top companies per industry/sector/ (NIFTY 50/BSE SESNSEX Companies) for multiple years in Python  Calculate stock returns for top companies per industry/sector/ (NIFTY 50/BSE SESNSEX Companies) for multiple years in Python  Calculate the Beta of top listed companies (NIFTY 50/BSE SESNSEX) in Python  Use the yfinance library to obtain financial market data, such as stock prices, beta, earnings per share (EPS), balance sheets, and income statements."
+    },
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 25,
+    "externalMarks": 50,
+    "totalMarks": 75,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": 50
+      },
+      {
+        "moduleNo": "II",
+        "title": "Introduction to Python Programming",
+        "marks": 14
+      },
+      {
+        "moduleNo": "II",
+        "title": "Flow Control in Python",
+        "marks": 12
+      },
+      {
+        "moduleNo": "III",
+        "title": "Data visualization in Python",
+        "marks": 12
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Python for financial data analysis",
+        "marks": 12
+      }
+    ],
+    "coEvaluationTools": [
+      "Instructor-created exams /",
+      "Practical Assignment /"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (25 internal + 50 external = 75 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [],
+    "sectionHeading": null
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 335,
+    "pdfPageEnd": 338,
+    "printedPageStart": 333,
+    "printedPageEnd": 336
+  },
+  "extractionQuality": {
+    "status": "partial",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)",
+      "references"
+    ],
+    "flags": [
+      {
+        "code": "TITLE_VARIANT_VS_CATALOG",
+        "detail": "Syllabus header: \"BASICS OF PYTHON FOR FINANCE\" | structure.json catalog: \"Basics of Phython for Finance\""
+      },
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (100) != expected external marks (50)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      },
+      {
+        "code": "CATALOG_NOTE",
+        "detail": "Verbatim spelling from official PDF table (typo for Python)."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

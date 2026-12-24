@@ -1,0 +1,112 @@
+{
+  "id": "uoc-2024-25__COM5CJ303",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5CJ303",
+  "normalizedCourseCode": "COM5CJ303",
+  "printedCourseCode": "COM5CJ303",
+  "altMinorCode": null,
+  "officialCourseTitle": "PRINCIPLES OF MARKETING",
+  "titleComparison": {
+    "syllabusHeaderTitle": "PRINCIPLES OF MARKETING",
+    "structureCatalogTitle": "Principles of Marketing",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "printedTypeOfCourse": "Major",
+  "specializationOrGroup": null,
+  "semester": 5,
+  "printedSemester": "V",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": null,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details per week per week per week Hours | 4 4 - 60",
+    "moduleHoursSum": null,
+    "openEndedHours": null
+  },
+  "prerequisites": "A basic understanding of marketing activities of businesses.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course aims to equip students with a comprehensive understanding of key marketing concepts, theories, and practice. It covers the key Course principles of marketing, including market analysis, consumer behaviour, product development, pricing strategies, promotion, and distribution.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop basic knowledge about the concepts, principles, tools and techniques of marketing Analyze consumer",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations/Quizzes/ Assignment/Seminar"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "behavior and decision- making processes to identify market opportunities and develop effective marketing strategies. Apply marketing",
+      "cognitiveLevel": "An Ap",
+      "knowledgeCategory": "C P",
+      "evaluationTools": "Examinations Assignment Role play Project Project"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "frameworks and models to analyze the competitive landscape and develop positioning strategies. Communicate",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "Case study Examination"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "marketing concepts, strategies, and recommendations effectively through written reports and oral presentations.",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "p",
+      "evaluationTools": "Project Case study Examination"
+    }
+  ],
+  "modules": [],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [],
+    "coEvaluationTools": [
+      "Examinations/Quizzes/ Assignment/Seminar",
+      "Examinations Assignment Role play Project Project",
+      "Case study Examination",
+      "Project Case study Examination"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [],
+    "sectionHeading": null
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 81,
+    "pdfPageEnd": 83,
+    "printedPageStart": 79,
+    "printedPageEnd": 81
+  },
+  "extractionQuality": {
+    "status": "incomplete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)",
+      "modules",
+      "references"
+    ],
+    "flags": [],
+    "needsManualReview": true
+  }
+}

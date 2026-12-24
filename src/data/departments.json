@@ -1,0 +1,3063 @@
+[
+  {
+    "id": "accounting",
+    "name": "Accounting & Finance",
+    "shortName": "Accounting & Finance",
+    "accent": "green",
+    "icon": "Calculator",
+    "coreTrack": true,
+    "shortDescription": "Records, checks and analyses a business's money across statutory accounting, FP&A, costing, and payroll.",
+    "overview": "Accounting & Finance forms the decision-making backbone of every enterprise. For B.Com undergraduates (including University of Calicut Financial Accounting, Cost Accounting, and Corporate Accounting tracks), this department opens direct paths into corporate accounts teams, CA/audit practices, FP&A desks, and manufacturing cost control.",
+    "importance": "Every organization relies on accurate financial reporting, cash flow visibility, and cost discipline to stay compliant with the Companies Act 2013, Ind AS, and tax authorities while guiding management capital allocation.",
+    "careerOpportunities": [
+      "Corporate Accounts Teams",
+      "Big 4 & Mid-Size CA Firms",
+      "FP&A & Treasury Desks",
+      "Manufacturing Cost Centers",
+      "Global Shared Service Centres"
+    ],
+    "highlights": [
+      "Highest campus hiring consistency for B.Com graduates",
+      "Direct bridge to CA, CMA, ACCA, and CFA",
+      "Strong blend of TallyPrime, Excel, and financial analysis"
+    ],
+    "demandOverview": "Steady year-round demand across SMEs, MNCs, and shared finance hubs; candidates who combine accounting rules with Excel & GST familiarity stand out.",
+    "dayInLife": {
+      "morning": "Review bank feeds, clear overnight payment approvals, and verify previous day's sales & purchase vouchers in TallyPrime or ERP.",
+      "midday": "Perform vendor/customer ledger reconciliations, prepare MIS variance tables, and resolve invoice discrepancies with operations.",
+      "afternoon": "Compute monthly TDS/GST workings, update depreciation/accrual schedules, and review cash flow forecasts with the Finance Manager.",
+      "endOfDay": "Lock daily journal batches, document open reconciliation items for tomorrow, and circulate the daily liquidity summary."
+    },
+    "responsibilities": {
+      "main": [
+        "Maintain accurate General Ledger, AP, and AR records",
+        "Prepare monthly Trial Balance, P&L, and Balance Sheet schedules",
+        "Ensure timely statutory TDS, PF/ESIC, and GST compliance"
+      ],
+      "daily": [
+        "Voucher verification and bank statement matching",
+        "Vendor invoice 3-way matching (PO + GRN + Invoice)",
+        "Handling employee reimbursement and petty cash entries"
+      ],
+      "expectations": [
+        "Zero tolerance for unverified postings",
+        "Adherence to month-end closing calendars (T+5)",
+        "Clear audit trail documentation"
+      ],
+      "industrySpecific": [
+        "Ind AS / AS compliance for corporate entities",
+        "Standard vs actual cost variance tracking in manufacturing",
+        "Working capital & ratio reporting for management"
+      ]
+    },
+    "technicalSkills": [
+      "Double-Entry Bookkeeping",
+      "Financial Statement Analysis",
+      "MS Excel (Pivot, XLOOKUP)",
+      "TallyPrime & ERP Basics",
+      "Cost & Variance Accounting"
+    ],
+    "softSkills": [
+      "Attention to Detail",
+      "Ethical Integrity",
+      "Analytical Reasoning",
+      "Time Management",
+      "Cross-Team Communication"
+    ],
+    "learningPath": [
+      {
+        "stage": "Beginner",
+        "skills": [
+          "Double-Entry Bookkeeping",
+          "Financial Statement Analysis"
+        ],
+        "exercises": "Review core B.Com concepts and complete starter exercises in Accounting & Finance.",
+        "resources": [
+          "University of Calicut B.Com Core Text",
+          "B.Com Career Lab Overview"
+        ],
+        "outcome": "Clear foundational terminology"
+      },
+      {
+        "stage": "Intermediate",
+        "skills": [
+          "MS Excel (Pivot, XLOOKUP)",
+          "TallyPrime & ERP Basics"
+        ],
+        "exercises": "Practise realistic calculations and error-spotting cases in Career Lab modules.",
+        "resources": [
+          "Department Labs",
+          "Official Provider Guides"
+        ],
+        "outcome": "Accurate workflow execution"
+      },
+      {
+        "stage": "Advanced",
+        "skills": [
+          "Cost & Variance Accounting",
+          "Attention to Detail"
+        ],
+        "exercises": "Handle multi-variable cases and interpret financial/operational trade-offs.",
+        "resources": [
+          "Company Library Case Studies",
+          "Certification Prep"
+        ],
+        "outcome": "Independent analysis"
+      },
+      {
+        "stage": "Job Ready",
+        "skills": [
+          "Ethical Integrity",
+          "Analytical Reasoning",
+          "Time Management"
+        ],
+        "exercises": "Complete all 10 interview Q&As and build a quantified project portfolio.",
+        "resources": [
+          "Interview Accordion",
+          "Resume & Internship Tracker"
+        ],
+        "outcome": "Ready for campus & entry interviews"
+      }
+    ],
+    "qualifications": [
+      "B.Com (Finance / Co-operation / Computer Applications)",
+      "Optional: CA Inter, CMA, ACCA, or CFA Level 1"
+    ],
+    "certificationIds": [
+      "ca-icai",
+      "cma-india",
+      "acca",
+      "cfa",
+      "gst-practitioner",
+      "tally-prime",
+      "ms-excel-pl300",
+      "sap-fico-cert"
+    ],
+    "roleIds": [
+      "accountant",
+      "accounts-executive",
+      "financial-analyst",
+      "finance-manager",
+      "investment-analyst",
+      "cost-accountant",
+      "bookkeeper-payroll"
+    ],
+    "roleCount": 7,
+    "labCount": 4,
+    "labIds": [
+      "accounting-journal-ledger",
+      "accounting-tax-workbench",
+      "accounting-ratio-analyzer",
+      "accounting-audit-challenge"
+    ],
+    "industrySectors": [
+      "IT & Shared Services",
+      "Manufacturing & Auto",
+      "FMCG & Retail",
+      "CA & Advisory Firms",
+      "Financial Services"
+    ],
+    "futureOpportunities": [
+      "Finance & Accounts Manager",
+      "FP&A Lead",
+      "Plant Cost Controller",
+      "Chief Financial Officer (CFO)"
+    ],
+    "salaryBands": {
+      "fresher": {
+        "min": 280000,
+        "max": 550000,
+        "label": "Fresher (0–2 years)"
+      },
+      "intermediate": {
+        "min": 550000,
+        "max": 1000000,
+        "label": "Intermediate (2–5 years)"
+      },
+      "experienced": {
+        "min": 1000000,
+        "max": 1800000,
+        "label": "Experienced (5–10 years)"
+      },
+      "senior": {
+        "min": 1800000,
+        "max": 3500000,
+        "label": "Senior (10+ years)"
+      },
+      "indicative": true,
+      "note": "Indicative sample ranges in INR per annum. Actual compensation varies significantly by city, company size, college/marks, certifications, and role scope."
+    },
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Foundation",
+        "summary": "Build strong University of Calicut B.Com fundamentals in Accounting & Finance and essential computer literacy.",
+        "tasks": [
+          "Master core B.Com semester papers related to Accounting & Finance.",
+          "Develop keyboard speed, MS Excel basics, and structured business writing.",
+          "Follow daily Indian business news (RBI, SEBI, GST Council, corporate earnings)."
+        ],
+        "outcomes": [
+          "Clear conceptual grip",
+          "Error-free spreadsheet hygiene",
+          "Academic readiness"
+        ]
+      },
+      {
+        "stage": 2,
+        "title": "Skill Development",
+        "summary": "Hands-on mastery of Double-Entry Bookkeeping, Financial Statement Analysis, MS Excel (Pivot, XLOOKUP), TallyPrime & ERP Basics, Cost & Variance Accounting and department workflows.",
+        "tasks": [
+          "Complete practical assignments inside Double-Entry Bookkeeping, Financial Statement Analysis, MS Excel (Pivot, XLOOKUP).",
+          "Practise inside B.Com Career Lab simulations until scoring 80%+ consistently.",
+          "Improve structured communication through mock presentations and group discussions."
+        ],
+        "outcomes": [
+          "Applied tool proficiency",
+          "Portfolio of practical lab outputs",
+          "Workplace confidence"
+        ]
+      },
+      {
+        "stage": 3,
+        "title": "Professional Preparation",
+        "summary": "Earn targeted credentials (TallyPrime, Advanced Excel, CA / CMA / ACCA / CFA) and complete real-world internships.",
+        "tasks": [
+          "Pursue relevant credential(s): TallyPrime, Advanced Excel, CA / CMA / ACCA / CFA.",
+          "Complete a 4–8 week internship or industry case study project.",
+          "Build an ATS-friendly one-page commerce resume quantifying project outcomes."
+        ],
+        "outcomes": [
+          "Verified skill proof",
+          "Internship experience",
+          "Interview-ready resume"
+        ]
+      },
+      {
+        "stage": 4,
+        "title": "Career Entry",
+        "summary": "Apply systematically, ace technical & HR interviews, and transition into full-time execution.",
+        "tasks": [
+          "Apply across campus placements, LinkedIn, job portals, and official exam portals.",
+          "Practise the 10 role/department interview Q&As aloud with STAR examples.",
+          "Build alumni & professional networks and seek constructive feedback after each interview."
+        ],
+        "outcomes": [
+          "Shortlists & offers",
+          "Smooth Day-1 onboarding",
+          "Long-term career trajectory"
+        ]
+      }
+    ],
+    "interviewQuestions": [
+      {
+        "question": "What is the Golden Rule of Accounting for Nominal, Real, and Personal accounts?",
+        "answer": "Personal: Debit the receiver, Credit the giver. Real: Debit what comes in, Credit what goes out. Nominal: Debit all expenses and losses, Credit all incomes and gains.",
+        "difficulty": "Beginner",
+        "skill": "Double-Entry Bookkeeping"
+      },
+      {
+        "question": "Why is Bank Reconciliation Statement (BRS) prepared at month-end?",
+        "answer": "BRS reconciles the cash book bank column balance with the bank passbook/statement to identify cheques issued not yet presented, cheques deposited not yet cleared, bank charges, or direct credits.",
+        "difficulty": "Beginner",
+        "skill": "Bank Reconciliation"
+      },
+      {
+        "question": "What is the difference between Capital Expenditure and Revenue Expenditure?",
+        "answer": "Capital expenditure acquires or upgrades long-term fixed assets generating multi-year benefits (shown on Balance Sheet), while revenue expenditure covers routine operating costs (charged to P&L).",
+        "difficulty": "Beginner",
+        "skill": "Accounting Principles"
+      },
+      {
+        "question": "How do Prepaid Expenses and Outstanding Expenses appear in final accounts?",
+        "answer": "Prepaid expenses are deducted from the respective expense in P&L and shown under Current Assets. Outstanding expenses are added to the expense in P&L and shown under Current Liabilities.",
+        "difficulty": "Beginner",
+        "skill": "Accrual Accounting"
+      },
+      {
+        "question": "What is 3-way matching in Accounts Payable?",
+        "answer": "It verifies consistency across the Purchase Order (quantity/price approved), Goods Receipt Note (actual quantity received), and Vendor Invoice before releasing payment.",
+        "difficulty": "Intermediate",
+        "skill": "AP Controls"
+      },
+      {
+        "question": "Explain the difference between Current Ratio and Quick Ratio.",
+        "answer": "Current Ratio = Current Assets / Current Liabilities. Quick Ratio excludes Inventory and Prepaid Expenses from Current Assets to test immediate short-term liquidity.",
+        "difficulty": "Intermediate",
+        "skill": "Financial Ratios"
+      },
+      {
+        "question": "What does a negative Cash Flow from Operating Activities alongside positive Net Profit indicate?",
+        "answer": "Profit may be tied up in rising Accounts Receivable, unsold Inventory, or non-cash gains, signaling potential working capital stress.",
+        "difficulty": "Intermediate",
+        "skill": "Cash Flow Analysis"
+      },
+      {
+        "question": "How do you compute Break-Even Point in units?",
+        "answer": "Break-Even Units = Total Fixed Costs / (Selling Price per unit − Variable Cost per unit), i.e., Fixed Costs divided by Contribution per unit.",
+        "difficulty": "Beginner",
+        "skill": "Cost Accounting"
+      },
+      {
+        "question": "What is the difference between TDS u/s 194C and 194J?",
+        "answer": "Section 194C covers contractor payments (1% for Individual/HUF, 2% for others), while Section 194J covers professional/technical fees (10% for professional services, 2% for technical services).",
+        "difficulty": "Intermediate",
+        "skill": "TDS Compliance"
+      },
+      {
+        "question": "Which Excel functions do you use most for financial reconciliations?",
+        "answer": "XLOOKUP or INDEX-MATCH to match invoice IDs across ledgers, SUMIFS for multi-criteria summaries, PivotTables for variance slicing, and IFERROR for clean dashboards.",
+        "difficulty": "Intermediate",
+        "skill": "MS Excel"
+      }
+    ],
+    "sourceLabel": "sample-data",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "banking",
+    "name": "Banking & Insurance",
+    "shortName": "Banking & Insurance",
+    "accent": "blue",
+    "icon": "Landmark",
+    "coreTrack": true,
+    "shortDescription": "Manages deposits, retail & MSME lending, CAMEL risk scoring, insurance pricing, and wealth advisory.",
+    "overview": "Banking & Insurance is one of India's largest recruiters of B.Com graduates across public-sector banks, private banks, NBFCs, life/general insurers, and wealth advisory firms. Students apply financial statements, customer suitability, and risk frameworks daily.",
+    "importance": "Banks and insurers mobilize household savings, fund MSME and infrastructure growth, manage payment rails (RTGS/NEFT/UPI), and protect families and businesses from financial shocks.",
+    "careerOpportunities": [
+      "Public & Private Sector Banks",
+      "NBFC Credit Desks",
+      "Life & General Insurance Companies",
+      "Mutual Fund & Wealth Advisory Firms"
+    ],
+    "highlights": [
+      "Combines quantitative credit/risk scoring with client advisory",
+      "Clear exam pathways (IBPS/SBI PO & Clerk) plus direct campus roles",
+      "High growth in wealth management & insurance underwriting"
+    ],
+    "demandOverview": "Consistent hiring across metro and Tier-2/3 branches; NISM V-A and IIBF DB&F certifications significantly strengthen campus applications.",
+    "dayInLife": {
+      "morning": "Review overnight NEFT/RTGS clearing queues, verify branch KYC exceptions, and scan the daily loan disbursement pipeline.",
+      "midday": "Appraise borrower ITRs, bank statements, and FOIR/CIBIL ratios or conduct portfolio checkups with priority banking clients.",
+      "afternoon": "Underwrite insurance/credit proposals, check LTV and collateral reports, and resolve customer UPI/cheque service requests.",
+      "endOfDay": "Reconcile teller vault & branch GL controls, log CRM follow-ups, and escalate AML/KYC red flags if detected."
+    },
+    "responsibilities": {
+      "main": [
+        "Evaluate borrower repayment capacity and creditworthiness",
+        "Ensure strict RBI KYC/AML and IRDAI suitability compliance",
+        "Advise clients on deposits, credit, protection, and mutual funds"
+      ],
+      "daily": [
+        "Checking CIBIL, FOIR, DSCR, and LTV ratios on loan files",
+        "Verifying PAN/OVD documents and clearing cheque batches",
+        "Reviewing policy proposals and risk loadings"
+      ],
+      "expectations": [
+        "Zero KYC or AML lapses",
+        "Transparent product suitability disclosures",
+        "Accurate cash and credit documentation"
+      ],
+      "industrySpecific": [
+        "CAMEL monitoring (Capital, Asset Quality, Management, Earnings, Liquidity)",
+        "NPA prevention via 30/60/90 DPD early warning alerts",
+        "Risk-adjusted insurance underwriting and asset allocation"
+      ]
+    },
+    "technicalSkills": [
+      "Credit Appraisal (FOIR/DSCR/LTV)",
+      "Banking Operations & Payment Rails",
+      "KYC / AML & PMLA Rules",
+      "Insurance Risk Principles",
+      "Mutual Funds & Asset Allocation"
+    ],
+    "softSkills": [
+      "Client Empathy & Trust",
+      "Ethical Fiduciary Judgment",
+      "Persuasive Communication",
+      "Stress Management",
+      "Analytical Precision"
+    ],
+    "learningPath": [
+      {
+        "stage": "Beginner",
+        "skills": [
+          "Credit Appraisal (FOIR/DSCR/LTV)",
+          "Banking Operations & Payment Rails"
+        ],
+        "exercises": "Review core B.Com concepts and complete starter exercises in Banking & Insurance.",
+        "resources": [
+          "University of Calicut B.Com Core Text",
+          "B.Com Career Lab Overview"
+        ],
+        "outcome": "Clear foundational terminology"
+      },
+      {
+        "stage": "Intermediate",
+        "skills": [
+          "KYC / AML & PMLA Rules",
+          "Insurance Risk Principles"
+        ],
+        "exercises": "Practise realistic calculations and error-spotting cases in Career Lab modules.",
+        "resources": [
+          "Department Labs",
+          "Official Provider Guides"
+        ],
+        "outcome": "Accurate workflow execution"
+      },
+      {
+        "stage": "Advanced",
+        "skills": [
+          "Mutual Funds & Asset Allocation",
+          "Client Empathy & Trust"
+        ],
+        "exercises": "Handle multi-variable cases and interpret financial/operational trade-offs.",
+        "resources": [
+          "Company Library Case Studies",
+          "Certification Prep"
+        ],
+        "outcome": "Independent analysis"
+      },
+      {
+        "stage": "Job Ready",
+        "skills": [
+          "Ethical Fiduciary Judgment",
+          "Persuasive Communication",
+          "Stress Management"
+        ],
+        "exercises": "Complete all 10 interview Q&As and build a quantified project portfolio.",
+        "resources": [
+          "Interview Accordion",
+          "Resume & Internship Tracker"
+        ],
+        "outcome": "Ready for campus & entry interviews"
+      }
+    ],
+    "qualifications": [
+      "B.Com Graduate (any specialization)",
+      "Optional: NISM Series V-A, IIBF DB&F / JAIIB, III Licentiate"
+    ],
+    "certificationIds": [
+      "cfa",
+      "nism-va",
+      "iibf-dbf",
+      "iii-licentiate",
+      "ssc-rbi-prep"
+    ],
+    "roleIds": [
+      "bank-po",
+      "bank-clerk",
+      "banking-executive",
+      "relationship-manager",
+      "credit-analyst",
+      "insurance-underwriter",
+      "insurance-advisor",
+      "wealth-advisor"
+    ],
+    "roleCount": 8,
+    "labCount": 5,
+    "labIds": [
+      "banking-loan-credit-risk",
+      "banking-camel-analyzer",
+      "banking-branch-operations",
+      "banking-underwriting-calculator",
+      "banking-wealth-portfolio-builder"
+    ],
+    "industrySectors": [
+      "Scheduled Commercial Banks",
+      "NBFCs & Housing Finance",
+      "Life & Health Insurers",
+      "AMCs & Wealth Boutiques"
+    ],
+    "futureOpportunities": [
+      "Branch Manager",
+      "Regional Credit Head",
+      "Chief Underwriting Officer",
+      "Private Banking Director"
+    ],
+    "salaryBands": {
+      "fresher": {
+        "min": 320000,
+        "max": 650000,
+        "label": "Fresher (0–2 years)"
+      },
+      "intermediate": {
+        "min": 650000,
+        "max": 1300000,
+        "label": "Intermediate (2–5 years)"
+      },
+      "experienced": {
+        "min": 1300000,
+        "max": 2200000,
+        "label": "Experienced (5–10 years)"
+      },
+      "senior": {
+        "min": 2200000,
+        "max": 4000000,
+        "label": "Senior (10+ years)"
+      },
+      "indicative": true,
+      "note": "Indicative sample ranges in INR per annum. Actual compensation varies significantly by city, company size, college/marks, certifications, and role scope."
+    },
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Foundation",
+        "summary": "Build strong University of Calicut B.Com fundamentals in Banking & Insurance and essential computer literacy.",
+        "tasks": [
+          "Master core B.Com semester papers related to Banking & Insurance.",
+          "Develop keyboard speed, MS Excel basics, and structured business writing.",
+          "Follow daily Indian business news (RBI, SEBI, GST Council, corporate earnings)."
+        ],
+        "outcomes": [
+          "Clear conceptual grip",
+          "Error-free spreadsheet hygiene",
+          "Academic readiness"
+        ]
+      },
+      {
+        "stage": 2,
+        "title": "Skill Development",
+        "summary": "Hands-on mastery of Credit Appraisal (FOIR/DSCR/LTV), Banking Operations & Payment Rails, KYC / AML & PMLA Rules, Insurance Risk Principles, Mutual Funds & Asset Allocation and department workflows.",
+        "tasks": [
+          "Complete practical assignments inside Credit Appraisal (FOIR/DSCR/LTV), Banking Operations & Payment Rails, KYC / AML & PMLA Rules.",
+          "Practise inside B.Com Career Lab simulations until scoring 80%+ consistently.",
+          "Improve structured communication through mock presentations and group discussions."
+        ],
+        "outcomes": [
+          "Applied tool proficiency",
+          "Portfolio of practical lab outputs",
+          "Workplace confidence"
+        ]
+      },
+      {
+        "stage": 3,
+        "title": "Professional Preparation",
+        "summary": "Earn targeted credentials (NISM Series V-A, IIBF DB&F, III Licentiate, IBPS PO) and complete real-world internships.",
+        "tasks": [
+          "Pursue relevant credential(s): NISM Series V-A, IIBF DB&F, III Licentiate, IBPS PO.",
+          "Complete a 4–8 week internship or industry case study project.",
+          "Build an ATS-friendly one-page commerce resume quantifying project outcomes."
+        ],
+        "outcomes": [
+          "Verified skill proof",
+          "Internship experience",
+          "Interview-ready resume"
+        ]
+      },
+      {
+        "stage": 4,
+        "title": "Career Entry",
+        "summary": "Apply systematically, ace technical & HR interviews, and transition into full-time execution.",
+        "tasks": [
+          "Apply across campus placements, LinkedIn, job portals, and official exam portals.",
+          "Practise the 10 role/department interview Q&As aloud with STAR examples.",
+          "Build alumni & professional networks and seek constructive feedback after each interview."
+        ],
+        "outcomes": [
+          "Shortlists & offers",
+          "Smooth Day-1 onboarding",
+          "Long-term career trajectory"
+        ]
+      }
+    ],
+    "interviewQuestions": [
+      {
+        "question": "What is FOIR and why do banks track it while sanctioning loans?",
+        "answer": "FOIR (Fixed Obligation to Income Ratio) equals Total Monthly EMIs divided by Net Monthly Income. Banks generally cap FOIR around 45–55% to ensure borrowers retain adequate cash for living expenses.",
+        "difficulty": "Beginner",
+        "skill": "Credit Appraisal"
+      },
+      {
+        "question": "Explain the CAMEL framework used to evaluate banks.",
+        "answer": "CAMEL stands for Capital Adequacy (CAR), Asset Quality (GNPA/NNPA), Management efficiency, Earnings (ROA, NIM), and Liquidity (CASA, Credit-Deposit ratio).",
+        "difficulty": "Intermediate",
+        "skill": "Banking Ratios"
+      },
+      {
+        "question": "When does a loan become a Non-Performing Asset (NPA) under RBI norms?",
+        "answer": "When interest or principal installment remains overdue for more than 90 days (90+ DPD) in term loans or out-of-order in cash credit accounts.",
+        "difficulty": "Beginner",
+        "skill": "Asset Quality"
+      },
+      {
+        "question": "What is the difference between NEFT, RTGS, and IMPS?",
+        "answer": "NEFT settles retail transfers in half-hourly batches 24x7 with no minimum; RTGS settles high-value transactions (>= ₹2,00,000) instantly on a gross basis; IMPS provides instant 24x7 interbank transfers up to ₹5,00,000.",
+        "difficulty": "Beginner",
+        "skill": "Payment Systems"
+      },
+      {
+        "question": "Why is splitting ₹4,90,000 cash into ten ₹49,000 deposits a compliance red flag?",
+        "answer": "It is called structuring or smurfing—deliberately staying below the ₹50,000 PAN/CTR reporting threshold—and requires AML escalation and potential Suspicious Transaction Report (STR) filing.",
+        "difficulty": "Intermediate",
+        "skill": "KYC & AML"
+      },
+      {
+        "question": "What does DSCR tell a corporate credit analyst?",
+        "answer": "Debt-Service Coverage Ratio (Cash Available for Debt Service / Principal + Interest) measures whether business cash flows comfortably cover debt repayments; lenders typically prefer >= 1.25x.",
+        "difficulty": "Intermediate",
+        "skill": "Corporate Credit"
+      },
+      {
+        "question": "Explain the insurance principle of Uberrimae Fidei (Utmost Good Faith).",
+        "answer": "Both the proposer and insurer must disclose all material facts truthfully (e.g., smoking habits, pre-existing illnesses) because concealed risk invalidates fair pricing.",
+        "difficulty": "Beginner",
+        "skill": "Insurance Underwriting"
+      },
+      {
+        "question": "What is Rupee Cost Averaging in a Mutual Fund SIP?",
+        "answer": "Investing a fixed amount regularly buys more units when market NAV is low and fewer when NAV is high, lowering the average cost per unit over time.",
+        "difficulty": "Beginner",
+        "skill": "Wealth Advisory"
+      },
+      {
+        "question": "Why is CASA ratio important for a commercial bank?",
+        "answer": "Current Account & Savings Account (CASA) deposits carry zero or low interest cost, reducing the bank's cost of funds and supporting healthier Net Interest Margins (NIM).",
+        "difficulty": "Intermediate",
+        "skill": "Banking Ratios"
+      },
+      {
+        "question": "How would you advise a 65-year-old retiree asking for 100% small-cap equity allocation?",
+        "answer": "Fiduciary suitability prioritizes capital preservation and predictable income in retirement; explain volatility risk and suggest a conservative mix like SCSS, high-rated debt, and limited equity only if risk appetite permits.",
+        "difficulty": "Intermediate",
+        "skill": "Client Suitability"
+      }
+    ],
+    "sourceLabel": "sample-data",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "taxation",
+    "name": "Taxation",
+    "shortName": "Taxation & GST",
+    "accent": "green",
+    "icon": "FileSpreadsheet",
+    "coreTrack": false,
+    "shortDescription": "Specializes in GST filings, GSTR-2B ITC reconciliation, TDS compliance, and Income Tax planning.",
+    "overview": "Taxation has evolved into a technology-driven, high-compliance specialty in India following GST implementation, faceless income tax assessments, and automated AIS/GSTR-2B matching. B.Com graduates with strong tax fundamentals quickly become indispensable in CA offices and corporate tax teams.",
+    "importance": "Accurate indirect and direct tax compliance prevents heavy interest, late fees, and Section 17(5)/40(a)(ia) disallowances while optimizing working capital through timely Input Tax Credit claims.",
+    "careerOpportunities": [
+      "Tax Advisory & CA Practices",
+      "Corporate Direct & Indirect Tax Teams",
+      "GST Suvidha & E-Invoicing Firms",
+      "Independent GST Practitioner (after eligibility)"
+    ],
+    "highlights": [
+      "Direct alignment with University of Calicut Income Tax & GST papers",
+      "Strong entry-level hiring across SMEs and tax consultancies",
+      "Clear progression to Tax Manager and CA/LL.B specialization"
+    ],
+    "demandOverview": "High recurring monthly demand around GST (11th/20th) and quarterly TDS deadlines (24Q/26Q).",
+    "dayInLife": {
+      "morning": "Check CBIC/CBDT portal updates, download clients' GSTR-2B auto-drafted statements, and flag supplier non-filers.",
+      "midday": "Reconcile purchase registers against GSTR-2B, compute eligible vs blocked ITC u/s 17(5), and prepare GSTR-1/3B summaries.",
+      "afternoon": "Calculate monthly TDS deductions (194C, 194J, 194I, 192), prepare Old vs New Regime tax projections, and draft notice replies.",
+      "endOfDay": "Verify challan payments (PMT-06 / ITNS 281), archive acknowledgement receipts, and update the compliance calendar."
+    },
+    "responsibilities": {
+      "main": [
+        "Prepare and verify GSTR-1, GSTR-3B, and annual GSTR-9/9C workings",
+        "Compute advance tax, TDS returns, and individual/corporate ITRs",
+        "Reconcile Form 26AS, AIS, and TIS with accounting books"
+      ],
+      "daily": [
+        "Checking HSN/SAC codes and GST tax rates on invoices",
+        "Verifying place-of-supply rules (CGST+SGST vs IGST)",
+        "Tracking TDS deduction thresholds on vendor bills"
+      ],
+      "expectations": [
+        "100% deadline adherence to avoid statutory interest/penalties",
+        "Exact reconciliation between Tally/ERP and GSTN portal",
+        "Ethical tax planning strictly within law"
+      ],
+      "industrySpecific": [
+        "E-invoicing and e-Way bill compliance for B2B goods movement",
+        "Section 115BAC New Regime vs Old Regime comparisons",
+        "Transfer pricing & cross-border withholding awareness in MNCs"
+      ]
+    },
+    "technicalSkills": [
+      "CGST/IGST & Place of Supply Rules",
+      "GSTR-2B ITC Reconciliation",
+      "Income Tax Slabs (Old & New Regime)",
+      "TDS Sections & Challans",
+      "MS Excel & TallyPrime GST"
+    ],
+    "softSkills": [
+      "Statutory Reading Comprehension",
+      "Precision Under Deadlines",
+      "Client Advisory Clarity",
+      "Documentation Discipline",
+      "Problem Solving"
+    ],
+    "learningPath": [
+      {
+        "stage": "Beginner",
+        "skills": [
+          "CGST/IGST & Place of Supply Rules",
+          "GSTR-2B ITC Reconciliation"
+        ],
+        "exercises": "Review core B.Com concepts and complete starter exercises in Taxation & GST.",
+        "resources": [
+          "University of Calicut B.Com Core Text",
+          "B.Com Career Lab Overview"
+        ],
+        "outcome": "Clear foundational terminology"
+      },
+      {
+        "stage": "Intermediate",
+        "skills": [
+          "Income Tax Slabs (Old & New Regime)",
+          "TDS Sections & Challans"
+        ],
+        "exercises": "Practise realistic calculations and error-spotting cases in Career Lab modules.",
+        "resources": [
+          "Department Labs",
+          "Official Provider Guides"
+        ],
+        "outcome": "Accurate workflow execution"
+      },
+      {
+        "stage": "Advanced",
+        "skills": [
+          "MS Excel & TallyPrime GST",
+          "Statutory Reading Comprehension"
+        ],
+        "exercises": "Handle multi-variable cases and interpret financial/operational trade-offs.",
+        "resources": [
+          "Company Library Case Studies",
+          "Certification Prep"
+        ],
+        "outcome": "Independent analysis"
+      },
+      {
+        "stage": "Job Ready",
+        "skills": [
+          "Precision Under Deadlines",
+          "Client Advisory Clarity",
+          "Documentation Discipline"
+        ],
+        "exercises": "Complete all 10 interview Q&As and build a quantified project portfolio.",
+        "resources": [
+          "Interview Accordion",
+          "Resume & Internship Tracker"
+        ],
+        "outcome": "Ready for campus & entry interviews"
+      }
+    ],
+    "qualifications": [
+      "B.Com Graduate",
+      "Optional: GST Practitioner Certification, CA / LL.B Tax Specialization"
+    ],
+    "certificationIds": [
+      "ca-icai",
+      "gst-practitioner",
+      "tally-prime"
+    ],
+    "roleIds": [
+      "tax-gst-executive",
+      "tax-consultant",
+      "gst-practitioner",
+      "tax-analyst"
+    ],
+    "roleCount": 4,
+    "labCount": 2,
+    "labIds": [
+      "accounting-tax-workbench",
+      "accounting-journal-ledger"
+    ],
+    "industrySectors": [
+      "CA & Tax Consulting Firms",
+      "E-Commerce & Retail",
+      "Manufacturing & Logistics",
+      "IT & MNC Tax Teams"
+    ],
+    "futureOpportunities": [
+      "Indirect Tax Manager",
+      "Direct Tax Specialist",
+      "GST Practitioner",
+      "Corporate Tax Head"
+    ],
+    "salaryBands": {
+      "fresher": {
+        "min": 300000,
+        "max": 600000,
+        "label": "Fresher (0–2 years)"
+      },
+      "intermediate": {
+        "min": 600000,
+        "max": 1200000,
+        "label": "Intermediate (2–5 years)"
+      },
+      "experienced": {
+        "min": 1200000,
+        "max": 2200000,
+        "label": "Experienced (5–10 years)"
+      },
+      "senior": {
+        "min": 2200000,
+        "max": 3800000,
+        "label": "Senior (10+ years)"
+      },
+      "indicative": true,
+      "note": "Indicative sample ranges in INR per annum. Actual compensation varies significantly by city, company size, college/marks, certifications, and role scope."
+    },
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Foundation",
+        "summary": "Build strong University of Calicut B.Com fundamentals in Taxation & GST and essential computer literacy.",
+        "tasks": [
+          "Master core B.Com semester papers related to Taxation & GST.",
+          "Develop keyboard speed, MS Excel basics, and structured business writing.",
+          "Follow daily Indian business news (RBI, SEBI, GST Council, corporate earnings)."
+        ],
+        "outcomes": [
+          "Clear conceptual grip",
+          "Error-free spreadsheet hygiene",
+          "Academic readiness"
+        ]
+      },
+      {
+        "stage": 2,
+        "title": "Skill Development",
+        "summary": "Hands-on mastery of CGST/IGST & Place of Supply Rules, GSTR-2B ITC Reconciliation, Income Tax Slabs (Old & New Regime), TDS Sections & Challans, MS Excel & TallyPrime GST and department workflows.",
+        "tasks": [
+          "Complete practical assignments inside CGST/IGST & Place of Supply Rules, GSTR-2B ITC Reconciliation, Income Tax Slabs (Old & New Regime).",
+          "Practise inside B.Com Career Lab simulations until scoring 80%+ consistently.",
+          "Improve structured communication through mock presentations and group discussions."
+        ],
+        "outcomes": [
+          "Applied tool proficiency",
+          "Portfolio of practical lab outputs",
+          "Workplace confidence"
+        ]
+      },
+      {
+        "stage": 3,
+        "title": "Professional Preparation",
+        "summary": "Earn targeted credentials (GST Practitioner Certification, TallyPrime GST, CA Inter) and complete real-world internships.",
+        "tasks": [
+          "Pursue relevant credential(s): GST Practitioner Certification, TallyPrime GST, CA Inter.",
+          "Complete a 4–8 week internship or industry case study project.",
+          "Build an ATS-friendly one-page commerce resume quantifying project outcomes."
+        ],
+        "outcomes": [
+          "Verified skill proof",
+          "Internship experience",
+          "Interview-ready resume"
+        ]
+      },
+      {
+        "stage": 4,
+        "title": "Career Entry",
+        "summary": "Apply systematically, ace technical & HR interviews, and transition into full-time execution.",
+        "tasks": [
+          "Apply across campus placements, LinkedIn, job portals, and official exam portals.",
+          "Practise the 10 role/department interview Q&As aloud with STAR examples.",
+          "Build alumni & professional networks and seek constructive feedback after each interview."
+        ],
+        "outcomes": [
+          "Shortlists & offers",
+          "Smooth Day-1 onboarding",
+          "Long-term career trajectory"
+        ]
+      }
+    ],
+    "interviewQuestions": [
+      {
+        "question": "When do you charge CGST + SGST versus IGST on an invoice?",
+        "answer": "Intra-state supplies (supplier and place of supply in the same state) attract equal CGST and SGST. Inter-state supplies or imports attract IGST.",
+        "difficulty": "Beginner",
+        "skill": "GST Basics"
+      },
+      {
+        "question": "What is the purpose of GSTR-2B?",
+        "answer": "GSTR-2B is an auto-drafted static monthly ITC statement generated from suppliers' GSTR-1/IFF filings, indicating eligible and ineligible Input Tax Credit for the recipient.",
+        "difficulty": "Beginner",
+        "skill": "ITC Reconciliation"
+      },
+      {
+        "question": "Name three items where Input Tax Credit is blocked under Section 17(5) of CGST Act.",
+        "answer": "Food and beverages / outdoor catering, club memberships, and motor vehicles for passenger transport (seating <= 13) unless used for specified taxable supplies.",
+        "difficulty": "Intermediate",
+        "skill": "GST Law"
+      },
+      {
+        "question": "What is the Standard Deduction under New Tax Regime (Sec 115BAC) for salaried taxpayers in FY 2024-25?",
+        "answer": "₹75,000 for salaried employees and pensioners (enhanced from ₹50,000 in Union Budget 2024).",
+        "difficulty": "Beginner",
+        "skill": "Income Tax"
+      },
+      {
+        "question": "What happens if an organization fails to deduct TDS on a ₹60,000 professional fee u/s 194J?",
+        "answer": "30% of the expense is disallowed in computing business taxable income u/s 40(a)(ia), plus interest u/s 201(1A) and penalty exposure.",
+        "difficulty": "Intermediate",
+        "skill": "TDS Compliance"
+      },
+      {
+        "question": "Explain the order of utilizing IGST Input Tax Credit.",
+        "answer": "IGST ITC must first be completely exhausted against IGST output liability; any remaining IGST credit can then be set off against CGST and SGST in any order.",
+        "difficulty": "Intermediate",
+        "skill": "ITC Set-Off"
+      },
+      {
+        "question": "What is the difference between Form 26AS and AIS?",
+        "answer": "Form 26AS primarily shows TDS/TCS and tax paid, whereas the Annual Information Statement (AIS) provides a comprehensive view including interest, dividends, securities trades, and high-value transactions.",
+        "difficulty": "Intermediate",
+        "skill": "Direct Tax"
+      },
+      {
+        "question": "When is an E-Way Bill generally required for movement of goods?",
+        "answer": "For inter-state movement of goods where consignment value exceeds ₹50,000 (subject to state-specific intra-state rules and notified exemptions).",
+        "difficulty": "Beginner",
+        "skill": "E-Way Bill"
+      },
+      {
+        "question": "What is Reverse Charge Mechanism (RCM) under GST?",
+        "answer": "Under RCM, the liability to pay GST shifts from the supplier to the recipient of goods/services (e.g., Goods Transport Agency or legal services from an advocate).",
+        "difficulty": "Intermediate",
+        "skill": "GST Compliance"
+      },
+      {
+        "question": "How is Health & Education Cess calculated on Income Tax?",
+        "answer": "It is levied at 4% on the total Income Tax payable (after rebate u/s 87A and surcharge, if applicable).",
+        "difficulty": "Beginner",
+        "skill": "Tax Computation"
+      }
+    ],
+    "sourceLabel": "sample-data",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "auditing",
+    "name": "Auditing",
+    "shortName": "Auditing & Assurance",
+    "accent": "green",
+    "icon": "ShieldCheck",
+    "coreTrack": false,
+    "shortDescription": "Examines financial records, internal controls, and evidence to detect errors, misstatements, and fraud risks.",
+    "overview": "Auditing protects stakeholder trust by independently verifying whether financial statements give a true and fair view. B.Com students studying Auditing & Corporate Governance build skills applicable across statutory audit teams, internal audit departments, Big 4 assurance centres, and forensic reviews.",
+    "importance": "Auditors catch errors of principle, unrecorded liabilities, revenue cut-off manipulations, and weak internal controls before they damage investors, lenders, or regulators.",
+    "careerOpportunities": [
+      "Big 4 Global Assurance Centres",
+      "Statutory Audit Firms",
+      "Corporate Internal Audit Teams",
+      "Risk & Compliance Consulting"
+    ],
+    "highlights": [
+      "High exposure to diverse industries early in your career",
+      "Develops sharp analytical skepticism and Ind AS mastery",
+      "Strong pathway to CA, ACCA, and CIA"
+    ],
+    "demandOverview": "Strong seasonal & year-round demand across statutory audits, internal SOX/IFC testing, and forensic compliance.",
+    "dayInLife": {
+      "morning": "Plan daily audit testing samples, check Trial Balance movements against prior year, and list open PBC (Prepared By Client) requests.",
+      "midday": "Perform vouching of purchase/expense invoices, test cut-off sales around March 31, and interview process owners on internal controls.",
+      "afternoon": "Document audit working papers, quantify misstatement impacts, and review inventory count or fixed asset verification sheets.",
+      "endOfDay": "Update the audit issue tracker, flag potential CARO or IFC exceptions to the Senior Auditor, and sign off completed workpapers."
+    },
+    "responsibilities": {
+      "main": [
+        "Execute vouching, verification, and substantive analytical procedures",
+        "Test Internal Financial Controls (IFC) across P2P, O2C, and Payroll",
+        "Draft clear audit observations with risk, criteria, and recommendation"
+      ],
+      "daily": [
+        "Tracing ledger entries to original supporting vouchers",
+        "Checking statutory approvals, TDS deductions, and capitalization rules",
+        "Maintaining indexed audit working papers"
+      ],
+      "expectations": [
+        "Professional skepticism and independence",
+        "Evidence-backed findings only",
+        "Confidentiality of client financial records"
+      ],
+      "industrySpecific": [
+        "CARO 2020 statutory reporting checks",
+        "Inventory physical verification & NRV testing",
+        "IT general controls & ERP access segregation reviews"
+      ]
+    },
+    "technicalSkills": [
+      "Vouching & Verification",
+      "Error Classification (Omission/Principle/Commission)",
+      "Internal Controls & Sampling",
+      "Ind AS / Companies Act Basics",
+      "Excel Audit Analytics"
+    ],
+    "softSkills": [
+      "Professional Skepticism",
+      "Objectivity & Ethics",
+      "Structured Documentation",
+      "Tactful Inquiry",
+      "Critical Thinking"
+    ],
+    "learningPath": [
+      {
+        "stage": "Beginner",
+        "skills": [
+          "Vouching & Verification",
+          "Error Classification (Omission/Principle/Commission)"
+        ],
+        "exercises": "Review core B.Com concepts and complete starter exercises in Auditing & Assurance.",
+        "resources": [
+          "University of Calicut B.Com Core Text",
+          "B.Com Career Lab Overview"
+        ],
+        "outcome": "Clear foundational terminology"
+      },
+      {
+        "stage": "Intermediate",
+        "skills": [
+          "Internal Controls & Sampling",
+          "Ind AS / Companies Act Basics"
+        ],
+        "exercises": "Practise realistic calculations and error-spotting cases in Career Lab modules.",
+        "resources": [
+          "Department Labs",
+          "Official Provider Guides"
+        ],
+        "outcome": "Accurate workflow execution"
+      },
+      {
+        "stage": "Advanced",
+        "skills": [
+          "Excel Audit Analytics",
+          "Professional Skepticism"
+        ],
+        "exercises": "Handle multi-variable cases and interpret financial/operational trade-offs.",
+        "resources": [
+          "Company Library Case Studies",
+          "Certification Prep"
+        ],
+        "outcome": "Independent analysis"
+      },
+      {
+        "stage": "Job Ready",
+        "skills": [
+          "Objectivity & Ethics",
+          "Structured Documentation",
+          "Tactful Inquiry"
+        ],
+        "exercises": "Complete all 10 interview Q&As and build a quantified project portfolio.",
+        "resources": [
+          "Interview Accordion",
+          "Resume & Internship Tracker"
+        ],
+        "outcome": "Ready for campus & entry interviews"
+      }
+    ],
+    "qualifications": [
+      "B.Com Graduate",
+      "Optional: CA Articleship / Inter, ACCA, Certified Internal Auditor (CIA)"
+    ],
+    "certificationIds": [
+      "ca-icai",
+      "acca",
+      "tally-prime"
+    ],
+    "roleIds": [
+      "junior-auditor",
+      "internal-auditor",
+      "external-auditor",
+      "audit-assistant"
+    ],
+    "roleCount": 4,
+    "labCount": 3,
+    "labIds": [
+      "accounting-audit-challenge",
+      "accounting-journal-ledger",
+      "accounting-ratio-analyzer"
+    ],
+    "industrySectors": [
+      "Audit & Assurance Firms",
+      "Banking & Financial Services",
+      "Manufacturing & PSU Audits",
+      "Global Capability Centres (GCCs)"
+    ],
+    "futureOpportunities": [
+      "Senior Audit Associate",
+      "Internal Audit Manager",
+      "Risk Assurance Lead",
+      "Partner / Chief Audit Executive"
+    ],
+    "salaryBands": {
+      "fresher": {
+        "min": 320000,
+        "max": 650000,
+        "label": "Fresher (0–2 years)"
+      },
+      "intermediate": {
+        "min": 650000,
+        "max": 1300000,
+        "label": "Intermediate (2–5 years)"
+      },
+      "experienced": {
+        "min": 1300000,
+        "max": 2400000,
+        "label": "Experienced (5–10 years)"
+      },
+      "senior": {
+        "min": 2400000,
+        "max": 4200000,
+        "label": "Senior (10+ years)"
+      },
+      "indicative": true,
+      "note": "Indicative sample ranges in INR per annum. Actual compensation varies significantly by city, company size, college/marks, certifications, and role scope."
+    },
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Foundation",
+        "summary": "Build strong University of Calicut B.Com fundamentals in Auditing & Assurance and essential computer literacy.",
+        "tasks": [
+          "Master core B.Com semester papers related to Auditing & Assurance.",
+          "Develop keyboard speed, MS Excel basics, and structured business writing.",
+          "Follow daily Indian business news (RBI, SEBI, GST Council, corporate earnings)."
+        ],
+        "outcomes": [
+          "Clear conceptual grip",
+          "Error-free spreadsheet hygiene",
+          "Academic readiness"
+        ]
+      },
+      {
+        "stage": 2,
+        "title": "Skill Development",
+        "summary": "Hands-on mastery of Vouching & Verification, Error Classification (Omission/Principle/Commission), Internal Controls & Sampling, Ind AS / Companies Act Basics, Excel Audit Analytics and department workflows.",
+        "tasks": [
+          "Complete practical assignments inside Vouching & Verification, Error Classification (Omission/Principle/Commission), Internal Controls & Sampling.",
+          "Practise inside B.Com Career Lab simulations until scoring 80%+ consistently.",
+          "Improve structured communication through mock presentations and group discussions."
+        ],
+        "outcomes": [
+          "Applied tool proficiency",
+          "Portfolio of practical lab outputs",
+          "Workplace confidence"
+        ]
+      },
+      {
+        "stage": 3,
+        "title": "Professional Preparation",
+        "summary": "Earn targeted credentials (CA Inter, ACCA, TallyPrime, Excel Audit Techniques) and complete real-world internships.",
+        "tasks": [
+          "Pursue relevant credential(s): CA Inter, ACCA, TallyPrime, Excel Audit Techniques.",
+          "Complete a 4–8 week internship or industry case study project.",
+          "Build an ATS-friendly one-page commerce resume quantifying project outcomes."
+        ],
+        "outcomes": [
+          "Verified skill proof",
+          "Internship experience",
+          "Interview-ready resume"
+        ]
+      },
+      {
+        "stage": 4,
+        "title": "Career Entry",
+        "summary": "Apply systematically, ace technical & HR interviews, and transition into full-time execution.",
+        "tasks": [
+          "Apply across campus placements, LinkedIn, job portals, and official exam portals.",
+          "Practise the 10 role/department interview Q&As aloud with STAR examples.",
+          "Build alumni & professional networks and seek constructive feedback after each interview."
+        ],
+        "outcomes": [
+          "Shortlists & offers",
+          "Smooth Day-1 onboarding",
+          "Long-term career trajectory"
+        ]
+      }
+    ],
+    "interviewQuestions": [
+      {
+        "question": "What is the difference between Vouching and Verification?",
+        "answer": "Vouching checks documentary evidence supporting day-to-day P&L/ledger transactions, whereas Verification confirms the physical existence, ownership, and valuation of Balance Sheet assets and liabilities.",
+        "difficulty": "Beginner",
+        "skill": "Audit Procedures"
+      },
+      {
+        "question": "Give an example of an Error of Principle.",
+        "answer": "Booking ₹6,50,000 paid for a delivery van under Vehicle Repair Expense instead of capitalizing it under Fixed Assets—Trial Balance still tallies, but profit and assets are misstated.",
+        "difficulty": "Beginner",
+        "skill": "Error Detection"
+      },
+      {
+        "question": "Does a tallied Trial Balance guarantee error-free books?",
+        "answer": "No. Errors of complete omission, compensating errors, errors of commission in the wrong personal account, and errors of principle leave the Trial Balance balanced.",
+        "difficulty": "Beginner",
+        "skill": "Trial Balance Audit"
+      },
+      {
+        "question": "What is Cut-Off Testing in sales and purchases?",
+        "answer": "Checking transactions recorded just before and after year-end (e.g., March 28–April 3) against dispatch/GRN dates to verify revenue and expenses are booked in the correct financial year.",
+        "difficulty": "Intermediate",
+        "skill": "Substantive Testing"
+      },
+      {
+        "question": "Explain Segregation of Duties (SoD) with an example.",
+        "answer": "Splitting incompatible tasks across different staff—for instance, the person who creates a vendor master record should not approve invoices or release bank payments.",
+        "difficulty": "Intermediate",
+        "skill": "Internal Controls"
+      },
+      {
+        "question": "What is Audit Sampling and when is it used?",
+        "answer": "Testing fewer than 100% of items in a population (using monetary unit, random, or stratified sampling) to draw an objective conclusion about the entire population efficiently.",
+        "difficulty": "Intermediate",
+        "skill": "Audit Sampling"
+      },
+      {
+        "question": "How should an auditor test for unrecorded liabilities at year-end?",
+        "answer": "Inspect bank payments and vendor invoices received in April–May after the balance sheet date to check if any relate to goods/services consumed before March 31.",
+        "difficulty": "Intermediate",
+        "skill": "Balance Sheet Audit"
+      },
+      {
+        "question": "What is CARO 2020?",
+        "answer": "Companies (Auditor's Report) Order 2020 issued under Section 143(11) of the Companies Act 2013, requiring statutory auditors to report on specific matters like fixed assets, inventory, loans, and statutory dues.",
+        "difficulty": "Intermediate",
+        "skill": "Statutory Compliance"
+      },
+      {
+        "question": "Why is Materiality important in planning an audit?",
+        "answer": "Materiality sets the threshold above which misstatements could influence economic decisions of financial statement users, focusing audit effort on high-risk balances.",
+        "difficulty": "Intermediate",
+        "skill": "Audit Planning"
+      },
+      {
+        "question": "What is the difference between Internal Audit and External (Statutory) Audit?",
+        "answer": "Internal Audit is an ongoing management/board appraisal of internal controls, risk, and efficiency, whereas External Audit is a statutory independent examination of financial statements for shareholders.",
+        "difficulty": "Beginner",
+        "skill": "Governance"
+      }
+    ],
+    "sourceLabel": "sample-data",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "hr-management",
+    "name": "Human Resource Management",
+    "shortName": "HR Management",
+    "accent": "orange",
+    "icon": "Users",
+    "coreTrack": false,
+    "shortDescription": "Manages talent acquisition, fair resume screening, onboarding, statutory payroll, and people analytics.",
+    "overview": "Human Resource Management blends people empathy with commercial compliance. B.Com graduates who understand both communication and payroll/labour laws (EPF, ESIC, Gratuity, Professional Tax) are highly valued across IT, retail, banking, and manufacturing HR teams.",
+    "importance": "Hiring the right talent, maintaining bias-free selection practices, paying employees accurately on time, and tracking attrition directly protect company culture, productivity, and statutory compliance.",
+    "careerOpportunities": [
+      "Corporate Talent Acquisition Teams",
+      "HR Operations & Payroll Shared Services",
+      "Recruitment Agencies",
+      "People Analytics Desks"
+    ],
+    "highlights": [
+      "Low barrier to entry with strong communication & Excel skills",
+      "Combines recruitment with statutory payroll execution",
+      "Clear growth to HR Business Partner (HRBP) and People Lead"
+    ],
+    "demandOverview": "Active entry-level hiring across IT services, BFSI, healthcare, and growing D2C startups.",
+    "dayInLife": {
+      "morning": "Screen incoming applications in the ATS against objective JD criteria and schedule hiring manager interviews.",
+      "midday": "Conduct initial HR screening calls, coordinate background verification, and guide new joiners through Day-1 onboarding.",
+      "afternoon": "Validate attendance logs, overtime, PF/ESIC deductions, and salary changes before the monthly payroll freeze.",
+      "endOfDay": "Update hiring funnel metrics (time-to-fill, offer acceptance), respond to employee queries, and prepare weekly HR MIS."
+    },
+    "responsibilities": {
+      "main": [
+        "Execute end-to-end recruitment from JD intake to offer rollout",
+        "Process accurate monthly payroll and statutory PF/ESIC/PT/TDS filings",
+        "Support employee engagement, appraisals, and HR policy compliance"
+      ],
+      "daily": [
+        "Shortlisting resumes strictly on job-relevant skills",
+        "Coordinating interview panels and candidate feedback",
+        "Maintaining clean employee master data and leave records"
+      ],
+      "expectations": [
+        "Strictly fair, non-discriminatory hiring decisions",
+        "100% confidentiality of salary and employee records",
+        "Respectful candidate and employee communication"
+      ],
+      "industrySpecific": [
+        "Campus hiring drives and high-volume BFSI/IT onboarding",
+        "Shop-floor ESIC/overtime compliance in manufacturing",
+        "Attrition and cost-per-hire dashboards in corporate HR"
+      ]
+    },
+    "technicalSkills": [
+      "Resume Screening & ATS Workflows",
+      "Statutory Payroll (PF, ESIC, PT, Gratuity)",
+      "HR Metrics (Attrition, Time-to-Hire)",
+      "MS Excel & Pivot Reporting",
+      "Labour Law Awareness"
+    ],
+    "softSkills": [
+      "Active Listening",
+      "Unbiased Judgment",
+      "Empathetic Communication",
+      "Conflict Resolution",
+      "Stakeholder Coordination"
+    ],
+    "learningPath": [
+      {
+        "stage": "Beginner",
+        "skills": [
+          "Resume Screening & ATS Workflows",
+          "Statutory Payroll (PF, ESIC, PT, Gratuity)"
+        ],
+        "exercises": "Review core B.Com concepts and complete starter exercises in HR Management.",
+        "resources": [
+          "University of Calicut B.Com Core Text",
+          "B.Com Career Lab Overview"
+        ],
+        "outcome": "Clear foundational terminology"
+      },
+      {
+        "stage": "Intermediate",
+        "skills": [
+          "HR Metrics (Attrition, Time-to-Hire)",
+          "MS Excel & Pivot Reporting"
+        ],
+        "exercises": "Practise realistic calculations and error-spotting cases in Career Lab modules.",
+        "resources": [
+          "Department Labs",
+          "Official Provider Guides"
+        ],
+        "outcome": "Accurate workflow execution"
+      },
+      {
+        "stage": "Advanced",
+        "skills": [
+          "Labour Law Awareness",
+          "Active Listening"
+        ],
+        "exercises": "Handle multi-variable cases and interpret financial/operational trade-offs.",
+        "resources": [
+          "Company Library Case Studies",
+          "Certification Prep"
+        ],
+        "outcome": "Independent analysis"
+      },
+      {
+        "stage": "Job Ready",
+        "skills": [
+          "Unbiased Judgment",
+          "Empathetic Communication",
+          "Conflict Resolution"
+        ],
+        "exercises": "Complete all 10 interview Q&As and build a quantified project portfolio.",
+        "resources": [
+          "Interview Accordion",
+          "Resume & Internship Tracker"
+        ],
+        "outcome": "Ready for campus & entry interviews"
+      }
+    ],
+    "qualifications": [
+      "B.Com Graduate",
+      "Optional: SHRM-CP Prep, Diploma in Labour Laws & Payroll, MBA HR"
+    ],
+    "certificationIds": [
+      "shrm-hr"
+    ],
+    "roleIds": [
+      "hr-executive",
+      "talent-acquisition-specialist",
+      "hr-analyst"
+    ],
+    "roleCount": 3,
+    "labCount": 1,
+    "labIds": [
+      "corporate-resume-payroll"
+    ],
+    "industrySectors": [
+      "IT & Consulting",
+      "BFSI & Insurance",
+      "Retail & E-Commerce",
+      "Manufacturing Plants"
+    ],
+    "futureOpportunities": [
+      "Talent Acquisition Lead",
+      "Payroll & Compliance Manager",
+      "HR Business Partner",
+      "Head of People Operations"
+    ],
+    "salaryBands": {
+      "fresher": {
+        "min": 280000,
+        "max": 550000,
+        "label": "Fresher (0–2 years)"
+      },
+      "intermediate": {
+        "min": 550000,
+        "max": 1100000,
+        "label": "Intermediate (2–5 years)"
+      },
+      "experienced": {
+        "min": 1100000,
+        "max": 2000000,
+        "label": "Experienced (5–10 years)"
+      },
+      "senior": {
+        "min": 2000000,
+        "max": 3500000,
+        "label": "Senior (10+ years)"
+      },
+      "indicative": true,
+      "note": "Indicative sample ranges in INR per annum. Actual compensation varies significantly by city, company size, college/marks, certifications, and role scope."
+    },
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Foundation",
+        "summary": "Build strong University of Calicut B.Com fundamentals in HR Management and essential computer literacy.",
+        "tasks": [
+          "Master core B.Com semester papers related to HR Management.",
+          "Develop keyboard speed, MS Excel basics, and structured business writing.",
+          "Follow daily Indian business news (RBI, SEBI, GST Council, corporate earnings)."
+        ],
+        "outcomes": [
+          "Clear conceptual grip",
+          "Error-free spreadsheet hygiene",
+          "Academic readiness"
+        ]
+      },
+      {
+        "stage": 2,
+        "title": "Skill Development",
+        "summary": "Hands-on mastery of Resume Screening & ATS Workflows, Statutory Payroll (PF, ESIC, PT, Gratuity), HR Metrics (Attrition, Time-to-Hire), MS Excel & Pivot Reporting, Labour Law Awareness and department workflows.",
+        "tasks": [
+          "Complete practical assignments inside Resume Screening & ATS Workflows, Statutory Payroll (PF, ESIC, PT, Gratuity), HR Metrics (Attrition, Time-to-Hire).",
+          "Practise inside B.Com Career Lab simulations until scoring 80%+ consistently.",
+          "Improve structured communication through mock presentations and group discussions."
+        ],
+        "outcomes": [
+          "Applied tool proficiency",
+          "Portfolio of practical lab outputs",
+          "Workplace confidence"
+        ]
+      },
+      {
+        "stage": 3,
+        "title": "Professional Preparation",
+        "summary": "Earn targeted credentials (SHRM-CP Foundations, Payroll Compliance Diploma, Excel) and complete real-world internships.",
+        "tasks": [
+          "Pursue relevant credential(s): SHRM-CP Foundations, Payroll Compliance Diploma, Excel.",
+          "Complete a 4–8 week internship or industry case study project.",
+          "Build an ATS-friendly one-page commerce resume quantifying project outcomes."
+        ],
+        "outcomes": [
+          "Verified skill proof",
+          "Internship experience",
+          "Interview-ready resume"
+        ]
+      },
+      {
+        "stage": 4,
+        "title": "Career Entry",
+        "summary": "Apply systematically, ace technical & HR interviews, and transition into full-time execution.",
+        "tasks": [
+          "Apply across campus placements, LinkedIn, job portals, and official exam portals.",
+          "Practise the 10 role/department interview Q&As aloud with STAR examples.",
+          "Build alumni & professional networks and seek constructive feedback after each interview."
+        ],
+        "outcomes": [
+          "Shortlists & offers",
+          "Smooth Day-1 onboarding",
+          "Long-term career trajectory"
+        ]
+      }
+    ],
+    "interviewQuestions": [
+      {
+        "question": "What is the difference between CTC and Net Take-Home Pay?",
+        "answer": "CTC (Cost to Company) includes gross salary plus employer contributions like employer PF, gratuity, and insurance. Net Take-Home Pay is Gross Monthly Earnings minus employee PF, Professional Tax, ESIC, and TDS.",
+        "difficulty": "Beginner",
+        "skill": "Payroll Basics"
+      },
+      {
+        "question": "How do you ensure resume screening stays fair and free of bias?",
+        "answer": "Evaluate candidates strictly against objective job-related requirements (skills, relevant experience, education, notice period, budget) and never filter by age, gender, religion, marital status, or region.",
+        "difficulty": "Beginner",
+        "skill": "Fair Hiring"
+      },
+      {
+        "question": "What are the standard EPF and ESIC contribution rates in India?",
+        "answer": "EPF is generally 12% employee + 12% employer (on Basic + DA up to statutory ceiling). ESIC (for eligible wages <= ₹21,000/month) is 0.75% employee + 3.25% employer.",
+        "difficulty": "Intermediate",
+        "skill": "Statutory Compliance"
+      },
+      {
+        "question": "Explain what an Applicant Tracking System (ATS) does.",
+        "answer": "An ATS centralizes job postings, collects resumes, tracks candidate interview stages, logs panel feedback, and generates recruitment funnel metrics.",
+        "difficulty": "Beginner",
+        "skill": "HR Tools"
+      },
+      {
+        "question": "How do you calculate monthly Attrition Rate?",
+        "answer": "Attrition Rate (%) = (Number of employee separations during the period / Average headcount during the period) × 100.",
+        "difficulty": "Intermediate",
+        "skill": "HR Analytics"
+      },
+      {
+        "question": "When does an employee generally qualify for statutory Gratuity?",
+        "answer": "Under the Payment of Gratuity Act, an employee generally becomes eligible after completing 5 years of continuous service (with exceptions in case of death or disablement).",
+        "difficulty": "Intermediate",
+        "skill": "Labour Compliance"
+      },
+      {
+        "question": "How would you handle a strong candidate whose expected CTC is 25% above budget?",
+        "answer": "Verify budget flexibility with the hiring manager, explain the total compensation package (learning, incentives, benefits) transparently, and evaluate alternate aligned candidates if the gap cannot be bridged.",
+        "difficulty": "Intermediate",
+        "skill": "Negotiation"
+      },
+      {
+        "question": "What documents are typically collected during Day-1 onboarding?",
+        "answer": "Identity & address proof (PAN, Aadhaar), educational certificates, previous relieving/experience letters, bank details for payroll, and PF/UAN nomination forms.",
+        "difficulty": "Beginner",
+        "skill": "Onboarding"
+      },
+      {
+        "question": "What is the difference between Recruitment and Talent Acquisition?",
+        "answer": "Recruitment focuses on filling immediate open vacancies, while Talent Acquisition is a long-term strategic approach covering employer branding, talent pipelines, and workforce planning.",
+        "difficulty": "Intermediate",
+        "skill": "Talent Strategy"
+      },
+      {
+        "question": "Why should HR and Finance reconcile payroll registers before salary payout?",
+        "answer": "To verify attendance/LOP deductions, new joiner/exit pro-rata pay, statutory TDS/PF accuracy, and bank transfer totals, preventing costly payout errors.",
+        "difficulty": "Beginner",
+        "skill": "Payroll Controls"
+      }
+    ],
+    "sourceLabel": "sample-data",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "marketing-sales",
+    "name": "Marketing & Sales",
+    "shortName": "Marketing & Sales",
+    "accent": "orange",
+    "icon": "Megaphone",
+    "coreTrack": false,
+    "shortDescription": "Drives customer acquisition, digital ad ROI, B2B sales pipelines, and brand revenue growth.",
+    "overview": "Marketing & Sales sits at the revenue engine of business. Modern B.Com graduates combine persuasive communication with unit-economics math (CAC, LTV, CTR, ROAS, conversion rates) across digital agencies, D2C brands, SaaS sales, and FMCG distribution.",
+    "importance": "Without predictable customer acquisition and strong B2B/B2C revenue conversion, even the best product or financial model cannot grow sustainably.",
+    "careerOpportunities": [
+      "Performance Marketing Agencies",
+      "B2B SaaS & Enterprise Sales",
+      "FMCG & Consumer Brand Teams",
+      "D2C Growth & E-Commerce Brands"
+    ],
+    "highlights": [
+      "Fastest performance-based career acceleration",
+      "Free industry credentials (Google Skillshop, Meta Blueprint)",
+      "Combines storytelling with measurable ROI analytics"
+    ],
+    "demandOverview": "Strong hiring in digital marketing, B2B inside sales, and marketplace growth roles across startups and established brands.",
+    "dayInLife": {
+      "morning": "Check overnight ad campaign CPC, CTR, and ROAS dashboards or review prioritized CRM leads for daily outreach.",
+      "midday": "Conduct B2B discovery calls, handle pricing objections with ROI calculations, or launch A/B creative tests on Google/Meta.",
+      "afternoon": "Update CRM deal stages, build client proposal decks, and analyze cohort conversion drops on landing pages.",
+      "endOfDay": "Reconcile daily ad spend vs revenue, forecast monthly quota gap, and plan next-day follow-ups."
+    },
+    "responsibilities": {
+      "main": [
+        "Generate and qualify leads across digital and outbound channels",
+        "Optimize ad spend toward target CAC and ROAS thresholds",
+        "Manage CRM sales pipelines from discovery to deal closure"
+      ],
+      "daily": [
+        "Running keyword/audience optimization and creative tests",
+        "Calling prospects and tailoring value propositions",
+        "Tracking funnel conversion rates and pipeline hygiene"
+      ],
+      "expectations": [
+        "Data-backed campaign decisions, not guesswork",
+        "Consultative, honest customer communication",
+        "Consistent quota and ROI accountability"
+      ],
+      "industrySpecific": [
+        "B2B enterprise BANT qualification and contract renewals",
+        "D2C marketplace ROAS and RTO management",
+        "FMCG trade promotions and distributor margins"
+      ]
+    },
+    "technicalSkills": [
+      "Digital Ads (Google & Meta)",
+      "Funnel Math (CTR, CAC, ROAS, LTV)",
+      "CRM Pipeline Management",
+      "Market & Competitor Research",
+      "Excel & GA4 Analytics"
+    ],
+    "softSkills": [
+      "Active Listening",
+      "Persuasion & Objection Handling",
+      "Creative Storytelling",
+      "Resilience",
+      "Negotiation"
+    ],
+    "learningPath": [
+      {
+        "stage": "Beginner",
+        "skills": [
+          "Digital Ads (Google & Meta)",
+          "Funnel Math (CTR, CAC, ROAS, LTV)"
+        ],
+        "exercises": "Review core B.Com concepts and complete starter exercises in Marketing & Sales.",
+        "resources": [
+          "University of Calicut B.Com Core Text",
+          "B.Com Career Lab Overview"
+        ],
+        "outcome": "Clear foundational terminology"
+      },
+      {
+        "stage": "Intermediate",
+        "skills": [
+          "CRM Pipeline Management",
+          "Market & Competitor Research"
+        ],
+        "exercises": "Practise realistic calculations and error-spotting cases in Career Lab modules.",
+        "resources": [
+          "Department Labs",
+          "Official Provider Guides"
+        ],
+        "outcome": "Accurate workflow execution"
+      },
+      {
+        "stage": "Advanced",
+        "skills": [
+          "Excel & GA4 Analytics",
+          "Active Listening"
+        ],
+        "exercises": "Handle multi-variable cases and interpret financial/operational trade-offs.",
+        "resources": [
+          "Company Library Case Studies",
+          "Certification Prep"
+        ],
+        "outcome": "Independent analysis"
+      },
+      {
+        "stage": "Job Ready",
+        "skills": [
+          "Persuasion & Objection Handling",
+          "Creative Storytelling",
+          "Resilience"
+        ],
+        "exercises": "Complete all 10 interview Q&As and build a quantified project portfolio.",
+        "resources": [
+          "Interview Accordion",
+          "Resume & Internship Tracker"
+        ],
+        "outcome": "Ready for campus & entry interviews"
+      }
+    ],
+    "qualifications": [
+      "B.Com Graduate",
+      "Optional: Google Ads & GA4 Certification, Meta Blueprint, HubSpot Sales"
+    ],
+    "certificationIds": [
+      "ms-excel-pl300",
+      "google-digital-mktg",
+      "meta-blueprint"
+    ],
+    "roleIds": [
+      "digital-marketing-executive",
+      "marketing-analyst",
+      "sales-executive"
+    ],
+    "roleCount": 3,
+    "labCount": 3,
+    "labIds": [
+      "corporate-sales-crm",
+      "tech-campaign-roi",
+      "tech-ecommerce-operations"
+    ],
+    "industrySectors": [
+      "Digital Agencies",
+      "D2C & E-Commerce",
+      "B2B SaaS & Tech",
+      "FMCG & Retail"
+    ],
+    "futureOpportunities": [
+      "Performance Marketing Manager",
+      "Account Manager / BDM",
+      "Head of Growth",
+      "Chief Revenue Officer"
+    ],
+    "salaryBands": {
+      "fresher": {
+        "min": 300000,
+        "max": 650000,
+        "label": "Fresher (0–2 years)"
+      },
+      "intermediate": {
+        "min": 650000,
+        "max": 1400000,
+        "label": "Intermediate (2–5 years)"
+      },
+      "experienced": {
+        "min": 1400000,
+        "max": 2500000,
+        "label": "Experienced (5–10 years)"
+      },
+      "senior": {
+        "min": 2500000,
+        "max": 4500000,
+        "label": "Senior (10+ years)"
+      },
+      "indicative": true,
+      "note": "Indicative sample ranges in INR per annum. Actual compensation varies significantly by city, company size, college/marks, certifications, and role scope."
+    },
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Foundation",
+        "summary": "Build strong University of Calicut B.Com fundamentals in Marketing & Sales and essential computer literacy.",
+        "tasks": [
+          "Master core B.Com semester papers related to Marketing & Sales.",
+          "Develop keyboard speed, MS Excel basics, and structured business writing.",
+          "Follow daily Indian business news (RBI, SEBI, GST Council, corporate earnings)."
+        ],
+        "outcomes": [
+          "Clear conceptual grip",
+          "Error-free spreadsheet hygiene",
+          "Academic readiness"
+        ]
+      },
+      {
+        "stage": 2,
+        "title": "Skill Development",
+        "summary": "Hands-on mastery of Digital Ads (Google & Meta), Funnel Math (CTR, CAC, ROAS, LTV), CRM Pipeline Management, Market & Competitor Research, Excel & GA4 Analytics and department workflows.",
+        "tasks": [
+          "Complete practical assignments inside Digital Ads (Google & Meta), Funnel Math (CTR, CAC, ROAS, LTV), CRM Pipeline Management.",
+          "Practise inside B.Com Career Lab simulations until scoring 80%+ consistently.",
+          "Improve structured communication through mock presentations and group discussions."
+        ],
+        "outcomes": [
+          "Applied tool proficiency",
+          "Portfolio of practical lab outputs",
+          "Workplace confidence"
+        ]
+      },
+      {
+        "stage": 3,
+        "title": "Professional Preparation",
+        "summary": "Earn targeted credentials (Google Ads Skillshop, Meta Blueprint, HubSpot Sales) and complete real-world internships.",
+        "tasks": [
+          "Pursue relevant credential(s): Google Ads Skillshop, Meta Blueprint, HubSpot Sales.",
+          "Complete a 4–8 week internship or industry case study project.",
+          "Build an ATS-friendly one-page commerce resume quantifying project outcomes."
+        ],
+        "outcomes": [
+          "Verified skill proof",
+          "Internship experience",
+          "Interview-ready resume"
+        ]
+      },
+      {
+        "stage": 4,
+        "title": "Career Entry",
+        "summary": "Apply systematically, ace technical & HR interviews, and transition into full-time execution.",
+        "tasks": [
+          "Apply across campus placements, LinkedIn, job portals, and official exam portals.",
+          "Practise the 10 role/department interview Q&As aloud with STAR examples.",
+          "Build alumni & professional networks and seek constructive feedback after each interview."
+        ],
+        "outcomes": [
+          "Shortlists & offers",
+          "Smooth Day-1 onboarding",
+          "Long-term career trajectory"
+        ]
+      }
+    ],
+    "interviewQuestions": [
+      {
+        "question": "What is the difference between MQL and SQL?",
+        "answer": "An MQL (Marketing Qualified Lead) has shown engagement with marketing content, while an SQL (Sales Qualified Lead) has been vetted against buying criteria like Budget, Authority, Need, and Timeline (BANT).",
+        "difficulty": "Beginner",
+        "skill": "CRM Funnel"
+      },
+      {
+        "question": "How do you calculate ROAS and Break-Even ROAS?",
+        "answer": "ROAS = Revenue from Ads / Ad Spend. Break-Even ROAS = 1 / Gross Margin %. For example, with a 40% gross margin, Break-Even ROAS is 2.5x.",
+        "difficulty": "Intermediate",
+        "skill": "Marketing ROI"
+      },
+      {
+        "question": "What is CAC and why should CAC stay well below Customer Lifetime Value (LTV)?",
+        "answer": "CAC (Customer Acquisition Cost) is Total Sales & Marketing Spend divided by New Customers Acquired. A healthy business typically targets LTV >= 3× CAC so acquisition pays back profitably.",
+        "difficulty": "Intermediate",
+        "skill": "Unit Economics"
+      },
+      {
+        "question": "How do you respond when a B2B prospect says your product is 15% costlier than a competitor?",
+        "answer": "Acknowledge the concern without rushing to discount; quantify Total Cost of Ownership—show how time savings, accuracy, or lower error penalties deliver net ROI exceeding the 15% price difference.",
+        "difficulty": "Intermediate",
+        "skill": "Objection Handling"
+      },
+      {
+        "question": "Explain CTR vs Conversion Rate.",
+        "answer": "CTR (Clicks / Impressions) measures ad relevance and click appeal; Conversion Rate (Orders or Leads / Clicks) measures how effectively the landing page and offer convert visitors.",
+        "difficulty": "Beginner",
+        "skill": "Performance Metrics"
+      },
+      {
+        "question": "What does the BANT framework stand for in B2B sales?",
+        "answer": "Budget (can they afford it?), Authority (are we talking to the decision-maker?), Need (is there an urgent business pain?), and Timeline (when do they plan to buy?).",
+        "difficulty": "Beginner",
+        "skill": "B2B Discovery"
+      },
+      {
+        "question": "Why is weighted pipeline forecasting better than summing raw deal values?",
+        "answer": "Multiplying each deal's value by its stage win probability (e.g., Lead 15%, Demo 40%, Negotiation 75%) produces a realistic revenue forecast instead of over-optimistic totals.",
+        "difficulty": "Intermediate",
+        "skill": "Sales Forecasting"
+      },
+      {
+        "question": "If Search Ads have higher CPC than Social Ads, when can Search still deliver better ROI?",
+        "answer": "Search captures active buyer intent, often producing a much higher conversion rate that lowers final CAC and yields higher ROAS despite higher CPC.",
+        "difficulty": "Intermediate",
+        "skill": "Channel Planning"
+      },
+      {
+        "question": "What is A/B testing in digital marketing?",
+        "answer": "Splitting traffic randomly between two variants (A and B) differing in one element (headline, creative, CTA) to measure statistically which performs better.",
+        "difficulty": "Beginner",
+        "skill": "Campaign Optimization"
+      },
+      {
+        "question": "What makes a good cold email or outreach pitch?",
+        "answer": "Brief personalization tied to the prospect's business context, one clear value outcome backed by proof, and a low-friction next step (such as a 15-minute review).",
+        "difficulty": "Beginner",
+        "skill": "Outbound Sales"
+      }
+    ],
+    "sourceLabel": "sample-data",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "corporate",
+    "name": "Corporate & Business Management",
+    "shortName": "Business Management",
+    "accent": "orange",
+    "icon": "Briefcase",
+    "coreTrack": true,
+    "shortDescription": "Coordinates business operations, management projects, stakeholder SLAs, and entrepreneurial growth.",
+    "overview": "Corporate & Business Management equips B.Com graduates to become versatile problem-solvers across operations, business analysis, management trainee rotations, B2B growth, and startup building. It rewards cross-functional thinking across finance, people, processes, and customers.",
+    "importance": "Strong execution turns strategy into reliable delivery—eliminating operational bottlenecks, safeguarding SLAs, and aligning teams around measurable KPIs.",
+    "careerOpportunities": [
+      "Corporate Operations & Strategy Desks",
+      "Management Trainee Programs",
+      "Business Consulting & PMO",
+      "Startup Founder's Office & Venture Teams"
+    ],
+    "highlights": [
+      "Ideal launchpad toward MBA or general management leadership",
+      "High cross-functional visibility with leadership teams",
+      "Develops process improvement and analytical decision-making"
+    ],
+    "demandOverview": "Steady demand for Management Trainees, Operations Executives, and Business Analysts across BFSI, logistics, SaaS, and retail.",
+    "dayInLife": {
+      "morning": "Review daily operational SLA dashboards, flag delayed tickets or bottlenecks, and run a quick team stand-up.",
+      "midday": "Analyze process turnaround times (TAT) in Excel, coordinate between finance, sales, and delivery teams, and update SOPs.",
+      "afternoon": "Present weekly KPI progress to managers, evaluate vendor/partner escalations, and model unit economics for new initiatives.",
+      "endOfDay": "Close open action items, publish the daily MIS summary, and prioritize next-day operational risks."
+    },
+    "responsibilities": {
+      "main": [
+        "Monitor operational KPIs, turnaround times, and service-level agreements",
+        "Identify workflow bottlenecks and document Standard Operating Procedures",
+        "Support cross-functional projects, budgeting, and leadership MIS"
+      ],
+      "daily": [
+        "Tracking SLA adherence and resolving operational escalations",
+        "Coordinating between sales, warehouse, and finance teams",
+        "Maintaining clean trackers and executive summaries"
+      ],
+      "expectations": [
+        "Ownership mindset and proactive issue escalation",
+        "Data-backed process recommendations",
+        "Calm coordination across stakeholders"
+      ],
+      "industrySpecific": [
+        "Lean Six Sigma DMAIC improvement in manufacturing/ops",
+        "Unit economics & burn tracking in startup founder offices",
+        "Enterprise B2B onboarding SLAs in SaaS & services"
+      ]
+    },
+    "technicalSkills": [
+      "Process Mapping & SOPs",
+      "MIS & Excel Dashboards",
+      "Unit Economics & KPIs",
+      "Project Coordination",
+      "Basic Finance & Budgeting"
+    ],
+    "softSkills": [
+      "Leadership & Ownership",
+      "Structured Problem-Solving",
+      "Stakeholder Alignment",
+      "Adaptability",
+      "Clear Presentation"
+    ],
+    "learningPath": [
+      {
+        "stage": "Beginner",
+        "skills": [
+          "Process Mapping & SOPs",
+          "MIS & Excel Dashboards"
+        ],
+        "exercises": "Review core B.Com concepts and complete starter exercises in Business Management.",
+        "resources": [
+          "University of Calicut B.Com Core Text",
+          "B.Com Career Lab Overview"
+        ],
+        "outcome": "Clear foundational terminology"
+      },
+      {
+        "stage": "Intermediate",
+        "skills": [
+          "Unit Economics & KPIs",
+          "Project Coordination"
+        ],
+        "exercises": "Practise realistic calculations and error-spotting cases in Career Lab modules.",
+        "resources": [
+          "Department Labs",
+          "Official Provider Guides"
+        ],
+        "outcome": "Accurate workflow execution"
+      },
+      {
+        "stage": "Advanced",
+        "skills": [
+          "Basic Finance & Budgeting",
+          "Leadership & Ownership"
+        ],
+        "exercises": "Handle multi-variable cases and interpret financial/operational trade-offs.",
+        "resources": [
+          "Company Library Case Studies",
+          "Certification Prep"
+        ],
+        "outcome": "Independent analysis"
+      },
+      {
+        "stage": "Job Ready",
+        "skills": [
+          "Structured Problem-Solving",
+          "Stakeholder Alignment",
+          "Adaptability"
+        ],
+        "exercises": "Complete all 10 interview Q&As and build a quantified project portfolio.",
+        "resources": [
+          "Interview Accordion",
+          "Resume & Internship Tracker"
+        ],
+        "outcome": "Ready for campus & entry interviews"
+      }
+    ],
+    "qualifications": [
+      "B.Com Graduate",
+      "Optional: Lean Six Sigma Yellow/Green Belt, Google Project Management, MBA"
+    ],
+    "certificationIds": [
+      "cma-india",
+      "google-digital-mktg",
+      "shrm-hr",
+      "cips-scm"
+    ],
+    "roleIds": [
+      "business-analyst",
+      "operations-executive",
+      "management-trainee",
+      "bde",
+      "startup-founder"
+    ],
+    "roleCount": 5,
+    "labCount": 3,
+    "labIds": [
+      "corporate-resume-payroll",
+      "corporate-sales-crm",
+      "corporate-inventory-cash-cycle"
+    ],
+    "industrySectors": [
+      "Conglomerates & MNCs",
+      "Tech & D2C Startups",
+      "BFSI Operations",
+      "Consulting & BPO"
+    ],
+    "futureOpportunities": [
+      "Assistant Operations Manager",
+      "Business Unit Manager",
+      "Founder / Entrepreneur",
+      "Chief Operating Officer"
+    ],
+    "salaryBands": {
+      "fresher": {
+        "min": 300000,
+        "max": 620000,
+        "label": "Fresher (0–2 years)"
+      },
+      "intermediate": {
+        "min": 620000,
+        "max": 1300000,
+        "label": "Intermediate (2–5 years)"
+      },
+      "experienced": {
+        "min": 1300000,
+        "max": 2400000,
+        "label": "Experienced (5–10 years)"
+      },
+      "senior": {
+        "min": 2400000,
+        "max": 4500000,
+        "label": "Senior (10+ years)"
+      },
+      "indicative": true,
+      "note": "Indicative sample ranges in INR per annum. Actual compensation varies significantly by city, company size, college/marks, certifications, and role scope."
+    },
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Foundation",
+        "summary": "Build strong University of Calicut B.Com fundamentals in Business Management and essential computer literacy.",
+        "tasks": [
+          "Master core B.Com semester papers related to Business Management.",
+          "Develop keyboard speed, MS Excel basics, and structured business writing.",
+          "Follow daily Indian business news (RBI, SEBI, GST Council, corporate earnings)."
+        ],
+        "outcomes": [
+          "Clear conceptual grip",
+          "Error-free spreadsheet hygiene",
+          "Academic readiness"
+        ]
+      },
+      {
+        "stage": 2,
+        "title": "Skill Development",
+        "summary": "Hands-on mastery of Process Mapping & SOPs, MIS & Excel Dashboards, Unit Economics & KPIs, Project Coordination, Basic Finance & Budgeting and department workflows.",
+        "tasks": [
+          "Complete practical assignments inside Process Mapping & SOPs, MIS & Excel Dashboards, Unit Economics & KPIs.",
+          "Practise inside B.Com Career Lab simulations until scoring 80%+ consistently.",
+          "Improve structured communication through mock presentations and group discussions."
+        ],
+        "outcomes": [
+          "Applied tool proficiency",
+          "Portfolio of practical lab outputs",
+          "Workplace confidence"
+        ]
+      },
+      {
+        "stage": 3,
+        "title": "Professional Preparation",
+        "summary": "Earn targeted credentials (Lean Six Sigma Belt, Google Project Management, Excel MIS) and complete real-world internships.",
+        "tasks": [
+          "Pursue relevant credential(s): Lean Six Sigma Belt, Google Project Management, Excel MIS.",
+          "Complete a 4–8 week internship or industry case study project.",
+          "Build an ATS-friendly one-page commerce resume quantifying project outcomes."
+        ],
+        "outcomes": [
+          "Verified skill proof",
+          "Internship experience",
+          "Interview-ready resume"
+        ]
+      },
+      {
+        "stage": 4,
+        "title": "Career Entry",
+        "summary": "Apply systematically, ace technical & HR interviews, and transition into full-time execution.",
+        "tasks": [
+          "Apply across campus placements, LinkedIn, job portals, and official exam portals.",
+          "Practise the 10 role/department interview Q&As aloud with STAR examples.",
+          "Build alumni & professional networks and seek constructive feedback after each interview."
+        ],
+        "outcomes": [
+          "Shortlists & offers",
+          "Smooth Day-1 onboarding",
+          "Long-term career trajectory"
+        ]
+      }
+    ],
+    "interviewQuestions": [
+      {
+        "question": "What is an SLA and why do operations teams monitor TAT closely?",
+        "answer": "An SLA (Service Level Agreement) defines committed delivery timelines and quality standards; tracking TAT (Turnaround Time) prevents breaches, penalties, and customer churn.",
+        "difficulty": "Beginner",
+        "skill": "Operations KPIs"
+      },
+      {
+        "question": "Explain Lean Six Sigma's DMAIC cycle.",
+        "answer": "DMAIC stands for Define (the problem), Measure (current baseline), Analyze (root causes), Improve (implement fixes), and Control (sustain gains).",
+        "difficulty": "Intermediate",
+        "skill": "Process Improvement"
+      },
+      {
+        "question": "What is a Standard Operating Procedure (SOP) and when should it be updated?",
+        "answer": "An SOP is a step-by-step documented workflow ensuring consistent execution. It should be updated whenever tools, policies, compliance rules, or process bottlenecks change.",
+        "difficulty": "Beginner",
+        "skill": "Process Documentation"
+      },
+      {
+        "question": "How would you handle a sudden 2x spike in customer support or dispatch delays?",
+        "answer": "Triage urgent orders first, identify the bottleneck stage (capacity, stock, or system), reallocate cross-trained staff temporarily, communicate revised ETAs proactively, and fix the root cause post-peak.",
+        "difficulty": "Intermediate",
+        "skill": "Escalation Handling"
+      },
+      {
+        "question": "What is Unit Economics in a business or startup?",
+        "answer": "Measuring revenue and variable costs on a per-unit or per-customer basis (Contribution Margin vs CAC) to prove each sale creates positive value before scaling.",
+        "difficulty": "Intermediate",
+        "skill": "Business Strategy"
+      },
+      {
+        "question": "How do you prioritize tasks when five managers mark their requests 'urgent'?",
+        "answer": "Assess impact on customer SLAs, revenue, and compliance deadlines, communicate realistic timelines transparently, and escalate genuine resource conflicts early.",
+        "difficulty": "Beginner",
+        "skill": "Time Management"
+      },
+      {
+        "question": "What is the difference between Efficiency and Effectiveness?",
+        "answer": "Effectiveness is doing the right things to achieve the target goal; Efficiency is doing them with minimum wasted time, cost, and resources.",
+        "difficulty": "Beginner",
+        "skill": "Management Concepts"
+      },
+      {
+        "question": "Why is Root Cause Analysis (5 Whys) preferred over quick workarounds?",
+        "answer": "Workarounds mask symptoms temporarily, while asking 'Why?' iteratively uncovers the underlying systemic flaw so the error does not recur.",
+        "difficulty": "Intermediate",
+        "skill": "Problem-Solving"
+      },
+      {
+        "question": "What metrics would you put on a weekly Operations Executive MIS dashboard?",
+        "answer": "Order/ticket volume, on-time SLA %, average TAT, defect/rework rate, cost per unit, and top 3 recurring bottleneck reasons.",
+        "difficulty": "Intermediate",
+        "skill": "MIS Reporting"
+      },
+      {
+        "question": "Why does a Management Trainee benefit from cross-departmental rotations?",
+        "answer": "Rotating across finance, sales, supply chain, and HR builds holistic commercial judgment on how decisions in one team affect cash flow and customers elsewhere.",
+        "difficulty": "Beginner",
+        "skill": "Leadership"
+      }
+    ],
+    "sourceLabel": "sample-data",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "government",
+    "name": "Government Sector",
+    "shortName": "Government Sector",
+    "accent": "purple",
+    "icon": "Building2",
+    "coreTrack": true,
+    "shortDescription": "Public-sector commerce careers entered through SSC CGL, RRB NTPC, RBI, State PSC, and PSU exams.",
+    "overview": "B.Com undergraduates hold a strong advantage in Indian government recruitment—particularly SSC CGL (Income Tax Inspector & CAG Assistant Audit Officer), RRB NTPC (Junior Accounts Assistant), RBI Assistant/Grade B, State Commercial Tax Officer, and Maharatna PSU Finance Trainee exams.",
+    "importance": "Public-sector finance, audit, and tax officers safeguard consolidated public funds, enforce tax compliance, execute railway & infrastructure budgets, and maintain monetary stability.",
+    "careerOpportunities": [
+      "Income Tax Department (CBDT)",
+      "Comptroller & Auditor General (CAG)",
+      "Indian Railways Accounts",
+      "Reserve Bank of India (RBI)",
+      "State Commercial Tax & Maharatna PSUs"
+    ],
+    "highlights": [
+      "Prestigious Pay Level 5–8+ roles with statutory authority",
+      "Direct overlap with B.Com Accounting, Economics, and Tax syllabus",
+      "Dedicated timed CBT mock engine & case simulations"
+    ],
+    "demandOverview": "Competitive exam-driven recruitment with annual/periodic notifications on official portals (ssc.gov.in, rbi.org.in, rrbcdg.gov.in, State PSCs).",
+    "dayInLife": {
+      "morning": "Review statutory files, tender scrutiny notes, or daily bank/treasury reports against General Financial Rules (GFR).",
+      "midday": "Conduct financial audit checks, verify GST e-Way bills/taxpayer returns, or process railway/PSU contractor bills.",
+      "afternoon": "Draft formal Audit Paras, assessment notices, or regulatory briefs citing exact statutory rules and evidence.",
+      "endOfDay": "Log case disposal statistics, reconcile suspense/budget heads, and update inspection registers."
+    },
+    "responsibilities": {
+      "main": [
+        "Scrutinize public expenditure, tax returns, or PSU financial statements",
+        "Ensure adherence to GFR, Ind AS, Income Tax Act, or CGST/SGST Acts",
+        "Draft inspection reports, audit paras, and reasoned statutory orders"
+      ],
+      "daily": [
+        "Checking sanctions, vouchers, tenders, and bank guarantees",
+        "Evaluating revenue mismatches and field verification findings",
+        "Preparing briefing notes for senior commissioners/officers"
+      ],
+      "expectations": [
+        "Impartiality, constitutional integrity, and rule-based judgment",
+        "Accurate citation of statutes and financial rules",
+        "High speed and accuracy in competitive exams"
+      ],
+      "industrySpecific": [
+        "CAG Performance Audit (Economy, Efficiency, Effectiveness — 3Es)",
+        "RBI monetary/supervisory policy operations",
+        "State Commercial Tax highway & ITC enforcement"
+      ]
+    },
+    "technicalSkills": [
+      "Quantitative Aptitude & DI",
+      "Indian Polity, Economy & General Awareness",
+      "Govt Accounting & GFR Rules",
+      "Direct & Indirect Tax Law",
+      "English Comprehension & Drafting"
+    ],
+    "softSkills": [
+      "Exam Discipline & Consistency",
+      "Ethical Integrity",
+      "Analytical Writing",
+      "Patience Under Multi-Stage Exams",
+      "Objective Decision-Making"
+    ],
+    "learningPath": [
+      {
+        "stage": "Beginner",
+        "skills": [
+          "Quantitative Aptitude & DI",
+          "Indian Polity, Economy & General Awareness"
+        ],
+        "exercises": "Review core B.Com concepts and complete starter exercises in Government Sector.",
+        "resources": [
+          "University of Calicut B.Com Core Text",
+          "B.Com Career Lab Overview"
+        ],
+        "outcome": "Clear foundational terminology"
+      },
+      {
+        "stage": "Intermediate",
+        "skills": [
+          "Govt Accounting & GFR Rules",
+          "Direct & Indirect Tax Law"
+        ],
+        "exercises": "Practise realistic calculations and error-spotting cases in Career Lab modules.",
+        "resources": [
+          "Department Labs",
+          "Official Provider Guides"
+        ],
+        "outcome": "Accurate workflow execution"
+      },
+      {
+        "stage": "Advanced",
+        "skills": [
+          "English Comprehension & Drafting",
+          "Exam Discipline & Consistency"
+        ],
+        "exercises": "Handle multi-variable cases and interpret financial/operational trade-offs.",
+        "resources": [
+          "Company Library Case Studies",
+          "Certification Prep"
+        ],
+        "outcome": "Independent analysis"
+      },
+      {
+        "stage": "Job Ready",
+        "skills": [
+          "Ethical Integrity",
+          "Analytical Writing",
+          "Patience Under Multi-Stage Exams"
+        ],
+        "exercises": "Complete all 10 interview Q&As and build a quantified project portfolio.",
+        "resources": [
+          "Interview Accordion",
+          "Resume & Internship Tracker"
+        ],
+        "outcome": "Ready for campus & entry interviews"
+      }
+    ],
+    "qualifications": [
+      "Bachelor's Degree (B.Com) for SSC CGL, RBI, RRB NTPC, State PSC",
+      "Note: PSU Finance Trainee drives often require CA/CMA/MBA or high-merit specialized tests"
+    ],
+    "certificationIds": [
+      "cma-india",
+      "iibf-dbf",
+      "gst-practitioner",
+      "ssc-rbi-prep"
+    ],
+    "roleIds": [
+      "income-tax-inspector",
+      "assistant-audit-officer",
+      "junior-accounts-assistant",
+      "rbi-officer",
+      "commercial-tax-officer",
+      "psu-finance-trainee"
+    ],
+    "roleCount": 6,
+    "labCount": 2,
+    "labIds": [
+      "government-mock-exam",
+      "government-finance-audit"
+    ],
+    "industrySectors": [
+      "Central Ministries & CBDT",
+      "CAG Audit & Accounts",
+      "Indian Railways & PSUs",
+      "RBI & State Tax Departments"
+    ],
+    "futureOpportunities": [
+      "Income Tax Officer / ACIT",
+      "Senior Audit Officer",
+      "RBI AGM / DGM",
+      "Joint Commissioner (Commercial Tax)"
+    ],
+    "salaryBands": {
+      "fresher": {
+        "min": 480000,
+        "max": 1150000,
+        "label": "Fresher (0–2 years)"
+      },
+      "intermediate": {
+        "min": 900000,
+        "max": 1700000,
+        "label": "Intermediate (2–5 years)"
+      },
+      "experienced": {
+        "min": 1400000,
+        "max": 2500000,
+        "label": "Experienced (5–10 years)"
+      },
+      "senior": {
+        "min": 2200000,
+        "max": 3800000,
+        "label": "Senior (10+ years)"
+      },
+      "indicative": true,
+      "note": "Indicative sample ranges in INR per annum. Actual compensation varies significantly by city, company size, college/marks, certifications, and role scope."
+    },
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Foundation",
+        "summary": "Build strong University of Calicut B.Com fundamentals in Government Sector and essential computer literacy.",
+        "tasks": [
+          "Master core B.Com semester papers related to Government Sector.",
+          "Develop keyboard speed, MS Excel basics, and structured business writing.",
+          "Follow daily Indian business news (RBI, SEBI, GST Council, corporate earnings)."
+        ],
+        "outcomes": [
+          "Clear conceptual grip",
+          "Error-free spreadsheet hygiene",
+          "Academic readiness"
+        ]
+      },
+      {
+        "stage": 2,
+        "title": "Skill Development",
+        "summary": "Hands-on mastery of Quantitative Aptitude & DI, Indian Polity, Economy & General Awareness, Govt Accounting & GFR Rules, Direct & Indirect Tax Law, English Comprehension & Drafting and department workflows.",
+        "tasks": [
+          "Complete practical assignments inside Quantitative Aptitude & DI, Indian Polity, Economy & General Awareness, Govt Accounting & GFR Rules.",
+          "Practise inside B.Com Career Lab simulations until scoring 80%+ consistently.",
+          "Improve structured communication through mock presentations and group discussions."
+        ],
+        "outcomes": [
+          "Applied tool proficiency",
+          "Portfolio of practical lab outputs",
+          "Workplace confidence"
+        ]
+      },
+      {
+        "stage": 3,
+        "title": "Professional Preparation",
+        "summary": "Earn targeted credentials (SSC CGL, RBI Grade B / Assistant, RRB NTPC, State PSC (verify dates on official portals)) and complete real-world internships.",
+        "tasks": [
+          "Pursue relevant credential(s): SSC CGL, RBI Grade B / Assistant, RRB NTPC, State PSC (verify dates on official portals).",
+          "Complete a 4–8 week internship or industry case study project.",
+          "Build an ATS-friendly one-page commerce resume quantifying project outcomes."
+        ],
+        "outcomes": [
+          "Verified skill proof",
+          "Internship experience",
+          "Interview-ready resume"
+        ]
+      },
+      {
+        "stage": 4,
+        "title": "Career Entry",
+        "summary": "Apply systematically, ace technical & HR interviews, and transition into full-time execution.",
+        "tasks": [
+          "Apply across campus placements, LinkedIn, job portals, and official exam portals.",
+          "Practise the 10 role/department interview Q&As aloud with STAR examples.",
+          "Build alumni & professional networks and seek constructive feedback after each interview."
+        ],
+        "outcomes": [
+          "Shortlists & offers",
+          "Smooth Day-1 onboarding",
+          "Long-term career trajectory"
+        ]
+      }
+    ],
+    "interviewQuestions": [
+      {
+        "question": "Under which Constitutional Article is the Comptroller and Auditor General (CAG) appointed?",
+        "answer": "Article 148 of the Constitution of India establishes the independent office of the CAG, head of the Indian Audit and Accounts Department.",
+        "difficulty": "Beginner",
+        "skill": "Polity & CAG"
+      },
+      {
+        "question": "What is split-purchasing in government procurement and why does GFR prohibit it?",
+        "answer": "Splitting one single requirement into multiple smaller bills to stay below open e-tendering or financial sanction limits violates General Financial Rules (GFR) canons of financial propriety.",
+        "difficulty": "Intermediate",
+        "skill": "Govt Audit"
+      },
+      {
+        "question": "Explain Fiscal Deficit in simple economic terms.",
+        "answer": "Fiscal Deficit = Total Government Expenditure minus Total Receipts excluding Borrowings. It represents the government's total borrowing requirement in a fiscal year.",
+        "difficulty": "Beginner",
+        "skill": "Public Finance"
+      },
+      {
+        "question": "What are the '3 Es' of a CAG Performance Audit?",
+        "answer": "Economy (minimizing input cost without losing quality), Efficiency (maximizing output per unit of input), and Effectiveness (achieving intended public policy outcomes).",
+        "difficulty": "Intermediate",
+        "skill": "Performance Audit"
+      },
+      {
+        "question": "How does RBI use Repo Rate and CRR to control inflation?",
+        "answer": "Raising Repo Rate makes bank borrowing from RBI costlier, while raising CRR (cash kept with RBI) drains lendable liquidity—both cool excess credit demand and inflation.",
+        "difficulty": "Intermediate",
+        "skill": "Monetary Policy"
+      },
+      {
+        "question": "What is the penalty under Section 129(1)(a) of CGST Act when goods move without valid documents and the owner comes forward?",
+        "answer": "Post Finance Act 2021, penalty for taxable goods when the owner comes forward is 200% of the tax payable on such goods.",
+        "difficulty": "Intermediate",
+        "skill": "Commercial Tax"
+      },
+      {
+        "question": "Which Constitutional Article establishes the Finance Commission and GST Council?",
+        "answer": "Article 280 establishes the Finance Commission (Centre-State tax sharing), while Article 279A establishes the GST Council chaired by the Union Finance Minister.",
+        "difficulty": "Beginner",
+        "skill": "Constitutional Finance"
+      },
+      {
+        "question": "What is the Consolidated Fund of India (Article 266(1))?",
+        "answer": "All government revenues, loan receipts, and loan recoveries flow into the Consolidated Fund of India; no money can be withdrawn without Parliamentary Appropriation Act approval.",
+        "difficulty": "Intermediate",
+        "skill": "Govt Accounting"
+      },
+      {
+        "question": "In Railway or PSU contract billing, why is 3-way verification with Measurement Books vital?",
+        "answer": "It ensures contractor bills match actual work certified on-site in the Measurement Book and sanctioned tender rates before payment release.",
+        "difficulty": "Beginner",
+        "skill": "Bill Scrutiny"
+      },
+      {
+        "question": "What negative-marking discipline helps maximize scores in SSC CGL or RBI mocks?",
+        "answer": "Avoid wild guessing on unfamiliar questions since wrong choices deduct marks (e.g., -1 out of 3 in SSC Tier II, -0.25 in RBI); use elimination only when narrowed to two options.",
+        "difficulty": "Beginner",
+        "skill": "Exam Strategy"
+      }
+    ],
+    "sourceLabel": "sample-data",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "tech",
+    "name": "Tech, FinTech & Digital Roles",
+    "shortName": "Tech & FinTech",
+    "accent": "teal",
+    "icon": "Cpu",
+    "coreTrack": true,
+    "shortDescription": "Combines commerce domain knowledge with Power BI, SQL, SAP FICO, FinTech, e-commerce, and DCF modelling.",
+    "overview": "Tech, FinTech & Digital Roles bridge traditional B.Com accounting/finance strength with modern software workflows. With 3–6 months of focused practice in Excel, SQL, Power BI, SAP FICO, or financial modelling, B.Com students unlock high-growth roles in IT consulting, FinTechs, e-commerce, and analytics.",
+    "importance": "Modern commerce runs on ERP ledgers, automated BI pipelines, digital payment rails, and dynamic valuation models—professionals who understand both accounting logic and software tools lead transformation.",
+    "careerOpportunities": [
+      "IT Consulting & SAP FICO Practices",
+      "FinTech & Digital Lending Startups",
+      "Business Intelligence & Analytics Teams",
+      "Investment Advisory & Valuation Desks"
+    ],
+    "highlights": [
+      "Fastest salary growth for B.Com grads with short certifications",
+      "5 interactive labs covering BI, SAP FICO, Ads ROI, E-Com, and 3-Statement DCF",
+      "No engineering degree required—commerce logic is the core edge"
+    ],
+    "demandOverview": "High demand across GCCs, Big 4 tech consulting, FinTech firms, and e-commerce marketplaces.",
+    "dayInLife": {
+      "morning": "Refresh SQL/Power BI sales & margin pipelines or check SAP FICO posting error queues (FB50/FB60/F-53).",
+      "midday": "Build executive KPI visuals, reconcile e-commerce marketplace payouts/RTO losses, or update linked 3-statement DCF assumptions.",
+      "afternoon": "Present data insights to finance/product leads, run scenario sensitivities, and test ERP configuration changes.",
+      "endOfDay": "Document dashboard/model assumptions, commit clean datasets, and review FinTech risk/conversion alerts."
+    },
+    "responsibilities": {
+      "main": [
+        "Translate raw commercial datasets into executive KPI dashboards",
+        "Configure or troubleshoot ERP finance flows (SAP FI-GL/AP/AR)",
+        "Build linked financial models, unit economics, and FinTech risk metrics"
+      ],
+      "daily": [
+        "Cleaning missing CSV fields and writing SQL/DAX aggregations",
+        "Validating ERP document types and posting keys",
+        "Monitoring marketplace fulfillment SLAs and digital ROI"
+      ],
+      "expectations": [
+        "Clean auditability in spreadsheets and BI queries",
+        "Clear storytelling linking data back to P&L/cash impact",
+        "Continuous learning as tools evolve"
+      ],
+      "industrySpecific": [
+        "SAP S/4HANA P2P and O2C accounting integration",
+        "FinTech digital credit scoring and payment reconciliation",
+        "3-Statement + DCF valuation modeling for M&A and IB"
+      ]
+    },
+    "technicalSkills": [
+      "Advanced Excel & Financial Modelling",
+      "SQL & Power BI (DAX)",
+      "SAP FICO Transaction Flows",
+      "E-Commerce Ops & Payout Math",
+      "Digital Marketing & FinTech Analytics"
+    ],
+    "softSkills": [
+      "Data Storytelling",
+      "Structured Curiosity",
+      "Cross-Team Translation (Finance ↔ Tech)",
+      "Attention to Edge Cases",
+      "Self-Learning"
+    ],
+    "learningPath": [
+      {
+        "stage": "Beginner",
+        "skills": [
+          "Advanced Excel & Financial Modelling",
+          "SQL & Power BI (DAX)"
+        ],
+        "exercises": "Review core B.Com concepts and complete starter exercises in Tech & FinTech.",
+        "resources": [
+          "University of Calicut B.Com Core Text",
+          "B.Com Career Lab Overview"
+        ],
+        "outcome": "Clear foundational terminology"
+      },
+      {
+        "stage": "Intermediate",
+        "skills": [
+          "SAP FICO Transaction Flows",
+          "E-Commerce Ops & Payout Math"
+        ],
+        "exercises": "Practise realistic calculations and error-spotting cases in Career Lab modules.",
+        "resources": [
+          "Department Labs",
+          "Official Provider Guides"
+        ],
+        "outcome": "Accurate workflow execution"
+      },
+      {
+        "stage": "Advanced",
+        "skills": [
+          "Digital Marketing & FinTech Analytics",
+          "Data Storytelling"
+        ],
+        "exercises": "Handle multi-variable cases and interpret financial/operational trade-offs.",
+        "resources": [
+          "Company Library Case Studies",
+          "Certification Prep"
+        ],
+        "outcome": "Independent analysis"
+      },
+      {
+        "stage": "Job Ready",
+        "skills": [
+          "Structured Curiosity",
+          "Cross-Team Translation (Finance ↔ Tech)",
+          "Attention to Edge Cases"
+        ],
+        "exercises": "Complete all 10 interview Q&As and build a quantified project portfolio.",
+        "resources": [
+          "Interview Accordion",
+          "Resume & Internship Tracker"
+        ],
+        "outcome": "Ready for campus & entry interviews"
+      }
+    ],
+    "qualifications": [
+      "B.Com (Computer Applications / Finance / Hons.)",
+      "Optional: Microsoft PL-300, SAP FICO Training, Google Analytics, FMVA / CFA"
+    ],
+    "certificationIds": [
+      "cfa",
+      "ms-excel-pl300",
+      "sap-fico-cert",
+      "google-digital-mktg",
+      "meta-blueprint"
+    ],
+    "roleIds": [
+      "business-data-analyst",
+      "sap-fico-consultant",
+      "financial-data-analyst",
+      "fintech-associate",
+      "risk-analyst",
+      "ecommerce-ops-specialist",
+      "financial-modeling-analyst"
+    ],
+    "roleCount": 7,
+    "labCount": 5,
+    "labIds": [
+      "tech-kpi-dashboard",
+      "tech-sap-fico-p2p",
+      "tech-campaign-roi",
+      "tech-ecommerce-operations",
+      "tech-three-statement-model"
+    ],
+    "industrySectors": [
+      "IT Services & Consulting",
+      "FinTech & Payments",
+      "D2C & Marketplaces",
+      "Corporate M&A & Advisory"
+    ],
+    "futureOpportunities": [
+      "Senior Business Analyst",
+      "SAP Finance Solution Architect",
+      "FinTech Product Lead",
+      "VP Corporate Finance"
+    ],
+    "salaryBands": {
+      "fresher": {
+        "min": 400000,
+        "max": 950000,
+        "label": "Fresher (0–2 years)"
+      },
+      "intermediate": {
+        "min": 950000,
+        "max": 1800000,
+        "label": "Intermediate (2–5 years)"
+      },
+      "experienced": {
+        "min": 1800000,
+        "max": 3200000,
+        "label": "Experienced (5–10 years)"
+      },
+      "senior": {
+        "min": 3200000,
+        "max": 5500000,
+        "label": "Senior (10+ years)"
+      },
+      "indicative": true,
+      "note": "Indicative sample ranges in INR per annum. Actual compensation varies significantly by city, company size, college/marks, certifications, and role scope."
+    },
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Foundation",
+        "summary": "Build strong University of Calicut B.Com fundamentals in Tech & FinTech and essential computer literacy.",
+        "tasks": [
+          "Master core B.Com semester papers related to Tech & FinTech.",
+          "Develop keyboard speed, MS Excel basics, and structured business writing.",
+          "Follow daily Indian business news (RBI, SEBI, GST Council, corporate earnings)."
+        ],
+        "outcomes": [
+          "Clear conceptual grip",
+          "Error-free spreadsheet hygiene",
+          "Academic readiness"
+        ]
+      },
+      {
+        "stage": 2,
+        "title": "Skill Development",
+        "summary": "Hands-on mastery of Advanced Excel & Financial Modelling, SQL & Power BI (DAX), SAP FICO Transaction Flows, E-Commerce Ops & Payout Math, Digital Marketing & FinTech Analytics and department workflows.",
+        "tasks": [
+          "Complete practical assignments inside Advanced Excel & Financial Modelling, SQL & Power BI (DAX), SAP FICO Transaction Flows.",
+          "Practise inside B.Com Career Lab simulations until scoring 80%+ consistently.",
+          "Improve structured communication through mock presentations and group discussions."
+        ],
+        "outcomes": [
+          "Applied tool proficiency",
+          "Portfolio of practical lab outputs",
+          "Workplace confidence"
+        ]
+      },
+      {
+        "stage": 3,
+        "title": "Professional Preparation",
+        "summary": "Earn targeted credentials (Microsoft PL-300 (Power BI), SQL, SAP FICO, Financial Modelling) and complete real-world internships.",
+        "tasks": [
+          "Pursue relevant credential(s): Microsoft PL-300 (Power BI), SQL, SAP FICO, Financial Modelling.",
+          "Complete a 4–8 week internship or industry case study project.",
+          "Build an ATS-friendly one-page commerce resume quantifying project outcomes."
+        ],
+        "outcomes": [
+          "Verified skill proof",
+          "Internship experience",
+          "Interview-ready resume"
+        ]
+      },
+      {
+        "stage": 4,
+        "title": "Career Entry",
+        "summary": "Apply systematically, ace technical & HR interviews, and transition into full-time execution.",
+        "tasks": [
+          "Apply across campus placements, LinkedIn, job portals, and official exam portals.",
+          "Practise the 10 role/department interview Q&As aloud with STAR examples.",
+          "Build alumni & professional networks and seek constructive feedback after each interview."
+        ],
+        "outcomes": [
+          "Shortlists & offers",
+          "Smooth Day-1 onboarding",
+          "Long-term career trajectory"
+        ]
+      }
+    ],
+    "interviewQuestions": [
+      {
+        "question": "What is the difference between WHERE and HAVING in SQL?",
+        "answer": "WHERE filters individual table rows before grouping, whereas HAVING filters aggregated groups after GROUP BY (e.g., HAVING SUM(revenue) > 500000).",
+        "difficulty": "Beginner",
+        "skill": "SQL"
+      },
+      {
+        "question": "In SAP FICO, what do T-Codes FB50, FB60, F-53, and FB70 do?",
+        "answer": "FB50 posts G/L-to-G/L entries (Doc SA), FB60 posts incoming Vendor Invoices (Doc KR), F-53 posts Outgoing Vendor Payments (Doc KZ), and FB70 posts outgoing Customer Invoices (Doc DR).",
+        "difficulty": "Intermediate",
+        "skill": "SAP FICO"
+      },
+      {
+        "question": "Why do analysts prefer XLOOKUP or INDEX-MATCH over VLOOKUP?",
+        "answer": "VLOOKUP breaks if columns are inserted and cannot easily look left; XLOOKUP and INDEX-MATCH dynamically track the return column and support exact match defaults.",
+        "difficulty": "Beginner",
+        "skill": "Advanced Excel"
+      },
+      {
+        "question": "How do the three financial statements link in a financial model?",
+        "answer": "Net Income from the P&L flows into Cash Flow from Operations and Retained Earnings on the Balance Sheet; Ending Cash from Cash Flow ties back to Cash on the Balance Sheet, keeping Assets = Liabilities + Equity.",
+        "difficulty": "Intermediate",
+        "skill": "3-Statement Modelling"
+      },
+      {
+        "question": "How do you convert Enterprise Value (EV) to Equity Value?",
+        "answer": "Equity Value = Enterprise Value − Total Debt + Cash & Cash Equivalents.",
+        "difficulty": "Intermediate",
+        "skill": "DCF Valuation"
+      },
+      {
+        "question": "What is DAX in Power BI?",
+        "answer": "Data Analysis Expressions (DAX) is Power BI's formula language used to create dynamic measures like YoY Growth %, Gross Margin %, and Rolling 12-Month Revenue.",
+        "difficulty": "Beginner",
+        "skill": "Power BI"
+      },
+      {
+        "question": "What is RTO % in Indian e-commerce operations and why does it hurt margins?",
+        "answer": "Return to Origin (RTO %) is the share of shipped orders (often Cash-on-Delivery) returned undelivered. It wastes two-way freight, packaging, and ties up inventory.",
+        "difficulty": "Intermediate",
+        "skill": "E-Commerce Ops"
+      },
+      {
+        "question": "In SAP FI, what are standard Posting Keys 40, 50, 31, and 01?",
+        "answer": "40 = Debit G/L Account, 50 = Credit G/L Account, 31 = Credit Vendor Account, 01 = Debit Customer Account.",
+        "difficulty": "Intermediate",
+        "skill": "SAP FICO"
+      },
+      {
+        "question": "Why should a DCF model always include a Balance Check and WACC sensitivity table?",
+        "answer": "A Balance Check immediately catches linking errors (Assets − L&E = 0), while sensitivity tables show how valuation changes across WACC and terminal growth assumptions.",
+        "difficulty": "Intermediate",
+        "skill": "Financial Modelling"
+      },
+      {
+        "question": "How can a FinTech company use alternate data alongside CIBIL for thin-file borrowers?",
+        "answer": "By analyzing GST filing consistency, UPI/bank cash-flow velocity, utility payment regularity, and merchant settlement history while respecting consent and RBI digital lending norms.",
+        "difficulty": "Intermediate",
+        "skill": "FinTech Risk"
+      }
+    ],
+    "sourceLabel": "sample-data",
+    "lastUpdated": "2026-12-15"
+  },
+  {
+    "id": "logistics-scm",
+    "name": "Logistics & Supply Chain Management",
+    "shortName": "Logistics & SCM",
+    "accent": "teal",
+    "icon": "Truck",
+    "coreTrack": false,
+    "shortDescription": "Optimizes procurement, EOQ inventory levels, working capital cash cycles, and freight dispatches.",
+    "overview": "Logistics & Supply Chain Management connects factories, suppliers, warehouses, e-commerce hubs, and customers. B.Com students bring strong costing, EOQ math, GST e-Way bill compliance, and vendor negotiation skills into manufacturing, retail, and 3PL logistics firms.",
+    "importance": "Excess inventory locks up cash and incurs holding costs, while stockouts lose sales—smart supply chain planning balances availability, cost, and the Cash Conversion Cycle.",
+    "careerOpportunities": [
+      "FMCG & Retail Supply Chain Teams",
+      "Manufacturing Procurement Desks",
+      "3PL & Freight Forwarding Companies",
+      "E-Commerce Fulfillment Hubs"
+    ],
+    "highlights": [
+      "Practical math directly taught in B.Com Costing (EOQ, Reorder Point)",
+      "High exposure to vendor negotiation and ERP inventory",
+      "Strong progression to Supply Chain Manager and Head of Sourcing"
+    ],
+    "demandOverview": "Growing demand driven by organized retail, quick commerce, Make-in-India manufacturing, and GST-unified warehousing.",
+    "dayInLife": {
+      "morning": "Check warehouse stock levels against Reorder Points (ROP), review inbound PO schedules, and flag stockout risks.",
+      "midday": "Float RFQs to suppliers, compare landed quotes (unit price + freight + defect rate + credit days), and issue Purchase Orders.",
+      "afternoon": "Track 3PL dispatches, verify e-Way bills, resolve transit delays, and compute monthly EOQ & inventory turnover.",
+      "endOfDay": "Reconcile physical vs ERP stock variances, log supplier SLA breaches, and update working capital cash cycle trackers."
+    },
+    "responsibilities": {
+      "main": [
+        "Calculate EOQ, safety stock, and Reorder Points across SKUs",
+        "Evaluate suppliers on total landed cost, lead time, and defect %",
+        "Coordinate inbound/outbound freight and warehouse inventory accuracy"
+      ],
+      "daily": [
+        "Tracking open POs, GRNs, and carrier delivery SLAs",
+        "Verifying e-Way bills and dispatch documentation",
+        "Resolving stock discrepancies and damaged transit claims"
+      ],
+      "expectations": [
+        "Preventing both stockouts and dead-stock build-up",
+        "Transparent, merit-based vendor selection",
+        "Accurate 3-way PO/GRN/Invoice alignment"
+      ],
+      "industrySpecific": [
+        "Cash Conversion Cycle optimization in FMCG",
+        "Just-in-Time component flow in automotive plants",
+        "Hub-and-spoke fulfillment SLAs in e-commerce"
+      ]
+    },
+    "technicalSkills": [
+      "EOQ & Reorder Point Math",
+      "Working Capital & Cash Conversion Cycle",
+      "Vendor Matrix & RFQ Evaluation",
+      "Inventory Valuation & ABC Analysis",
+      "MS Excel & ERP MM Basics"
+    ],
+    "softSkills": [
+      "Vendor Negotiation",
+      "Calm Under Transit Delays",
+      "Analytical Trade-Off Thinking",
+      "Cross-Team Coordination",
+      "Cost Consciousness"
+    ],
+    "learningPath": [
+      {
+        "stage": "Beginner",
+        "skills": [
+          "EOQ & Reorder Point Math",
+          "Working Capital & Cash Conversion Cycle"
+        ],
+        "exercises": "Review core B.Com concepts and complete starter exercises in Logistics & SCM.",
+        "resources": [
+          "University of Calicut B.Com Core Text",
+          "B.Com Career Lab Overview"
+        ],
+        "outcome": "Clear foundational terminology"
+      },
+      {
+        "stage": "Intermediate",
+        "skills": [
+          "Vendor Matrix & RFQ Evaluation",
+          "Inventory Valuation & ABC Analysis"
+        ],
+        "exercises": "Practise realistic calculations and error-spotting cases in Career Lab modules.",
+        "resources": [
+          "Department Labs",
+          "Official Provider Guides"
+        ],
+        "outcome": "Accurate workflow execution"
+      },
+      {
+        "stage": "Advanced",
+        "skills": [
+          "MS Excel & ERP MM Basics",
+          "Vendor Negotiation"
+        ],
+        "exercises": "Handle multi-variable cases and interpret financial/operational trade-offs.",
+        "resources": [
+          "Company Library Case Studies",
+          "Certification Prep"
+        ],
+        "outcome": "Independent analysis"
+      },
+      {
+        "stage": "Job Ready",
+        "skills": [
+          "Calm Under Transit Delays",
+          "Analytical Trade-Off Thinking",
+          "Cross-Team Coordination"
+        ],
+        "exercises": "Complete all 10 interview Q&As and build a quantified project portfolio.",
+        "resources": [
+          "Interview Accordion",
+          "Resume & Internship Tracker"
+        ],
+        "outcome": "Ready for campus & entry interviews"
+      }
+    ],
+    "qualifications": [
+      "B.Com Graduate",
+      "Optional: CIPS Level 2/3, APICS CPIM Foundations, SAP MM Basics"
+    ],
+    "certificationIds": [
+      "cips-scm"
+    ],
+    "roleIds": [
+      "supply-chain-coordinator",
+      "supply-chain-analyst",
+      "logistics-coordinator",
+      "procurement-executive"
+    ],
+    "roleCount": 4,
+    "labCount": 2,
+    "labIds": [
+      "corporate-inventory-cash-cycle",
+      "tech-ecommerce-operations"
+    ],
+    "industrySectors": [
+      "FMCG & Consumer Goods",
+      "Automobile & Engineering",
+      "3PL & Freight Logistics",
+      "E-Commerce & Quick Commerce"
+    ],
+    "futureOpportunities": [
+      "Supply Chain Planner",
+      "Category Procurement Specialist",
+      "Supply Chain Manager",
+      "Head of Sourcing"
+    ],
+    "salaryBands": {
+      "fresher": {
+        "min": 320000,
+        "max": 620000,
+        "label": "Fresher (0–2 years)"
+      },
+      "intermediate": {
+        "min": 620000,
+        "max": 1300000,
+        "label": "Intermediate (2–5 years)"
+      },
+      "experienced": {
+        "min": 1300000,
+        "max": 2400000,
+        "label": "Experienced (5–10 years)"
+      },
+      "senior": {
+        "min": 2400000,
+        "max": 4000000,
+        "label": "Senior (10+ years)"
+      },
+      "indicative": true,
+      "note": "Indicative sample ranges in INR per annum. Actual compensation varies significantly by city, company size, college/marks, certifications, and role scope."
+    },
+    "roadmap": [
+      {
+        "stage": 1,
+        "title": "Foundation",
+        "summary": "Build strong University of Calicut B.Com fundamentals in Logistics & SCM and essential computer literacy.",
+        "tasks": [
+          "Master core B.Com semester papers related to Logistics & SCM.",
+          "Develop keyboard speed, MS Excel basics, and structured business writing.",
+          "Follow daily Indian business news (RBI, SEBI, GST Council, corporate earnings)."
+        ],
+        "outcomes": [
+          "Clear conceptual grip",
+          "Error-free spreadsheet hygiene",
+          "Academic readiness"
+        ]
+      },
+      {
+        "stage": 2,
+        "title": "Skill Development",
+        "summary": "Hands-on mastery of EOQ & Reorder Point Math, Working Capital & Cash Conversion Cycle, Vendor Matrix & RFQ Evaluation, Inventory Valuation & ABC Analysis, MS Excel & ERP MM Basics and department workflows.",
+        "tasks": [
+          "Complete practical assignments inside EOQ & Reorder Point Math, Working Capital & Cash Conversion Cycle, Vendor Matrix & RFQ Evaluation.",
+          "Practise inside B.Com Career Lab simulations until scoring 80%+ consistently.",
+          "Improve structured communication through mock presentations and group discussions."
+        ],
+        "outcomes": [
+          "Applied tool proficiency",
+          "Portfolio of practical lab outputs",
+          "Workplace confidence"
+        ]
+      },
+      {
+        "stage": 3,
+        "title": "Professional Preparation",
+        "summary": "Earn targeted credentials (CIPS Procurement Certificate, Excel Forecasting, SAP MM Basics) and complete real-world internships.",
+        "tasks": [
+          "Pursue relevant credential(s): CIPS Procurement Certificate, Excel Forecasting, SAP MM Basics.",
+          "Complete a 4–8 week internship or industry case study project.",
+          "Build an ATS-friendly one-page commerce resume quantifying project outcomes."
+        ],
+        "outcomes": [
+          "Verified skill proof",
+          "Internship experience",
+          "Interview-ready resume"
+        ]
+      },
+      {
+        "stage": 4,
+        "title": "Career Entry",
+        "summary": "Apply systematically, ace technical & HR interviews, and transition into full-time execution.",
+        "tasks": [
+          "Apply across campus placements, LinkedIn, job portals, and official exam portals.",
+          "Practise the 10 role/department interview Q&As aloud with STAR examples.",
+          "Build alumni & professional networks and seek constructive feedback after each interview."
+        ],
+        "outcomes": [
+          "Shortlists & offers",
+          "Smooth Day-1 onboarding",
+          "Long-term career trajectory"
+        ]
+      }
+    ],
+    "interviewQuestions": [
+      {
+        "question": "What is Economic Order Quantity (EOQ) and what two costs does it balance?",
+        "answer": "EOQ = √(2 × D × S / H). It minimizes total inventory cost by balancing Ordering Cost (S) against annual Holding/Carrying Cost (H).",
+        "difficulty": "Beginner",
+        "skill": "Inventory Math"
+      },
+      {
+        "question": "How do you compute Reorder Point (ROP)?",
+        "answer": "Reorder Point = (Average Daily Demand × Supplier Lead Time in days) + Safety Stock.",
+        "difficulty": "Beginner",
+        "skill": "Inventory Control"
+      },
+      {
+        "question": "Explain the Cash Conversion Cycle (CCC) formula.",
+        "answer": "CCC = Inventory Days + Receivable Days − Payable Days. A shorter or negative CCC frees up working capital cash.",
+        "difficulty": "Intermediate",
+        "skill": "Working Capital"
+      },
+      {
+        "question": "Why shouldn't procurement always pick the vendor with the lowest unit price?",
+        "answer": "High defect rates, long or erratic lead times, zero credit days, or stockout penalties can make the 'cheapest' sticker price the highest Total Landed Cost.",
+        "difficulty": "Beginner",
+        "skill": "Vendor Evaluation"
+      },
+      {
+        "question": "What is ABC Inventory Classification?",
+        "answer": "Classifying SKUs by consumption value: Class A (~70–80% value, ~10–20% items) gets tightest control; Class B is moderate; Class C is low-value high-volume items.",
+        "difficulty": "Beginner",
+        "skill": "Inventory Management"
+      },
+      {
+        "question": "What is the purpose of Safety Stock?",
+        "answer": "Safety Stock acts as a buffer against unexpected demand spikes or supplier delivery delays during the replenishment lead time.",
+        "difficulty": "Beginner",
+        "skill": "Risk Buffering"
+      },
+      {
+        "question": "Explain FOB vs CIF in international shipping Incoterms.",
+        "answer": "Under FOB (Free On Board), seller's risk ends once goods are loaded onto the vessel at origin port. Under CIF, seller also pays cost, insurance, and freight to destination port, though risk still passes at origin loading.",
+        "difficulty": "Intermediate",
+        "skill": "Logistics Terms"
+      },
+      {
+        "question": "How does increasing supplier credit days from 15 to 45 help a business?",
+        "answer": "It increases Accounts Payable Days, shortening the Cash Conversion Cycle and reducing the working capital funding required from bank overdrafts.",
+        "difficulty": "Intermediate",
+        "skill": "Working Capital"
+      },
+      {
+        "question": "What is 3-Way Matching in procurement?",
+        "answer": "Matching Purchase Order, Goods Receipt Note (GRN), and Vendor Invoice before AP payment so the company pays only for ordered and undamaged received quantities.",
+        "difficulty": "Beginner",
+        "skill": "Procurement Controls"
+      },
+      {
+        "question": "How would you handle a key vendor reporting a 7-day raw material delay?",
+        "answer": "Check current safety stock days, expedite partial air/alternate-route shipment if critical, activate a pre-qualified backup vendor, and alert production/sales early.",
+        "difficulty": "Intermediate",
+        "skill": "Contingency Planning"
+      }
+    ],
+    "sourceLabel": "sample-data",
+    "lastUpdated": "2026-12-15"
+  }
+]

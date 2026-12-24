@@ -1,0 +1,194 @@
+{
+  "id": "uoc-2024-25__COM1MN106",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM1MN106",
+  "normalizedCourseCode": "COM1MN106",
+  "printedCourseCode": "COM1MN106",
+  "altMinorCode": null,
+  "officialCourseTitle": "FOUNDATIONS OF MODERN BANKING",
+  "titleComparison": {
+    "syllabusHeaderTitle": "FOUNDATIONS OF MODERN BANKING",
+    "structureCatalogTitle": "Foundations of Modern Banking",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "printedTypeOfCourse": "Minor",
+  "specializationOrGroup": "Group C: FINANCIAL MASTERY / C2: FINTECH",
+  "semester": 1,
+  "printedSemester": "I",
+  "academicLevel": "100-199",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 - 2 75",
+    "moduleHoursSum": 45,
+    "openEndedHours": null
+  },
+  "prerequisites": "Studying modern banking requires a foundational understanding of various concepts related to finance, economics, and business.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course explores the intersection of technology and banking, focusing on the latest trends and innovations that are revolutionizing the financial industry.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U An",
+      "knowledgeCategory": "C P",
+      "evaluationTools": "Examinations/Review Questions/Quizzes/ Assignment/Seminar Examinations"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Project Project"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "exam Case study"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Banking 1 Introduction to banking and its significance in economic development - Fundamental concepts of banking-Evolution of banking in India: Historical perspective 2 Overview of the banking system in India- Types of banks: Commercial banks, Cooperative banks, Development banks, etc.- Regulatory bodies: Reserve Bank of India (RBI), Banking Regulation Act, etc. 3 Functions of Commercial Banks-Liquidity management: Role of banks in managing liquidity-Credit creation: Understanding how commercial banks create credit-Overview of the functions of the Reserve Bank of India (RBI)-Introduction to banking products and services: Deposits, Loans, Cards, etc. 4 Definition and types of negotiable instruments-Characteristics and essential elements of negotiable instruments-Types of negotiable instruments",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Banking Practice 5 Definition of a banker and customer as per banking regulations- 6 General and special relationships between a banker and a customer- Duties and6ights of bankers and customers 7 Introduction to Asset Liability Management (ALM)-ALM in banking: Managing assets and liabilities to mitigate risk-Importance of ALM in ensuring the financial stability of banks 8 Types of accounts: Savings accounts, Current accounts, Fixed deposits, etc.- Procedures and documentation for opening bank accounts- Special types of customers: Minor accounts, Accounts of married women, Accounts of firms, Accounts of companies",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Banking Practices and AI in Banking 9 Banking ethics and professionalism- Know Your Customer (KYC) norms and Anti-Money Laundering (AML) regulations 10 Banking regulations and statutes in India 11 Role of AI in banking operations-Open Banking and API Integration 12 Challenges and opportunities of AI adoption in Indian banking 13 Role of modern banking technologies in promoting financial inclusion 14 Ethical considerations in Technology Banking",
+      "hours": 14,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Cyber Security in Banking 15 Overview of Cyber security in banking- Types of cyber threats facing banks 16 Emerging Trends and Technologies in Banking Cyber security 17 Regulatory guidelines for technology adoption in Indian banking 18 Role of Data Analytics in Banking Practicum: It is recommended to conduct the following practical exercises 1 Case studies and practical applications- Analysing real world banking scenario. Practical exercises on opening accounts, processing transactions, etc. 2 Assign projects on emerging technologies and trends impacting technology banking. 3 Arrange field visits to banks, and technology firms specializing in banking solutions and prepare a report about technological adoption in banking sector 4 Conduct discussions on topics related to AI in banking, such as job displacement, and AI ethics. Group discussions and presentations on contemporary banking issues",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "Introduction to Banking 1 Introduction to banking and its significance in economic development - Fundamental concepts of banking-Evolution of banking in India: Historical perspective 2 Overview of the banking system in India- Types of banks: Commercial banks, Cooperative banks, Development banks, etc.- Regulatory bodies: Reserve Bank of India (RBI), Banking Regulation Act, etc. 3 Functions of Commercial Banks-Liquidity management: Role of banks in managing liquidity-Credit creation: Understanding how commercial banks create credit-Overview of the functions of the Reserve Bank of India (RBI)-Introduction to banking products and services: Deposits, Loans, Cards, etc. 4 Definition and types of negotiable instruments-Characteristics and essential elements of negotiable instruments-Types of negotiable instruments",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "Banking Practice 5 Definition of a banker and customer as per banking regulations- 6 General and special relationships between a banker and a customer- Duties and6ights of bankers and customers 7 Introduction to Asset Liability Management (ALM)-ALM in banking: Managing assets and liabilities to mitigate risk-Importance of ALM in ensuring the financial stability of banks 8 Types of accounts: Savings accounts, Current accounts, Fixed deposits, etc.- Procedures and documentation for opening bank accounts- Special types of customers: Minor accounts, Accounts of married women, Accounts of firms, Accounts of companies",
+        "marks": 20
+      },
+      {
+        "moduleNo": "III",
+        "title": "Banking Practices and AI in Banking 9 Banking ethics and professionalism- Know Your Customer (KYC) norms and Anti-Money Laundering (AML) regulations 10 Banking regulations and statutes in India 11 Role of AI in banking operations-Open Banking and API Integration 12 Challenges and opportunities of AI adoption in Indian banking 13 Role of modern banking technologies in promoting financial inclusion 14 Ethical considerations in Technology Banking",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Cyber Security in Banking 15 Overview of Cyber security in banking- Types of cyber threats facing banks 16 Emerging Trends and Technologies in Banking Cyber security 17 Regulatory guidelines for technology adoption in Indian banking 18 Role of Data Analytics in Banking Practicum: It is recommended to conduct the following practical exercises 1 Case studies and practical applications- Analysing real world banking scenario. Practical exercises on opening accounts, processing transactions, etc. 2 Assign projects on emerging technologies and trends impacting technology banking. 3 Arrange field visits to banks, and technology firms specializing in banking solutions and prepare a report about technological adoption in banking sector 4 Conduct discussions on topics related to AI in banking, such as job displacement, and AI ethics. Group discussions and presentations on contemporary banking issues",
+        "marks": 15
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations/Review Questions/Quizzes/ Assignment/Seminar Examinations",
+      "Assignment Project Project",
+      "exam Case study"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Maheshwari S N , Banking Law and practice.",
+      "2. Sheker . K C , Banking Theory Law and practice",
+      "3. Bedi H L &V K Hardikar , Practical Banking",
+      "4. Sheldon H. P, Practice and Law of Banking.",
+      "5. Radhaswamy & Vasudevan , Text book of Banking.",
+      "6. Varshaney, Banking Law and Practice."
+    ],
+    "sectionHeading": "References:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 258,
+    "pdfPageEnd": 261,
+    "printedPageStart": 256,
+    "printedPageEnd": 259
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (140) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

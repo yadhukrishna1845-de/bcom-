@@ -1,0 +1,111 @@
+{
+  "id": "uoc-2024-25__COM5EJ315-8",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ315(8)",
+  "normalizedCourseCode": "COM5EJ315(8)",
+  "printedCourseCode": "COM5EJ315 (8)",
+  "altMinorCode": null,
+  "officialCourseTitle": "FUNDAMENTALS OF INVESTMENT BANKING",
+  "titleComparison": {
+    "syllabusHeaderTitle": "FUNDAMENTALS OF INVESTMENT BANKING",
+    "structureCatalogTitle": "Fundamentals of Investment Banking",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "printedTypeOfCourse": "Major (Elective)",
+  "specializationOrGroup": "INVESTMENT BANKING",
+  "semester": 5,
+  "printedSemester": "V",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 4,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week | per week per week | 4 4 - - 60",
+    "moduleHoursSum": null,
+    "openEndedHours": null
+  },
+  "prerequisites": null,
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "The course is designed to provide students with a foundational understanding of the investment banking industry. The aim of this course is to furnish students with fundamental knowledge and comprehension of the investment banking industry, alongside detailed discussions on the regulatory framework governing investment banking in India.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gain a comprehensive understanding of the fundamental principles, concepts, and practices within the investment banking industry.",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Written examination Assignment"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Acquire knowledge about various financial markets, including equity, debt, and derivative markets, and understand how they operate within the context of",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Written examination Assignment Project"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "investment banking. Students will stay abreast of industry trends, innovations, and emerging technologies",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Written examination Assignment Project Case analysis"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "shaping the investment banking landscape, preparing them for the dynamic nature of the industry. Develop a deep understanding of the regulatory framework governing investment banking activities, particularly in the context of Indian regulations, ensuring compliance and ethical conduct.",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Written examination Assignment Project"
+    }
+  ],
+  "modules": [],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [],
+    "coEvaluationTools": [
+      "Written examination Assignment",
+      "Written examination Assignment Project",
+      "Written examination Assignment Project Case analysis"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [],
+    "sectionHeading": null
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 183,
+    "pdfPageEnd": 187,
+    "printedPageStart": 181,
+    "printedPageEnd": 185
+  },
+  "extractionQuality": {
+    "status": "incomplete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)",
+      "modules",
+      "references"
+    ],
+    "flags": [],
+    "needsManualReview": true
+  }
+}

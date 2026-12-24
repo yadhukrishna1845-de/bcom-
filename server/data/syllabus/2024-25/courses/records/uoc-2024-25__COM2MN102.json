@@ -1,0 +1,133 @@
+{
+  "id": "uoc-2024-25__COM2MN102",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2MN102",
+  "normalizedCourseCode": "COM2MN102",
+  "printedCourseCode": "COM2MN102",
+  "altMinorCode": null,
+  "officialCourseTitle": "LEADERSHIP AND TEAM BUILDING",
+  "titleComparison": {
+    "syllabusHeaderTitle": "LEADERSHIP AND TEAM BUILDING",
+    "structureCatalogTitle": "Leadership and Team Building",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "printedTypeOfCourse": "Minor",
+  "specializationOrGroup": "Group A: ENTREPRENEURSHIP / A2: ENTREPRENEURIAL LEADERSHIP",
+  "semester": 2,
+  "printedSemester": "II",
+  "academicLevel": "100 - 199",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
+    "moduleHoursSum": null,
+    "openEndedHours": null
+  },
+  "prerequisites": "Having basic knowledge of various concepts of Human Resource Management and Entrepreneurship",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course explores deeper into leadership theory and practice successful leadership models. Simultaneously, students will learn to build teamwork skills as well. Teamwork depends on different, complementary points of view to seize hidden opportunities, overcome difficult obstacles, and achieve challenging objectives to reach a common goal. Although this course focuses on leaders, it provides anyone with more effective skills to succeed in corporate life.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U Ap",
+      "knowledgeCategory": "C P",
+      "evaluationTools": "Instructor- created exams / Quiz Practical"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment / Exam Observation of Practical Skills Seminar"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "Exam Presentation / Group Tutorial Work"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Module Content An overview of Leadership 1 Leadership Basics-Definition and importance of leadership-Key features of effective leadership 2 Leadership Theories-Transactional, Transformational, Contingency, Situational, Great Man, Trait, Behaviorist theories 3 Styles of leadership- Democratic, Autocratic, Laissez-faire, Transformational, Transactional leadership 4 Importance of self-awareness in leadership Team Building 5 Concept of team-Types of Team: Manager-led Teams, Self-managing Teams, Cross-functional Teams, Virtual Teams 6 Characteristics of effective teams in business-Barriers to teamwork and how to overcome them 7 Concept of team building-Guiding principles-Steps to building an effective team 8 Types of team-building activities-Core components of teamwork— Teamwork skills 9 Group dynamics and team work- Group cohesiveness Motivation and Goal Setting 10 Theories of motivation (Maslow's Hierarchy of Needs, Herzberg's Two-Factor Theory, Self-Determination Theory) 11 Factors influencing motivation (biological, psychological, social)- The role of motivation in personal and professional life 12 Motivating teams and individuals in a workplace setting 13 Introduction to Goal Setting-Importance of goal setting Benefits of setting clear and achievable goals 14 Goal Setting Techniques-SMART criteria for goal setting (Specific, Measurable, Achievable, Relevant, Time-bound) 15 Strategies for overcoming obstacles and setbacks Communication and Conflicts Resolution 16 Communication skills in leadership-Effective communication strategies 17 Techniques for active listening and feedback 18 Concept of conflict resolution-Techniques for managing conflicts constructively 19 Ethical leadership principles 20 Digital leadership skills 21 Emerging trends in leadership and team building process Practicum: It is recommended to conduct the following practical exercises 1 Seminar/Group discussions/debate 1.The role of recognition and rewards in team motivation 2.The impact of technology on leadership styles 2 Role play/simulation training/ management game or any other hands-on training relating to leadership and team building process. 1.Create role-playing exercises that simulate workplace scenarios and assign different leadership roles and challenge students to respond to dynamic situations. 2.Conduct workshops focused on team-building exercises and activities. 3 Conduct at least two case studies: Design real or hypothetical leadership and team-building scenarios for analysis and encourage students to discuss and solve problems based on the cases. 4 Course Project 1. Organize industrial visit to understand the corporate culture and HR practices. 2. Use self-assessment tools to help students understand their leadership styles and develop action plans based on assessment outcomes for personal leadership development. 5 Outdoor team building activities: Plan team-building activities in an outdoor setting and explain the experiences to extract lessons applicable to teamwork and leadership.",
+      "hours": null,
+      "marks": 2,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Module Content An overview of Leadership 1 Leadership Basics-Definition and importance of leadership-Key features of effective leadership 2 Leadership Theories-Transactional, Transformational, Contingency, Situational, Great Man, Trait, Behaviorist theories 3 Styles of leadership- Democratic, Autocratic, Laissez-faire, Transformational, Transactional leadership 4 Importance of self-awareness in leadership Team Building 5 Concept of team-Types of Team: Manager-led Teams, Self-managing Teams, Cross-functional Teams, Virtual Teams 6 Characteristics of effective teams in business-Barriers to teamwork and how to overcome them 7 Concept of team building-Guiding principles-Steps to building an effective team 8 Types of team-building activities-Core components of teamwork— Teamwork skills 9 Group dynamics and team work- Group cohesiveness Motivation and Goal Setting 10 Theories of motivation (Maslow's Hierarchy of Needs, Herzberg's Two-Factor Theory, Self-Determination Theory) 11 Factors influencing motivation (biological, psychological, social)- The role of motivation in personal and professional life 12 Motivating teams and individuals in a workplace setting 13 Introduction to Goal Setting-Importance of goal setting Benefits of setting clear and achievable goals 14 Goal Setting Techniques-SMART criteria for goal setting (Specific, Measurable, Achievable, Relevant, Time-bound) 15 Strategies for overcoming obstacles and setbacks Communication and Conflicts Resolution 16 Communication skills in leadership-Effective communication strategies 17 Techniques for active listening and feedback 18 Concept of conflict resolution-Techniques for managing conflicts constructively 19 Ethical leadership principles 20 Digital leadership skills 21 Emerging trends in leadership and team building process Practicum: It is recommended to conduct the following practical exercises 1 Seminar/Group discussions/debate 1.The role of recognition and rewards in team motivation 2.The impact of technology on leadership styles 2 Role play/simulation training/ management game or any other hands-on training relating to leadership and team building process. 1.Create role-playing exercises that simulate workplace scenarios and assign different leadership roles and challenge students to respond to dynamic situations. 2.Conduct workshops focused on team-building exercises and activities. 3 Conduct at least two case studies: Design real or hypothetical leadership and team-building scenarios for analysis and encourage students to discuss and solve problems based on the cases. 4 Course Project 1. Organize industrial visit to understand the corporate culture and HR practices. 2. Use self-assessment tools to help students understand their leadership styles and develop action plans based on assessment outcomes for personal leadership development. 5 Outdoor team building activities: Plan team-building activities in an outdoor setting and explain the experiences to extract lessons applicable to teamwork and leadership.",
+        "marks": 2
+      }
+    ],
+    "coEvaluationTools": [
+      "Instructor- created exams / Quiz Practical",
+      "Assignment / Exam Observation of Practical Skills Seminar",
+      "Exam Presentation / Group Tutorial Work"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1) The 17 Indisputable Laws of Teamwork: Embrace Them and Empower Your Team by John C Maxwell",
+      "2) The Five Dysfunctions of a Team: A Leadership Fable by Patrick Lencioni",
+      "3) Crucial Conversations: Tools for Talking When Stakes are High by Kerry Patterson, Joseph Grenny, et al",
+      "4) Talking to Strangers: What We Should Know about the People We Do Not Know by Malcolm Gladwell",
+      "5) Team of Teams: New Rules of Engagement for a Complex World by Stanley McChrystal, Tantum Collins, et al."
+    ],
+    "sectionHeading": "References :"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 220,
+    "pdfPageEnd": 223,
+    "printedPageStart": 218,
+    "printedPageEnd": 221
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (2) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

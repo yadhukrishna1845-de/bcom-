@@ -1,0 +1,478 @@
+{
+  "id": "uoc-2024-25__COM1CJ101",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM1CJ101",
+  "normalizedCourseCode": "COM1CJ101",
+  "printedCourseCode": "COM1CJ101",
+  "altMinorCode": "COM1MN100",
+  "officialCourseTitle": "MANAGEMENT PRINCIPLES AND APPLICATION",
+  "titleComparison": {
+    "syllabusHeaderTitle": "MANAGEMENT PRINCIPLES AND APPLICATION",
+    "structureCatalogTitle": "Management Principles and Application",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "printedTypeOfCourse": "Major",
+  "specializationOrGroup": null,
+  "semester": 1,
+  "printedSemester": "1",
+  "academicLevel": "100-199",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": null,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details per week per week per week Hours | 4 3 2 75",
+    "moduleHoursSum": 45,
+    "openEndedHours": null
+  },
+  "prerequisites": "A basic foundation in subjects like business studies, economics and business related courses can be useful.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course covers a broad range of topics related to planning, organizing, leading and controlling within organisations. The course aims to equip students with the knowledge and skills necessary for effective management in a variety of organizational settings.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gain a comprehensive understanding of the fundamental principles and theories of management",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations/Review /Quizzes/ Assignment/Seminar/Pra cticum"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Apply management concepts to real-world business situations and cases",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Examination/ Assignment/ Seminar/Practicum Case study"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Demonstrate proficiency in using relevant management tools and techniques for decision-making and problem-solving. Recognize and address ethical",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Case study"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "challenges in management and also understand the social responsibilities of organizations and managers",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Examinations Seminar/Debate Project Case study"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Management Concept of Management- Nature-Significance- Functions of Management:",
+      "hours": 11,
+      "marks": 17,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Planning, Organizing, Leading, Controlling Evolution of Management Theories -Contributions of Henry Fayol and",
+          "hours": 2,
+          "topics": [
+            "Planning, Organizing, Leading, Controlling Evolution of Management Theories",
+            "Contributions of Henry Fayol and"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "F.W Taylor",
+          "hours": null,
+          "topics": [
+            "F.W Taylor"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Major Contributions of Elton Mayo, Mary Parker Follet and C.K Prahlad",
+          "hours": 2,
+          "topics": [
+            "Major Contributions of Elton Mayo, Mary Parker Follet and C.K Prahlad"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Planning-Types of Plans-Planning Process-Challenges in Planning Decision Making Process- M.B.O-Strategies for effective decision making",
+          "hours": 2,
+          "topics": [
+            "Planning",
+            "Types of Plans",
+            "Planning Process",
+            "Challenges in Planning Decision Making Process",
+            "M.B.O",
+            "Strategies for effective decision making"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "and problem solving",
+          "hours": null,
+          "topics": [
+            "and problem solving"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Managerial roles (Mintzberg) and competencies",
+          "hours": 1,
+          "topics": [
+            "Managerial roles (Mintzberg) and competencies"
+          ]
+        }
+      ],
+      "rawContent": "Unit 1: Planning, Organizing, Leading, Controlling Evolution of Management Theories -Contributions of Henry Fayol and\nUnit 2: F.W Taylor\nUnit 3: Major Contributions of Elton Mayo, Mary Parker Follet and C.K Prahlad\nUnit 4: Planning-Types of Plans-Planning Process-Challenges in Planning Decision Making Process- M.B.O-Strategies for effective decision making\nUnit 5: and problem solving\nUnit 6: Managerial roles (Mintzberg) and competencies"
+    },
+    {
+      "moduleNo": "II",
+      "title": "Organizing",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Organizing-Steps-Organizational Structure Factors affecting organisational design- An Overview of Contemporary",
+          "hours": 2,
+          "topics": [
+            "Organizing",
+            "Steps",
+            "Organizational Structure Factors affecting organisational design",
+            "An Overview of Contemporary"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Organisational Designs",
+          "hours": null,
+          "topics": [
+            "Organisational Designs"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Departmentalization-Authority and Responsibility",
+          "hours": 2,
+          "topics": [
+            "Departmentalization",
+            "Authority and Responsibility"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Delegation of authority and decentralisation-Span of Management",
+          "hours": 2,
+          "topics": [
+            "Delegation of authority and decentralisation",
+            "Span of Management"
+          ]
+        }
+      ],
+      "rawContent": "Unit 7: Organizing-Steps-Organizational Structure Factors affecting organisational design- An Overview of Contemporary\nUnit 8: Organisational Designs\nUnit 9: Departmentalization-Authority and Responsibility\nUnit 10: Delegation of authority and decentralisation-Span of Management"
+    },
+    {
+      "moduleNo": "III",
+      "title": "Leadership and Motivation",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Concept of Leadership- Leadership Traits Leadership Theories- Trait Theory, Behavioral Theory, Contingency",
+          "hours": 1,
+          "topics": [
+            "Concept of Leadership",
+            "Leadership Traits Leadership Theories",
+            "Trait Theory, Behavioral Theory, Contingency"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Theory Leadership styles- Authoritarian Leadership, Democratic Leadership,",
+          "hours": 1,
+          "topics": [
+            "Theory Leadership styles",
+            "Authoritarian Leadership, Democratic Leadership,"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Laissez-Faire Leadership Communication in Organizations-Importance of Effective",
+          "hours": 2,
+          "topics": [
+            "Laissez",
+            "Faire Leadership Communication in Organizations",
+            "Importance of Effective"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Communication-Barriers to Communication and Strategies to Overcome them-Interpersonal Communication Skills",
+          "hours": null,
+          "topics": [
+            "Communication",
+            "Barriers to Communication and Strategies to Overcome them",
+            "Interpersonal Communication Skills"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Concept of Motivation –Characteristics Maslow's Hierarchy of Needs, Herzberg's Two-Factor Theory, Mc",
+          "hours": 1,
+          "topics": [
+            "Concept of Motivation",
+            "Characteristics Maslow's Hierarchy of Needs, Herzberg's Two",
+            "Factor Theory, Mc"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Gregor's Theory X and Theory Y- Contemporary Theories of Motivation – Reinforcement Theory –Expectancy Theory Methods of Employee Motivation-Techniques for Self-motivation and",
+          "hours": 2,
+          "topics": [
+            "Gregor's Theory X and Theory Y",
+            "Contemporary Theories of Motivation",
+            "Reinforcement Theory",
+            "Expectancy Theory Methods of Employee Motivation",
+            "Techniques for Self-motivation and"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Goal Persistence",
+          "hours": null,
+          "topics": [
+            "Goal Persistence"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Controlling- Control Process",
+          "hours": 1,
+          "topics": [
+            "Controlling",
+            "Control Process"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Types of Control Mechanisms- Management By Exception",
+          "hours": 1,
+          "topics": [
+            "Types of Control Mechanisms",
+            "Management By Exception"
+          ]
+        }
+      ],
+      "rawContent": "Unit 11: Concept of Leadership- Leadership Traits Leadership Theories- Trait Theory, Behavioral Theory, Contingency\nUnit 12: Theory Leadership styles- Authoritarian Leadership, Democratic Leadership,\nUnit 13: Laissez-Faire Leadership Communication in Organizations-Importance of Effective\nUnit 14: Communication-Barriers to Communication and Strategies to Overcome them-Interpersonal Communication Skills\nUnit 15: Concept of Motivation –Characteristics Maslow's Hierarchy of Needs, Herzberg's Two-Factor Theory, Mc\nUnit 16: Gregor's Theory X and Theory Y- Contemporary Theories of Motivation – Reinforcement Theory –Expectancy Theory Methods of Employee Motivation-Techniques for Self-motivation and\nUnit 17: Goal Persistence\nUnit 18: Controlling- Control Process\nUnit 19: Types of Control Mechanisms- Management By Exception"
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Contemporary Themes in Management",
+      "hours": 13,
+      "marks": 18,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Conflict Management-Definition and Types of Conflict-Sources of conflict within groups- Communication Skills for Conflict Management Conflict Resolution Strategies (e.g., negotiation, mediation, arbitration)-",
+          "hours": 2,
+          "topics": [
+            "Conflict Management",
+            "Definition and Types of Conflict",
+            "Sources of conflict within groups",
+            "Communication Skills for Conflict Management Conflict Resolution Strategies (e.g., negotiation, mediation, arbitration)-"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Managing and Leveraging Constructive Conflict Crisis Management and Resilience-Strategies for managing crises and",
+          "hours": 2,
+          "topics": [
+            "Managing and Leveraging Constructive Conflict Crisis Management and Resilience",
+            "Strategies for managing crises and"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "disruptions",
+          "hours": 2,
+          "topics": [
+            "disruptions"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Crisis Preparedness and Response Strategies",
+          "hours": 1,
+          "topics": [
+            "Crisis Preparedness and Response Strategies"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Principles and Practice of Inclusive Leadership",
+          "hours": 2,
+          "topics": [
+            "Principles and Practice of Inclusive Leadership"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Business Ethics-Features- Principles of Business Ethics Factors affecting Business Ethics- Business Ethics at workplace-Ethics",
+          "hours": 2,
+          "topics": [
+            "Business Ethics",
+            "Features",
+            "Principles of Business Ethics Factors affecting Business Ethics",
+            "Business Ethics at workplace",
+            "Ethics"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Management Practicum: It is recommended to conduct the following practical exercises. Recommended to conduct the following: Case Studies:",
+          "hours": 2,
+          "topics": [
+            "Management Practicum: It is recommended to conduct the following practical exercises. Recommended to conduct the following: Case Studies:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Present a hypothetical business scenario and encourage students to apply management theories to solve problems. Group project: 1. Design a new Business Plan",
+          "hours": null,
+          "topics": [
+            "Present a hypothetical business scenario and encourage students to apply management theories to solve problems. Group project: 1. Design a new Business Plan"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "2. Conduct interviews with managers from different industries. Students can prepare questions and gain first-hand knowledge about managerial roles and responsibilities. Management Game:",
+          "hours": 30,
+          "topics": [
+            "2. Conduct interviews with managers from different industries. Students can prepare questions and gain first-hand knowledge about managerial roles and responsibilities. Management Game:"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Develop a management game that allows students to make decisions in a dynamic business environment. Conduct Workshops:",
+          "hours": null,
+          "topics": [
+            "Develop a management game that allows students to make decisions in a dynamic business environment. Conduct Workshops:"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Implement leadership development activities such as team building exercises Group Discussion, Seminar, Debate :",
+          "hours": null,
+          "topics": [
+            "Implement leadership development activities such as team building exercises Group Discussion, Seminar, Debate :"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Encourage students to discuss ethical decision-making in various managerial contexts. Institutional Visits:",
+          "hours": null,
+          "topics": [
+            "Encourage students to discuss ethical decision-making in various managerial contexts. Institutional Visits:"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Organize visits to companies or organizations to observe management practices in action and prepare a report about it.",
+          "hours": null,
+          "topics": [
+            "Organize visits to companies or organizations to observe management practices in action and prepare a report about it."
+          ]
+        }
+      ],
+      "rawContent": "Unit 15: Conflict Management-Definition and Types of Conflict-Sources of conflict within groups- Communication Skills for Conflict Management Conflict Resolution Strategies (e.g., negotiation, mediation, arbitration)-\nUnit 16: Managing and Leveraging Constructive Conflict Crisis Management and Resilience-Strategies for managing crises and\nUnit 17: disruptions\nUnit 18: Crisis Preparedness and Response Strategies\nUnit 19: Principles and Practice of Inclusive Leadership\nUnit 20: Business Ethics-Features- Principles of Business Ethics Factors affecting Business Ethics- Business Ethics at workplace-Ethics\nUnit 21: Management Practicum: It is recommended to conduct the following practical exercises. Recommended to conduct the following: Case Studies:\nUnit 1: Present a hypothetical business scenario and encourage students to apply management theories to solve problems. Group project: 1. Design a new Business Plan\nUnit 2: 2. Conduct interviews with managers from different industries. Students can prepare questions and gain first-hand knowledge about managerial roles and responsibilities. Management Game:\nUnit 3: Develop a management game that allows students to make decisions in a dynamic business environment. Conduct Workshops:\nUnit 4: Implement leadership development activities such as team building exercises Group Discussion, Seminar, Debate :\nUnit 5: Encourage students to discuss ethical decision-making in various managerial contexts. Institutional Visits:\nUnit 6: Organize visits to companies or organizations to observe management practices in action and prepare a report about it."
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [
+      "Module IV, Unit 21: Management Practicum: It is recommended to conduct the following practical exercises. Recommended to conduct the following: Case Studies:"
+    ],
+    "activities": [
+      "Module IV, Unit 21: Management Practicum: It is recommended to conduct the following practical exercises. Recommended to conduct the following: Case Studies:"
+    ],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": 70,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Introduction to Management Concept of Management- Nature-Significance- Functions of Management:",
+        "marks": 17
+      },
+      {
+        "moduleNo": "II",
+        "title": "Organizing",
+        "marks": 15
+      },
+      {
+        "moduleNo": "III",
+        "title": "Leadership and Motivation",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Contemporary Themes in Management",
+        "marks": 18
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations/Review /Quizzes/ Assignment/Seminar/Pra cticum",
+      "Examination/ Assignment/ Seminar/Practicum Case study",
+      "Project Case study",
+      "Examinations Seminar/Debate Project Case study"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Boatwright. John R: Ethics and the Conduct of Business, Pearson Education, New Delhi.",
+      "2. Gupta.CB; Business Management, Sultan Chand & sons 3 Koontz,Hand Wechrick,H: Management, Mc Graw Hill Inc,New York. 4 Prasad.LM; Principles and Practice of Management; Sultan Chand & sons 5 Stoner.A F and Freeman RE; Management; Prentice Hall of India 6 Drucker, Peter,F., Management: Tasks, Responsibilities and Practices, Allied Publishers, New Delhi.",
+      "5. R.SDavar; Management Process",
+      "6. Rustum & Davan, Principles and Practice of Management.",
+      "7. Srinivasan & Chunawalla, Management Principles and Practice.",
+      "8. S.V.S. Murthy. Essentials of Management."
+    ],
+    "sectionHeading": "References:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 54,
+    "pdfPageEnd": 57,
+    "printedPageStart": 52,
+    "printedPageEnd": 55
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+      }
+    ],
+    "needsManualReview": true
+  }
+}

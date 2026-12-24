@@ -1,0 +1,364 @@
+[
+  {
+    "id": "accounting-journal-ledger",
+    "deptId": "accounting",
+    "title": "Journal & T-Ledger / Trial Balance Simulator",
+    "shortDescription": "Practise double-entry journal postings, T-ledger balances, and Trial Balance verification.",
+    "estimatedMinutes": 15,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Apply Real, Personal, and Nominal debit/credit rules accurately.",
+      "Post balanced journal entries into individual T-ledger accounts.",
+      "Generate a Trial Balance and recognize why balancing alone does not prove zero errors."
+    ],
+    "hints": [
+      "Identify whether each account is an Asset, Liability, Capital, Expense, or Income.",
+      "Remember: Assets and Expenses increase on Debit (Dr); Liabilities, Capital, and Revenue increase on Credit (Cr).",
+      "Before posting, verify Total Debit equals Total Credit for every single transaction."
+    ],
+    "sourceLabel": "sample-data"
+  },
+  {
+    "id": "accounting-tax-workbench",
+    "deptId": "accounting",
+    "title": "GST & Old-vs-New Income Tax Workbench",
+    "shortDescription": "Compute intra/inter-state GST, ITC set-off, and configurable Old vs New Income Tax comparisons.",
+    "estimatedMinutes": 18,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Distinguish CGST + SGST (intra-state) from IGST (inter-state) and GST-inclusive pricing.",
+      "Compute net GST payable after eligible Input Tax Credit.",
+      "Compare Old vs New Income Tax slabs, standard deduction, Sec 87A rebate, and 4% cess."
+    ],
+    "hints": [
+      "Same Seller & Buyer state = Intra-State (split GST 50/50 into CGST & SGST); different states = IGST.",
+      "For GST-inclusive values: Base Taxable Value = Invoice Total / (1 + Rate / 100).",
+      "New Regime generally omits Chapter VI-A deductions and HRA exemptions applied under Old Regime."
+    ],
+    "sourceLabel": "official-source"
+  },
+  {
+    "id": "accounting-ratio-analyzer",
+    "deptId": "accounting",
+    "title": "Company Ratio Analyzer",
+    "shortDescription": "Evaluate liquidity, profitability, solvency, and efficiency ratios across Indian sample companies.",
+    "estimatedMinutes": 15,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Compute Liquidity, Profitability, Solvency, and Efficiency ratios accurately.",
+      "Interpret ratio shifts across IT, FMCG, and Manufacturing business models.",
+      "Compare two sample companies side-by-side before viewing model commentary."
+    ],
+    "hints": [
+      "Quick Ratio excludes Inventory from Current Assets to isolate liquid short-term cover.",
+      "Check Return on Equity = (Net Profit / Shareholders' Equity) × 100 and Interest Coverage = EBIT / Interest.",
+      "Always evaluate ratios against sector norms (e.g., IT carries near-zero inventory; FMCG runs lean working capital)."
+    ],
+    "sourceLabel": "sample-data"
+  },
+  {
+    "id": "accounting-audit-challenge",
+    "deptId": "accounting",
+    "title": "Audit Error-Spotting Challenge",
+    "shortDescription": "Inspect 20 realistic accounting vouchers and ledgers to classify errors and suggest corrections.",
+    "estimatedMinutes": 20,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Classify entries as Correct, Incorrect, Incomplete, or Requires further investigation.",
+      "Spot omission, commission, principle, capitalization, accrual, and control weaknesses.",
+      "Recommend appropriate rectification entries and preventive controls."
+    ],
+    "hints": [
+      "Check whether long-term fixed assets were mistakenly expensed or routine repairs capitalized.",
+      "Verify timing cut-offs (prepaid/outstanding) and statutory compliance like TDS or supporting invoices.",
+      "Look closely for duplicate vendor bill payments, missing signatures, or split-cash red flags."
+    ],
+    "sourceLabel": "sample-data"
+  },
+  {
+    "id": "banking-loan-credit-risk",
+    "deptId": "banking",
+    "title": "Loan & Credit Risk Simulator",
+    "shortDescription": "Compute EMI, FOIR, LTV, full amortization schedules, and educational credit risk tiers.",
+    "estimatedMinutes": 15,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Calculate monthly EMI using compound annuity math (including 0% promotional rates).",
+      "Evaluate borrower repayment capacity via FOIR and collateral cover via LTV.",
+      "Inspect principal vs interest amortization and simulated credit risk factors."
+    ],
+    "hints": [
+      "Convert annual interest rate to monthly decimal rate: r = annualRate / 12 / 100.",
+      "FOIR includes BOTH existing EMIs and the new proposed EMI divided by net monthly income.",
+      "Lower LTV (larger down payment) reduces lender loss severity on secured property loans."
+    ],
+    "sourceLabel": "sample-data"
+  },
+  {
+    "id": "banking-camel-analyzer",
+    "deptId": "banking",
+    "title": "CAMEL Radar Chart & Bank Comparison",
+    "shortDescription": "Score two simulated banks 1–5 across Capital, Asset Quality, Management, Earnings, and Liquidity.",
+    "estimatedMinutes": 15,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Understand each of the 5 CAMEL banking dimensions.",
+      "Distinguish higher-is-better ratios (CAR, ROA) from lower-is-better risk ratios (GNPA, Cost-to-Income).",
+      "Compare two banks on a 5-axis radar chart and identify strengths/weaknesses."
+    ],
+    "hints": [
+      "Higher Capital Adequacy (CAR) and ROA improve scores, whereas lower GNPA and lower Cost-to-Income improve scores.",
+      "Provision Coverage Ratio (PCR) buffers the bank against recognized NPAs.",
+      "Evaluate Loan-to-Deposit ratio alongside Liquid Assets to judge liquidity strain."
+    ],
+    "sourceLabel": "sample-data"
+  },
+  {
+    "id": "banking-branch-operations",
+    "deptId": "banking",
+    "title": "Branch Operations & Advisory Branching Scenarios",
+    "shortDescription": "Navigate 10 multi-step branch KYC, cheque, UPI, cash, and suitability decision trees.",
+    "estimatedMinutes": 18,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Handle frontline branch requests accurately under KYC/AML norms.",
+      "Navigate branching customer conversations where each choice alters the next step.",
+      "Recommend suitable deposit, credit, and digital banking actions responsibly."
+    ],
+    "hints": [
+      "Never skip Official Valid Document (OVD) or PAN verification thresholds for cash deposits >= ₹50,000.",
+      "Listen for fraud urgency or elder vulnerability before advising high-volatility products.",
+      "Provide clear written acknowledgements and TAT timelines when logging customer complaints."
+    ],
+    "sourceLabel": "sample-data"
+  },
+  {
+    "id": "banking-underwriting-calculator",
+    "deptId": "banking",
+    "title": "Educational Underwriting Calculator",
+    "shortDescription": "Practise synthetic insurance risk classification and loan affordability underwriting separately.",
+    "estimatedMinutes": 15,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Separate insurance mortality/hazard underwriting from loan affordability underwriting.",
+      "Identify risk factors, missing disclosures, and occupational hazards on synthetic profiles.",
+      "Compute loan FOIR/LTV alongside educational underwriting classifications."
+    ],
+    "hints": [
+      "Check whether all mandatory applicant declarations are complete before classifying risk.",
+      "In insurance mode, combine age band, smoking, occupation hazard, and coverage size.",
+      "In loan mode, verify FOIR and LTV against stated educational risk thresholds."
+    ],
+    "sourceLabel": "sample-data"
+  },
+  {
+    "id": "banking-wealth-portfolio-builder",
+    "deptId": "banking",
+    "title": "Wealth Portfolio Builder",
+    "shortDescription": "Construct diversified portfolios, inspect pie allocation, and compare Conservative/Moderate/Aggressive FV projections.",
+    "estimatedMinutes": 15,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Compute asset weights totaling 100% and weighted expected portfolio return.",
+      "Project lump-sum compound Future Value and recurring SIP projections.",
+      "Analyze concentration risk and compare Conservative, Moderate, and Aggressive scenarios."
+    ],
+    "hints": [
+      "Avoid putting more than 65% into a single asset category without noting concentration risk.",
+      "Weighted return = Sum of (Asset Weight × Asset Expected Return).",
+      "Test how compounding frequency and duration affect long-term wealth projections."
+    ],
+    "sourceLabel": "sample-data"
+  },
+
+  {
+    "id": "corporate-resume-payroll",
+    "deptId": "corporate",
+    "title": "Resume Screening & Statutory Payroll Engine",
+    "shortDescription": "Score candidate resumes fairly, flag biased criteria, and compute configurable EPF, ESI, PT, and TDS payslips.",
+    "estimatedMinutes": 18,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Evaluate candidate qualifications, technical skills, and experience objectively.",
+      "Spot protected-characteristic bias in screening notes and suggest neutral alternatives.",
+      "Compute gross earnings, EPF, ESI, Professional Tax, TDS, and printable payslips."
+    ],
+    "hints": [
+      "Never reject candidates based on age, gender, marital status, religion, caste, or physical appearance.",
+      "EPF applies on eligible Basic + DA up to the configured wage ceiling; ESI applies only when gross wages are at or below ₹21,000.",
+      "Check both the job description and candidate table carefully before finalizing shortlist recommendations."
+    ],
+    "sourceLabel": "official-source"
+  },
+  {
+    "id": "corporate-sales-crm",
+    "deptId": "corporate",
+    "title": "Objection-Handling Sales Pitch & CRM Kanban",
+    "shortDescription": "Practise ethical consultative objection handling and manage a 7-stage drag-and-drop CRM pipeline.",
+    "estimatedMinutes": 18,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Respond to customer objections with empathy, discovery questions, and ethical transparency.",
+      "Move deals across New Lead, Contacted, Qualified, Proposal Sent, Negotiation, Won, and Lost stages.",
+      "Analyze CRM conversion rates, total pipeline value, and won revenue."
+    ],
+    "hints": [
+      "Avoid false statutory urgency, hidden fee cuts, or unapproved personal discounts.",
+      "Conversion rate = (Won Deals / Total Closed & Active Qualifying Leads per stated denominator) × 100.",
+      "Track high-priority follow-up dates while updating deal stages cleanly."
+    ],
+    "sourceLabel": "sample-data"
+  },
+  {
+    "id": "corporate-inventory-cash-cycle",
+    "deptId": "corporate",
+    "title": "Multi-Month EOQ, Reorder Point & Cash Conversion Cycle",
+    "shortDescription": "Calculate EOQ, simulate 6–12 month inventory reorder cycles, and analyze DIO, DSO, DPO & CCC.",
+    "estimatedMinutes": 20,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Compute Economic Order Quantity (EOQ) and total relevant ordering + holding costs.",
+      "Balance lead-time demand and safety stock across seasonal or supplier-delay months.",
+      "Compute DIO, DSO, DPO, and Cash Conversion Cycle (DIO + DSO − DPO)."
+    ],
+    "hints": [
+      "EOQ balances annual ordering cost and holding cost where sqrt(2 × D × S / H) minimizes total inventory cost.",
+      "Reorder Point = (Daily Demand × Supplier Lead Time Days) + Safety Stock.",
+      "Shorter DIO/DSO or longer DPO reduces the cash conversion cycle days locked in working capital."
+    ],
+    "sourceLabel": "sample-data"
+  },
+  {
+    "id": "government-mock-exam",
+    "deptId": "government",
+    "title": "Timed Government Mock Exam Room",
+    "shortDescription": "Attempt SSC CGL, RRB NTPC, RBI, and State PSC mocks with reload-safe timer, question palette, and analytics.",
+    "estimatedMinutes": 20,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Navigate a realistic CBT interface with Answered, Not Answered, and Marked-for-Review palettes.",
+      "Apply official per-exam positive and negative marking rules accurately.",
+      "Analyze subject, topic, and accuracy breakdowns after submission."
+    ],
+    "hints": [
+      "Watch negative marking: SSC CGL Tier I deducts 0.50 per wrong answer (+2 for right); RBI deducts 0.25.",
+      "Use 'Mark for Review' on time-consuming Quant or DI questions and return after finishing quicker sections.",
+      "Your timed exam state stays preserved across accidental browser reloads using a stored deadline timestamp."
+    ],
+    "sourceLabel": "official-source"
+  },
+  {
+    "id": "government-finance-audit",
+    "deptId": "government",
+    "title": "CAG Audit, PSU Finance & Commercial Tax Lab",
+    "shortDescription": "Draft CAG-style 5-element audit observations, evaluate PSU budgets, and reconcile commercial tax gaps.",
+    "estimatedMinutes": 20,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Structure CAG-style public audit findings across Criteria, Condition, Cause, Effect, and Recommendation.",
+      "Distinguish favourable vs unfavourable budget variances in power-sector PSU financials.",
+      "Reconcile reported GSTR-3B / GSTR-1 sales and ITC against POS and GSTR-2B records."
+    ],
+    "hints": [
+      "For expenses, Actual > Budget is an Unfavourable (adverse) variance; for revenues, Actual > Budget is Favourable.",
+      "Include concrete rupee amounts, rule criteria, and preventive internal control steps in audit observations.",
+      "Remember that VAT applied intra/inter-state pre-2017 via CST, whereas GST operates on destination-based ITC."
+    ],
+    "sourceLabel": "educational-simulation"
+  },
+  {
+    "id": "tech-kpi-dashboard",
+    "deptId": "tech",
+    "title": "CSV / Sample KPI Dashboard Builder",
+    "shortDescription": "Upload or load CSV datasets, check missing/duplicate rows, build KPIs and charts, and export insights.",
+    "estimatedMinutes": 18,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Validate CSV headers, numeric columns, missing cells, and duplicate rows safely in browser.",
+      "Compute Sum, Average, Count, Min, Max, Net Margin, and Average Order Value dynamically.",
+      "Filter by category/region and build interactive Bar, Line, Pie, Donut, or Area visualizations."
+    ],
+    "hints": [
+      "Inspect column types and missing-value warnings before plotting financial aggregations.",
+      "Average Order Value (AOV) = Total Sales / Total Orders.",
+      "Use grouped Bar or Area charts to compare categories across regions or months cleanly."
+    ],
+    "sourceLabel": "sample-data"
+  },
+  {
+    "id": "tech-sap-fico-p2p",
+    "deptId": "tech",
+    "title": "SAP FICO P2P Flow Training Simulation",
+    "shortDescription": "Execute Requisition, PO, Goods Receipt, 3-Way Invoice Verification, Payment, and GR/IR journal entries.",
+    "estimatedMinutes": 18,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Follow strict Procure-to-Pay (P2P) document sequencing: PR -> PO -> GR -> MIRO Invoice -> Payment.",
+      "Detect quantity, unit price, tax, or missing-GR discrepancies during 3-way matching.",
+      "Understand Inventory vs GR/IR Clearing vs Vendor Payable postings."
+    ],
+    "hints": [
+      "Goods Receipt (MIGO) credits the temporary GR/IR Clearing A/c until the vendor invoice matches.",
+      "Always verify Received Quantity (GR) <= Billed Quantity before releasing vendor payment on partial deliveries.",
+      "At Payment, Vendor Payable is Debited and Bank A/c is Credited."
+    ],
+    "sourceLabel": "educational-simulation"
+  },
+  {
+    "id": "tech-campaign-roi",
+    "deptId": "tech",
+    "title": "Campaign & ROI Planner",
+    "shortDescription": "Model CTR, CPC, CPA, Conversion Rate, ROAS vs Profit ROI, and compare up to three campaigns.",
+    "estimatedMinutes": 15,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Compute CTR, Conversion Rate, CPC, CPA, ROAS, and Net Profit ROI accurately.",
+      "Understand why high ROAS does not guarantee positive Profit ROI when product COGS are high.",
+      "Optimize channel budget allocation across Search, Social, and Email campaigns."
+    ],
+    "hints": [
+      "ROAS = Attributed Revenue / Ad Spend, whereas ROI = (Revenue - Total Campaign Cost) / Total Cost × 100.",
+      "Total Campaign Cost in profit-ROI includes both Ad Spend and Product Fulfillment Costs.",
+      "Lowering CPC or raising conversion rate lowers Customer Acquisition Cost (CPA)."
+    ],
+    "sourceLabel": "sample-data"
+  },
+  {
+    "id": "tech-ecommerce-operations",
+    "deptId": "tech",
+    "title": "E-Commerce Operations Queue Desk",
+    "shortDescription": "Manage order fulfilment queues, block unpaid dispatches, prevent stock overselling, and resolve returns.",
+    "estimatedMinutes": 18,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Enforce valid order state transitions (never dispatch unpaid orders or deliver cancelled ones).",
+      "Check SKU available stock before confirming order processing to avoid stockout overselling.",
+      "Track SLA completion, return rates, and escalated customer tickets."
+    ],
+    "hints": [
+      "Only orders with 'Paid' status should move past Payment Verified into Processing -> Packed -> Dispatched.",
+      "Check available inventory for escalation orders like SKU-STAND (available qty may be lower than order qty!).",
+      "Process Return Requests cleanly through Cancelled / Returned workflows."
+    ],
+    "sourceLabel": "sample-data"
+  },
+  {
+    "id": "tech-three-statement-model",
+    "deptId": "tech",
+    "title": "Three-Statement Financial Modeling Sandbox",
+    "shortDescription": "Build 1–5 year integrated Income Statement, Balance Sheet, and Cash Flow models with live balance checks and CSV export.",
+    "estimatedMinutes": 22,
+    "difficultyTiers": ["easy", "medium", "hard"],
+    "objectives": [
+      "Link Net Income -> Retained Earnings -> Operating Cash Flow -> Closing Cash -> Balance Sheet.",
+      "Observe how AR Days, Inventory Days, AP Days, Capex, and Debt flows change cash and leverage.",
+      "Verify Assets - (Liabilities + Equity) = 0 without artificial plug values and export CSV reports."
+    ],
+    "hints": [
+      "Increase in Accounts Receivable or Inventory consumes cash in CFO; increase in Accounts Payable supplies cash.",
+      "PPE Closing = PPE Opening + Capex - Depreciation.",
+      "Switch Base, Optimistic, and Pessimistic assumptions to inspect EBITDA and Cash Balance resilience."
+    ],
+    "sourceLabel": "sample-data"
+  }
+]

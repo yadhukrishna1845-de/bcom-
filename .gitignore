@@ -1,4 +1,11 @@
+node_modules
+dist
+.env
+.env.local
+server/.env
+server/node_modules
 .DS_Store
 Thumbs.db
 desktop.ini
 *.log
+server/data/syllabus/_raw

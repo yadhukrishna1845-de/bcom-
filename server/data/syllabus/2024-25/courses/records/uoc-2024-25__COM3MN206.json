@@ -1,0 +1,192 @@
+{
+  "id": "uoc-2024-25__COM3MN206",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3MN206",
+  "normalizedCourseCode": "COM3MN206",
+  "printedCourseCode": "COM3MN206",
+  "altMinorCode": null,
+  "officialCourseTitle": "FINTECH",
+  "titleComparison": {
+    "syllabusHeaderTitle": "FINTECH",
+    "structureCatalogTitle": "FINTECH",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "printedTypeOfCourse": "Minor",
+  "specializationOrGroup": "Group C: FINANCIAL MASTERY / C2: FINTECH",
+  "semester": 3,
+  "printedSemester": "III",
+  "academicLevel": "200-299",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 - 2 75",
+    "moduleHoursSum": 45,
+    "openEndedHours": null
+  },
+  "prerequisites": "A basic understanding of fundamental financial concepts such as time value of money, risk and return, financial instruments, and financial statements.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course provides a comprehensive introduction to the fundamental concepts, principles, and mechanisms underlying financial markets and services.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U An",
+      "knowledgeCategory": "C C",
+      "evaluationTools": "Examinations/Review Questions/Quizzes/ Assignment/Seminar Examinations"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment/Seminar Project"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "Debates/Discussions/ project Exam"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Introduction to FinTech 1 Definition and scope of FinTech- Evolution of FinTech: Historical perspective 2 Importance and relevance of FinTech in contemporary finance- Digital Disruption in Financial Markets 3 Innovation and Transformation in FinTech- Understanding the Fin System, TechFin, Digital banking 4 Emerging trends in FinTech: Quantum computing, Internet of Things (IoT), etc.-Implications of FinTech on the future of finance (brief outline only)",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "FinTech Trends 5 Digital Banking-Robo-advising 6 Peer-to-peer Lending- Wealth-tech 7 Insur-tech- Payment-tech 8 Blockchain-Crypto currencies",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Blockchain & Cryptocurrency 9 Introduction to Blockchain and How It Works 10 Blockchain in Banking-Areas of Blockchain and Banking Interaction 11 Benefits and How Blockchain Will Impact the Financial Sector- Limitations of Block chain 12 Crypto currencies-definition-features of crypto currencies 13 Cryptos and Blockchain - Different Types of Cryptos: Bitcoin, Ethereum, Stablecoin 14 Regulatory challenges posed by emerging technologies- Regulatory frameworks of crypto currency in India",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Payments and Transactions 15 Mobile payments and Digital Wallets 16 Contactless payments and NFC technology 17 Payment gateways and e-commerce platforms 18 Regulatory challenges and compliance in FinTech 19 Ethical considerations in FinTech development and adoption Practicum: It is recommended to conduct the following practical exercises 1 1. Assign capstone projects where students research and analyze emerging trends in financial markets and institutions 2. Arrange virtual field trips or webinars to financial institutions, fintech startups, or regulatory agencies to expose students to the latest developments and best practices in the financial industry. 3. Present case studies of recent market disruptions or financial crises.",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "Introduction to FinTech 1 Definition and scope of FinTech- Evolution of FinTech: Historical perspective 2 Importance and relevance of FinTech in contemporary finance- Digital Disruption in Financial Markets 3 Innovation and Transformation in FinTech- Understanding the Fin System, TechFin, Digital banking 4 Emerging trends in FinTech: Quantum computing, Internet of Things (IoT), etc.-Implications of FinTech on the future of finance (brief outline only)",
+        "marks": 20
+      },
+      {
+        "moduleNo": "II",
+        "title": "FinTech Trends 5 Digital Banking-Robo-advising 6 Peer-to-peer Lending- Wealth-tech 7 Insur-tech- Payment-tech 8 Blockchain-Crypto currencies",
+        "marks": 15
+      },
+      {
+        "moduleNo": "III",
+        "title": "Blockchain & Cryptocurrency 9 Introduction to Blockchain and How It Works 10 Blockchain in Banking-Areas of Blockchain and Banking Interaction 11 Benefits and How Blockchain Will Impact the Financial Sector- Limitations of Block chain 12 Crypto currencies-definition-features of crypto currencies 13 Cryptos and Blockchain - Different Types of Cryptos: Bitcoin, Ethereum, Stablecoin 14 Regulatory challenges posed by emerging technologies- Regulatory frameworks of crypto currency in India",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Payments and Transactions 15 Mobile payments and Digital Wallets 16 Contactless payments and NFC technology 17 Payment gateways and e-commerce platforms 18 Regulatory challenges and compliance in FinTech 19 Ethical considerations in FinTech development and adoption Practicum: It is recommended to conduct the following practical exercises 1 1. Assign capstone projects where students research and analyze emerging trends in financial markets and institutions 2. Arrange virtual field trips or webinars to financial institutions, fintech startups, or regulatory agencies to expose students to the latest developments and best practices in the financial industry. 3. Present case studies of recent market disruptions or financial crises.",
+        "marks": 15
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations/Review Questions/Quizzes/ Assignment/Seminar Examinations",
+      "Assignment/Seminar Project",
+      "Debates/Discussions/ project Exam"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. G Krishnaswami, Principles and Practices of Insurance.",
+      "2. Hull John.C, Option , Futures and Other Derivatives , Pearson Education Publishers , New Deihi.",
+      "3. Pathwari& A. Bhargava, Options and futures , An Indian Perspective , JAICO Publishing.",
+      "4. Chandni Rani , Chetana M H , Vinayak L Hedge , Financial Markets and Services."
+    ],
+    "sectionHeading": "References:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 263,
+    "pdfPageEnd": 265,
+    "printedPageStart": 261,
+    "printedPageEnd": 263
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (140) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "id": "uoc-2024-25__COM8MN310",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8MN310",
+  "normalizedCourseCode": "COM8MN310",
+  "printedCourseCode": "COM8MN310",
+  "altMinorCode": null,
+  "officialCourseTitle": "BUSINESS INTELLIGENCE AND DATA VISUALIZATION",
+  "titleComparison": {
+    "syllabusHeaderTitle": "BUSINESS INTELLIGENCE AND DATA VISUALIZATION",
+    "structureCatalogTitle": "Business Intelligence and Data Visualization",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "printedTypeOfCourse": "Minor",
+  "specializationOrGroup": "Group E: BUSINESS ANALYTICS AND INTELLIGENCE / E2: BUSINESS INFORMATION SYSTEM",
+  "semester": 8,
+  "printedSemester": "VIII",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": null,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details per week per week per week | 4 4 - - 60",
+    "moduleHoursSum": 36,
+    "openEndedHours": 12
+  },
+  "prerequisites": "Basic understanding of various concepts of business analytics",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course provides a basic understanding of business intelligence concepts and techniques, and platforms for data visualization and analysis",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gain a comprehensive understanding of the principles, processes, and technologies involved in business intelligence",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Develop skills for effective data visualizations using various techniques and tools",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Examinations/Project"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction Meaning of data visualization- The data visualization process",
+      "hours": null,
+      "marks": null,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Filtering & processing-",
+          "hours": null,
+          "topics": [
+            "Filtering & processing-"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Translation & visual representation",
+          "hours": null,
+          "topics": [
+            "Translation & visual representation"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Perception & interpretation",
+          "hours": null,
+          "topics": [
+            "Perception & interpretation"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Importance of data visualization in reports and statements",
+          "hours": null,
+          "topics": [
+            "Importance of data visualization in reports and statements"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "key aspects of reports and statements",
+          "hours": null,
+          "topics": [
+            "key aspects of reports and statements"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Meaning of business intelligence-concepts and features",
+          "hours": null,
+          "topics": [
+            "Meaning of business intelligence-concepts and features"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Importance of BI",
+          "hours": null,
+          "topics": [
+            "Importance of BI"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "",
+          "hours": null,
+          "topics": []
+        }
+      ],
+      "rawContent": "Unit 1: Filtering & processing-\nUnit 2: Translation & visual representation\nUnit 3: Perception & interpretation\nUnit 4: Importance of data visualization in reports and statements\nUnit 5: key aspects of reports and statements\nUnit 6: Meaning of business intelligence-concepts and features\nUnit 7: Importance of BI\nUnit 8: "
+    },
+    {
+      "moduleNo": "II",
+      "title": "Trends in data Visualization",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Trends in Data Visualization—Storytelling",
+          "hours": null,
+          "topics": [
+            "Trends in Data Visualization",
+            "Storytelling"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Trends in Data Visualization—Interactive Graphics - Visualization Designers",
+          "hours": null,
+          "topics": [
+            "Trends in Data Visualization",
+            "Interactive Graphics",
+            "Visualization Designers"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Uses of Data Visualization",
+          "hours": null,
+          "topics": [
+            "Uses of Data Visualization"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Visualization Process",
+          "hours": null,
+          "topics": [
+            "Visualization Process"
+          ]
+        }
+      ],
+      "rawContent": "Unit 9: Trends in Data Visualization—Storytelling\nUnit 10: Trends in Data Visualization—Interactive Graphics - Visualization Designers\nUnit 11: Uses of Data Visualization\nUnit 12: Visualization Process"
+    },
+    {
+      "moduleNo": "III",
+      "title": "Types of Data",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Different types of data - Quantitative (numeric) -Discrete – Continuous – Qualitative (categoric)",
+          "hours": null,
+          "topics": [
+            "Different types of data",
+            "Quantitative (numeric)",
+            "Discrete",
+            "Continuous",
+            "Qualitative (categoric)"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Ordinal -Categorical-scale",
+          "hours": null,
+          "topics": [
+            "Ordinal",
+            "Categorical-scale"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Data relationships -Ranking -Deviation- Correlation- Partial and total relationships",
+          "hours": null,
+          "topics": [
+            "Data relationships",
+            "Ranking",
+            "Deviation",
+            "Correlation",
+            "Partial and total relationships"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Nominal comparisons -Series over time",
+          "hours": null,
+          "topics": [
+            "Nominal comparisons",
+            "Series over time"
+          ]
+        }
+      ],
+      "rawContent": "Unit 13: Different types of data - Quantitative (numeric) -Discrete – Continuous – Qualitative (categoric)\nUnit 14: Ordinal -Categorical-scale\nUnit 15: Data relationships -Ranking -Deviation- Correlation- Partial and total relationships\nUnit 16: Nominal comparisons -Series over time"
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Storytelling for social and market communication",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "17",
+          "content": "Stories that use data to communicate insights",
+          "hours": null,
+          "topics": [
+            "Stories that use data to communicate insights"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Simple sequences for telling a story",
+          "hours": null,
+          "topics": [
+            "Simple sequences for telling a story"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Influencing people’s emotions by telling a story (drawing in their attention)",
+          "hours": null,
+          "topics": [
+            "Influencing people’s emotions by telling a story (drawing in their attention)"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Persuading them through benefits that cover specific needs (benefits/engagement)",
+          "hours": null,
+          "topics": [
+            "Persuading them through benefits that cover specific needs (benefits/engagement)"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Moving on to concrete steps (call to action)",
+          "hours": null,
+          "topics": [
+            "Moving on to concrete steps (call to action)"
+          ]
+        }
+      ],
+      "rawContent": "Unit 17: Stories that use data to communicate insights\nUnit 18: Simple sequences for telling a story\nUnit 19: Influencing people’s emotions by telling a story (drawing in their attention)\nUnit 21: Persuading them through benefits that cover specific needs (benefits/engagement)\nUnit 21: Moving on to concrete steps (call to action)"
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module (Practical Exercises)",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "Assignment on the practical implications of data visualization. Prepare a script for story telling including the various sequences of a story telling process"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module (Practical Exercises)",
+      "hours": 12,
+      "content": "Assignment on the practical implications of data visualization. Prepare a script for story telling including the various sequences of a story telling process"
+    },
+    "practicumMentions": [],
+    "activities": [
+      "Module V (Open-Ended): Assignment on the practical implications of data visualization. Prepare a script for story telling including the various sequences of a story telling process"
+    ],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Introduction Meaning of data visualization- The data visualization process",
+        "marks": null
+      },
+      {
+        "moduleNo": "II",
+        "title": "Trends in data Visualization",
+        "marks": 20
+      },
+      {
+        "moduleNo": "III",
+        "title": "Types of Data",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Storytelling for social and market communication",
+        "marks": 15
+      }
+    ],
+    "coEvaluationTools": [
+      "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations",
+      "Examinations/Project"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1 Excel Dashboards & Reports for Dummies, 2nd Edition by Michael Alexander - ISBN: 978-1118842423",
+      "2. Microsoft Data Analytics for Dummies by Jared Decker, Brian Henry, Rob Sickorez - ISBN: 978-1119696360",
+      "3.Tableau for Dummies by Molly Monsey, Paul Sochan - ISBN: 978- 1119134831",
+      "4.Data Visualization For Dummies by Mico Yuk, Stephanie Diamond - ISBN: 978-1118502921",
+      "5.Excel Data Analysis: Your visual blueprint for creating and analyzing data, charts, and PivotTables, 3rd Edition by Denise Etheridge - ISBN: 978- 1118036235",
+      "6.Storytelling with Data: A Data Visualization Guide for Business Professionals by Cole Nussbaumer Knaflic - ISBN: 978-1119002253"
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 309,
+    "pdfPageEnd": 311,
+    "printedPageStart": 307,
+    "printedPageEnd": 309
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (55) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (36) + Open-ended hrs (12) = 48 != totalHours (60)"
+      }
+    ],
+    "needsManualReview": true
+  }
+}

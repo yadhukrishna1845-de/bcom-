@@ -1,0 +1,188 @@
+{
+  "id": "uoc-2024-25__COM5EJ313-7",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ313(7)",
+  "normalizedCourseCode": "COM5EJ313(7)",
+  "printedCourseCode": "COM5EJ313 (7)",
+  "altMinorCode": null,
+  "officialCourseTitle": "PRINCIPLES OF TAXATION",
+  "titleComparison": {
+    "syllabusHeaderTitle": "PRINCIPLES OF TAXATION",
+    "structureCatalogTitle": "Principles of Taxation",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "printedTypeOfCourse": "Major",
+  "specializationOrGroup": "TAXATION",
+  "semester": 5,
+  "printedSemester": "V",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 4,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
+    "moduleHoursSum": 48,
+    "openEndedHours": 12
+  },
+  "prerequisites": "Studying the principles of taxation requires a foundational understanding of certain concepts in accounting, finance, and law.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course gives an overview of various principles of taxation, fundamental concepts related to taxation systems, policies, and taxation practice.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop solid understanding of the fundamental principles and concepts related to taxation. Apply taxation concepts and",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations Quizzes/ Assignments Exam"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "principles to analyse case studies, evaluating the practical implications of different tax policies.",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignments Exam"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Develop critical thinking skills, enabling them to analyse and solve problems related to taxation.",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Exam Case study"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Principles of Taxation 1 Meaning - Objectives of Taxation – Effects of taxation on Production distribution and employment 2 Cannons of Taxation – Tax- GDP Ratio: Meaning – Significance and determinants – Trends in Tax - GDP Ratio 3 Features of Good Taxation System – Tax equity: benefit Principles of Taxation 4 Ability to pay - Principles of Taxation – Tax capacity and Tax Effort",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Classification of Taxes 5 Direct and Indirect Taxes – Relative role of Direct and Indirect Taxes in Indian Economy – Advantages and disadvantages of Direct and Indirect taxes 6 OECD classification: Progressive, Proportional and Regressive Taxes – Ad valorem and specific taxes 7 An overview of Direct and Indirect Taxes in India 8 Central and State Direct and Indirect Taxes - Distinction between direct and indirect taxes",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Incidence of Taxation 9 Impact and incidence - Meaning – types of Tax incidence- Factors determining extent of tax shifting 10 Taxation & efficiency - Excess burden of taxation-Distribution of Tax Burden 11 Tax evasion in India-Causes and consequences of tax evasion 12 Methods to curb tax evasion",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Double Taxation and Tax Duplication 13 International double taxation: Assignment rules of foreign income – Source Vs residence 14 methods to alleviate international tax duplication: Exemption – tax credit method - bilateral tax treaty – multilateral tax treaty 15 OECD Model & United Nations Model – Tax Convention 16 International tax avoidance and evasion - India Law on double Tax Relief",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "This open-ended module aims to provide students with the opportunity to explore recent developments in the field of taxation. Conducting a comprehensive literature review on the chosen topic. 1.Equity and fairness in taxation 2. Applying taxation principles to real-world case studies related to the chosen topic. 3.Contemporary challenges in taxation or Emerging trends in tax policy"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 12,
+      "content": "This open-ended module aims to provide students with the opportunity to explore recent developments in the field of taxation. Conducting a comprehensive literature review on the chosen topic. 1.Equity and fairness in taxation 2. Applying taxation principles to real-world case studies related to the chosen topic. 3.Contemporary challenges in taxation or Emerging trends in tax policy"
+    },
+    "practicumMentions": [],
+    "activities": [
+      "Module V (Open-Ended): This open-ended module aims to provide students with the opportunity to explore recent developments in the field of taxation. Conducting a comprehensive literature review on the chosen topic. 1.Equity and fairness in taxation 2. Applying taxation principles to real-world case studies related to the chosen topic. 3.Contemporary challenges in taxation or Emerging trends in tax policy"
+    ],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": 70,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Principles of Taxation 1 Meaning - Objectives of Taxation – Effects of taxation on Production distribution and employment 2 Cannons of Taxation – Tax- GDP Ratio: Meaning – Significance and determinants – Trends in Tax - GDP Ratio 3 Features of Good Taxation System – Tax equity: benefit Principles of Taxation 4 Ability to pay - Principles of Taxation – Tax capacity and Tax Effort",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "Classification of Taxes 5 Direct and Indirect Taxes – Relative role of Direct and Indirect Taxes in Indian Economy – Advantages and disadvantages of Direct and Indirect taxes 6 OECD classification: Progressive, Proportional and Regressive Taxes – Ad valorem and specific taxes 7 An overview of Direct and Indirect Taxes in India 8 Central and State Direct and Indirect Taxes - Distinction between direct and indirect taxes",
+        "marks": 20
+      },
+      {
+        "moduleNo": "III",
+        "title": "Incidence of Taxation 9 Impact and incidence - Meaning – types of Tax incidence- Factors determining extent of tax shifting 10 Taxation & efficiency - Excess burden of taxation-Distribution of Tax Burden 11 Tax evasion in India-Causes and consequences of tax evasion 12 Methods to curb tax evasion",
+        "marks": 15
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Double Taxation and Tax Duplication 13 International double taxation: Assignment rules of foreign income – Source Vs residence 14 methods to alleviate international tax duplication: Exemption – tax credit method - bilateral tax treaty – multilateral tax treaty 15 OECD Model & United Nations Model – Tax Convention 16 International tax avoidance and evasion - India Law on double Tax Relief",
+        "marks": 20
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Quizzes/ Assignments Exam",
+      "Assignments Exam",
+      "Project Exam Case study"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Dr. Vinod K. Singhania : Direct Taxes - Law and Practice, Taxman publication.",
+      "2. Dr. Mehrotra and Dr. Goyal: Direct Taxes - Law and Practice, Sahitya Bhavan Publication.",
+      "3. B.B. Lai: Direct Taxes, Konark Publisher (P) ltd.",
+      "4. BhagwathiPrasad : Direct Taxes - Law and Practice. WishwaPrakashana.",
+      "5. Dinakar Pagare : Law and Practice of Income Tax. Sultan Chand and sons",
+      "6. Gaur &Narang : Income Tax."
+    ],
+    "sectionHeading": "References:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 173,
+    "pdfPageEnd": 175,
+    "printedPageStart": 171,
+    "printedPageEnd": 173
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

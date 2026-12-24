@@ -1,0 +1,34 @@
+{
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "effectiveFromAdmissionYear": 2026,
+  "applicableAdmissionBatches": ["2026-27"],
+  "isPrimary": true,
+  "university": "University of Calicut",
+  "faculty": "Faculty of Commerce and Management Studies",
+  "programme": "Bachelor of Commerce Honours (B.Com Honours)",
+  "regulation": "modified CUFYUGP Regulations 2024",
+  "universityOrder": {
+    "orderNo": "U.O.No. 6775/2026/Admn",
+    "date": "02.05.2026",
+    "fileRefNo": "102105/GA - IV - E3/2018/Admn",
+    "priorOrderRead": "U.O.No. 13138/2025/Admn Dated 18.09.2025",
+    "approvalClause": "Approved by Vice Chancellor u/s 10(13) of CU Act 1975",
+    "modificationsSummary": [
+      "Modifications incorporated in the syllabus of Major Courses and Skill Enhancement Courses (SEC).",
+      "Added new Minor Group F: 'Business and Financial Studies' (F1: Business Studies, F2: Accounting and Finance).",
+      "Vocational Minor Tourism Management re-lettered from Group F (2024-25) to Group G (2026-27).",
+      "Minor grouping eligibility header updated to 'For students from all disciplines other than the major discipline'."
+    ]
+  },
+  "sourceDocument": {
+    "path": "docs/2026-05-05 12_02_48_syl2538.pdf",
+    "sha256": "472301079ea958f7b643a68b27a613b687f91395447c9da11b173c0c29b97829",
+    "fileSizeBytes": 4704446,
+    "totalPdfPages": 459,
+    "pdfPageOffset": 2,
+    "rawIndexPath": "server/data/syllabus/_raw/2026-27/index.json"
+  },
+  "stage": "2B",
+  "extractedAt": "2026-12-23"
+}

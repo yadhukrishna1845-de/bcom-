@@ -1,0 +1,210 @@
+{
+  "id": "uoc-2024-25__COM1FM105-1",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM1FM105(1)",
+  "normalizedCourseCode": "COM1FM105(1)",
+  "printedCourseCode": "COM1FM105 (1)",
+  "altMinorCode": null,
+  "officialCourseTitle": "BUSINESS START-UP ESSENTIALS",
+  "titleComparison": {
+    "syllabusHeaderTitle": "BUSINESS START-UP ESSENTIALS",
+    "structureCatalogTitle": "Business Start-up Essentials",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MDC",
+  "courseCategoryLabel": "Multi-Disciplinary Course (MDC)",
+  "printedTypeOfCourse": "MDC",
+  "specializationOrGroup": null,
+  "semester": 1,
+  "printedSemester": "I",
+  "academicLevel": "100-199",
+  "credits": 3,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 3 3 45",
+    "moduleHoursSum": 36,
+    "openEndedHours": 9
+  },
+  "prerequisites": "Students should have a foundational understanding of basic business concepts such as marketing, finance, accounting, and management.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course equips students with the knowledge and skills necessary to plan, launch, and manage a successful new venture",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U Ap",
+      "knowledgeCategory": "C C",
+      "evaluationTools": "Instructor- created exams / Quiz Assignment Instructor-"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "C",
+      "evaluationTools": "created exams / project Examinations"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Project"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": 50,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Entrepreneurship and Start-up 1 Defining entrepreneurship and its significance-Entrepreneurial mindset and characteristics 2 Overview of the start-up ecosystem 3 Generating business ideas- Identifying opportunities in the market 4 Evaluating market opportunities-Identifying customer needs",
+      "hours": 7,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Business Planning 5 Business Planning-Components of a business plan- Understanding the structure of a business plan-Key elements to include 6 Writing a mission statement and defining clear objectives 7 Developing a value proposition and understanding competitive advantage 8 Conducting market research 9 Analyzing industry trends 10 Identifying target market segments and customer personas",
+      "hours": 11,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Funding Options for Start-ups 11 Bootstrapping and self-funding- Strategies for bootstrapping Self-funding options 12 Angel investors and venture capital- Understanding angel investors- Venture capital funding process 13 Exploring crowd funding platforms-Other alternative financing methods 14 Financial Planning and Management-Budgeting and financial projections 15 Pricing strategies- Pricing models and strategies-Pricing for profitability",
+      "hours": 10,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Legal and Regulatory Considerations 16 Business structures (sole proprietorship, partnership, corporation)- Types of business structures-Choosing the right structure 17 Intellectual property protection- Overview of IP protection-Patent, copyright, and trademark 18 Contracts and legal agreements- basic features of Contract Act 19 Ethical Considerations in business",
+      "hours": 8,
+      "marks": 14,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 9,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "Guide students through the process of developing a comprehensive business plan for a new venture, covering areas such as market analysis, product/service development, marketing strategy, financial projections, and operational planning."
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 9,
+      "content": "Guide students through the process of developing a comprehensive business plan for a new venture, covering areas such as market analysis, product/service development, marketing strategy, financial projections, and operational planning."
+    },
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 25,
+    "externalMarks": 50,
+    "totalMarks": 75,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": 50
+      },
+      {
+        "moduleNo": "I",
+        "title": "Introduction to Entrepreneurship and Start-up 1 Defining entrepreneurship and its significance-Entrepreneurial mindset and characteristics 2 Overview of the start-up ecosystem 3 Generating business ideas- Identifying opportunities in the market 4 Evaluating market opportunities-Identifying customer needs",
+        "marks": 12
+      },
+      {
+        "moduleNo": "II",
+        "title": "Business Planning 5 Business Planning-Components of a business plan- Understanding the structure of a business plan-Key elements to include 6 Writing a mission statement and defining clear objectives 7 Developing a value proposition and understanding competitive advantage 8 Conducting market research 9 Analyzing industry trends 10 Identifying target market segments and customer personas",
+        "marks": 12
+      },
+      {
+        "moduleNo": "III",
+        "title": "Funding Options for Start-ups 11 Bootstrapping and self-funding- Strategies for bootstrapping Self-funding options 12 Angel investors and venture capital- Understanding angel investors- Venture capital funding process 13 Exploring crowd funding platforms-Other alternative financing methods 14 Financial Planning and Management-Budgeting and financial projections 15 Pricing strategies- Pricing models and strategies-Pricing for profitability",
+        "marks": 12
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Legal and Regulatory Considerations 16 Business structures (sole proprietorship, partnership, corporation)- Types of business structures-Choosing the right structure 17 Intellectual property protection- Overview of IP protection-Patent, copyright, and trademark 18 Contracts and legal agreements- basic features of Contract Act 19 Ethical Considerations in business",
+        "marks": 14
+      }
+    ],
+    "coEvaluationTools": [
+      "Instructor- created exams / Quiz Assignment Instructor-",
+      "created exams / project Examinations",
+      "Assignment Project"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (25 internal + 50 external = 75 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Stevenson, H.H., Grousebeck, H.I., Roberts, M.J. and Bhide, A. (2000): New Business Ventures and the Entrepreneur, McGraw-Hill, Singapore.",
+      "2. Timmons A. Jeffry and Jr. Stephen Spinell (2009): New Ventures Creation; Entrepreneurship for the 21st Century, McGraw Hill.",
+      "3. Chauhan, A., Abidi, S., Kumar, A., and Joshi, M. (July, 2018), “Reading Tea leaves or Foresightedness- Part II”, Business World / Education",
+      "4. Alexander Osterwalder and Yves Pigneur,Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers\"",
+      "5. Eric Ries,The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses."
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 352,
+    "pdfPageEnd": 354,
+    "printedPageStart": 350,
+    "printedPageEnd": 352
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (100) != expected external marks (50)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

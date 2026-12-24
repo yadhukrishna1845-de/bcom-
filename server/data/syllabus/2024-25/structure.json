@@ -1,0 +1,427 @@
+{
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "sourcePages": {
+    "minimumCreditRequirements": 9,
+    "courseStructurePathways1To4": [10, 11, 12, 13],
+    "majorDistribution": [14, 15],
+    "majorElectives": [16, 17, 18],
+    "minorGroups": [21, 22, 23, 24, 25, 26],
+    "foundationCourses": [26, 27],
+    "doubleMajorPathway5": [27, 28, 29, 30, 31, 32, 33, 34, 35]
+  },
+  "pathways": [
+    { "id": 1, "name": "Single Major", "threeYearCredits": { "major": 68, "minorOrOther": 24, "foundation": 39, "internship": 2, "total": 133 } },
+    { "id": 2, "name": "Major with Multiple Disciplines", "threeYearCredits": { "major": 68, "minorOrOther": 24, "minorSplit": "12 + 12 (3 + 3 courses)", "foundation": 39, "internship": 2, "total": 133 } },
+    { "id": 3, "name": "Major with Minor", "threeYearCredits": { "major": 68, "minorOrOther": 24, "foundation": 39, "internship": 2, "total": 133 } },
+    { "id": 4, "name": "Major with Vocational Minor", "threeYearCredits": { "major": 68, "minorOrOther": 24, "foundation": 39, "internship": 2, "total": 133 } },
+    {
+      "id": 5,
+      "name": "Double Major",
+      "threeYearCredits": { "majorA": 68, "majorB": 53, "foundation": 12, "majorACore": 48, "majorBCore": 44, "internship": 2, "total": 133 },
+      "fourYearCredits": { "total": 177, "note": "Batch A1(B2): 68 cr Commerce + 53 cr Major B (3-yr); Batch B1(A2): 68 cr Major B + 53 cr Commerce (3-yr); 12-cr project optional in Sem 8 replacing 3 core courses." }
+    }
+  ],
+  "totals": {
+    "threeYear": { "credits": 133, "marks": 3325, "majorCredits": 68, "minorCredits": 24, "foundationCredits": 39, "internshipCredits": 2 },
+    "fourYear": { "credits": 177, "marks": 4425, "majorCreditsWithOptionalProject": 100, "majorCoreCredits": 88, "projectOrThreeCoresCredits": 12, "minorOrElectiveCredits": 36, "foundationCredits": 39, "internshipCredits": 2 }
+  },
+  "semesters": [
+    {
+      "semesterNo": 1,
+      "totalHoursPerWeek": 25,
+      "totalCredits": 21,
+      "totalMarks": 525,
+      "creditDistribution": { "major": 4, "minor": 8, "foundation": 9, "internshipOrProject": 0 },
+      "slots": [
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM1CJ101", "altMinorCode": "COM1MN100", "title": "Management Principles and Application", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 10 },
+        { "slotType": "MINOR_SLOT", "categoryCode": "MINOR", "courseCode": null, "title": "Minor Course 1", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 10 },
+        { "slotType": "MINOR_SLOT", "categoryCode": "MINOR", "courseCode": null, "title": "Minor Course 2", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 10 },
+        { "slotType": "AEC_SLOT", "categoryCode": "AEC", "courseCode": null, "title": "Ability Enhancement Course 1 – English", "totalHours": 60, "hoursPerWeek": 4, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 10 },
+        { "slotType": "AEC_SLOT", "categoryCode": "AEC", "courseCode": null, "title": "Ability Enhancement Course 2 – Additional Language", "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 10 },
+        { "slotType": "MDC_SLOT", "categoryCode": "MDC", "courseCode": null, "title": "Multi-Disciplinary Course 1 – Other than Major", "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 10 }
+      ]
+    },
+    {
+      "semesterNo": 2,
+      "totalHoursPerWeek": 25,
+      "totalCredits": 21,
+      "totalMarks": 525,
+      "creditDistribution": { "major": 4, "minor": 8, "foundation": 9, "internshipOrProject": 0 },
+      "slots": [
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM2CJ101", "altMinorCode": "COM2MN100", "title": "Financial Accounting", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 10 },
+        { "slotType": "MINOR_SLOT", "categoryCode": "MINOR", "courseCode": null, "title": "Minor Course 3", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 10 },
+        { "slotType": "MINOR_SLOT", "categoryCode": "MINOR", "courseCode": null, "title": "Minor Course 4", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 10 },
+        { "slotType": "AEC_SLOT", "categoryCode": "AEC", "courseCode": null, "title": "Ability Enhancement Course 3 – English", "totalHours": 60, "hoursPerWeek": 4, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 10 },
+        { "slotType": "AEC_SLOT", "categoryCode": "AEC", "courseCode": null, "title": "Ability Enhancement Course 4 – Additional Language", "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 10 },
+        { "slotType": "MDC_SLOT", "categoryCode": "MDC", "courseCode": null, "title": "Multi-Disciplinary Course 2 – Other than Major", "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 10 }
+      ]
+    },
+    {
+      "semesterNo": 3,
+      "totalHoursPerWeek": 25,
+      "totalCredits": 22,
+      "totalMarks": 550,
+      "creditDistribution": { "major": 8, "minor": 8, "foundation": 6, "internshipOrProject": 0 },
+      "slots": [
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM3CJ201", "altMinorCode": null, "title": "Business Regulations", "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 10 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM3CJ202", "altMinorCode": "COM3MN200", "title": "Corporate Accounting", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 10 },
+        { "slotType": "MINOR_SLOT", "categoryCode": "MINOR", "courseCode": null, "title": "Minor Course 5", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 10 },
+        { "slotType": "MINOR_SLOT", "categoryCode": "MINOR", "courseCode": null, "title": "Minor Course 6", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 11 },
+        { "slotType": "MDC_SLOT", "categoryCode": "MDC", "courseCode": null, "title": "Multi-Disciplinary Course 3 – Kerala Knowledge System", "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 11 },
+        { "slotType": "VAC_SLOT", "categoryCode": "VAC", "courseCode": null, "title": "Value-Added Course 1 – English", "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 11 }
+      ]
+    },
+    {
+      "semesterNo": 4,
+      "totalHoursPerWeek": 25,
+      "totalCredits": 21,
+      "totalMarks": 525,
+      "creditDistribution": { "major": 12, "minor": 0, "foundation": 9, "internshipOrProject": 0 },
+      "slots": [
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM4CJ203", "altMinorCode": null, "title": "Corporate Regulations and Governance", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 11 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM4CJ204", "altMinorCode": null, "title": "Applied Costing and Control", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 11 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM4CJ205", "altMinorCode": null, "title": "Business Statistics", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 11 },
+        { "slotType": "VAC_SLOT", "categoryCode": "VAC", "courseCode": null, "title": "Value-Added Course 2 – English", "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 11 },
+        { "slotType": "VAC_SLOT", "categoryCode": "VAC", "courseCode": null, "title": "Value-Added Course 3 – Additional Language", "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 11 },
+        { "slotType": "SEC_SLOT", "categoryCode": "SEC", "courseCode": null, "title": "Skill Enhancement Course 1 – English", "totalHours": 60, "hoursPerWeek": 4, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 11 }
+      ]
+    },
+    {
+      "semesterNo": 5,
+      "totalHoursPerWeek": 25,
+      "totalCredits": 23,
+      "totalMarks": 575,
+      "creditDistribution": { "major": 20, "minor": 0, "foundation": 3, "internshipOrProject": 0 },
+      "slots": [
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM5CJ301", "altMinorCode": null, "title": "Income Tax Law and Accounts", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 11 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM5CJ302", "altMinorCode": null, "title": "Management Accounting", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 11 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM5CJ303", "altMinorCode": null, "title": "Principles of Marketing", "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 11 },
+        { "slotType": "ELECTIVE_SLOT", "categoryCode": "MAJOR_ELECTIVE", "courseCode": null, "title": "Elective Course 1 in Major", "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 11 },
+        { "slotType": "ELECTIVE_SLOT", "categoryCode": "MAJOR_ELECTIVE", "courseCode": null, "title": "Elective Course 2 in Major", "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 11 },
+        { "slotType": "SEC_SLOT", "categoryCode": "SEC", "courseCode": null, "title": "Skill Enhancement Course 2", "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 11 }
+      ]
+    },
+    {
+      "semesterNo": 6,
+      "totalHoursPerWeek": 25,
+      "totalCredits": 25,
+      "totalMarks": 625,
+      "creditDistribution": { "major": 20, "minor": 0, "foundation": 3, "internshipOrProject": 2 },
+      "slots": [
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM6CJ304", "altMinorCode": "COM8MN320", "title": "Auditing and Assurance", "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 11 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM6CJ305", "altMinorCode": "COM8MN321", "title": "Income Tax and GST", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 11 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM6CJ306", "altMinorCode": "COM8MN322", "title": "Methodology for Business Research", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 11 },
+        { "slotType": "ELECTIVE_SLOT", "categoryCode": "MAJOR_ELECTIVE", "courseCode": null, "title": "Elective Course 3 in Major", "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 12 },
+        { "slotType": "ELECTIVE_SLOT", "categoryCode": "MAJOR_ELECTIVE", "courseCode": null, "title": "Elective Course 4 in Major", "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 12 },
+        { "slotType": "SEC_SLOT", "categoryCode": "SEC", "courseCode": null, "title": "Skill Enhancement Course 3", "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "sourcePdfPage": 12 },
+        { "slotType": "INTERNSHIP", "categoryCode": "INTERNSHIP", "courseCode": "COM6CJ349", "altMinorCode": null, "title": "Internship in Major (Credit awarded only at end of Semester 6)", "totalHours": 60, "hoursPerWeek": null, "credits": 2, "internalMarks": 50, "externalMarks": 0, "totalMarks": 50, "sourcePdfPage": 12 }
+      ]
+    },
+    {
+      "semesterNo": 7,
+      "totalHoursPerWeek": 25,
+      "totalCredits": 20,
+      "totalMarks": 500,
+      "creditDistribution": { "major": 20, "minor": 0, "foundation": 0, "internshipOrProject": 0 },
+      "slots": [
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM7CJ401", "altMinorCode": null, "title": "Economic Environment of Business", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 12 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM7CJ402", "altMinorCode": null, "title": "Mergers, Acquisitions and Corporate Restructuring", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 12 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM7CJ403", "altMinorCode": null, "title": "Forensic Accounting", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 12 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM7CJ404", "altMinorCode": null, "title": "Organizational Behaviour", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 12 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM7CJ405", "altMinorCode": null, "title": "International Business", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 12 }
+      ]
+    },
+    {
+      "semesterNo": 8,
+      "totalHoursPerWeek": 25,
+      "totalCredits": 24,
+      "totalMarks": 600,
+      "creditDistribution": { "major": 12, "minorOrElective": 12, "foundation": 0, "internshipOrProjectNote": "Optional 12-cr Project or Research Project replaces 3 Core Major courses (COM8CJ406-408)" },
+      "slots": [
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM8CJ406", "altMinorCode": "COM8MN406", "title": "Strategic Management", "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "optionGroup": "SEM8_CORE_SET", "sourcePdfPage": 12 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM8CJ407", "altMinorCode": "COM8MN407", "title": "Business Valuation Strategies", "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "optionGroup": "SEM8_CORE_SET", "sourcePdfPage": 12 },
+        { "slotType": "CORE_MAJOR", "categoryCode": "MAJOR", "courseCode": "COM8CJ408", "altMinorCode": "COM8MN408", "title": "Strategic Financial Management", "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "optionGroup": "SEM8_CORE_SET", "sourcePdfPage": 12 },
+        { "slotType": "OPTIONAL_PROJECT", "categoryCode": "PROJECT", "courseCode": "COM8CJ449", "altMinorCode": null, "title": "Project (in Honours Programme) — instead of Core Courses 19–21", "totalHours": 360, "hoursPerWeek": 13, "studentHoursPerWeek": 24, "credits": 12, "internalMarks": 90, "externalMarks": 210, "totalMarks": 300, "optionGroup": "SEM8_PROJECT_SET", "sourcePdfPage": 12 },
+        { "slotType": "RESEARCH_PROJECT", "categoryCode": "PROJECT", "courseCode": "COM8CJ499", "altMinorCode": null, "title": "Research Project (in Honours with Research Programme) — instead of Core Courses 19–21", "totalHours": 360, "hoursPerWeek": 13, "studentHoursPerWeek": 24, "credits": 12, "internalMarks": 90, "externalMarks": 210, "totalMarks": 300, "optionGroup": "SEM8_RESEARCH_SET", "sourcePdfPage": 12 },
+        { "slotType": "ELECTIVE_OR_MINOR_SLOT", "categoryCode": "MAJOR_ELECTIVE", "courseCode": null, "title": "Elective Course 5 in Major / Minor Course 7", "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 12 },
+        { "slotType": "ELECTIVE_OR_MINOR_SLOT", "categoryCode": "MAJOR_ELECTIVE", "courseCode": null, "title": "Elective Course 6 in Major / Minor Course 8", "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "sourcePdfPage": 12 },
+        { "slotType": "ELECTIVE_OR_OTHER_SLOT", "categoryCode": "MAJOR_ELECTIVE", "courseCode": null, "title": "Elective Course 7 in Major / Major Course in any Other Discipline", "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100, "altForResearch": { "courseCode": "COM8CJ489", "title": "Advanced Methodology for Business Research" }, "sourcePdfPage": 13 }
+      ]
+    }
+  ],
+  "majorElectiveSpecializations": [
+    {
+      "groupNo": 1,
+      "name": "FINANCE",
+      "courses": [
+        { "courseCode": "COM5EJ301(1)", "title": "Management of Financial Services", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM5EJ302(1)", "title": "Security Analysis and Portfolio Management", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ301(1)", "title": "Financial Derivatives", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ302(1)", "title": "Financial Management", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+      ]
+    },
+    {
+      "groupNo": 2,
+      "name": "BANKING AND INSURANCE",
+      "courses": [
+        { "courseCode": "COM5EJ303(2)", "title": "Fundamentals of Banking and Insurance", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM5EJ304(2)", "title": "Services Marketing in Banking and Insurance", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ303(2)", "title": "Banking and International Finance", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ304(2)", "title": "Risk Management in Banks and Insurance", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+      ]
+    },
+    {
+      "groupNo": 3,
+      "name": "CO OPERATION",
+      "courses": [
+        { "courseCode": "COM5EJ305(3)", "title": "Co-operative Theory and Practice", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM5EJ306(3)", "title": "Legal Environment for Co-Operatives", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ305(3)", "title": "Accounting and Taxation of Co-operatives", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ306(3)", "title": "Co-operative Management and Administration", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+      ]
+    },
+    {
+      "groupNo": 4,
+      "name": "COMPUTER APPLICATIONS",
+      "courses": [
+        { "courseCode": "COM5EJ307(4)", "title": "Computer Applications in Business", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM5EJ308(4)", "title": "Business Information Systems", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ307(4)", "title": "Office Automation Tools", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ308(4)", "title": "Computerized Accounting with Tally", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+      ]
+    },
+    {
+      "groupNo": 5,
+      "name": "TRAVEL AND TOURISM",
+      "courses": [
+        { "courseCode": "COM5EJ309(5)", "title": "Tour Escort Management", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM5EJ310(5)", "title": "Tourism Resources and Products in India", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ309(5)", "title": "Tour Guiding and Leadership", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ310(5)", "title": "Itinerary Planning and Packaging", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+      ]
+    },
+    {
+      "groupNo": 6,
+      "name": "ISLAMIC FINANCE",
+      "courses": [
+        { "courseCode": "COM5EJ311(6)", "title": "Introduction to Islamic Commercial Banking", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM5EJ312(6)", "title": "Fundamentals of Islamic Commercial Law", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ311(6)", "title": "Accounting for Islamic Financial Institutions", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ312(6)", "title": "Islamic Investment and Insurance", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+      ]
+    },
+    {
+      "groupNo": 7,
+      "name": "TAXATION",
+      "courses": [
+        { "courseCode": "COM5EJ313(7)", "title": "Principles of Taxation", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM5EJ314(7)", "title": "Indirect Tax Laws and Practice", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ313(7)", "title": "Corporate Taxation and Tax Planning", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ314(7)", "title": "Income Tax Assessment", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+      ]
+    },
+    {
+      "groupNo": 8,
+      "name": "INVESTMENT BANKING",
+      "courses": [
+        { "courseCode": "COM5EJ315(8)", "title": "Fundamentals of Investment Banking", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM5EJ316(8)", "title": "Essentials of Investment Banking Operations", "semesterNo": 5, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ315(8)", "title": "Fundraising Services in Investment Banking", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+        { "courseCode": "COM6EJ316(8)", "title": "Financial Advisory Services in Investment Banking", "semesterNo": 6, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+      ]
+    }
+  ],
+  "majorElectivesNoSpecialization": [
+    { "courseCode": "COM8EJ401", "title": "Contemporary HR Leadership", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+    { "courseCode": "COM8EJ402", "title": "Behavioural Finance", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+    { "courseCode": "COM8EJ403", "title": "Total Quality Management", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+  ],
+  "minorEligibilityNote": "For students from all disciplines, including Commerce.",
+  "minorGroups": [
+    {
+      "groupLetter": "A",
+      "groupTitle": "ENTREPRENEURSHIP",
+      "isVocational": false,
+      "subGroups": [
+        {
+          "code": "A1",
+          "title": "ENTREPRENEURIAL FINANCE",
+          "courses": [
+            { "courseCode": "COM1MN101", "title": "Fundamentals of Entrepreneurship", "semesterNo": 1, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM2MN101", "title": "Accounting and Finance for Entrepreneurs", "semesterNo": 2, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM3MN201", "title": "Financial Strategy for Start-ups", "semesterNo": 3, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM8MN301", "title": "Business Model Development", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+          ]
+        },
+        {
+          "code": "A2",
+          "title": "ENTREPRENEURIAL LEADERSHIP",
+          "courses": [
+            { "courseCode": "COM1MN102", "title": "Entrepreneurial Marketing", "semesterNo": 1, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM2MN102", "title": "Leadership and Team Building", "semesterNo": 2, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM3MN202", "title": "Social Entrepreneurship", "semesterNo": 3, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM8MN302", "title": "Project Management", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+          ]
+        }
+      ]
+    },
+    {
+      "groupLetter": "B",
+      "groupTitle": "PROFESSIONAL ACCOUNTING",
+      "isVocational": false,
+      "subGroups": [
+        {
+          "code": "B1",
+          "title": "FINANCIAL REPORTING",
+          "courses": [
+            { "courseCode": "COM1MN103", "title": "Fundamentals of Financial Accounting", "semesterNo": 1, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM2MN103", "title": "Accounting Standards for Financial Reporting", "semesterNo": 2, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM3MN203", "title": "Corporate Financial Statements", "semesterNo": 3, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM8MN303", "title": "Advanced Financial Management", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+          ]
+        },
+        {
+          "code": "B2",
+          "title": "COST AND MANAGEMENT ACCOUNTING",
+          "courses": [
+            { "courseCode": "COM1MN104", "title": "Essentials of Cost Accounting", "semesterNo": 1, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM2MN104", "title": "Cost Book Keeping and Cost Accounting Standards", "semesterNo": 2, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM3MN204", "title": "Financial Statement analysis and Cost Audit", "semesterNo": 3, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM8MN304", "title": "Strategic Cost Accounting", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+          ]
+        }
+      ]
+    },
+    {
+      "groupLetter": "C",
+      "groupTitle": "FINANCIAL MASTERY",
+      "isVocational": false,
+      "subGroups": [
+        {
+          "code": "C1",
+          "title": "FINANCIAL STUDIES",
+          "courses": [
+            { "courseCode": "COM1MN105", "title": "Basics of Financial Markets", "semesterNo": 1, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM2MN105", "title": "Essentials of Investment", "semesterNo": 2, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM3MN205", "title": "Personal Financial Planning", "semesterNo": 3, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM8MN305", "title": "Micro Finance", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+          ]
+        },
+        {
+          "code": "C2",
+          "title": "FINTECH",
+          "courses": [
+            { "courseCode": "COM1MN106", "title": "Foundations of Modern Banking", "semesterNo": 1, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM2MN106", "title": "Life Insurance: Fundamentals and Applications", "semesterNo": 2, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM3MN206", "title": "FINTECH", "semesterNo": 3, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM8MN306", "title": "Regulatory Framework for Banking and Insurance", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+          ]
+        }
+      ]
+    },
+    {
+      "groupLetter": "D",
+      "groupTitle": "MARKETING",
+      "isVocational": false,
+      "subGroups": [
+        {
+          "code": "D1",
+          "title": "DIGITAL MARKETING",
+          "courses": [
+            { "courseCode": "COM1MN107", "title": "Essentials of Marketing", "semesterNo": 1, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM2MN107", "title": "Consumer Behaviour", "semesterNo": 2, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM3MN207", "title": "Sales Management", "semesterNo": 3, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM8MN307", "title": "Digital Marketing", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+          ]
+        },
+        {
+          "code": "D2",
+          "title": "LOGISTICS",
+          "courses": [
+            { "courseCode": "COM1MN108", "title": "Advertisement and Sales Promotion", "semesterNo": 1, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM2MN108", "title": "Strategies for Brand Building", "semesterNo": 2, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM3MN208", "title": "Retail Business Management", "semesterNo": 3, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM8MN308", "title": "Logistics", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+          ]
+        }
+      ]
+    },
+    {
+      "groupLetter": "E",
+      "groupTitle": "BUSINESS ANALYTICS AND INTELLIGENCE",
+      "isVocational": false,
+      "subGroups": [
+        {
+          "code": "E1",
+          "title": "BUSINESS ANALYTICS",
+          "courses": [
+            { "courseCode": "COM1MN109", "title": "Essential Statistics for Business Analytics", "semesterNo": 1, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM2MN109", "title": "Data Analytics for Business", "semesterNo": 2, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM3MN209", "title": "Business Analytics Tools", "semesterNo": 3, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM8MN309", "title": "Marketing Analytics", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+          ]
+        },
+        {
+          "code": "E2",
+          "title": "BUSINESS INFORMATION SYSTEM",
+          "courses": [
+            { "courseCode": "COM1MN110", "title": "Business Analytics for Decision Making", "semesterNo": 1, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM2MN110", "title": "E-Business Strategies", "semesterNo": 2, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM3MN210", "title": "Data Analytics with Statistical Software", "semesterNo": 3, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM8MN310", "title": "Business Intelligence and Data Visualization", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+          ]
+        }
+      ]
+    },
+    {
+      "groupLetter": "F",
+      "groupTitle": "TOURISM MANAGEMENT",
+      "isVocational": true,
+      "subGroups": [
+        {
+          "code": "F1",
+          "title": "TRAVEL AND TOURISM MANAGEMENT",
+          "courses": [
+            { "courseCode": "COM1VN101", "title": "Fundamentals of Travel and Tourism", "semesterNo": 1, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM2VN101", "title": "Tourism Business", "semesterNo": 2, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM3VN201", "title": "Travel Formalities and Documentation", "semesterNo": 3, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM8VN301", "title": "Emerging Trends in Tourism Business", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+          ]
+        },
+        {
+          "code": "F2",
+          "title": "HOSPITALITY MANAGEMENT",
+          "courses": [
+            { "courseCode": "COM1VN102", "title": "Foundations of Hospitality", "semesterNo": 1, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM2VN102", "title": "Front Office Management", "semesterNo": 2, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM3VN202", "title": "Digital Transformation in Tourism", "semesterNo": 3, "totalHours": 75, "hoursPerWeek": 5, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 },
+            { "courseCode": "COM8VN302", "title": "Tourism Marketing", "semesterNo": 8, "totalHours": 60, "hoursPerWeek": 4, "credits": 4, "internalMarks": 30, "externalMarks": 70, "totalMarks": 100 }
+          ]
+        }
+      ]
+    }
+  ],
+  "foundationCourses": {
+    "MDC": [
+      { "courseCode": "COM1FM105(1)", "title": "Business Start-up Essentials", "semesterNo": 1, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 },
+      { "courseCode": "COM1FM105(2)", "title": "Stock Market Fundamentals", "semesterNo": 1, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 },
+      { "courseCode": "COM1FM105(3)", "title": "Consumer Awareness and Protection", "semesterNo": 1, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 },
+      { "courseCode": "COM2FM106(1)", "title": "Financial Literacy", "semesterNo": 2, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 },
+      { "courseCode": "COM2FM106(2)", "title": "Event Management", "semesterNo": 2, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 },
+      { "courseCode": "COM2FM106(3)", "title": "Foundations of Accounting", "semesterNo": 2, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 }
+    ],
+    "SEC": [
+      { "courseCode": "COM5FS112(1)", "title": "Advanced Spreadsheet Applications in Business", "semesterNo": 5, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 },
+      { "courseCode": "COM5FS112(2)", "title": "Accounting Software Applications", "semesterNo": 5, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 },
+      { "courseCode": "COM5FS112(3)", "title": "Basics of Phython for Finance", "semesterNo": 5, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75, "note": "Verbatim spelling from official PDF table (typo for Python)." },
+      { "courseCode": "COM6FS113(1)", "title": "Stock Market Investment and Trading", "semesterNo": 6, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 },
+      { "courseCode": "COM6FS113(2)", "title": "E-filing of Tax Returns", "semesterNo": 6, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 },
+      { "courseCode": "COM6FS113(3)", "title": "Data Analysis using Statistical Software", "semesterNo": 6, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 },
+      { "courseCode": "COM6FS113(4)", "title": "Basics of Financial Econometrics", "semesterNo": 6, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 }
+    ],
+    "VAC_DOUBLE_MAJOR_ONLY": [
+      { "courseCode": "COM3FV108", "title": "Sustainable Marketing and Ethical Practices", "semesterNo": 3, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 },
+      { "courseCode": "COM4FV110", "title": "Statistical Software for Data Analysis", "semesterNo": 4, "totalHours": 45, "hoursPerWeek": 3, "credits": 3, "internalMarks": 25, "externalMarks": 50, "totalMarks": 75 }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "sourceLabel": "sample-data",
+    "eoqAssumptions": [
+      "Annual demand is steady and known in advance.",
+      "Ordering cost per order and annual holding cost per unit remain constant.",
+      "Replenishment arrives instantaneously at reorder or after fixed lead time with no stock-out discounts."
+    ]
+  },
+  "eoqPresets": [
+    {
+      "id": "eoq-fmcg",
+      "name": "FMCG Distributor — Packaged Tea (Sample)",
+      "annualDemand": 24000,
+      "orderingCost": 600,
+      "holdingCostPerUnit": 12,
+      "unitPrice": 180,
+      "workingDaysPerYear": 300
+    },
+    {
+      "id": "eoq-auto",
+      "name": "Auto Parts Warehouse — Brake Pads (Sample)",
+      "annualDemand": 12000,
+      "orderingCost": 1250,
+      "holdingCostPerUnit": 30,
+      "unitPrice": 450,
+      "workingDaysPerYear": 300
+    }
+  ],
+  "simulationScenarios": [
+    {
+      "id": "stable",
+      "label": "Stable Demand (6–12 Months)",
+      "description": "Consistent monthly demand with predictable 10-day supplier delivery.",
+      "initialStock": 2800,
+      "dailyDemand": 70,
+      "leadTimeDays": 10,
+      "safetyStock": 400,
+      "orderQty": 1800,
+      "monthlyMultipliers": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+      "delayMonths": []
+    },
+    {
+      "id": "seasonal",
+      "label": "Festive Seasonal Spike (Sep–Nov)",
+      "description": "Demand surges 45–60% during festive months, testing safety stock buffers.",
+      "initialStock": 2500,
+      "dailyDemand": 75,
+      "leadTimeDays": 12,
+      "safetyStock": 450,
+      "orderQty": 2000,
+      "monthlyMultipliers": [0.9, 0.9, 1.0, 1.0, 1.0, 1.1, 1.2, 1.45, 1.6, 1.4, 1.0, 0.95],
+      "delayMonths": []
+    },
+    {
+      "id": "increasing",
+      "label": "Steady Growth Trajectory",
+      "description": "Monthly demand grows progressively +4% each period across the year.",
+      "initialStock": 2400,
+      "dailyDemand": 65,
+      "leadTimeDays": 10,
+      "safetyStock": 350,
+      "orderQty": 1700,
+      "monthlyMultipliers": [1.0, 1.04, 1.08, 1.12, 1.16, 1.2, 1.24, 1.28, 1.32, 1.36, 1.4, 1.44],
+      "delayMonths": []
+    },
+    {
+      "id": "supplier-delay",
+      "label": "Supplier Port Delay (Months 4 & 8)",
+      "description": "Lead time doubles in Months 4 and 8, exposing thin safety stock.",
+      "initialStock": 2200,
+      "dailyDemand": 80,
+      "leadTimeDays": 10,
+      "safetyStock": 300,
+      "orderQty": 1800,
+      "monthlyMultipliers": [1.0, 1.0, 1.05, 1.1, 1.05, 1.0, 1.0, 1.1, 1.05, 1.0, 1.0, 1.0],
+      "delayMonths": [4, 8]
+    },
+    {
+      "id": "unexpected-drop",
+      "label": "Unexpected Bulk Order Shock (Month 5)",
+      "description": "Sudden 80% bulk order consumes buffer unless reorder triggers are adequate.",
+      "initialStock": 2300,
+      "dailyDemand": 70,
+      "leadTimeDays": 11,
+      "safetyStock": 400,
+      "orderQty": 1800,
+      "monthlyMultipliers": [1.0, 1.0, 1.0, 1.0, 1.8, 1.1, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+      "delayMonths": []
+    }
+  ],
+  "workingCapitalPresets": [
+    {
+      "id": "wc-fmcg",
+      "name": "Lean FMCG Manufacturer (Sample)",
+      "openingInventory": 1800000,
+      "closingInventory": 2000000,
+      "openingReceivables": 1200000,
+      "closingReceivables": 1400000,
+      "openingPayables": 2400000,
+      "closingPayables": 2600000,
+      "annualCogs": 18000000,
+      "annualCreditSales": 24000000,
+      "annualCreditPurchases": 16000000
+    },
+    {
+      "id": "wc-auto",
+      "name": "Industrial Supplier (Sample)",
+      "openingInventory": 6000000,
+      "closingInventory": 6400000,
+      "openingReceivables": 7500000,
+      "closingReceivables": 8100000,
+      "openingPayables": 4200000,
+      "closingPayables": 4400000,
+      "annualCogs": 32000000,
+      "annualCreditSales": 44000000,
+      "annualCreditPurchases": 29000000
+    }
+  ]
+}

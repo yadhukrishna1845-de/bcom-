@@ -1,0 +1,155 @@
+{
+  "id": "uoc-2024-25__COM5EJ310-5",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ310(5)",
+  "normalizedCourseCode": "COM5EJ310(5)",
+  "printedCourseCode": "COM5EJ310 (5)",
+  "altMinorCode": null,
+  "officialCourseTitle": "TOURISM RESOURCES AND PRODUCTS IN INDIA",
+  "titleComparison": {
+    "syllabusHeaderTitle": "TOURISM RESOURCES AND PRODUCTS IN INDIA",
+    "structureCatalogTitle": "Tourism Resources and Products in India",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "printedTypeOfCourse": "Major Elective",
+  "specializationOrGroup": "TRAVEL AND TOURISM",
+  "semester": 5,
+  "printedSemester": "V",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 4,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
+    "moduleHoursSum": null,
+    "openEndedHours": null
+  },
+  "prerequisites": null,
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course enables students to understand the fundamental concepts of tourism resources and products of India.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U An",
+      "knowledgeCategory": "C C",
+      "evaluationTools": "Assignment Examinations Examinations"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Examinations"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Project"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "Exam"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Module Uni Content t Tourism Resources 1 Tourism Resources-Concept and definition 2 Types of Tourism Resources in India- Natural and Cultural Tourism Resources 3 Tourism Product-definition, components and characteristics 4 Tourism Resources to Tourism product Tourism product 5 Classification of tourism products- Natural Tourism Products, Manmade Tourism Products, Symbiotic Tourism Products, Site based Tourism Products, Event Based Tourism Products 6 Travel and Tourism products and services 7 Tourist Oriented Products(TOP) ,Resident Oriented products (ROP) and Intangible Products of Tourism 8 Tour Operator’s Products and Services 9 Protection of Tourism Products 10 UNESCO World Heritage Sites 11 UNESCO World Heritage Sites In India Adventure Tourism Products 12 Land based activities and Destinations (Trekking, Ice Skiing, Mountaineering, Deserts Safaris etc)- 13 Water based activities and Destinations (Rafting, Kayaking, Canoeing, Surfing, scuba Diving) 14 Air based activities and Destinations ( Para- Sailing, Para- gliding, Ballooning Etc.) 15 Popular Hill stations In India 16 Protected Areas in India- Biosphere Reserves, National Parks Wildlife Sanctuaries-Activities in Protected Areas Major Tourism Destinations in India 17 Delhi-Agra-Jaipur (Golden Triangle)- Metro cities &Two Tier cities, Srinagar- Leh- Ladak - Shimla- Kulu- Manali- Goa- Hyderabad- Hampi- Madurai- Rameswaram- Mysore- Bangalore- Cochin- Munnar Alappuzha- Thekkadi-Kumarakom- Bekal- Wayanad- Wagamon- Kovalam",
+      "hours": null,
+      "marks": 2,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module - Tourism Circuits in India",
+      "hours": null,
+      "marks": 12,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "18 The Golden Triangle (Delhi-Agra-Jaipur)-DesertTriangle(Jodhpur- Bikaner-Jaisalmer) -Himachal Circuit(Shimla-Kullu-Manali-Dalhousie- Dharamsala) -Wildlife Circuit(Kanha National Park, Bandhavgarh 19 Nilgiri Circuit (Bangalore-Mysore-Ooty) -Backwater Circuit(Kochi- Alleppey-Kumarakom) -Buddhist Tourist Circuit (Lumbini, Bodhgaya, Sarnath, Kushinagar)"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module - Tourism Circuits in India",
+      "hours": null,
+      "content": "18 The Golden Triangle (Delhi-Agra-Jaipur)-DesertTriangle(Jodhpur- Bikaner-Jaisalmer) -Himachal Circuit(Shimla-Kullu-Manali-Dalhousie- Dharamsala) -Wildlife Circuit(Kanha National Park, Bandhavgarh 19 Nilgiri Circuit (Bangalore-Mysore-Ooty) -Backwater Circuit(Kochi- Alleppey-Kumarakom) -Buddhist Tourist Circuit (Lumbini, Bodhgaya, Sarnath, Kushinagar)"
+    },
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Module Uni Content t Tourism Resources 1 Tourism Resources-Concept and definition 2 Types of Tourism Resources in India- Natural and Cultural Tourism Resources 3 Tourism Product-definition, components and characteristics 4 Tourism Resources to Tourism product Tourism product 5 Classification of tourism products- Natural Tourism Products, Manmade Tourism Products, Symbiotic Tourism Products, Site based Tourism Products, Event Based Tourism Products 6 Travel and Tourism products and services 7 Tourist Oriented Products(TOP) ,Resident Oriented products (ROP) and Intangible Products of Tourism 8 Tour Operator’s Products and Services 9 Protection of Tourism Products 10 UNESCO World Heritage Sites 11 UNESCO World Heritage Sites In India Adventure Tourism Products 12 Land based activities and Destinations (Trekking, Ice Skiing, Mountaineering, Deserts Safaris etc)- 13 Water based activities and Destinations (Rafting, Kayaking, Canoeing, Surfing, scuba Diving) 14 Air based activities and Destinations ( Para- Sailing, Para- gliding, Ballooning Etc.) 15 Popular Hill stations In India 16 Protected Areas in India- Biosphere Reserves, National Parks Wildlife Sanctuaries-Activities in Protected Areas Major Tourism Destinations in India 17 Delhi-Agra-Jaipur (Golden Triangle)- Metro cities &Two Tier cities, Srinagar- Leh- Ladak - Shimla- Kulu- Manali- Goa- Hyderabad- Hampi- Madurai- Rameswaram- Mysore- Bangalore- Cochin- Munnar Alappuzha- Thekkadi-Kumarakom- Bekal- Wayanad- Wagamon- Kovalam",
+        "marks": 2
+      }
+    ],
+    "coEvaluationTools": [
+      "Assignment Examinations Examinations",
+      "Assignment Examinations",
+      "Assignment Project",
+      "Exam"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1.Gupta, S.P. (2002). Cultural tourism in India: Museums, Monuments &Arts: Theory and Practice. New Delhi: Indraprastha Museum of Art and Archaeology & D.K. Print world.",
+      "2.Jacob, R. (2007). Indian Tourism Products. New Delhi: Abhijeet Publications.",
+      "3.Dixit, M. (2002). Tourism Products. Lucknow: New Royal Book Co.",
+      "4. Douglas, N. (Ed.). (2001). Special Interest Tourism. Australia: John Wiley & Sons.",
+      "5.Singh, S. (2008). Lonely Planet India. Gurugram: Lonely Planet Publications."
+    ],
+    "sectionHeading": "References:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 158,
+    "pdfPageEnd": 161,
+    "printedPageStart": 156,
+    "printedPageEnd": 159
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (2) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

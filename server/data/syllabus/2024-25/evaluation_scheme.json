@@ -1,0 +1,85 @@
+{
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "sourcePdfPages": [48, 49, 50, 51, 52, 53],
+  "courseEvaluationMatrix": [
+    { "nature": "4-credit theory only (5 modules)", "credits": 4, "internalOpenEndedOrPracticum": 10, "internalFourModules": 20, "internalTotal": 30, "externalTotal": 70, "totalMarks": 100 },
+    { "nature": "4-credit theory (4 modules) + Practicum (5th module, 1 credit)", "credits": 4, "internalOpenEndedOrPracticum": 20, "internalFourModules": 10, "internalTotal": 30, "externalTotal": 70, "totalMarks": 100 },
+    { "nature": "3-credit General Foundation Course theory only (5 modules)", "credits": 3, "internalOpenEndedOrPracticum": 5, "internalFourModules": 20, "internalTotal": 25, "externalTotal": 50, "totalMarks": 75 }
+  ],
+  "majorAndMinorInternalTheory": {
+    "theoryOnly": [
+      { "component": "Test paper / Mid-semester Exam", "fourModules": 10, "openEnded": 4 },
+      { "component": "Seminar / Viva / Case Study", "fourModules": 6, "openEnded": 4 },
+      { "component": "Assignment / Project", "fourModules": 4, "openEnded": 2 }
+    ],
+    "theoryWithPracticum": [
+      { "component": "Test paper / Mid-semester Exam", "fourModules": 5, "practicum": 0 },
+      { "component": "Seminar / Viva / Case Study", "fourModules": 3, "practicum": 0 },
+      { "component": "Assignment / Project", "fourModules": 2, "practicum": 0 }
+    ],
+    "totalInternal": 30
+  },
+  "practicumInternalEvaluation": {
+    "mode": "100% internal evaluation",
+    "continuousCompletionRule": "Must be completed at least 10 days before end-semester examination.",
+    "components": [
+      { "component": "Continuous evaluation of Practicum / exercises", "marks": 10, "weightagePct": 50 },
+      { "component": "End-semester examination and viva-voce (teacher + internal examiner)", "marks": 7, "weightagePct": 35 },
+      { "component": "Evaluation of Practicum records", "marks": 3, "weightagePct": 15 }
+    ],
+    "totalMarks": 20
+  },
+  "generalFoundationInternal": {
+    "components": [
+      { "component": "Test paper / Mid-semester Exam", "fourModules": 10, "openEnded": 2 },
+      { "component": "Seminar / Viva / Quiz", "fourModules": 6, "openEnded": 2 },
+      { "component": "Assignment", "fourModules": 4, "openEnded": 1 }
+    ],
+    "totalInternal": 25
+  },
+  "questionPaperPatterns": [
+    {
+      "appliesTo": "Major and Minor Courses (4 credits)",
+      "durationHours": 2,
+      "totalMarks": 70,
+      "sections": [
+        { "type": "Short Answer", "totalQuestions": 10, "toAnswer": "8 – 10", "marksEach": 3, "ceilingMarks": 24 },
+        { "type": "Paragraph / Problem", "totalQuestions": 8, "toAnswer": "6 – 8", "marksEach": 6, "ceilingMarks": 36 },
+        { "type": "Essay", "totalQuestions": 2, "toAnswer": "1", "marksEach": 10, "ceilingMarks": 10 }
+      ],
+      "note": "Question paper setters may include case studies in essay questions for both minor and major courses."
+    },
+    {
+      "appliesTo": "General Foundation Courses (3 credits)",
+      "durationHours": 1.5,
+      "totalMarks": 50,
+      "sections": [
+        { "type": "Short Answer", "totalQuestions": 10, "toAnswer": "8 – 10", "marksEach": 2, "ceilingMarks": 16 },
+        { "type": "Paragraph / Problem", "totalQuestions": 5, "toAnswer": "4 – 5", "marksEach": 6, "ceilingMarks": 24 },
+        { "type": "Essay", "totalQuestions": 2, "toAnswer": "1", "marksEach": 10, "ceilingMarks": 10 }
+      ]
+    }
+  ],
+  "gradingScale": {
+    "system": "10-point indirect grading system",
+    "passRule": "Minimum 35% aggregate (internal + external) AND minimum 30% in external valuation",
+    "roundingDecimals": 3,
+    "grades": [
+      { "percentageRange": "95% and above", "description": "Outstanding", "letterGrade": "O", "gradePoint": 10, "range": "9.50 – 10", "class": "First Class with Distinction" },
+      { "percentageRange": "Above 85% and below 95%", "description": "Excellent", "letterGrade": "A+", "gradePoint": 9, "range": "8.50 – 9.49", "class": "First Class with Distinction" },
+      { "percentageRange": "75% to below 85%", "description": "Very Good", "letterGrade": "A", "gradePoint": 8, "range": "7.50 – 8.49", "class": "First Class with Distinction" },
+      { "percentageRange": "65% to below 75%", "description": "Good", "letterGrade": "B+", "gradePoint": 7, "range": "6.50 – 7.49", "class": "First Class" },
+      { "percentageRange": "55% to below 65%", "description": "Above Average", "letterGrade": "B", "gradePoint": 6, "range": "5.50 – 6.49", "class": "First Class" },
+      { "percentageRange": "45% to below 55%", "description": "Average", "letterGrade": "C", "gradePoint": 5, "range": "4.50 – 5.49", "class": "Second Class" },
+      { "percentageRange": "35% to below 45% (min 30% ext)", "description": "Pass", "letterGrade": "P", "gradePoint": 4, "range": "3.50 – 4.49", "class": "Third Class" },
+      { "percentageRange": "Below 35% agg or below 30% ext", "description": "Fail", "letterGrade": "F", "gradePoint": 0, "range": "0 – 3.49", "class": "Fail" },
+      { "percentageRange": "Not attending examination", "description": "Absent", "letterGrade": "Ab", "gradePoint": 0, "range": "0", "class": "Fail" }
+    ]
+  },
+  "sgpaCgpaFormulas": {
+    "sgpa": "SUM(Ci * Gi) / SUM(Ci) for all courses in the semester",
+    "cgpaThreeYear": "SUM(credit points across 6 semesters) / 133",
+    "cgpaFourYear": "SUM(credit points across 8 semesters) / 177",
+    "note": "Do not display SGPA/CGPA for students without verified official marks and credits."
+  }
+}

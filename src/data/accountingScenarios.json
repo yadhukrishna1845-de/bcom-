@@ -1,0 +1,185 @@
+{
+  "sourceLabel": "sample-data",
+  "journalTransactions": {
+    "easy": [
+      { "id": "tx-e1", "date": "01-Apr", "particulars": "Started business with cash ₹1,00,000", "debitAccount": "Cash A/c", "creditAccount": "Capital A/c", "amount": 100000 },
+      { "id": "tx-e2", "date": "03-Apr", "particulars": "Purchased goods for cash ₹20,000", "debitAccount": "Purchases A/c", "creditAccount": "Cash A/c", "amount": 20000 },
+      { "id": "tx-e3", "date": "06-Apr", "particulars": "Purchased furniture for office ₹15,000 by cash", "debitAccount": "Furniture A/c", "creditAccount": "Cash A/c", "amount": 15000 },
+      { "id": "tx-e4", "date": "10-Apr", "particulars": "Sold goods for cash ₹30,000", "debitAccount": "Cash A/c", "creditAccount": "Sales A/c", "amount": 30000 },
+      { "id": "tx-e5", "date": "15-Apr", "particulars": "Paid office rent ₹5,000 in cash", "debitAccount": "Rent Expense A/c", "creditAccount": "Cash A/c", "amount": 5000 }
+    ],
+    "medium": [
+      { "id": "tx-m1", "date": "01-Apr", "particulars": "Started business with cash ₹1,00,000", "debitAccount": "Cash A/c", "creditAccount": "Capital A/c", "amount": 100000 },
+      { "id": "tx-m2", "date": "02-Apr", "particulars": "Deposited cash into bank ₹40,000", "debitAccount": "Bank A/c", "creditAccount": "Cash A/c", "amount": 40000 },
+      { "id": "tx-m3", "date": "04-Apr", "particulars": "Purchased goods for cash ₹20,000", "debitAccount": "Purchases A/c", "creditAccount": "Cash A/c", "amount": 20000 },
+      { "id": "tx-m4", "date": "07-Apr", "particulars": "Purchased goods on credit ₹25,000", "debitAccount": "Purchases A/c", "creditAccount": "Creditors A/c", "amount": 25000 },
+      { "id": "tx-m5", "date": "10-Apr", "particulars": "Sold goods for cash ₹30,000", "debitAccount": "Cash A/c", "creditAccount": "Sales A/c", "amount": 30000 },
+      { "id": "tx-m6", "date": "12-Apr", "particulars": "Sold goods on credit to customer ₹22,000", "debitAccount": "Debtors A/c", "creditAccount": "Sales A/c", "amount": 22000 },
+      { "id": "tx-m7", "date": "16-Apr", "particulars": "Purchased furniture by cheque ₹15,000", "debitAccount": "Furniture A/c", "creditAccount": "Bank A/c", "amount": 15000 },
+      { "id": "tx-m8", "date": "20-Apr", "particulars": "Received commission by bank transfer ₹3,000", "debitAccount": "Bank A/c", "creditAccount": "Commission Received A/c", "amount": 3000 },
+      { "id": "tx-m9", "date": "25-Apr", "particulars": "Paid rent by cheque ₹5,000", "debitAccount": "Rent Expense A/c", "creditAccount": "Bank A/c", "amount": 5000 },
+      { "id": "tx-m10", "date": "30-Apr", "particulars": "Paid staff salaries ₹8,000 via bank", "debitAccount": "Salary Expense A/c", "creditAccount": "Bank A/c", "amount": 8000 }
+    ],
+    "hard": [
+      { "id": "tx-h1", "date": "01-Apr", "particulars": "Started business with cash ₹2,00,000", "debitAccount": "Cash A/c", "creditAccount": "Capital A/c", "amount": 200000 },
+      { "id": "tx-h2", "date": "02-Apr", "particulars": "Deposited cash into bank ₹1,20,000", "debitAccount": "Bank A/c", "creditAccount": "Cash A/c", "amount": 120000 },
+      { "id": "tx-h3", "date": "04-Apr", "particulars": "Purchased machinery via bank NEFT ₹60,000", "debitAccount": "Machinery A/c", "creditAccount": "Bank A/c", "amount": 60000 },
+      { "id": "tx-h4", "date": "05-Apr", "particulars": "Purchased goods for cash ₹20,000", "debitAccount": "Purchases A/c", "creditAccount": "Cash A/c", "amount": 20000 },
+      { "id": "tx-h5", "date": "08-Apr", "particulars": "Purchased goods on credit ₹35,000", "debitAccount": "Purchases A/c", "creditAccount": "Creditors A/c", "amount": 35000 },
+      { "id": "tx-h6", "date": "10-Apr", "particulars": "Sold goods for cash ₹30,000", "debitAccount": "Cash A/c", "creditAccount": "Sales A/c", "amount": 30000 },
+      { "id": "tx-h7", "date": "12-Apr", "particulars": "Sold goods on credit ₹45,000", "debitAccount": "Debtors A/c", "creditAccount": "Sales A/c", "amount": 45000 },
+      { "id": "tx-h8", "date": "14-Apr", "particulars": "Purchased stationery for cash ₹2,000", "debitAccount": "Stationery Expense A/c", "creditAccount": "Cash A/c", "amount": 2000 },
+      { "id": "tx-h9", "date": "16-Apr", "particulars": "Paid creditors via bank ₹20,000", "debitAccount": "Creditors A/c", "creditAccount": "Bank A/c", "amount": 20000 },
+      { "id": "tx-h10", "date": "19-Apr", "particulars": "Collected from debtors by NEFT ₹25,000", "debitAccount": "Bank A/c", "creditAccount": "Debtors A/c", "amount": 25000 },
+      { "id": "tx-h11", "date": "22-Apr", "particulars": "Owner withdrew cash for personal use ₹5,000", "debitAccount": "Drawings A/c", "creditAccount": "Cash A/c", "amount": 5000 },
+      { "id": "tx-h12", "date": "25-Apr", "particulars": "Paid annual insurance advance ₹12,000 by bank", "debitAccount": "Prepaid Insurance A/c", "creditAccount": "Bank A/c", "amount": 12000 },
+      { "id": "tx-h13", "date": "28-Apr", "particulars": "Received commission ₹4,000 via bank", "debitAccount": "Bank A/c", "creditAccount": "Commission Received A/c", "amount": 4000 },
+      { "id": "tx-h14", "date": "30-Apr", "particulars": "Accrued unpaid April staff salary ₹10,000", "debitAccount": "Salary Expense A/c", "creditAccount": "Salary Payable A/c", "amount": 10000 },
+      { "id": "tx-h15", "date": "30-Apr", "particulars": "Charged monthly depreciation on Machinery ₹1,000", "debitAccount": "Depreciation A/c", "creditAccount": "Machinery A/c", "amount": 1000 }
+    ]
+  },
+  "gstChallenges": [
+    {
+      "id": "gst-c1",
+      "difficulty": "easy",
+      "title": "Intra-State Consulting Invoice (Exclusive)",
+      "description": "Kerala CA firm bills a Kochi client ₹1,00,000 (excl. GST) @ 18% GST.",
+      "taxableValue": 100000,
+      "rate": 18,
+      "sellerState": "Kerala",
+      "buyerState": "Kerala",
+      "isInclusive": false,
+      "inputCredit": 0,
+      "question": "What is the CGST + SGST split and Total Invoice Value?"
+    },
+    {
+      "id": "gst-c2",
+      "difficulty": "medium",
+      "title": "Inter-State Sale with Input Tax Credit",
+      "description": "Maharashtra supplier sells electronics worth ₹2,50,000 (excl. GST) @ 18% to Karnataka buyer, with eligible ITC of ₹28,000.",
+      "taxableValue": 250000,
+      "rate": 18,
+      "sellerState": "Maharashtra",
+      "buyerState": "Karnataka",
+      "isInclusive": false,
+      "inputCredit": 28000,
+      "question": "Verify IGST charged and Net Cash GST Payable after ITC."
+    },
+    {
+      "id": "gst-c3",
+      "difficulty": "hard",
+      "title": "GST-Inclusive Retail Invoice & ITC Verification",
+      "description": "Tamil Nadu trader issues a GST-inclusive invoice of ₹1,18,000 @ 18% intra-state, holding ₹12,500 eligible ITC.",
+      "taxableValue": 118000,
+      "rate": 18,
+      "sellerState": "Tamil Nadu",
+      "buyerState": "Tamil Nadu",
+      "isInclusive": true,
+      "inputCredit": 12500,
+      "question": "Back-calculate base taxable value, CGST/SGST, and net cash payable."
+    }
+  ],
+  "taxChallenges": [
+    {
+      "id": "it-c1",
+      "difficulty": "easy",
+      "title": "Fresh Graduate Salaried Case (FY 2024-25)",
+      "salaryIncome": 680000,
+      "otherIncome": 20000,
+      "deductions": 50000,
+      "exemptions": 0,
+      "ageCategory": "below60",
+      "financialYear": "FY 2024-25"
+    },
+    {
+      "id": "it-c2",
+      "difficulty": "medium",
+      "title": "Mid-Career Salaried + Sec 80C/80D Deductions",
+      "salaryIncome": 1175000,
+      "otherIncome": 25000,
+      "deductions": 175000,
+      "exemptions": 120000,
+      "ageCategory": "below60",
+      "financialYear": "FY 2024-25"
+    },
+    {
+      "id": "it-c3",
+      "difficulty": "hard",
+      "title": "Senior Citizen Consultant with High Deductions",
+      "salaryIncome": 1450000,
+      "otherIncome": 180000,
+      "deductions": 225000,
+      "exemptions": 150000,
+      "ageCategory": "senior60to80",
+      "financialYear": "FY 2024-25"
+    }
+  ],
+  "ratioSampleCompanies": [
+    {
+      "id": "sample-it",
+      "name": "Apex IT Services (Sample Data — IT Sector)",
+      "sector": "IT & Software",
+      "sourceLabel": "sample-data",
+      "statement": {
+        "currentAssets": 1100,
+        "inventory": 0,
+        "cash": 450,
+        "currentLiabilities": 440,
+        "totalAssets": 1900,
+        "totalLiabilities": 520,
+        "equity": 1380,
+        "longTermDebt": 80,
+        "revenue": 2500,
+        "cogs": 1350,
+        "grossProfit": 1150,
+        "ebit": 580,
+        "netProfit": 450,
+        "interestExpense": 10
+      }
+    },
+    {
+      "id": "sample-fmcg",
+      "name": "Malabar Consumer Goods (Sample Data — FMCG)",
+      "sector": "FMCG",
+      "sourceLabel": "sample-data",
+      "statement": {
+        "currentAssets": 900,
+        "inventory": 300,
+        "cash": 210,
+        "currentLiabilities": 450,
+        "totalAssets": 1800,
+        "totalLiabilities": 750,
+        "equity": 1050,
+        "longTermDebt": 300,
+        "revenue": 2200,
+        "cogs": 1210,
+        "grossProfit": 990,
+        "ebit": 340,
+        "netProfit": 240,
+        "interestExpense": 25
+      }
+    },
+    {
+      "id": "sample-mfg",
+      "name": "Deccan Auto Components (Sample Data — Manufacturing)",
+      "sector": "Manufacturing",
+      "sourceLabel": "sample-data",
+      "statement": {
+        "currentAssets": 1400,
+        "inventory": 520,
+        "cash": 140,
+        "currentLiabilities": 850,
+        "totalAssets": 3600,
+        "totalLiabilities": 2150,
+        "equity": 1450,
+        "longTermDebt": 1300,
+        "revenue": 3200,
+        "cogs": 2240,
+        "grossProfit": 960,
+        "ebit": 410,
+        "netProfit": 220,
+        "interestExpense": 110
+      }
+    }
+  ]
+}

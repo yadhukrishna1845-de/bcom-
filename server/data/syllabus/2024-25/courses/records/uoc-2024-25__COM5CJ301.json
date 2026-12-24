@@ -1,0 +1,125 @@
+{
+  "id": "uoc-2024-25__COM5CJ301",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5CJ301",
+  "normalizedCourseCode": "COM5CJ301",
+  "printedCourseCode": "COP5CJ301",
+  "altMinorCode": null,
+  "officialCourseTitle": "INCOME TAX LAW AND ACCOUNTS",
+  "titleComparison": {
+    "syllabusHeaderTitle": "INCOME TAX LAW AND ACCOUNTS",
+    "structureCatalogTitle": "Income Tax Law and Accounts",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "printedTypeOfCourse": "Major",
+  "specializationOrGroup": null,
+  "semester": 5,
+  "printedSemester": "V",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": null,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details per week per week per week Hours | 4 3 - 2 75",
+    "moduleHoursSum": null,
+    "openEndedHours": null
+  },
+  "prerequisites": "Understanding basic accounting principles, such as debits and credits, financial statements provide a solid foundation for learning about income tax. This course aims to provide a comprehensive understanding of income",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "tax principles and practices, equipping the students with the knowledge and skills necessary to navigate the complexities of the tax system",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Demonstrate a basic understanding of the theories and practices of Income Tax Shows the skill to",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "calculate the taxable income from Salary, House Property, and Profit and Gains of Business or Profession",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations/Practicum"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Interpret tax laws and regulations to address complex tax issues",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Case study Assignment examinations"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Evaluate tax planning strategies to minimize tax liabilities for individuals and businesses within the bounds of legal compliance.",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Examination"
+    },
+    {
+      "coCode": "CO5",
+      "statement": "Critically analyses and appreciates the importance of taxation",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Debates/Discussions/ Examinations"
+    }
+  ],
+  "modules": [],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [],
+    "coEvaluationTools": [
+      "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations",
+      "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations/Practicum",
+      "Case study Assignment examinations",
+      "Project Examination",
+      "Debates/Discussions/ Examinations"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [],
+    "sectionHeading": null
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 75,
+    "pdfPageEnd": 78,
+    "printedPageStart": 73,
+    "printedPageEnd": 76
+  },
+  "extractionQuality": {
+    "status": "incomplete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)",
+      "modules",
+      "references"
+    ],
+    "flags": [
+      {
+        "code": "OFFICIAL_PDF_CODE_TYPO",
+        "detail": "Official 2024-25 PDF p.75 header prints 'COP5CJ301' (typo for 'COM5CJ301'). Corrected to 'COM5CJ301' in 2026-27 PDF p.74."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "id": "uoc-2024-25__COM2MN101",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2MN101",
+  "normalizedCourseCode": "COM2MN101",
+  "printedCourseCode": "COM2MN101",
+  "altMinorCode": null,
+  "officialCourseTitle": "ACCOUNTING AND FINANCE FOR ENTREPRENEURS",
+  "titleComparison": {
+    "syllabusHeaderTitle": "ACCOUNTING AND FINANCE FOR ENTREPRENEURS",
+    "structureCatalogTitle": "Accounting and Finance for Entrepreneurs",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "printedTypeOfCourse": "Minor",
+  "specializationOrGroup": "Group A: ENTREPRENEURSHIP / A1: ENTREPRENEURIAL FINANCE",
+  "semester": 2,
+  "printedSemester": "II",
+  "academicLevel": "100-199",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
+    "moduleHoursSum": 45,
+    "openEndedHours": null
+  },
+  "prerequisites": "Knowledge of basic business concepts and terminology",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "The Course aims to explain the practical side of Entrepreneurial Accounting to gain insight into the recording and maintenance of Books of accounts, to get an awareness of the importance of financial reporting, understand the various sources of financing to help in financial decision- making",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U U",
+      "knowledgeCategory": "C C",
+      "evaluationTools": "Examinations Quiz Seminar Examinations"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "the importance of",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Assignment Examination"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "and finance in",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Project Examinations"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "setting up of an system in various sources of",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Examinations"
+    },
+    {
+      "coCode": "CO5",
+      "statement": "and its feasibility for",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "Assignment"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "e",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Foundations of Accounting for Entrepreneurs 1 Overview of Accounting Principles and Assumptions-Importance of accounting in Entrepreneurship-Functions of Accounting-Types of Accounting: Financial, Cost, Managerial, and Tax accounting 2 Basic Accounting Concepts-Debits and Credits-Accounting Equation- Double-entry accounting system 3 Selection of Accounting Method for Business- Accrual and Cash basis accounting-Advantages and disadvantages of each method- Steps to open a Bank Account for Business 4 Recording transactions: Journal entries and Posting to Ledgers (an overview only)",
+      "hours": 10,
+      "marks": 16,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Financial Statements 5 Income Statement Essentials-Understanding Revenue, Expenses, and Net Profit 6 An overview of Balance Sheet-Assets, Liabilities, and Equity (theoretical concepts only)- Cash Flow Management-Basics of Cash Flow Statement 7 Preparation of Projected Financial Statements",
+      "hours": 8,
+      "marks": 14,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Financial Analysis and Decision Making 8 Ratio Analysis for Entrepreneurs-Liquidity, Profitability, Solvency Ratios 9 Budgeting for Entrepreneurs-Importance of budgeting in entrepreneurship- Types of budgets: operating budget, cash budget, and capital budgets 10 Cost of Financing- Overview of different types of financing costs-Factors influencing the cost of debt 11 Basics of Business Taxation: Income Tax, GST 12 Basics of IT and GST Returns-Tax Planning Strategies for Entrepreneurs",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Entrepreneurial Finance 13 Entrepreneurial Finance-Concept-Role of Finance in Entrepreneurship 14 Sources of Financing for Entrepreneurship- Various Sources of Funding- Bootstrapping and self-funding, Angel investors and venture capital-Crowd funding and Alternative Financing 15 Financial Planning for Entrepreneurs- Importance of financial planning in entrepreneurship-Developing a financial plan: budgeting, types of budgets 16 Capital Structure Decisions: Debt vs. Equity Financing 17 Financial Forecasting Techniques-Forecasting sales and revenue projections -Cash flow forecasting and monitoring Practicum: It is recommended to conduct the following practical exercises 1 Interactive Sessions and Discussions 1.Exploring sources of funds available for entrepreneurship 2.Group discussions on financial challenges and experiences 2 Workshops and Visits 1.Workshops on commonly used financial tools 2.Visits to local businesses or financial institutions 3 Visit: 1. Organize visits to local businesses or financial institutions to give students a first-hand look at accounting and finance in action. 4 Case study: 1. Present real cases that entrepreneurs have faced and encourage students to analyse financial situations and propose solutions. 5 Project work: 1. Assign projects that require students to apply accounting and finance concepts to develop business plans or budget proposals.",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": 70,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "e",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "Foundations of Accounting for Entrepreneurs 1 Overview of Accounting Principles and Assumptions-Importance of accounting in Entrepreneurship-Functions of Accounting-Types of Accounting: Financial, Cost, Managerial, and Tax accounting 2 Basic Accounting Concepts-Debits and Credits-Accounting Equation- Double-entry accounting system 3 Selection of Accounting Method for Business- Accrual and Cash basis accounting-Advantages and disadvantages of each method- Steps to open a Bank Account for Business 4 Recording transactions: Journal entries and Posting to Ledgers (an overview only)",
+        "marks": 16
+      },
+      {
+        "moduleNo": "II",
+        "title": "Financial Statements 5 Income Statement Essentials-Understanding Revenue, Expenses, and Net Profit 6 An overview of Balance Sheet-Assets, Liabilities, and Equity (theoretical concepts only)- Cash Flow Management-Basics of Cash Flow Statement 7 Preparation of Projected Financial Statements",
+        "marks": 14
+      },
+      {
+        "moduleNo": "III",
+        "title": "Financial Analysis and Decision Making 8 Ratio Analysis for Entrepreneurs-Liquidity, Profitability, Solvency Ratios 9 Budgeting for Entrepreneurs-Importance of budgeting in entrepreneurship- Types of budgets: operating budget, cash budget, and capital budgets 10 Cost of Financing- Overview of different types of financing costs-Factors influencing the cost of debt 11 Basics of Business Taxation: Income Tax, GST 12 Basics of IT and GST Returns-Tax Planning Strategies for Entrepreneurs",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Entrepreneurial Finance 13 Entrepreneurial Finance-Concept-Role of Finance in Entrepreneurship 14 Sources of Financing for Entrepreneurship- Various Sources of Funding- Bootstrapping and self-funding, Angel investors and venture capital-Crowd funding and Alternative Financing 15 Financial Planning for Entrepreneurs- Importance of financial planning in entrepreneurship-Developing a financial plan: budgeting, types of budgets 16 Capital Structure Decisions: Debt vs. Equity Financing 17 Financial Forecasting Techniques-Forecasting sales and revenue projections -Cash flow forecasting and monitoring Practicum: It is recommended to conduct the following practical exercises 1 Interactive Sessions and Discussions 1.Exploring sources of funds available for entrepreneurship 2.Group discussions on financial challenges and experiences 2 Workshops and Visits 1.Workshops on commonly used financial tools 2.Visits to local businesses or financial institutions 3 Visit: 1. Organize visits to local businesses or financial institutions to give students a first-hand look at accounting and finance in action. 4 Case study: 1. Present real cases that entrepreneurs have faced and encourage students to analyse financial situations and propose solutions. 5 Project work: 1. Assign projects that require students to apply accounting and finance concepts to develop business plans or budget proposals.",
+        "marks": 20
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Quiz Seminar Examinations",
+      "Assignment Examination",
+      "Assignment Project Examinations",
+      "Assignment Examinations",
+      "Assignment"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Jain S.P Narang K.L, Financial Accounting, Kalyani Publishers.",
+      "2. Reddy,T.S & Murthy ,Financial Accounting, Margham Publications.",
+      "3. Parthasarathy,S.& Jaffarulla, A Financial Accounting, Kalyani Publishers, New Delhi nd",
+      "4. Miranda S Lam, Gina Vega, Entrepreneurial Finance- Concepts and Cases, 2 Edition, Routledge",
+      "5. Desai Vasanth, Dynamics of Entrepreneurial development and Management",
+      "6. Arora Renu, Sood S K, Entreprenurial Development"
+    ],
+    "sectionHeading": "References:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 210,
+    "pdfPageEnd": 213,
+    "printedPageStart": 208,
+    "printedPageEnd": 211
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (140) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

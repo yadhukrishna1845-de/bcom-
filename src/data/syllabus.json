@@ -1,0 +1,938 @@
+{
+  "schemaVersion": "1.0.0",
+  "programme": {
+    "id": "uoc-bcom-honours-cufyugp-2024",
+    "university": "University of Calicut",
+    "department": "Commerce",
+    "name": "B.Com Honours",
+    "framework": "CUFYUGP Regulations 2024",
+    "defaultRevisionId": "2026-27",
+    "revisions": [
+      {
+        "id": "2024-25",
+        "label": "2024–25 Admission Revision",
+        "shortLabel": "2024–25",
+        "orderNumber": "U.O. No. 3843/2025/Admn",
+        "orderDate": "07.03.2025",
+        "sourceDocument": "syl2198_2.pdf",
+        "status": "Prior Revision",
+        "summary": "Applicable to 2024–25 B.Com Honours admissions under CUFYUGP Regulations 2024.",
+        "changelog": [
+          {
+            "courseCode": "COM2CJ101",
+            "courseTitle": "Financial Accounting",
+            "type": "Modified",
+            "description": "Removed \"Simple problems\" from syllabus modules and removed \"Theory Only\" restriction for the conversion method."
+          },
+          {
+            "courseCode": "COM2MN103",
+            "courseTitle": "Accounting Standards for Financial Reporting",
+            "type": "Replaced",
+            "description": "Replaced AS 6 (Depreciation) with Ind AS 16 (Property, Plant and Equipment)."
+          },
+          {
+            "courseCode": "COM3MN203",
+            "courseTitle": "Corporate Financial Statements",
+            "type": "Replaced",
+            "description": "Replaced existing PPE content with AS 36 (Impairment of Assets)."
+          }
+        ]
+      },
+      {
+        "id": "2026-27",
+        "label": "2026–27 Admission Revision",
+        "shortLabel": "2026–27",
+        "orderNumber": "U.O. No. 6775/2026/Admn",
+        "orderDate": "02.05.2026",
+        "sourceDocument": "syl2538_2.pdf",
+        "status": "Latest",
+        "references": "Supersedes prior revisions for 2026–27 admissions onwards; references U.O. No. 13138/2025/Admn for 2025 admissions.",
+        "summary": "Latest University of Calicut CUFYUGP revision for 2026–27 admissions onwards, updating Major/SEC courses and adding a new Minor Group.",
+        "changelog": [
+          {
+            "courseCode": "Major & SEC",
+            "courseTitle": "Major Core & Skill Enhancement Courses",
+            "type": "Modified",
+            "description": "Includes modifications in Major courses and Skill Enhancement Courses (SEC) applicable from 2026–27 admissions onwards."
+          },
+          {
+            "courseCode": "Group F (New)",
+            "courseTitle": "Business and Finance Studies",
+            "type": "Added",
+            "description": "Added new Minor Group: Business and Finance Studies (F1: Business Studies, F2: Accounting and Finance)."
+          }
+        ]
+      }
+    ],
+    "pathways": [
+      {
+        "id": "degree-3yr",
+        "title": "3-Year B.Com Degree",
+        "duration": "6 Semesters",
+        "credits": 133,
+        "semesters": [1, 2, 3, 4, 5, 6],
+        "description": "Undergraduate Commerce degree exit option after completing Semesters I–VI including the 2-credit Major Internship."
+      },
+      {
+        "id": "honours-4yr",
+        "title": "4-Year B.Com Honours",
+        "duration": "8 Semesters",
+        "credits": 177,
+        "semesters": [1, 2, 3, 4, 5, 6, 7, 8],
+        "description": "Includes 12-credit optional project/dissertation OR two 4-credit Commerce courses in Semester VIII."
+      },
+      {
+        "id": "honours-research-4yr",
+        "title": "4-Year B.Com Honours with Research",
+        "duration": "8 Semesters",
+        "credits": 177,
+        "semesters": [1, 2, 3, 4, 5, 6, 7, 8],
+        "description": "Includes a 12-credit mandatory research project/dissertation alongside Advanced Methodology for Business Research."
+      }
+    ],
+    "evaluationPatterns": {
+      "major-pattern-a": {
+        "id": "major-pattern-a",
+        "label": "Pattern A (5 Theory Modules)",
+        "credits": 4,
+        "totalMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "details": "5 Theory Modules — 5th module is Open-Ended (20% weight / 10 Internal marks)."
+      },
+      "major-pattern-b": {
+        "id": "major-pattern-b",
+        "label": "Pattern B (4 Theory + Practicum)",
+        "credits": 4,
+        "totalMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "details": "4 Theory Modules + 1-Credit Practicum (20 Internal marks)."
+      },
+      "foundation": {
+        "id": "foundation",
+        "label": "General Foundation Course",
+        "credits": 3,
+        "totalMarks": 75,
+        "internalMarks": 25,
+        "externalMarks": 50,
+        "details": "5 Modules — Open-Ended module carries 5 Internal marks."
+      },
+      "internship": {
+        "id": "internship",
+        "label": "Internship (Internal / Viva)",
+        "credits": 2,
+        "hours": 60,
+        "totalMarks": 50,
+        "internalMarks": 50,
+        "externalMarks": 0,
+        "details": "60 Hours, 2 Credits, 50 Marks (Internal/Viva, awarded at end of Semester VI)."
+      },
+      "project": {
+        "id": "project",
+        "label": "Honours / Research Project",
+        "credits": 12,
+        "hours": 360,
+        "totalMarks": 300,
+        "internalMarks": 90,
+        "externalMarks": 210,
+        "details": "360 Hours, 12 Credits, 300 Marks (90 Internal + 210 External)."
+      }
+    }
+  },
+  "courses": [
+    {
+      "id": "com1cj101",
+      "semester": 1,
+      "code": "COM1CJ101",
+      "altCode": "COM1MN100",
+      "title": "Management Principles and Applications",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Intro to Management", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Organizing", "hours": 8, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Leadership, Motivation & Controlling", "hours": 13, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Contemporary Themes", "hours": 13, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["corporate", "hr-management"],
+      "relatedLabIds": ["corporate-sales-crm"]
+    },
+    {
+      "id": "com2cj101",
+      "semester": 2,
+      "code": "COM2CJ101",
+      "altCode": "COM2MN100",
+      "title": "Financial Accounting",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "revisionNotes": {
+        "2024-25": "U.O. 3843/2025/Admn: Removed \"Simple problems\" from syllabus modules and removed \"Theory Only\" restriction for the conversion method.",
+        "2026-27": "Carries forward the 2024–25 conversion method update; subject to U.O. 6775/2026/Admn revision guidelines."
+      },
+      "modules": [
+        { "number": "I", "title": "Single Entry System", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Branch Accounts", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Not-for-Profit Financial Statements", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Joint Stock Company Final Accounts / Ind AS 1", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["accounting"],
+      "relatedLabIds": ["accounting-journal-ledger", "accounting-ratio-analyzer"]
+    },
+    {
+      "id": "com3cj201",
+      "semester": 3,
+      "code": "COM3CJ201",
+      "title": "Business Regulations",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-a",
+      "modules": [
+        { "number": "I", "title": "Indian Contract Act 1872", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Special Contracts", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Sale of Goods Act", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Cyber Law / IT Act 2000", "hours": 8, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Open-Ended", "hours": 12, "type": "Open-Ended", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["corporate", "auditing"],
+      "relatedLabIds": []
+    },
+    {
+      "id": "com3cj202",
+      "semester": 3,
+      "code": "COM3CJ202",
+      "altCode": "COM3MN200",
+      "title": "Corporate Accounting",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Shares & Debentures", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Bonus, Rights, Buyback & Redemption", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Consolidated Financial Statements / Ind AS 110", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Banking & Life Insurance Accounts", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["accounting", "banking"],
+      "relatedLabIds": ["tech-three-statement-model", "banking-camel-analyzer"]
+    },
+    {
+      "id": "com4cj203",
+      "semester": 4,
+      "code": "COM4CJ203",
+      "title": "Corporate Regulations and Governance",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Companies Act 2013 Intro", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Formation of Companies", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Management & Governance", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Meetings & Winding Up", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["corporate", "auditing"],
+      "relatedLabIds": ["accounting-audit-challenge"]
+    },
+    {
+      "id": "com4cj204",
+      "semester": 4,
+      "code": "COM4CJ204",
+      "title": "Applied Costing and Control",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Cost Accounting Overview", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Order Costing", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Process Costing", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Cost Control & Budgeting", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["accounting", "logistics-scm"],
+      "relatedLabIds": ["corporate-inventory-cash-cycle"]
+    },
+    {
+      "id": "com4cj205",
+      "semester": 4,
+      "code": "COM4CJ205",
+      "title": "Business Statistics",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Intro", "hours": 5, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Correlation & Regression", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Set Theory & Probability", "hours": 13, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Theoretical Distributions", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["tech", "accounting"],
+      "relatedLabIds": ["tech-kpi-dashboard"]
+    },
+    {
+      "id": "com5cj301",
+      "semester": 5,
+      "code": "COM5CJ301",
+      "title": "Income Tax Law and Accounts",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Basic Concepts", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Salaries", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "House Property", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "PGBP", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["taxation", "accounting"],
+      "relatedLabIds": ["accounting-tax-workbench", "corporate-resume-payroll"]
+    },
+    {
+      "id": "com5cj302",
+      "semester": 5,
+      "code": "COM5CJ302",
+      "title": "Management Accounting",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Intro & Statement Analysis", "hours": 8, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Ratio Analysis", "hours": 13, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Fund Flow & Cash Flow", "hours": 20, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "CVP Analysis", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["accounting", "corporate"],
+      "relatedLabIds": ["accounting-ratio-analyzer", "tech-three-statement-model"]
+    },
+    {
+      "id": "com5cj303",
+      "semester": 5,
+      "code": "COM5CJ303",
+      "title": "Principles of Marketing",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-a",
+      "modules": [
+        { "number": "I", "title": "Intro", "hours": 8, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Consumer Behaviour & Segmentation", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Marketing Mix", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Recent Developments", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Open-Ended", "hours": 12, "type": "Open-Ended", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["marketing-sales"],
+      "relatedLabIds": ["tech-campaign-roi", "corporate-sales-crm"]
+    },
+    {
+      "id": "com6cj304",
+      "semester": 6,
+      "code": "COM6CJ304",
+      "altCode": "COM8MN320",
+      "title": "Auditing and Assurance",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-a",
+      "modules": [
+        { "number": "I", "title": "Intro to Audit", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Audit Plan & Process", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Vouching & Verification", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Company Auditor & Audit Report", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Open-Ended", "hours": 12, "type": "Open-Ended", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["auditing", "government"],
+      "relatedLabIds": ["accounting-audit-challenge", "government-finance-audit"]
+    },
+    {
+      "id": "com6cj305",
+      "semester": 6,
+      "code": "COM6CJ305",
+      "altCode": "COM8MN321",
+      "title": "Income Tax and GST",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Capital Gains & Other Sources", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Assessment of Individuals", "hours": 13, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Intro to GST", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Input Tax Credit", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["taxation"],
+      "relatedLabIds": ["accounting-tax-workbench"]
+    },
+    {
+      "id": "com6cj306",
+      "semester": 6,
+      "code": "COM6CJ306",
+      "altCode": "COM8MN322",
+      "title": "Methodology for Business Research",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Intro", "hours": 8, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Research Design", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Data Collection", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Processing, Analysis & Reporting", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["tech", "corporate"],
+      "relatedLabIds": ["tech-kpi-dashboard"]
+    },
+    {
+      "id": "com6cj349",
+      "semester": 6,
+      "code": "COM6CJ349",
+      "title": "Internship in Major",
+      "credits": 2,
+      "category": "Major Core",
+      "evaluationPatternId": "internship",
+      "note": "60 Hours, 50 Marks (Internal / Viva, awarded at end of Semester VI).",
+      "modules": [
+        { "number": "I", "title": "Industry / Practice Internship & Viva", "hours": 60, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["accounting", "banking", "corporate"],
+      "relatedLabIds": []
+    },
+    {
+      "id": "com7cj401",
+      "semester": 7,
+      "code": "COM7CJ401",
+      "title": "Economic Environment of Business",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Business Environment", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Economic & Social Environment", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Industrial Policy", "hours": 13, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "International Institutions & Agreements", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["government", "corporate"],
+      "relatedLabIds": ["government-mock-exam"]
+    },
+    {
+      "id": "com7cj402",
+      "semester": 7,
+      "code": "COM7CJ402",
+      "title": "Mergers, Acquisitions and Corporate Restructuring",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Restructuring", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Legal & Tax Aspects", "hours": 8, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Takeovers & Buybacks", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Accounting & Valuation", "hours": 13, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["accounting", "corporate"],
+      "relatedLabIds": ["tech-three-statement-model"]
+    },
+    {
+      "id": "com7cj403",
+      "semester": 7,
+      "code": "COM7CJ403",
+      "title": "Forensic Accounting",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Intro", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "White Collar Crimes", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Detection & Prevention", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Process & Litigation", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["auditing", "accounting"],
+      "relatedLabIds": ["accounting-audit-challenge", "government-finance-audit"]
+    },
+    {
+      "id": "com7cj404",
+      "semester": 7,
+      "code": "COM7CJ404",
+      "title": "Organizational Behaviour",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "Intro & Global OB", "hours": 9, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Individual Behaviour", "hours": 13, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Team & Group Behaviour", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Stress & Change Management", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["hr-management", "corporate"],
+      "relatedLabIds": ["corporate-resume-payroll"]
+    },
+    {
+      "id": "com7cj405",
+      "semester": 7,
+      "code": "COM7CJ405",
+      "title": "International Business",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "modules": [
+        { "number": "I", "title": "IB Overview", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "International Trade", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Economic Institutions & BoP", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "International Monetary System", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["logistics-scm", "banking"],
+      "relatedLabIds": ["tech-ecommerce-operations"]
+    },
+    {
+      "id": "com8cj406",
+      "semester": 8,
+      "code": "COM8CJ406",
+      "altCode": "COM8MN406",
+      "title": "Strategic Management",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-b",
+      "note": "Or part of 12-credit Honours Project.",
+      "modules": [
+        { "number": "I", "title": "Intro", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Environment Analysis", "hours": 14, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Implementation & Control", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Recent Developments", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Practicum", "hours": 30, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["corporate"],
+      "relatedLabIds": []
+    },
+    {
+      "id": "com8cj407",
+      "semester": 8,
+      "code": "COM8CJ407",
+      "altCode": "COM8MN407",
+      "title": "Business Valuation Strategies",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-a",
+      "note": "Or part of 12-credit Honours Project.",
+      "modules": [
+        { "number": "I", "title": "M&A Intro", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Corporate Valuation", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Assets & Liabilities Valuation", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Strategy & Organizing", "hours": 13, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Open-Ended", "hours": 12, "type": "Open-Ended", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["accounting", "corporate"],
+      "relatedLabIds": ["tech-three-statement-model", "accounting-ratio-analyzer"]
+    },
+    {
+      "id": "com8cj408",
+      "semester": 8,
+      "code": "COM8CJ408",
+      "altCode": "COM8MN408",
+      "title": "Strategic Financial Management",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-a",
+      "note": "Or part of 12-credit Honours Project.",
+      "modules": [
+        { "number": "I", "title": "Intro", "hours": 8, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Lease Strategy", "hours": 10, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Capital Structure & Dividends", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Takeover Strategy", "hours": 15, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Open-Ended", "hours": 12, "type": "Open-Ended", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["accounting", "banking"],
+      "relatedLabIds": ["banking-wealth-portfolio-builder", "tech-three-statement-model"]
+    },
+    {
+      "id": "com8cj489",
+      "semester": 8,
+      "code": "COM8CJ489",
+      "title": "Advanced Methodology for Business Research",
+      "credits": 4,
+      "category": "Major Core",
+      "evaluationPatternId": "major-pattern-a",
+      "note": "Honours with Research alternative to Elective 7.",
+      "modules": [
+        { "number": "I", "title": "Philosophy & Paradigms", "hours": 9, "type": "Theory", "topics": [] },
+        { "number": "II", "title": "Techniques & Procedures", "hours": 16, "type": "Theory", "topics": [] },
+        { "number": "III", "title": "Quantitative & Qualitative Methods", "hours": 11, "type": "Theory", "topics": [] },
+        { "number": "IV", "title": "Nuances, Tech & Ethics", "hours": 12, "type": "Theory", "topics": [] },
+        { "number": "V", "title": "Open-Ended", "hours": 12, "type": "Open-Ended", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["tech", "corporate"],
+      "relatedLabIds": []
+    },
+    {
+      "id": "com8cj449",
+      "semester": 8,
+      "code": "COM8CJ449",
+      "altCode": "COM8CJ499",
+      "title": "Honours / Research Project Dissertation",
+      "credits": 12,
+      "category": "Major Core",
+      "evaluationPatternId": "project",
+      "note": "Optional for 4-Year B.Com Honours (or two 4-credit Commerce courses); mandatory for Honours with Research. 360 Hours, 300 Marks (90 Internal + 210 External).",
+      "modules": [
+        { "number": "I", "title": "Project / Research Dissertation & Viva", "hours": 360, "type": "Practicum", "topics": [] }
+      ],
+      "referenceBooks": [],
+      "relatedDeptIds": ["accounting", "corporate", "tech"],
+      "relatedLabIds": []
+    },
+    {
+      "id": "com8ej401",
+      "semester": 8,
+      "code": "COM8EJ401",
+      "title": "Contemporary HR Leadership",
+      "credits": 4,
+      "category": "Elective",
+      "specialisation": "No Specialisation (General)",
+      "evaluationPatternId": "major-pattern-a",
+      "modules": [],
+      "referenceBooks": [],
+      "relatedDeptIds": ["hr-management"],
+      "relatedLabIds": ["corporate-resume-payroll"]
+    },
+    {
+      "id": "com8ej402",
+      "semester": 8,
+      "code": "COM8EJ402",
+      "title": "Behavioural Finance",
+      "credits": 4,
+      "category": "Elective",
+      "specialisation": "No Specialisation (General)",
+      "evaluationPatternId": "major-pattern-a",
+      "modules": [],
+      "referenceBooks": [],
+      "relatedDeptIds": ["banking", "accounting"],
+      "relatedLabIds": ["banking-wealth-portfolio-builder"]
+    },
+    {
+      "id": "com8ej403",
+      "semester": 8,
+      "code": "COM8EJ403",
+      "title": "Total Quality Management",
+      "credits": 4,
+      "category": "Elective",
+      "specialisation": "No Specialisation (General)",
+      "evaluationPatternId": "major-pattern-a",
+      "modules": [],
+      "referenceBooks": [],
+      "relatedDeptIds": ["corporate", "logistics-scm"],
+      "relatedLabIds": ["corporate-inventory-cash-cycle"]
+    },
+    {
+      "id": "com1fm105",
+      "semester": 1,
+      "code": "COM1FM105",
+      "title": "Multi-Disciplinary Course (MDC) — Variants",
+      "credits": 3,
+      "category": "Foundation",
+      "foundationType": "MDC",
+      "evaluationPatternId": "foundation",
+      "note": "3-Credit Multi-Disciplinary Foundation Course variants offered in Semester I.",
+      "modules": [],
+      "referenceBooks": []
+    },
+    {
+      "id": "com2fm106",
+      "semester": 2,
+      "code": "COM2FM106",
+      "title": "Multi-Disciplinary Course (MDC) — Variants",
+      "credits": 3,
+      "category": "Foundation",
+      "foundationType": "MDC",
+      "evaluationPatternId": "foundation",
+      "note": "3-Credit Multi-Disciplinary Foundation Course variants offered in Semester II.",
+      "modules": [],
+      "referenceBooks": []
+    },
+    {
+      "id": "com3fv108",
+      "semester": 3,
+      "code": "COM3FV108",
+      "title": "Value-Added Course (VAC — Double-Major)",
+      "credits": 3,
+      "category": "Foundation",
+      "foundationType": "VAC",
+      "evaluationPatternId": "foundation",
+      "note": "3-Credit Value-Added Course for Double-Major pathway in Semester III.",
+      "modules": [],
+      "referenceBooks": []
+    },
+    {
+      "id": "com4fv110",
+      "semester": 4,
+      "code": "COM4FV110",
+      "title": "Value-Added Course (VAC — Double-Major)",
+      "credits": 3,
+      "category": "Foundation",
+      "foundationType": "VAC",
+      "evaluationPatternId": "foundation",
+      "note": "3-Credit Value-Added Course for Double-Major pathway in Semester IV.",
+      "modules": [],
+      "referenceBooks": []
+    },
+    {
+      "id": "com5fs112",
+      "semester": 5,
+      "code": "COM5FS112",
+      "title": "Skill Enhancement Course (SEC) — Variants",
+      "credits": 3,
+      "category": "Foundation",
+      "foundationType": "SEC",
+      "evaluationPatternId": "foundation",
+      "revisionNotes": {
+        "2026-27": "U.O. 6775/2026/Admn includes modifications in Skill Enhancement Courses (SEC)."
+      },
+      "note": "3-Credit Skill Enhancement Course variants offered in Semester V.",
+      "modules": [],
+      "referenceBooks": []
+    },
+    {
+      "id": "com6fs113",
+      "semester": 6,
+      "code": "COM6FS113",
+      "title": "Skill Enhancement Course (SEC) — Variants",
+      "credits": 3,
+      "category": "Foundation",
+      "foundationType": "SEC",
+      "evaluationPatternId": "foundation",
+      "revisionNotes": {
+        "2026-27": "U.O. 6775/2026/Admn includes modifications in Skill Enhancement Courses (SEC)."
+      },
+      "note": "3-Credit Skill Enhancement Course variants offered in Semester VI.",
+      "modules": [],
+      "referenceBooks": []
+    }
+  ],
+  "electiveSpecialisations": [
+    {
+      "id": "finance",
+      "number": 1,
+      "name": "Finance",
+      "semesters": [5, 6],
+      "creditsEach": 4,
+      "codes": ["COM5EJ301(1)", "COM5EJ302(1)", "COM6EJ301(1)", "COM6EJ302(1)"],
+      "rangeLabel": "COM5EJ301(1), COM5EJ302(1), COM6EJ301(1), COM6EJ302(1)"
+    },
+    {
+      "id": "banking-and-insurance",
+      "number": 2,
+      "name": "Banking and Insurance",
+      "semesters": [5, 6],
+      "creditsEach": 4,
+      "codes": ["COM5EJ303(2)", "COM5EJ304(2)", "COM6EJ303(2)", "COM6EJ304(2)"],
+      "rangeLabel": "COM5EJ303(2)–COM6EJ304(2)"
+    },
+    {
+      "id": "co-operation",
+      "number": 3,
+      "name": "Co-operation",
+      "semesters": [5, 6],
+      "creditsEach": 4,
+      "codes": ["COM5EJ305(3)", "COM5EJ306(3)", "COM6EJ305(3)", "COM6EJ306(3)"],
+      "rangeLabel": "COM5EJ305(3)–COM6EJ306(3)"
+    },
+    {
+      "id": "computer-applications",
+      "number": 4,
+      "name": "Computer Applications",
+      "semesters": [5, 6],
+      "creditsEach": 4,
+      "codes": ["COM5EJ307(4)", "COM5EJ308(4)", "COM6EJ307(4)", "COM6EJ308(4)"],
+      "rangeLabel": "COM5EJ307(4)–COM6EJ308(4)"
+    },
+    {
+      "id": "travel-and-tourism",
+      "number": 5,
+      "name": "Travel and Tourism",
+      "semesters": [5, 6],
+      "creditsEach": 4,
+      "codes": ["COM5EJ309(5)", "COM5EJ310(5)", "COM6EJ309(5)", "COM6EJ310(5)"],
+      "rangeLabel": "COM5EJ309(5)–COM6EJ310(5)"
+    },
+    {
+      "id": "islamic-finance",
+      "number": 6,
+      "name": "Islamic Finance",
+      "semesters": [5, 6],
+      "creditsEach": 4,
+      "codes": ["COM5EJ311(6)", "COM5EJ312(6)", "COM6EJ311(6)", "COM6EJ312(6)"],
+      "rangeLabel": "COM5EJ311(6)–COM6EJ312(6)"
+    },
+    {
+      "id": "taxation",
+      "number": 7,
+      "name": "Taxation",
+      "semesters": [5, 6],
+      "creditsEach": 4,
+      "codes": ["COM5EJ313(7)", "COM5EJ314(7)", "COM6EJ313(7)", "COM6EJ314(7)"],
+      "rangeLabel": "COM5EJ313(7)–COM6EJ314(7)"
+    },
+    {
+      "id": "investment-banking",
+      "number": 8,
+      "name": "Investment Banking",
+      "semesters": [5, 6],
+      "creditsEach": 4,
+      "codes": ["COM5EJ315(8)", "COM5EJ316(8)", "COM6EJ315(8)", "COM6EJ316(8)"],
+      "rangeLabel": "COM5EJ315(8)–COM6EJ316(8)"
+    }
+  ],
+  "minorGroups": [
+    {
+      "id": "group-a-entrepreneurship",
+      "code": "Group A",
+      "name": "Entrepreneurship",
+      "kind": "Minor",
+      "addedInRevision": "2024-25",
+      "tracks": [
+        {
+          "code": "A1",
+          "name": "Entrepreneurial Finance",
+          "courses": [
+            { "semester": 1, "code": "COM1MN101" },
+            { "semester": 2, "code": "COM2MN101" },
+            { "semester": 3, "code": "COM3MN201" },
+            { "semester": 8, "code": "COM8MN301" }
+          ]
+        },
+        {
+          "code": "A2",
+          "name": "Entrepreneurial Leadership",
+          "courses": [
+            { "semester": 1, "code": "COM1MN102" },
+            { "semester": 2, "code": "COM2MN102" },
+            { "semester": 3, "code": "COM3MN202" },
+            { "semester": 8, "code": "COM8MN302" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "group-b-professional-accounting",
+      "code": "Group B",
+      "name": "Professional Accounting",
+      "kind": "Minor",
+      "addedInRevision": "2024-25",
+      "tracks": [
+        {
+          "code": "B1",
+          "name": "Financial Reporting",
+          "courses": [
+            { "semester": 1, "code": "COM1MN103" },
+            {
+              "semester": 2,
+              "code": "COM2MN103",
+              "title": "Accounting Standards for Financial Reporting",
+              "revisionNotes": {
+                "2024-25": "U.O. 3843/2025/Admn: Replaced AS 6 (Depreciation) with Ind AS 16 (Property, Plant and Equipment)."
+              }
+            },
+            {
+              "semester": 3,
+              "code": "COM3MN203",
+              "title": "Corporate Financial Statements",
+              "revisionNotes": {
+                "2024-25": "U.O. 3843/2025/Admn: Replaced existing PPE content with AS 36 (Impairment of Assets)."
+              }
+            },
+            { "semester": 8, "code": "COM8MN303" }
+          ]
+        },
+        {
+          "code": "B2",
+          "name": "Cost & Management Accounting",
+          "courses": []
+        }
+      ]
+    },
+    {
+      "id": "group-c-financial-mastery",
+      "code": "Group C",
+      "name": "Financial Mastery",
+      "kind": "Minor",
+      "addedInRevision": "2024-25",
+      "tracks": [
+        { "code": "C1", "name": "Financial Studies", "courses": [] },
+        { "code": "C2", "name": "FinTech", "courses": [] }
+      ]
+    },
+    {
+      "id": "group-d-marketing",
+      "code": "Group D",
+      "name": "Marketing",
+      "kind": "Minor",
+      "addedInRevision": "2024-25",
+      "tracks": [
+        { "code": "D1", "name": "Digital Marketing", "courses": [] },
+        { "code": "D2", "name": "Logistics", "courses": [] }
+      ]
+    },
+    {
+      "id": "group-e-business-analytics",
+      "code": "Group E",
+      "name": "Business Analytics and Intelligence",
+      "kind": "Minor",
+      "addedInRevision": "2024-25",
+      "tracks": [
+        { "code": "E1", "name": "Business Analytics", "courses": [] },
+        { "code": "E2", "name": "Business Information System", "courses": [] }
+      ]
+    },
+    {
+      "id": "group-f-tourism-vocational",
+      "code": "Group F (Vocational)",
+      "name": "Tourism Management",
+      "kind": "Vocational Minor",
+      "addedInRevision": "2024-25",
+      "tracks": [
+        { "code": "F1", "name": "Travel & Tourism", "courses": [] },
+        { "code": "F2", "name": "Hospitality Management", "courses": [] }
+      ]
+    },
+    {
+      "id": "group-f-business-finance-2026",
+      "code": "Group F (2026–27)",
+      "name": "Business and Finance Studies",
+      "kind": "Minor",
+      "addedInRevision": "2026-27",
+      "isNewInRevision": "2026-27",
+      "tracks": [
+        { "code": "F1", "name": "Business Studies", "courses": [] },
+        { "code": "F2", "name": "Accounting and Finance", "courses": [] }
+      ]
+    }
+  ]
+}

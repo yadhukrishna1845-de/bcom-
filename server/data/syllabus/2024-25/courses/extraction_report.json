@@ -1,0 +1,2856 @@
+{
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "stage": "2C",
+  "generatedAt": "2026-12-23",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "sourcePageCoverage": {
+    "syllabusBodyStartPdfPage": 54,
+    "syllabusBodyEndPdfPage": 366,
+    "onlineCoursesStartPdfPage": 367,
+    "guidelinePagesIncluded": {
+      "COM6CJ349": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "COM8CJ449": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "COM8CJ499": [
+        43,
+        44,
+        45,
+        46
+      ]
+    },
+    "totalPdfPages": 438
+  },
+  "summary": {
+    "totalCoursesDetectedInPdfBody": 121,
+    "totalGuidelineComponents": 3,
+    "totalRecordsExtracted": 124,
+    "taughtCoursesComplete": 83,
+    "taughtCoursesPartial": 20,
+    "taughtCoursesIncomplete": 18,
+    "missingFromExtractionCount": 1,
+    "duplicateCourseCodesCount": 1,
+    "manualReviewCount": 122,
+    "countsByCategory": {
+      "major": 23,
+      "major_elective": 35,
+      "minor": 40,
+      "vocational_minor": 8,
+      "sec": 6,
+      "vac": 2,
+      "mdc": 6,
+      "internship_project": 3
+    },
+    "pdfFauxBoldDuplicatesRemoved": 0,
+    "pagesWithFauxBoldDuplicates": 0
+  },
+  "missingFromExtraction": [
+    {
+      "courseCode": "COM6FS113(2)",
+      "category": "SEC",
+      "title": "E-filing of Tax Returns"
+    }
+  ],
+  "duplicateCourseCodes": [
+    {
+      "code": "COM4CJ203",
+      "occurrences": [
+        {
+          "pdfPageStart": 66,
+          "pdfPageEnd": 66,
+          "printedCodeRaw": "COM4CJ203"
+        },
+        {
+          "pdfPageStart": 66,
+          "pdfPageEnd": 69,
+          "printedCodeRaw": "COM4CJ203"
+        }
+      ]
+    }
+  ],
+  "coursesWithIncompleteInfo": [
+    {
+      "id": "uoc-2024-25__COM3CJ201",
+      "code": "COM3CJ201",
+      "title": "BUSINESS REGULATIONS",
+      "pages": "60-63",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM4CJ203",
+      "code": "COM4CJ203",
+      "title": "Corporate Regulations and Governance",
+      "pages": "66-66",
+      "missingFields": [
+        "officialCourseTitle",
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary",
+        "courseOutcomes",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM4CJ203",
+      "code": "COM4CJ203",
+      "title": "Corporate Regulations and Governance",
+      "pages": "66-69",
+      "missingFields": [
+        "officialCourseTitle",
+        "courseObjectives (official PDF uses Course Summary)"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5CJ301",
+      "code": "COM5CJ301",
+      "title": "INCOME TAX LAW AND ACCOUNTS",
+      "pages": "75-78",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5CJ303",
+      "code": "COM5CJ303",
+      "title": "PRINCIPLES OF MARKETING",
+      "pages": "81-83",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6CJ304",
+      "code": "COM6CJ304",
+      "title": "AUDITING AND ASSURANCE",
+      "pages": "84-87",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6CJ305",
+      "code": "COM6CJ305",
+      "title": "INCOME TAX AND GST",
+      "pages": "87-90",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM7CJ405",
+      "code": "COM7CJ405",
+      "title": "INTERNATIONAL BUSINESS",
+      "pages": "105-108",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary",
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ307-4",
+      "code": "COM5EJ307(4)",
+      "title": "COMPUTER APPLICATIONS IN BUSINESS",
+      "pages": "149-151",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ308-4",
+      "code": "COM5EJ308(4)",
+      "title": "BUSINESS INFORMATION SYSTEM",
+      "pages": "151-152",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ308-4",
+      "code": "COM6EJ308(4)",
+      "title": "COMPUTERIZED ACCOUNTING WITH TALLY",
+      "pages": "155-156",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ311-6",
+      "code": "COM5EJ311(6)",
+      "title": "INTRODUCTION TO ISLAMIC COMMERCIAL BANKING",
+      "pages": "165-167",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ312-6",
+      "code": "COM5EJ312(6)",
+      "title": "FUNDAMENTALS OF ISLAMIC COMMERCIAL LAW",
+      "pages": "167-169",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ311-6",
+      "code": "COM6EJ311(6)",
+      "title": "ACCOUNTING FOR ISLAMIC FINANCIAL INSTITUTIONS",
+      "pages": "169-171",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ312-6",
+      "code": "COM6EJ312(6)",
+      "title": "ISLAMIC INVESTMENT AND INSURANCE",
+      "pages": "172-173",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ314-7",
+      "code": "COM5EJ314(7)",
+      "title": "INDIRECT TAXES LAW AND PRACTICE",
+      "pages": "175-177",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ313-7",
+      "code": "COM6EJ313(7)",
+      "title": "CORPORATE TAXATION AND TAX PLANNING",
+      "pages": "177-179",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ315-8",
+      "code": "COM5EJ315(8)",
+      "title": "FUNDAMENTALS OF INVESTMENT BANKING",
+      "pages": "183-187",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ316-8",
+      "code": "COM5EJ316(8)",
+      "title": "ESSENTIALS OF INVESTMENT BANKING OPERATIONS",
+      "pages": "187-191",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ316-8",
+      "code": "COM6EJ316(8)",
+      "title": "FINANCIAL ADVISORY SERVICES IN INVESTMENT BANKING",
+      "pages": "195-200",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM1MN102",
+      "code": "COM1MN102",
+      "title": "ENTREPRENEURIAL MARKETING",
+      "pages": "217-220",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM3MN203",
+      "code": "COM3MN203",
+      "title": "CORPORATE FINANCIAL STATEMENTS",
+      "pages": "232-235",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM8MN303",
+      "code": "COM8MN303",
+      "title": "ADVANCED FINANCIAL MANAGEMENT",
+      "pages": "235-238",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM8MN304",
+      "code": "COM8MN304",
+      "title": "STRATEGIC COST ACCOUNTING",
+      "pages": "246-248",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM8MN306",
+      "code": "COM8MN306",
+      "title": "REGULATORY FRAMEWORK FOR BANKING AND INSURANCE",
+      "pages": "265-269",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM1MN107",
+      "code": "COM1MN107",
+      "title": "ESSENTIALS OF MARKETING",
+      "pages": "269-272",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM8MN307",
+      "code": "COM8MN307",
+      "title": "DIGITAL MARKETING",
+      "pages": "279-282",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM1MN108",
+      "code": "COM1MN108",
+      "title": "ADVERTISEMENT AND SALES PROMOTION",
+      "pages": "282-285",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM2MN108",
+      "code": "COM2MN108",
+      "title": "STRATEGIES FOR BRAND BUILDING",
+      "pages": "285-287",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM8MN308",
+      "code": "COM8MN308",
+      "title": "LOGISTICS",
+      "pages": "290-292",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM1MN109",
+      "code": "COM1MN109",
+      "title": "ESSENTIAL STATISTICS FOR BUSINESS ANALYTICS",
+      "pages": "292-294",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM2MN109",
+      "code": "COM2MN109",
+      "title": "DATA ANALYTICS FOR BUSINESS",
+      "pages": "294-296",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM3MN209",
+      "code": "COM3MN209",
+      "title": "BUSINESS ANALYTICS TOOLS",
+      "pages": "296-299",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM1MN110",
+      "code": "COM1MN110",
+      "title": "BUSINESS ANALYTICS FOR DECISION MAKING",
+      "pages": "301-303",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM3MN210",
+      "code": "COM3MN210",
+      "title": "DATA ANALYTICS WITH STATISTICAL SOFTWARE",
+      "pages": "306-308",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseSummary",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM8VN301",
+      "code": "COM8VN301",
+      "title": "Emerging Trends in Tourism Business",
+      "pages": "318-321",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5FS112-3",
+      "code": "COM5FS112(3)",
+      "title": "BASICS OF PYTHON FOR FINANCE",
+      "pages": "335-338",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__E-FILINGOFTAXRETURNS",
+      "code": "E-FILINGOFTAXRETURNS",
+      "title": "COM6FS113 (2)",
+      "pages": "341-343",
+      "missingFields": [
+        "courseObjectives (official PDF uses Course Summary)",
+        "courseOutcomes"
+      ]
+    }
+  ],
+  "extractionErrors": [],
+  "manualReviewQueue": [
+    {
+      "id": "uoc-2024-25__COM1CJ101",
+      "code": "COM1CJ101",
+      "title": "MANAGEMENT PRINCIPLES AND APPLICATION",
+      "category": "MAJOR",
+      "pages": "54-57",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM2CJ101",
+      "code": "COM2CJ101",
+      "title": "FINANCIAL ACCOUNTING",
+      "category": "MAJOR",
+      "pages": "57-60",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM3CJ201",
+      "code": "COM3CJ201",
+      "title": "BUSINESS REGULATIONS",
+      "category": "MAJOR",
+      "pages": "60-63",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (1) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM3CJ202",
+      "code": "COM3CJ202",
+      "title": "Corporate Accounting",
+      "category": "MAJOR",
+      "pages": "63-65",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM4CJ203",
+      "code": "COM4CJ203",
+      "title": "Corporate Regulations and Governance",
+      "category": "MAJOR",
+      "pages": "66-66",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "officialCourseTitle",
+        "courseSummary",
+        "courseOutcomes",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM4CJ203",
+      "code": "COM4CJ203",
+      "title": "Corporate Regulations and Governance",
+      "category": "MAJOR",
+      "pages": "66-69",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (2) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "officialCourseTitle"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM4CJ204",
+      "code": "COM4CJ204",
+      "title": "APPLIED COSTING AND CONTROL",
+      "category": "MAJOR",
+      "pages": "69-72",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (2) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM4CJ205",
+      "code": "COM4CJ205",
+      "title": "BUSINESS STATISTICS",
+      "category": "MAJOR",
+      "pages": "72-75",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5CJ301",
+      "code": "COM5CJ301",
+      "title": "INCOME TAX LAW AND ACCOUNTS",
+      "category": "MAJOR",
+      "pages": "75-78",
+      "status": "incomplete",
+      "flags": [
+        {
+          "code": "OFFICIAL_PDF_CODE_TYPO",
+          "detail": "Official 2024-25 PDF p.75 header prints 'COP5CJ301' (typo for 'COM5CJ301'). Corrected to 'COM5CJ301' in 2026-27 PDF p.74."
+        }
+      ],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5CJ302",
+      "code": "COM5CJ302",
+      "title": "MANAGEMENT ACCOUNTING",
+      "category": "MAJOR",
+      "pages": "78-81",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5CJ303",
+      "code": "COM5CJ303",
+      "title": "PRINCIPLES OF MARKETING",
+      "category": "MAJOR",
+      "pages": "81-83",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6CJ304",
+      "code": "COM6CJ304",
+      "title": "AUDITING AND ASSURANCE",
+      "category": "MAJOR",
+      "pages": "84-87",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6CJ305",
+      "code": "COM6CJ305",
+      "title": "INCOME TAX AND GST",
+      "category": "MAJOR",
+      "pages": "87-90",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        }
+      ],
+      "missingSubstantive": [
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6CJ306",
+      "code": "COM6CJ306",
+      "title": "METHODOLOGY FOR BUSINESS RESEARCH",
+      "category": "MAJOR",
+      "pages": "90-93",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM7CJ401",
+      "code": "COM7CJ401",
+      "title": "ECONOMIC ENVIRONMENT OF BUSINESS",
+      "category": "MAJOR",
+      "pages": "93-95",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM7CJ403",
+      "code": "COM7CJ403",
+      "title": "FORENSIC ACCOUNTING",
+      "category": "MAJOR",
+      "pages": "98-101",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM7CJ404",
+      "code": "COM7CJ404",
+      "title": "ORGANISATIONAL BEHAVIOUR",
+      "category": "MAJOR",
+      "pages": "101-104",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "TITLE_VARIANT_VS_CATALOG",
+          "detail": "Syllabus header: \"ORGANISATIONAL BEHAVIOUR\" | structure.json catalog: \"Organizational Behaviour\""
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM7CJ405",
+      "code": "COM7CJ405",
+      "title": "INTERNATIONAL BUSINESS",
+      "category": "MAJOR",
+      "pages": "105-108",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (2) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseSummary",
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM8CJ406",
+      "code": "COM8CJ406",
+      "title": "STRATEGIC MANAGEMENT",
+      "category": "MAJOR",
+      "pages": "108-111",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (3) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (30) + Open-ended hrs (0) = 30 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8CJ407",
+      "code": "COM8CJ407",
+      "title": "BUSINESS VALUATION STRATEGIES",
+      "category": "MAJOR",
+      "pages": "112-115",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8CJ408",
+      "code": "COM8CJ408",
+      "title": "STRATEGIC FINANCIAL MANAGEMENT",
+      "category": "MAJOR",
+      "pages": "115-117",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (2) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8CJ489",
+      "code": "COM8CJ489",
+      "title": "ADVANCED METHODOLOGY FOR BUSINESS RESEARCH",
+      "category": "MAJOR",
+      "pages": "117-120",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        },
+        {
+          "code": "CATALOG_NOTE",
+          "detail": "Present in official PDF scheme (pp. 13, 15) and syllabus body (p. 117+); paired mandatory course for COM8CJ499 Research Project."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ301-1",
+      "code": "COM5EJ301(1)",
+      "title": "MANAGEMENT OF FINANCIAL SERVICES",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "120-122",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (15) + Open-ended hrs (0) = 15 != totalHours (60)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ302-1",
+      "code": "COM5EJ302(1)",
+      "title": "SECURITY ANALYSIS AND PORTFOLIO MANAGEMENT",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "122-124",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (15) + Open-ended hrs (0) = 15 != totalHours (60)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ301-1",
+      "code": "COM6EJ301(1)",
+      "title": "FINANCIAL DERIVATIVES",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "125-127",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ302-1",
+      "code": "COM6EJ302(1)",
+      "title": "FINANCIAL MANAGEMENT",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "127-129",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (70) + Open-ended hrs (0) = 70 != totalHours (60)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ303-2",
+      "code": "COM5EJ303(2)",
+      "title": "FUNDAMENTALS OF BANKING AND INSURANCE",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "129-132",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ304-2",
+      "code": "COM5EJ304(2)",
+      "title": "SERVICES MARKETING IN BANKING AND INSURANCE",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "132-134",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ303-2",
+      "code": "COM6EJ303(2)",
+      "title": "BANKING AND INTERNATIONAL FINANCE",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "134-136",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ304-2",
+      "code": "COM6EJ304(2)",
+      "title": "RISK MANAGEMENT IN BANKS AND INSURANCE",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "136-139",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ305-3",
+      "code": "COM5EJ305(3)",
+      "title": "COOPERATIVE THEORY AND PRACTICE",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "139-141",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "TITLE_VARIANT_VS_CATALOG",
+          "detail": "Syllabus header: \"COOPERATIVE THEORY AND PRACTICE\" | structure.json catalog: \"Co-operative Theory and Practice\""
+        },
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (5) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ306-3",
+      "code": "COM5EJ306(3)",
+      "title": "LEGAL ENVIRONMENT FOR CO-OPERATIVES",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "141-143",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ305-3",
+      "code": "COM6EJ305(3)",
+      "title": "ACCOUNTING AND TAXATION OF CO-OPERATIVES",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "144-146",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ306-3",
+      "code": "COM6EJ306(3)",
+      "title": "CO-OPERATIVE MANAGEMENT AND ADMINISTRATION",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "146-149",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (35) + Open-ended hrs (12) = 47 != totalHours (60)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ307-4",
+      "code": "COM5EJ307(4)",
+      "title": "COMPUTER APPLICATIONS IN BUSINESS",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "149-151",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ308-4",
+      "code": "COM5EJ308(4)",
+      "title": "BUSINESS INFORMATION SYSTEM",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "151-152",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "TITLE_VARIANT_VS_CATALOG",
+          "detail": "Syllabus header: \"BUSINESS INFORMATION SYSTEM\" | structure.json catalog: \"Business Information Systems\""
+        },
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ307-4",
+      "code": "COM6EJ307(4)",
+      "title": "OFFICE AUTOMATION TOOLS",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "153-155",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (105) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (30) + Open-ended hrs (0) = 30 != totalHours (60)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ308-4",
+      "code": "COM6EJ308(4)",
+      "title": "COMPUTERIZED ACCOUNTING WITH TALLY",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "155-156",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseSummary",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ309-5",
+      "code": "COM5EJ309(5)",
+      "title": "TOUR ESCORT MANAGEMENT",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "156-158",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ310-5",
+      "code": "COM5EJ310(5)",
+      "title": "TOURISM RESOURCES AND PRODUCTS IN INDIA",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "158-161",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (2) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ309-5",
+      "code": "COM6EJ309(5)",
+      "title": "TOUR GUIDING AND LEADERSHIP",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "161-162",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ310-5",
+      "code": "COM6EJ310(5)",
+      "title": "Itinerary Planning and Packaging",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "162-165",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ311-6",
+      "code": "COM5EJ311(6)",
+      "title": "INTRODUCTION TO ISLAMIC COMMERCIAL BANKING",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "165-167",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (15) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (15) + Open-ended hrs (12) = 27 != totalHours (60)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ312-6",
+      "code": "COM5EJ312(6)",
+      "title": "FUNDAMENTALS OF ISLAMIC COMMERCIAL LAW",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "167-169",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (35) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (25) + Open-ended hrs (12) = 37 != totalHours (60)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ311-6",
+      "code": "COM6EJ311(6)",
+      "title": "ACCOUNTING FOR ISLAMIC FINANCIAL INSTITUTIONS",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "169-171",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (55) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (39) + Open-ended hrs (12) = 51 != totalHours (60)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ312-6",
+      "code": "COM6EJ312(6)",
+      "title": "ISLAMIC INVESTMENT AND INSURANCE",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "172-173",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (35) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (22) + Open-ended hrs (12) = 34 != totalHours (60)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ313-7",
+      "code": "COM5EJ313(7)",
+      "title": "PRINCIPLES OF TAXATION",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "173-175",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ314-7",
+      "code": "COM5EJ314(7)",
+      "title": "INDIRECT TAXES LAW AND PRACTICE",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "175-177",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "TITLE_VARIANT_VS_CATALOG",
+          "detail": "Syllabus header: \"INDIRECT TAXES LAW AND PRACTICE\" | structure.json catalog: \"Indirect Tax Laws and Practice\""
+        },
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ313-7",
+      "code": "COM6EJ313(7)",
+      "title": "CORPORATE TAXATION AND TAX PLANNING",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "177-179",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ314-7",
+      "code": "COM6EJ314(7)",
+      "title": "INCOME TAX ASSESSMENT",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "180-182",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ315-8",
+      "code": "COM5EJ315(8)",
+      "title": "FUNDAMENTALS OF INVESTMENT BANKING",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "183-187",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM5EJ316-8",
+      "code": "COM5EJ316(8)",
+      "title": "ESSENTIALS OF INVESTMENT BANKING OPERATIONS",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "187-191",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ315-8",
+      "code": "COM6EJ315(8)",
+      "title": "FUNDRAISING SERVICES IN INVESTMENT BANKING",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "191-195",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM6EJ316-8",
+      "code": "COM6EJ316(8)",
+      "title": "FINANCIAL ADVISORY SERVICES IN INVESTMENT BANKING",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "195-200",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM8EJ401",
+      "code": "COM8EJ401",
+      "title": "CONTEMPORARY HR LEADERSHIP",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "200-202",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8EJ402",
+      "code": "COM8EJ402",
+      "title": "BEHAVIORAL FINANCE",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "202-204",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "TITLE_VARIANT_VS_CATALOG",
+          "detail": "Syllabus header: \"BEHAVIORAL FINANCE\" | structure.json catalog: \"Behavioural Finance\""
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8EJ403",
+      "code": "COM8EJ403",
+      "title": "TOTAL QUALITY MANAGEMENT",
+      "category": "MAJOR_ELECTIVE",
+      "pages": "205-207",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM1MN101",
+      "code": "COM1MN101",
+      "title": "FUNDAMENTALS OF ENTREPRENEURSHIP",
+      "category": "MINOR",
+      "pages": "207-210",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM2MN101",
+      "code": "COM2MN101",
+      "title": "ACCOUNTING AND FINANCE FOR ENTREPRENEURS",
+      "category": "MINOR",
+      "pages": "210-213",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM3MN201",
+      "code": "COM3MN201",
+      "title": "Financial Strategy for Start-ups",
+      "category": "MINOR",
+      "pages": "213-215",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8MN301",
+      "code": "COM8MN301",
+      "title": "BUSINESS MODEL DEVELOPMENT",
+      "category": "MINOR",
+      "pages": "215-217",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM1MN102",
+      "code": "COM1MN102",
+      "title": "ENTREPRENEURIAL MARKETING",
+      "category": "MINOR",
+      "pages": "217-220",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "courseSummary",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM2MN102",
+      "code": "COM2MN102",
+      "title": "LEADERSHIP AND TEAM BUILDING",
+      "category": "MINOR",
+      "pages": "220-223",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (2) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM3MN202",
+      "code": "COM3MN202",
+      "title": "SOCIAL ENTREPRENEURSHIP",
+      "category": "MINOR",
+      "pages": "223-225",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8MN302",
+      "code": "COM8MN302",
+      "title": "PROJECT MANAGEMENT",
+      "category": "MINOR",
+      "pages": "225-228",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM1MN103",
+      "code": "COM1MN103",
+      "title": "FUNDAMENTALS OF FINANCIAL ACCOUNTING",
+      "category": "MINOR",
+      "pages": "228-230",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (35) + Open-ended hrs (0) = 35 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM2MN103",
+      "code": "COM2MN103",
+      "title": "ACCOUNTING STANDARDS FOR FINANCIAL REPORTING",
+      "category": "MINOR",
+      "pages": "230-232",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM3MN203",
+      "code": "COM3MN203",
+      "title": "CORPORATE FINANCIAL STATEMENTS",
+      "category": "MINOR",
+      "pages": "232-235",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM8MN303",
+      "code": "COM8MN303",
+      "title": "ADVANCED FINANCIAL MANAGEMENT",
+      "category": "MINOR",
+      "pages": "235-238",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM1MN104",
+      "code": "COM1MN104",
+      "title": "ESSENTIALS OF COST ACCOUNTING",
+      "category": "MINOR",
+      "pages": "238-241",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM2MN104",
+      "code": "COM2MN104",
+      "title": "Cost Book Keeping and Cost Accounting Standards",
+      "category": "MINOR",
+      "pages": "241-243",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM3MN204",
+      "code": "COM3MN204",
+      "title": "Financial Statement analysis and Cost Audit",
+      "category": "MINOR",
+      "pages": "243-246",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8MN304",
+      "code": "COM8MN304",
+      "title": "STRATEGIC COST ACCOUNTING",
+      "category": "MINOR",
+      "pages": "246-248",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM1MN105",
+      "code": "COM1MN105",
+      "title": "BASICS OF FINANCIAL MARKETS",
+      "category": "MINOR",
+      "pages": "248-251",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM2MN105",
+      "code": "COM2MN105",
+      "title": "ESSENTIALS OF INVESTMENT",
+      "category": "MINOR",
+      "pages": "251-253",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM3MN205",
+      "code": "COM3MN205",
+      "title": "PERSONAL FINANCIAL PLANNING",
+      "category": "MINOR",
+      "pages": "254-256",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8MN305",
+      "code": "COM8MN305",
+      "title": "MICRO FINANCE",
+      "category": "MINOR",
+      "pages": "256-258",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (47) + Open-ended hrs (12) = 59 != totalHours (60)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM1MN106",
+      "code": "COM1MN106",
+      "title": "FOUNDATIONS OF MODERN BANKING",
+      "category": "MINOR",
+      "pages": "258-261",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM2MN106",
+      "code": "COM2MN106",
+      "title": "LIFE INSURANCE: FUNDAMENTALS AND APPLICATIONS",
+      "category": "MINOR",
+      "pages": "261-263",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM3MN206",
+      "code": "COM3MN206",
+      "title": "FINTECH",
+      "category": "MINOR",
+      "pages": "263-265",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8MN306",
+      "code": "COM8MN306",
+      "title": "REGULATORY FRAMEWORK FOR BANKING AND INSURANCE",
+      "category": "MINOR",
+      "pages": "265-269",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM1MN107",
+      "code": "COM1MN107",
+      "title": "ESSENTIALS OF MARKETING",
+      "category": "MINOR",
+      "pages": "269-272",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM2MN107",
+      "code": "COM2MN107",
+      "title": "CONSUMER BEHAVIOUR",
+      "category": "MINOR",
+      "pages": "273-275",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (15) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (8) + Open-ended hrs (0) = 8 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM3MN207",
+      "code": "COM3MN207",
+      "title": "SALES MANAGEMENT",
+      "category": "MINOR",
+      "pages": "275-278",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (20) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (13) + Open-ended hrs (0) = 13 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8MN307",
+      "code": "COM8MN307",
+      "title": "DIGITAL MARKETING",
+      "category": "MINOR",
+      "pages": "279-282",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "courseSummary",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM1MN108",
+      "code": "COM1MN108",
+      "title": "ADVERTISEMENT AND SALES PROMOTION",
+      "category": "MINOR",
+      "pages": "282-285",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM2MN108",
+      "code": "COM2MN108",
+      "title": "STRATEGIES FOR BRAND BUILDING",
+      "category": "MINOR",
+      "pages": "285-287",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM3MN208",
+      "code": "COM3MN208",
+      "title": "RETAIL BUSINESS MANAGEMENT",
+      "category": "MINOR",
+      "pages": "287-290",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (15) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (13) + Open-ended hrs (0) = 13 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8MN308",
+      "code": "COM8MN308",
+      "title": "LOGISTICS",
+      "category": "MINOR",
+      "pages": "290-292",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (48) + Open-ended hrs (0) = 48 != totalHours (60)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseSummary"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM1MN109",
+      "code": "COM1MN109",
+      "title": "ESSENTIAL STATISTICS FOR BUSINESS ANALYTICS",
+      "category": "MINOR",
+      "pages": "292-294",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM2MN109",
+      "code": "COM2MN109",
+      "title": "DATA ANALYTICS FOR BUSINESS",
+      "category": "MINOR",
+      "pages": "294-296",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "courseSummary",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM3MN209",
+      "code": "COM3MN209",
+      "title": "BUSINESS ANALYTICS TOOLS",
+      "category": "MINOR",
+      "pages": "296-299",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM8MN309",
+      "code": "COM8MN309",
+      "title": "MARKETING ANALYTICS",
+      "category": "MINOR",
+      "pages": "299-301",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM1MN110",
+      "code": "COM1MN110",
+      "title": "BUSINESS ANALYTICS FOR DECISION MAKING",
+      "category": "MINOR",
+      "pages": "301-303",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM2MN110",
+      "code": "COM2MN110",
+      "title": "E-BUSINESS STRATEGIES",
+      "category": "MINOR",
+      "pages": "303-306",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM3MN210",
+      "code": "COM3MN210",
+      "title": "DATA ANALYTICS WITH STATISTICAL SOFTWARE",
+      "category": "MINOR",
+      "pages": "306-308",
+      "status": "incomplete",
+      "flags": [],
+      "missingSubstantive": [
+        "courseSummary",
+        "modules",
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM8MN310",
+      "code": "COM8MN310",
+      "title": "BUSINESS INTELLIGENCE AND DATA VISUALIZATION",
+      "category": "MINOR",
+      "pages": "309-311",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (55) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (36) + Open-ended hrs (12) = 48 != totalHours (60)"
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM1VN101",
+      "code": "COM1VN101",
+      "title": "FUNDAMENTALS OF TRAVEL AND TOURISM",
+      "category": "VOCATIONAL_MINOR",
+      "pages": "311-313",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM2VN101",
+      "code": "COM2VN101",
+      "title": "TOURISM BUSINESS",
+      "category": "VOCATIONAL_MINOR",
+      "pages": "313-316",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM3VN201",
+      "code": "COM3VN201",
+      "title": "TRAVEL FORMALITIES AND DOCUMENTATION",
+      "category": "VOCATIONAL_MINOR",
+      "pages": "316-318",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8VN301",
+      "code": "COM8VN301",
+      "title": "Emerging Trends in Tourism Business",
+      "category": "VOCATIONAL_MINOR",
+      "pages": "318-321",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM1VN102",
+      "code": "COM1VN102",
+      "title": "FOUNDATIONS OF HOSPITALITY",
+      "category": "VOCATIONAL_MINOR",
+      "pages": "321-323",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM2VN102",
+      "code": "COM2VN102",
+      "title": "FRONT OFFICE MANAGEMENT",
+      "category": "VOCATIONAL_MINOR",
+      "pages": "323-325",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM3VN202",
+      "code": "COM3VN202",
+      "title": "DIGITAL TRANSFORMATION IN TOURISM",
+      "category": "VOCATIONAL_MINOR",
+      "pages": "325-327",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (140) != expected external marks (70)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM8VN302",
+      "code": "COM8VN302",
+      "title": "Tourism Marketing",
+      "category": "VOCATIONAL_MINOR",
+      "pages": "328-330",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5FS112-1",
+      "code": "COM5FS112(1)",
+      "title": "ADVANCED SPREADSHEET APPLICATIONS IN BUSINESS",
+      "category": "SEC",
+      "pages": "331-333",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (100) != expected external marks (50)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5FS112-2",
+      "code": "COM5FS112(2)",
+      "title": "ACCOUNTING SOFTWARE APPLICATIONS",
+      "category": "SEC",
+      "pages": "333-335",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM5FS112-3",
+      "code": "COM5FS112(3)",
+      "title": "BASICS OF PYTHON FOR FINANCE",
+      "category": "SEC",
+      "pages": "335-338",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "TITLE_VARIANT_VS_CATALOG",
+          "detail": "Syllabus header: \"BASICS OF PYTHON FOR FINANCE\" | structure.json catalog: \"Basics of Phython for Finance\""
+        },
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (100) != expected external marks (50)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        },
+        {
+          "code": "CATALOG_NOTE",
+          "detail": "Verbatim spelling from official PDF table (typo for Python)."
+        }
+      ],
+      "missingSubstantive": [
+        "references"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6FS113-1",
+      "code": "COM6FS113(1)",
+      "title": "STOCK MARKET INVESTMENT AND TRADING",
+      "category": "SEC",
+      "pages": "338-340",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (100) != expected external marks (50)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__E-FILINGOFTAXRETURNS",
+      "code": "E-FILINGOFTAXRETURNS",
+      "title": "COM6FS113 (2)",
+      "category": "UNCLASSIFIED",
+      "pages": "341-343",
+      "status": "partial",
+      "flags": [
+        {
+          "code": "NOT_IN_STAGE2B_STRUCTURE",
+          "detail": "Course code E-FILINGOFTAXRETURNS found in official PDF syllabus body but not listed in structure.json."
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": [
+        "courseOutcomes"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM6FS113-3",
+      "code": "COM6FS113(3)",
+      "title": "DATA ANALYSIS USING STATISTICAL SOFTWARE",
+      "category": "SEC",
+      "pages": "343-346",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (100) != expected external marks (50)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (36) + Open-ended hrs (12) = 48 != totalHours (45)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM6FS113-4",
+      "code": "COM6FS113(4)",
+      "title": "BASICS OF FINANCIAL ECONOMETRICS",
+      "category": "SEC",
+      "pages": "346-348",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM3FV108",
+      "code": "COM3FV108",
+      "title": "SUSTAINABLE MARKETING AND ETHICAL PRACTICES",
+      "category": "VAC",
+      "pages": "348-349",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM4FV110",
+      "code": "COM4FV110",
+      "title": "STATISTICAL SOFTWARE FOR DATA ANALYSIS",
+      "category": "VAC",
+      "pages": "350-352",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (100) != expected external marks (50)"
+        },
+        {
+          "code": "MODULE_HOURS_SUM_DIFF",
+          "detail": "Module hrs (36) + Open-ended hrs (12) = 48 != totalHours (45)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM1FM105-1",
+      "code": "COM1FM105(1)",
+      "title": "BUSINESS START-UP ESSENTIALS",
+      "category": "MDC",
+      "pages": "352-354",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (100) != expected external marks (50)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM1FM105-2",
+      "code": "COM1FM105(2)",
+      "title": "STOCK MARKET FUNDAMENTALS",
+      "category": "MDC",
+      "pages": "354-357",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (100) != expected external marks (50)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM1FM105-3",
+      "code": "COM1FM105(3)",
+      "title": "CONSUMER AWARENESS AND PROTECTION",
+      "category": "MDC",
+      "pages": "357-359",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (100) != expected external marks (50)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM2FM106-1",
+      "code": "COM2FM106(1)",
+      "title": "FINANCIAL LITERACY",
+      "category": "MDC",
+      "pages": "359-361",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_MARKS_SUM_DIFF",
+          "detail": "Sum of module marks (100) != expected external marks (50)"
+        },
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM2FM106-2",
+      "code": "COM2FM106(2)",
+      "title": "EVENT MANAGEMENT",
+      "category": "MDC",
+      "pages": "361-363",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM2FM106-3",
+      "code": "COM2FM106(3)",
+      "title": "FOUNDATIONS OF ACCOUNTING",
+      "category": "MDC",
+      "pages": "363-366",
+      "status": "complete",
+      "flags": [
+        {
+          "code": "MODULE_WITHOUT_UNITS",
+          "detail": "One or more non-open-ended modules had 0 parsed units."
+        }
+      ],
+      "missingSubstantive": []
+    },
+    {
+      "id": "uoc-2024-25__COM6CJ349",
+      "code": "COM6CJ349",
+      "title": "Internship in Major (Credit awarded only at end of Semester 6)",
+      "category": "INTERNSHIP",
+      "pages": "35-38",
+      "status": "guideline_component",
+      "flags": [
+        {
+          "code": "GUIDELINE_MARK_DISCREPANCY",
+          "detail": "PDF section 6.7.3 lists Timeliness (5) + Quality of work (5) + Adaptability (5) + Problem solving skill (10) = 25 marks (flagged in verification_report.json against the 20-mark row above)."
+        }
+      ],
+      "missingSubstantive": [
+        "courseOutcomes",
+        "modules",
+        "references (not applicable to guideline-based internship/project components)"
+      ]
+    },
+    {
+      "id": "uoc-2024-25__COM8CJ449",
+      "code": "COM8CJ449",
+      "title": "Project (in Honours Programme) — instead of Core Courses 19–21",
+      "category": "PROJECT",
+      "pages": "39-42",
+      "status": "guideline_component",
+      "flags": [
+        {
+          "code": "GUIDELINE_HEADER_MISMATCH",
+          "detail": "PDF page 41 table header reads 'Optional Project (Honours) 8 Credits/ 200 Marks' while prose and total row specify 12 Credits / 300 Marks (flagged in verification_report.json)."
+        }
+      ],
+      "missingSubstantive": [
+        "courseOutcomes",
+        "modules",
+        "references (not applicable to guideline-based internship/project components)"
+      ]
+    }
+  ]
+}

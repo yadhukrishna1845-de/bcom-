@@ -1,0 +1,100 @@
+{
+  "disclaimer": "Educational tax comparison using configurable Finance Act reference parameters. Always verify current assessment-year notifications on incometax.gov.in before filing.",
+  "officialReference": "https://www.incometax.gov.in/",
+  "sourceLabel": "official-source",
+  "gstRates": [
+    { "rate": 0, "examples": "Essential unprocessed food items, select educational services (educational sample)" },
+    { "rate": 5, "examples": "Select packaged food, economy transport services (subject to HSN/SAC)" },
+    { "rate": 12, "examples": "Processed food items, select business services (subject to HSN/SAC)" },
+    { "rate": 18, "examples": "Most IT, consulting, accounting, electronics, and standard services (subject to HSN/SAC)" },
+    { "rate": 28, "examples": "Luxury automobiles, select consumer durables & sin goods (subject to HSN/SAC)" }
+  ],
+  "financialYears": {
+    "FY 2024-25": {
+      "assessmentYear": "AY 2025-26",
+      "cessRate": 0.04,
+      "newRegime": {
+        "standardDeduction": 75000,
+        "rebateLimit": 700000,
+        "rebateMax": 25000,
+        "maxSurchargeRate": 0.25,
+        "slabs": [
+          { "upTo": 300000, "rate": 0 },
+          { "upTo": 700000, "rate": 0.05 },
+          { "upTo": 1000000, "rate": 0.10 },
+          { "upTo": 1200000, "rate": 0.15 },
+          { "upTo": 1500000, "rate": 0.20 },
+          { "upTo": null, "rate": 0.30 }
+        ]
+      },
+      "oldRegime": {
+        "standardDeduction": 50000,
+        "rebateLimit": 500000,
+        "rebateMax": 12500,
+        "maxSurchargeRate": 0.37,
+        "slabsByAge": {
+          "below60": [
+            { "upTo": 250000, "rate": 0 },
+            { "upTo": 500000, "rate": 0.05 },
+            { "upTo": 1000000, "rate": 0.20 },
+            { "upTo": null, "rate": 0.30 }
+          ],
+          "senior60to80": [
+            { "upTo": 300000, "rate": 0 },
+            { "upTo": 500000, "rate": 0.05 },
+            { "upTo": 1000000, "rate": 0.20 },
+            { "upTo": null, "rate": 0.30 }
+          ],
+          "superSenior80plus": [
+            { "upTo": 500000, "rate": 0 },
+            { "upTo": 1000000, "rate": 0.20 },
+            { "upTo": null, "rate": 0.30 }
+          ]
+        }
+      }
+    },
+    "FY 2023-24": {
+      "assessmentYear": "AY 2024-25",
+      "cessRate": 0.04,
+      "newRegime": {
+        "standardDeduction": 50000,
+        "rebateLimit": 700000,
+        "rebateMax": 25000,
+        "maxSurchargeRate": 0.25,
+        "slabs": [
+          { "upTo": 300000, "rate": 0 },
+          { "upTo": 600000, "rate": 0.05 },
+          { "upTo": 900000, "rate": 0.10 },
+          { "upTo": 1200000, "rate": 0.15 },
+          { "upTo": 1500000, "rate": 0.20 },
+          { "upTo": null, "rate": 0.30 }
+        ]
+      },
+      "oldRegime": {
+        "standardDeduction": 50000,
+        "rebateLimit": 500000,
+        "rebateMax": 12500,
+        "maxSurchargeRate": 0.37,
+        "slabsByAge": {
+          "below60": [
+            { "upTo": 250000, "rate": 0 },
+            { "upTo": 500000, "rate": 0.05 },
+            { "upTo": 1000000, "rate": 0.20 },
+            { "upTo": null, "rate": 0.30 }
+          ],
+          "senior60to80": [
+            { "upTo": 300000, "rate": 0 },
+            { "upTo": 500000, "rate": 0.05 },
+            { "upTo": 1000000, "rate": 0.20 },
+            { "upTo": null, "rate": 0.30 }
+          ],
+          "superSenior80plus": [
+            { "upTo": 500000, "rate": 0 },
+            { "upTo": 1000000, "rate": 0.20 },
+            { "upTo": null, "rate": 0.30 }
+          ]
+        }
+      }
+    }
+  }
+}

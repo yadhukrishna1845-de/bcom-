@@ -1,0 +1,133 @@
+{
+  "id": "uoc-2024-25__COM8CJ449",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "optional_project",
+  "officialCourseCode": "COM8CJ449",
+  "normalizedCourseCode": "COM8CJ449",
+  "printedCourseCode": "COM8CJ449",
+  "altMinorCode": null,
+  "officialCourseTitle": "Project (in Honours Programme) — instead of Core Courses 19–21",
+  "titleComparison": {
+    "syllabusHeaderTitle": "Project (in Honours Programme)",
+    "structureCatalogTitle": "Project (in Honours Programme) — instead of Core Courses 19–21",
+    "exactMatchCaseInsensitive": false
+  },
+  "courseCategory": "PROJECT",
+  "courseCategoryLabel": "Optional Project (Honours)",
+  "printedTypeOfCourse": "Optional Project (Honours)",
+  "specializationOrGroup": "B.Com Honours Programme (replaces 3 Core Major courses COM8CJ406-408 in Semester 8)",
+  "semester": 8,
+  "printedSemester": "VIII",
+  "academicLevel": "400-499",
+  "credits": 12,
+  "teachingHours": {
+    "lecturePerWeek": null,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 24,
+    "totalHours": 360,
+    "moduleHoursSum": null,
+    "openEndedHours": null,
+    "facultyGuidanceHoursPerWeek": 13,
+    "rawDetailsText": "B.Com Honours Programme (replaces 3 Core Major courses COM8CJ406-408 in Semester 8)"
+  },
+  "prerequisites": null,
+  "courseObjectives": null,
+  "courseObjectivesNote": "Guideline-based component; detailed rules and rubrics are stored in guidelines.json.",
+  "courseSummary": "B.Com Honours Programme (replaces 3 Core Major courses COM8CJ406-408 in Semester 8)",
+  "courseOutcomes": [],
+  "modules": [],
+  "practicalComponentsAndActivities": {
+    "stages": [
+      "Project proposal presentation",
+      "Fieldwork and data analysis",
+      "Report writing",
+      "Draft project report presentation",
+      "Final project report submission"
+    ],
+    "eligibleOrganizations": null,
+    "mandatoryStudyTour": null,
+    "reportFormat": "English, A4, 1.5 line spacing, Times New Roman size 14, spiral-bound, 1500–3000 words, minimum 2 copies; submit 1 week before last working day of Semester 8.",
+    "supervisorRule": null,
+    "monthlyReview": null,
+    "pairedMandatoryCourse": null,
+    "externalInstitutionOption": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 90,
+    "externalMarks": 210,
+    "totalMarks": 300,
+    "passRequirement": "Minimum 40% aggregate AND 40% separately in external evaluation; no improvement chance.",
+    "components": [
+      {
+        "component": "Continuous evaluation (internal committee)",
+        "weightagePct": 30,
+        "marks": 90
+      },
+      {
+        "component": "End-semester viva-voce (external examiner)",
+        "weightagePct": 50,
+        "marks": 150
+      },
+      {
+        "component": "Day-to-day records & project report (external examiner)",
+        "weightagePct": 20,
+        "marks": 60
+      }
+    ],
+    "internalCriteria": [
+      {
+        "criterion": "Punctuality and Time Management",
+        "marks": 10
+      },
+      {
+        "criterion": "Quality of Work",
+        "marks": 20
+      },
+      {
+        "criterion": "Problem-Solving Skills",
+        "marks": 20
+      },
+      {
+        "criterion": "Documentation including day to day records",
+        "marks": 20
+      },
+      {
+        "criterion": "Interim Presentation and Viva Voce",
+        "marks": 20
+      }
+    ],
+    "vivaCriteria": null,
+    "externalReportCriteria": null
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [],
+    "sectionHeading": null
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 39,
+    "pdfPageEnd": 42,
+    "printedPageStart": 37,
+    "printedPageEnd": 40
+  },
+  "extractionQuality": {
+    "status": "guideline_component",
+    "missingFields": [
+      "courseObjectives",
+      "courseOutcomes",
+      "modules",
+      "references (not applicable to guideline-based internship/project components)"
+    ],
+    "flags": [
+      {
+        "code": "GUIDELINE_HEADER_MISMATCH",
+        "detail": "PDF page 41 table header reads 'Optional Project (Honours) 8 Credits/ 200 Marks' while prose and total row specify 12 Credits / 300 Marks (flagged in verification_report.json)."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

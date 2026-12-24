@@ -1,0 +1,206 @@
+{
+  "id": "uoc-2024-25__COM4CJ205",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM4CJ205",
+  "normalizedCourseCode": "COM4CJ205",
+  "printedCourseCode": "COM4CJ205",
+  "altMinorCode": null,
+  "officialCourseTitle": "BUSINESS STATISTICS",
+  "titleComparison": {
+    "syllabusHeaderTitle": "BUSINESS STATISTICS",
+    "structureCatalogTitle": "Business Statistics",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "printedTypeOfCourse": "Major",
+  "specializationOrGroup": null,
+  "semester": 4,
+  "printedSemester": "IV",
+  "academicLevel": "200-299",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 - 2 75",
+    "moduleHoursSum": 45,
+    "openEndedHours": null
+  },
+  "prerequisites": "A basic understanding on fundamental statistical tools of analysis.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course aims to develop students with a strong foundation in business statistics and the ability to apply statistical techniques to solve practical business problems. Various statistical tool such as correlation, regression, set theory, theoretical distribution are covered under this study.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop a solid understanding of basic statistical concepts and tools of analysis",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations Assignments project"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Apply appropriate statistical techniques to summarize and analyze data sets, including measures of central tendency,",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Examinations Project Assuagement"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "variability, and correlation. Develop the ability to interpret descriptive and inferential statistics to draw meaningful conclusions.",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Practicum Assignments Examination"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Critically evaluate the reliability and validity of statistical analyses and draw appropriate conclusions based on the results",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "p",
+      "evaluationTools": "Project Examinations Assignment Project Case study"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "e",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Business Statistics 1 Business statistics-concept-Definition-functions of business statistics 2 Statistical Methods, Descriptive Methods- Univariate, An overview of Bivariate and Multivariate Methods-Inferential Methods- An overview of Estimates and Hypothesis Testing",
+      "hours": 5,
+      "marks": 10,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Correlation and Regression Analysis 3 Correlation-Definition- Karl Pearson's co-efficient of correlation-Rank Correlation 4 Regression – Types- Determination of simple linear regression",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Set Theory 5 Set Theory - Venn Diagrams 6 Probability: Concept of probability – Meaning and Definition- Approaches to probability-conditional probability 7 Theorems of Probability- Addition Theorem- Multiplication Theorem 8 Permutation and Combination",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Theoretical Distribution 9 Basic assumptions and characteristics of theoretical distribution. 10 Probability distribution- Fitting of the probability distribution 11 Binomial distribution- Fitting of binomial distribution 12 Poisson distribution - Fitting of Poisson distribution 13 Normal distribution - Features and properties - Standard normal curve Practicum: It is recommended to conduct the following practical exercises 1 Case studies of Practical application of descriptive sand inferential statistics 2 Practical problems related of correlation and regression Example: Assign a project where students collect data and perform simple linear regression analysis 3 Construction of Venn diagram 4 Practical problems of permutation and combination. 5 Practical applications of probability theories with the help of business case studies. Group work: Encourage students to work collaboratively, present their findings, and discuss the practical applications of statistical methods in various business contexts.",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": 70,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "e",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "Introduction to Business Statistics 1 Business statistics-concept-Definition-functions of business statistics 2 Statistical Methods, Descriptive Methods- Univariate, An overview of Bivariate and Multivariate Methods-Inferential Methods- An overview of Estimates and Hypothesis Testing",
+        "marks": 10
+      },
+      {
+        "moduleNo": "II",
+        "title": "Correlation and Regression Analysis 3 Correlation-Definition- Karl Pearson's co-efficient of correlation-Rank Correlation 4 Regression – Types- Determination of simple linear regression",
+        "marks": 20
+      },
+      {
+        "moduleNo": "III",
+        "title": "Set Theory 5 Set Theory - Venn Diagrams 6 Probability: Concept of probability – Meaning and Definition- Approaches to probability-conditional probability 7 Theorems of Probability- Addition Theorem- Multiplication Theorem 8 Permutation and Combination",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Theoretical Distribution 9 Basic assumptions and characteristics of theoretical distribution. 10 Probability distribution- Fitting of the probability distribution 11 Binomial distribution- Fitting of binomial distribution 12 Poisson distribution - Fitting of Poisson distribution 13 Normal distribution - Features and properties - Standard normal curve Practicum: It is recommended to conduct the following practical exercises 1 Case studies of Practical application of descriptive sand inferential statistics 2 Practical problems related of correlation and regression Example: Assign a project where students collect data and perform simple linear regression analysis 3 Construction of Venn diagram 4 Practical problems of permutation and combination. 5 Practical applications of probability theories with the help of business case studies. Group work: Encourage students to work collaboratively, present their findings, and discuss the practical applications of statistical methods in various business contexts.",
+        "marks": 20
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Assignments project",
+      "Examinations Project Assuagement",
+      "Practicum Assignments Examination",
+      "Project Examinations Assignment Project Case study"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Anderson Sweeney Williams, \"Statistics for Business and Economics\", Thomson, 2019",
+      "2. G.C.Beri, \"Statistics For Managemet\",Tata Me Graw Hill, 2003",
+      "3. J.K. Sharma, \"Business Statstics:, Pearson, 2004",
+      "4. Levine, David M. Statistics for managers using Microsoft Excel. Prentice-Hall, Inc., 2004.",
+      "5. Levin, Richard I., and David S. Rubin. Statistics for management. Upper Saddle River, NJ: Prentice Hall, 1998.",
+      "6. R.P.Hooda, \"Statistics for Business\", Me Millan",
+      "7. Sanchetti and Kapoor, Statistics, Sultan Chand, 2010.",
+      "8. SC Gupta, Fundamentals of Statistics, 2018.",
+      "9. SP Gupta, Statistical Methods, Sultan Chand & Sons, 2019.",
+      "10. V.K Kapoor and Sumant Kapoor- OR Techniques for management- Sultan Chand & Sons, 2014."
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 72,
+    "pdfPageEnd": 75,
+    "printedPageStart": 70,
+    "printedPageEnd": 73
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (140) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

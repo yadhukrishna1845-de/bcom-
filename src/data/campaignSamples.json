@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "sourceLabel": "sample-data",
+    "note": "Educational marketing spend and conversion assumptions illustrating CPC, CTR, CPA, ROAS, and profit-based ROI."
+  },
+  "presets": [
+    {
+      "id": "camp-search",
+      "name": "Google Search — Accounting Course Leads",
+      "type": "Search Advertising",
+      "objective": "Lead Generation",
+      "audience": "Final-Year B.Com Students (India)",
+      "platform": "Google Ads",
+      "budget": 60000,
+      "durationDays": 30,
+      "impressions": 150000,
+      "clicks": 4500,
+      "conversions": 180,
+      "aov": 1800,
+      "productCostPerConversion": 600
+    },
+    {
+      "id": "camp-social",
+      "name": "Meta Social — Festive D2C Gift Hampers",
+      "type": "Social Media",
+      "objective": "Direct Sales",
+      "audience": "Urban Professionals 22–40",
+      "platform": "Instagram & Facebook",
+      "budget": 80000,
+      "durationDays": 21,
+      "impressions": 400000,
+      "clicks": 6400,
+      "conversions": 160,
+      "aov": 1400,
+      "productCostPerConversion": 550
+    },
+    {
+      "id": "camp-email",
+      "name": "Email Retention — Existing Customer Upsell",
+      "type": "Email Marketing",
+      "objective": "Repeat Orders",
+      "audience": "Active Subscribers",
+      "platform": "Email CRM",
+      "budget": 15000,
+      "durationDays": 14,
+      "impressions": 45000,
+      "clicks": 2700,
+      "conversions": 135,
+      "aov": 900,
+      "productCostPerConversion": 300
+    }
+  ]
+}

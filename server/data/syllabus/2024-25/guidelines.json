@@ -1,0 +1,105 @@
+{
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "internship": {
+    "courseCode": "COM6CJ349",
+    "sourcePdfPages": [35, 36, 37, 38],
+    "credits": 2,
+    "engagementHours": 60,
+    "totalMarks": 50,
+    "completionTiming": "Must be completed before commencement of Sixth Semester classes (summer vacations/holidays permitted); credits and marks awarded only at the end of Semester 6.",
+    "eligibleOrganizations": [
+      "Industries and business organizations",
+      "Marketing firms, banks, investment firms, co-operatives, financial institutions, insurance companies",
+      "Hospitality, e-commerce, accounting, tax, consultancy firms",
+      "Government departments/agencies, NGOs, non-profits, research centres, media/advertising, startups"
+    ],
+    "reportFormat": {
+      "font": "Times New Roman",
+      "bodySize": 12,
+      "lineSpacing": 1.5,
+      "chapterHeadingSize": "14 bold",
+      "mainHeadingSize": "12 bold",
+      "subHeadingSize": "12",
+      "submissionRule": "Weekly online Internship Diary inspection; submit diary within 1 week after end of internship; submit final report at least 2 weeks before presentation and viva."
+    },
+    "mandatoryStudyTour": "Institute/Industry Visit or Study Tour visiting at least one nationally recognized institute, business organization, industrial site, or significant commerce location; report with photos and analysis required (Department Council may exempt eligible students with valid reasons and assign alternative project work).",
+    "evaluation": [
+      { "component": "Continuous evaluation via interim presentations & reports", "weightagePct": 40, "marks": 20 },
+      { "component": "Institutional Visit", "weightagePct": 10, "marks": 5 },
+      { "component": "End-semester viva-voce (internal committee)", "weightagePct": 35, "marks": 17 },
+      { "component": "Day-to-day records and final report", "weightagePct": 15, "marks": 8 }
+    ],
+    "continuousCriteriaNote": "PDF section 6.7.3 lists Timeliness (5) + Quality of work (5) + Adaptability (5) + Problem solving skill (10) = 25 marks (flagged in verification_report.json against the 20-mark row above).",
+    "vivaCriteria": [
+      { "criterion": "Quality of work", "marks": 6 },
+      { "criterion": "Application of Knowledge", "marks": 6 },
+      { "criterion": "Problem-Solving and critical thinking", "marks": 5 }
+    ]
+  },
+  "optionalProject": {
+    "courseCode": "COM8CJ449",
+    "appliesTo": "B.Com Honours Programme (replaces 3 Core Major courses COM8CJ406-408 in Semester 8)",
+    "sourcePdfPages": [39, 40, 41, 42],
+    "credits": 12,
+    "facultyGuidanceHoursPerWeek": 13,
+    "studentEngagementHoursPerWeek": 24,
+    "totalStudentHours": 360,
+    "totalMarks": 300,
+    "internalMarks": 90,
+    "externalMarks": 210,
+    "passRequirement": "Minimum 40% aggregate AND 40% separately in external evaluation; no improvement chance.",
+    "reportFormat": "English, A4, 1.5 line spacing, Times New Roman size 14, spiral-bound, 1500–3000 words, minimum 2 copies; submit 1 week before last working day of Semester 8.",
+    "stages": [
+      "Project proposal presentation",
+      "Fieldwork and data analysis",
+      "Report writing",
+      "Draft project report presentation",
+      "Final project report submission"
+    ],
+    "evaluation": [
+      { "component": "Continuous evaluation (internal committee)", "weightagePct": 30, "marks": 90 },
+      { "component": "End-semester viva-voce (external examiner)", "weightagePct": 50, "marks": 150 },
+      { "component": "Day-to-day records & project report (external examiner)", "weightagePct": 20, "marks": 60 }
+    ],
+    "internalCriteria": [
+      { "criterion": "Punctuality and Time Management", "marks": 10 },
+      { "criterion": "Quality of Work", "marks": 20 },
+      { "criterion": "Problem-Solving Skills", "marks": 20 },
+      { "criterion": "Documentation including day to day records", "marks": 20 },
+      { "criterion": "Interim Presentation and Viva Voce", "marks": 20 }
+    ],
+    "headerMismatchFlag": "PDF page 41 table header reads 'Optional Project (Honours) 8 Credits/ 200 Marks' while prose and total row specify 12 Credits / 300 Marks (flagged in verification_report.json)."
+  },
+  "researchProject": {
+    "courseCode": "COM8CJ499",
+    "pairedMandatoryCourse": { "courseCode": "COM8CJ489", "title": "Advanced Methodology for Business Research" },
+    "appliesTo": "B.Com Honours with Research Programme (mandatory in Semester 8, replaces 3 Core Major courses COM8CJ406-408)",
+    "sourcePdfPages": [43, 44, 45, 46],
+    "credits": 12,
+    "facultyGuidanceHoursPerWeek": 13,
+    "studentEngagementHoursPerWeek": 24,
+    "totalStudentHours": 360,
+    "totalMarks": 300,
+    "internalMarks": 90,
+    "externalMarks": 210,
+    "eligibility": "75% marks and above (CGPA 7.5+) cumulatively across first 6 semesters. 5% / 0.5 CGPA relaxation for SC/ST/OBC (NCL)/Differently-Abled/EWS/other UGC-approved categories.",
+    "supervisorRule": "Faculty member with Ph.D. degree; maximum 5 students per supervisor in Honours with Research stream.",
+    "monthlyReview": "Monthly presentation before Department Council + open pre-submission presentation.",
+    "externalInstitutionOption": "May complete the 3 additional Semester 8 courses (12 credits) via approved online courses or in-person at the host institution.",
+    "passRequirement": "Minimum 40% aggregate AND 40% separately in external evaluation; no improvement chance.",
+    "evaluation": [
+      { "component": "Continuous evaluation (internal committee)", "weightagePct": 30, "marks": 90 },
+      { "component": "End-semester viva-voce (external examiner)", "weightagePct": 50, "marks": 150 },
+      { "component": "Day-to-day records & research report (external examiner)", "weightagePct": 20, "marks": 60 }
+    ],
+    "internalCriteria": [
+      { "criterion": "Adherence to Timeline", "marks": 10 },
+      { "criterion": "Quality of Work", "marks": 10 },
+      { "criterion": "Problem-Solving Skills", "marks": 10 },
+      { "criterion": "Resource Management", "marks": 10 },
+      { "criterion": "Documentation and Reporting", "marks": 10 },
+      { "criterion": "Ethical Considerations", "marks": 10 },
+      { "criterion": "Viva Voce", "marks": 30 }
+    ]
+  }
+}

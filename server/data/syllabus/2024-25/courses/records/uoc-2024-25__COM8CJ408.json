@@ -1,0 +1,153 @@
+{
+  "id": "uoc-2024-25__COM8CJ408",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8CJ408",
+  "normalizedCourseCode": "COM8CJ408",
+  "printedCourseCode": "COM8CJ408/COM8MN408",
+  "altMinorCode": "COM8MN408",
+  "officialCourseTitle": "STRATEGIC FINANCIAL MANAGEMENT",
+  "titleComparison": {
+    "syllabusHeaderTitle": "STRATEGIC FINANCIAL MANAGEMENT",
+    "structureCatalogTitle": "Strategic Financial Management",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "printedTypeOfCourse": "Major",
+  "specializationOrGroup": null,
+  "semester": 8,
+  "printedSemester": "VIII",
+  "academicLevel": "400-499",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": null,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details per week per week | 4 4 - 60",
+    "moduleHoursSum": null,
+    "openEndedHours": null
+  },
+  "prerequisites": "Studying strategic financial management requires a theoretical foundation in finance, accounting, economics, and business management",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course covers advanced topics in finance with a focus on the strategic aspects of financial decision-making within organizations.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Understand the role of financial management in achieving the strategic objectives of the organization..",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations Assignment"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Develop strong analytical skills to assess financial data, evaluate investment opportunities, and make informed decisions.",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Examinations Project Assignment"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Expose students to the latest trends in Strategic Financial Management",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Examinations Case study"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Apply financial forecasting and scenario analysis techniques to support strategic decision-making.",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Exam"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Lease Financial strategy 6 Leasing concept–Types 7 Financial evaluation of leasing 8 Lessee's point of view 9 leasing versus buying 10 NPV method 11 Equivalent loan method – Evaluation from lesser's point of view 12 NPV and IRR methods Financial strategy for capital structure 13 Leverage effect and shareholders risk 14 Capital structure planning and policy 15 Financial options and the value of the firm 16 Dividend policy and the value of the firm. 17 factors affecting dividend policy Take over strategy 18 Types of takeovers 19 Takeover defences, Reverse takeover 20 Takeover regulations of SEBI 21 Take over procedures 22 Distress restructuring strategy – Sell offs – Spin offs 23 Leveraged buy outs",
+      "hours": null,
+      "marks": 2,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Open-ended module",
+      "hours": null,
+      "marks": 12,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "Suggested topics: Contemporary issues in financial management Technological innovations and their impact Sustainable finance and ESG considerations"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "II",
+      "title": "Open-ended module",
+      "hours": null,
+      "content": "Suggested topics: Contemporary issues in financial management Technological innovations and their impact Sustainable finance and ESG considerations"
+    },
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Lease Financial strategy 6 Leasing concept–Types 7 Financial evaluation of leasing 8 Lessee's point of view 9 leasing versus buying 10 NPV method 11 Equivalent loan method – Evaluation from lesser's point of view 12 NPV and IRR methods Financial strategy for capital structure 13 Leverage effect and shareholders risk 14 Capital structure planning and policy 15 Financial options and the value of the firm 16 Dividend policy and the value of the firm. 17 factors affecting dividend policy Take over strategy 18 Types of takeovers 19 Takeover defences, Reverse takeover 20 Takeover regulations of SEBI 21 Take over procedures 22 Distress restructuring strategy – Sell offs – Spin offs 23 Leveraged buy outs",
+        "marks": 2
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Assignment",
+      "Examinations Project Assignment",
+      "Project Examinations Case study",
+      "Project Exam"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. \"Strategic Financial Management: Theory and Practice\" by Prasanna Chandra ,McGraw Hill Education",
+      "2. Strategic Financial Management: Application of Corporate Finance\" by Rajesh Makkar, Pearson Education Ind",
+      "3. Strategic Financial Management: Exercises\" by Robert Alan Hill"
+    ],
+    "sectionHeading": "References:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 115,
+    "pdfPageEnd": 117,
+    "printedPageStart": 113,
+    "printedPageEnd": 115
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (2) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

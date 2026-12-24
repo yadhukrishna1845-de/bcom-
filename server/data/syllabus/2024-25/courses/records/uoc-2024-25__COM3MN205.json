@@ -1,0 +1,192 @@
+{
+  "id": "uoc-2024-25__COM3MN205",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3MN205",
+  "normalizedCourseCode": "COM3MN205",
+  "printedCourseCode": "COM3MN205",
+  "altMinorCode": null,
+  "officialCourseTitle": "PERSONAL FINANCIAL PLANNING",
+  "titleComparison": {
+    "syllabusHeaderTitle": "PERSONAL FINANCIAL PLANNING",
+    "structureCatalogTitle": "Personal Financial Planning",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "printedTypeOfCourse": "Minor",
+  "specializationOrGroup": "Group C: FINANCIAL MASTERY / C1: FINANCIAL STUDIES",
+  "semester": 3,
+  "printedSemester": "III",
+  "academicLevel": "200-299",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 - 2 75",
+    "moduleHoursSum": 45,
+    "openEndedHours": null
+  },
+  "prerequisites": "Basic knowledge of financial concepts such as income, expenses, assets, liabilities, budgeting, and savings is important for understanding the fundamentals of personal financial planning",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "Personal Financial Planning is a comprehensive course designed to equip individuals with the knowledge and skills necessary to make informed decisions about their personal finances.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations/Quizzes/ Assignment/Seminar Examinations/ Assignment/Seminar"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "An E",
+      "knowledgeCategory": "C,P P",
+      "evaluationTools": "Project Exam"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "Case study"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Personal Finance 1 Meaning-Personal Financial Planning 2 Financial Goals- Financial literacy- Components – Financial Knowledge, Financial Planning 3 Financial attitude and financial discipline - Saving and investment- Guidelines for savings and investment- 50-30-20 principle Ponzi schemes 4 Time Value of Money-Discounting-Compounding-Rule of 72",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Debt Management 5 Budgeting income and payments 6 Personal Financial Deficit-Financing Alternatives-Personal Loan, Housing Loan, 7 Education Loan, Vehicle loan, Credit Card and EMI 8 Good and Bad Debt- Networth-Credit Score (CIBIL Score)-Credit Report",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Insurance 9 Meaning, Need for insurance 10 Insurance and wagering 11 Types of insurance, Life and non-life insurance 12 ULIP 13 Tax benefit schemes 14 Benefits of insurance, Limitations of Insurance",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Tax and Retirement Planning 15 Personal tax planning 16 Income tax exemptions and deductions available to individuals 17 Concept of tax evasion & tax avoidance and Pension plans available in India 18 NPS, APY, Pension schemes of mutual funds 19 Reverse Mortgage Practicum: It is recommended to conduct the following practical exercises 1. Assign students to create personal budgets based on different income levels, expenses, and financial goals. 2. Organize debt management games where students learn about different types of debt, debt repayment strategies, and the impact of interest rates on debt repayment. 3. Assign students to research and develop retirement plans based on their age, income, savings, and retirement goals. 4. Assign students to complete tax planning exercises where they learn about tax deductions, credits, and strategies to minimize taxes",
+      "hours": 13,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "Personal Finance 1 Meaning-Personal Financial Planning 2 Financial Goals- Financial literacy- Components – Financial Knowledge, Financial Planning 3 Financial attitude and financial discipline - Saving and investment- Guidelines for savings and investment- 50-30-20 principle Ponzi schemes 4 Time Value of Money-Discounting-Compounding-Rule of 72",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "Debt Management 5 Budgeting income and payments 6 Personal Financial Deficit-Financing Alternatives-Personal Loan, Housing Loan, 7 Education Loan, Vehicle loan, Credit Card and EMI 8 Good and Bad Debt- Networth-Credit Score (CIBIL Score)-Credit Report",
+        "marks": 20
+      },
+      {
+        "moduleNo": "III",
+        "title": "Insurance 9 Meaning, Need for insurance 10 Insurance and wagering 11 Types of insurance, Life and non-life insurance 12 ULIP 13 Tax benefit schemes 14 Benefits of insurance, Limitations of Insurance",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Tax and Retirement Planning 15 Personal tax planning 16 Income tax exemptions and deductions available to individuals 17 Concept of tax evasion & tax avoidance and Pension plans available in India 18 NPS, APY, Pension schemes of mutual funds 19 Reverse Mortgage Practicum: It is recommended to conduct the following practical exercises 1. Assign students to create personal budgets based on different income levels, expenses, and financial goals. 2. Organize debt management games where students learn about different types of debt, debt repayment strategies, and the impact of interest rates on debt repayment. 3. Assign students to research and develop retirement plans based on their age, income, savings, and retirement goals. 4. Assign students to complete tax planning exercises where they learn about tax deductions, credits, and strategies to minimize taxes",
+        "marks": 15
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations/Quizzes/ Assignment/Seminar Examinations/ Assignment/Seminar",
+      "Project Exam",
+      "Case study"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. M.N Mishra , Insurance Principles & Practices.",
+      "2. Kothari &Bahl, Principles and Practices of Insurance.",
+      "3. E Srinivasan T, Vijay Nicole ,Income Tax Law And Practice Ay 2023-2024",
+      "4. Chandni Rani , Chetana M H , Vinayak L Hedge , Financial Markets and Services."
+    ],
+    "sectionHeading": "References:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 254,
+    "pdfPageEnd": 256,
+    "printedPageStart": 252,
+    "printedPageEnd": 254
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (140) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

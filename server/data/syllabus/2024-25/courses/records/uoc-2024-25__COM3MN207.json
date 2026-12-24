@@ -1,0 +1,163 @@
+{
+  "id": "uoc-2024-25__COM3MN207",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3MN207",
+  "normalizedCourseCode": "COM3MN207",
+  "printedCourseCode": "COM3MN207",
+  "altMinorCode": null,
+  "officialCourseTitle": "SALES MANAGEMENT",
+  "titleComparison": {
+    "syllabusHeaderTitle": "SALES MANAGEMENT",
+    "structureCatalogTitle": "Sales Management",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "printedTypeOfCourse": "MINOR",
+  "specializationOrGroup": "Group D: MARKETING / D1: DIGITAL MARKETING",
+  "semester": 3,
+  "printedSemester": "III",
+  "academicLevel": "200-299",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week | per week per week | 4 3 2 75",
+    "moduleHoursSum": 13,
+    "openEndedHours": null
+  },
+  "prerequisites": null,
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course provides a comprehensive understanding of sales management, covering topics such as the role of sales management, marketing strategy development, personal selling techniques, theories of selling, and essential personal selling skills. Students will learn the fundamentals of sales administration, including quota setting, sales team formation, and territory design, equipping them with the knowledge and skills necessary to excel in sales roles.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U An",
+      "knowledgeCategory": "C P",
+      "evaluationTools": "Examination Assignment Quiz Examination"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Case analysis"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Exam Project"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "Marketing Game Exam"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "UNDERSTANDING SERVICES 1 Role of Sales Management in Organisation 2 Marketing Strategy Development and Sales Management 3 Personal Selling and Salesmanship – Objectives & Importance of Personal Selling 4 Types of Selling 5 Qualities of Winning Sales Professionals – Physical, Mental, Social and Character Traits THEORIES OF SELLING AND PERSONAL SELLING POCESS 6 AIDA – Buying Formula Theory – Behavioural Equation Theory 7 Personal Selling Process – Prospecting – Objectives, Sources & Methods – Lead Generation, Getting Appointment 8 Pre-Approach – Sales Planning, Customer Need Discovery & Analysis – Approach – Sales Presentation / Demonstration 9 Handling Objections – Closing the Sale 10 Follow Up After Sales PERSONAL SELLING SKILLS 11 Negotiation – Communication – Listening Skills 12 Presentation & Demonstration Skills 13 Body Language – Space, Moments, Eye Contacts & Postures 14 Follow-up Calls – Writing Effective Sales Letters, E-Mail, SMS",
+      "hours": null,
+      "marks": null,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "SALES ADMINISTRATION 15 15 Objectives & Types of Quotas 16 Quota Setting Procedure 17Administering the Quota System – Sales Team Formation 18 Designing Sales Territories & Allocating Sales Efforts to Sales Territories Practicum: It is recommended to conduct the following practical exercises 1. Analyze real-world case studies of successful and unsuccessful sales management strategies. Discuss lessons learned and best practices. 2. Conduct role-playing exercises where students take on different roles within a sales organization (sales manager, sales representative, client, etc.). This helps students understand various perspectives and challenges in sales management.",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": 70,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "UNDERSTANDING SERVICES 1 Role of Sales Management in Organisation 2 Marketing Strategy Development and Sales Management 3 Personal Selling and Salesmanship – Objectives & Importance of Personal Selling 4 Types of Selling 5 Qualities of Winning Sales Professionals – Physical, Mental, Social and Character Traits THEORIES OF SELLING AND PERSONAL SELLING POCESS 6 AIDA – Buying Formula Theory – Behavioural Equation Theory 7 Personal Selling Process – Prospecting – Objectives, Sources & Methods – Lead Generation, Getting Appointment 8 Pre-Approach – Sales Planning, Customer Need Discovery & Analysis – Approach – Sales Presentation / Demonstration 9 Handling Objections – Closing the Sale 10 Follow Up After Sales PERSONAL SELLING SKILLS 11 Negotiation – Communication – Listening Skills 12 Presentation & Demonstration Skills 13 Body Language – Space, Moments, Eye Contacts & Postures 14 Follow-up Calls – Writing Effective Sales Letters, E-Mail, SMS",
+        "marks": null
+      },
+      {
+        "moduleNo": "IV",
+        "title": "SALES ADMINISTRATION 15 15 Objectives & Types of Quotas 16 Quota Setting Procedure 17Administering the Quota System – Sales Team Formation 18 Designing Sales Territories & Allocating Sales Efforts to Sales Territories Practicum: It is recommended to conduct the following practical exercises 1. Analyze real-world case studies of successful and unsuccessful sales management strategies. Discuss lessons learned and best practices. 2. Conduct role-playing exercises where students take on different roles within a sales organization (sales manager, sales representative, client, etc.). This helps students understand various perspectives and challenges in sales management.",
+        "marks": 20
+      }
+    ],
+    "coEvaluationTools": [
+      "Examination Assignment Quiz Examination",
+      "Assignment Case analysis",
+      "Assignment Exam Project",
+      "Marketing Game Exam"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "th",
+      "1. William L. Cron, Thomas E. Decarlo, Sales Management: Concepts and Cases, 10 ed,Wiley.",
+      "2. Stanton, Buskirk and Spiro: Management of a Sales Force,Irwin Publishers.",
+      "3. Pradip Mallik, Sales Management, Oxford University Press.",
+      "4. Charles Futrell: ABC’s of Selling, Irwin Publishers.",
+      "5. Anderson, Hair and Bush: Professional Sales Management, McGraw Hill International editions.",
+      "4. William J Stanton, Fundamentals of Marketing, Mc Graw Hill Publishing Co,New York",
+      "5. Lamb. Hair, McDaniel, Marketing,Cengage Learning Inc USA.",
+      "6. Rayport,Jeffrey Fand Jaworksi.Bernard J, Introduction to E- Commerce,Tata McGraw Hill,New Delhi"
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 275,
+    "pdfPageEnd": 278,
+    "printedPageStart": 273,
+    "printedPageEnd": 276
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (20) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (13) + Open-ended hrs (0) = 13 != totalHours (75)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

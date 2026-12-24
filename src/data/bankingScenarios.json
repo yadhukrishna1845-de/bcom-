@@ -1,0 +1,267 @@
+{
+  "sourceLabel": "sample-data",
+  "loanPresets": [
+    {
+      "id": "loan-p1",
+      "name": "Salaried Home Buyer (Sample)",
+      "monthlyIncome": 140000,
+      "existingEmis": 20000,
+      "loanAmount": 4000000,
+      "annualRatePct": 8.75,
+      "tenureMonths": 240,
+      "propertyValue": 5200000,
+      "loanType": "Home Loan",
+      "creditHistory": "strong",
+      "employmentStability": "stable"
+    },
+    {
+      "id": "loan-p2",
+      "name": "High-Leverage Personal Loan (Sample)",
+      "monthlyIncome": 60000,
+      "existingEmis": 22000,
+      "loanAmount": 750000,
+      "annualRatePct": 14.5,
+      "tenureMonths": 48,
+      "propertyValue": 0,
+      "loanType": "Personal Loan",
+      "creditHistory": "weak",
+      "employmentStability": "moderate"
+    },
+    {
+      "id": "loan-p3",
+      "name": "Zero-Interest Consumer Loan (Sample)",
+      "monthlyIncome": 55000,
+      "existingEmis": 5000,
+      "loanAmount": 120000,
+      "annualRatePct": 0,
+      "tenureMonths": 12,
+      "propertyValue": 150000,
+      "loanType": "Consumer Durable",
+      "creditHistory": "good",
+      "employmentStability": "stable"
+    }
+  ],
+  "branchScenarios": [
+    {
+      "id": "br-1",
+      "difficulty": "easy",
+      "title": "New Savings Account Opening & OVD Check",
+      "customer": "Meera Nair (Walk-in College Student)",
+      "steps": [
+        {
+          "prompt": "Meera wants to open a zero-balance/regular savings account. She hands over an expired college ID and a photocopy of her Aadhaar without original.",
+          "options": [
+            { "label": "Open the account immediately using the college ID to save time.", "points": 0, "feedback": "Non-compliant: College ID is not an Officially Valid Document (OVD) under RBI KYC norms, and originals/e-KYC must be verified.", "nextStep": 1 },
+            { "label": "Politely explain OVD requirements and verify original Aadhaar/Passport/Driving Licence + PAN (or Form 60).", "points": 1, "feedback": "Correct! Polite compliance with OVD verification prevents KYC exceptions.", "nextStep": 1 },
+            { "label": "Ask her to deposit ₹50,000 cash first before verifying documents.", "points": 0, "feedback": "Cash deposits cannot precede KYC completion.", "nextStep": 1 }
+          ]
+        },
+        {
+          "prompt": "Next, Meera asks whether she should enable nomination on her new savings account.",
+          "options": [
+            { "label": "Recommend registering a nominee and explain how it protects her family in emergencies.", "points": 1, "feedback": "Excellent customer advisory and RBI best practice.", "nextStep": null },
+            { "label": "Tell her nominations are only for accounts above ₹10 lakhs.", "points": 0, "feedback": "Incorrect—nomination is strongly recommended for all deposit accounts regardless of balance.", "nextStep": null }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-2",
+      "difficulty": "easy",
+      "title": "Large Cash Deposit & PAN Rule",
+      "customer": "Arjun Traders (Walk-in Customer)",
+      "steps": [
+        {
+          "prompt": "A customer brings ₹75,000 in cash to deposit into a savings account but says he forgot his PAN card.",
+          "options": [
+            { "label": "Split the deposit into ₹40,000 and ₹35,000 slips so PAN is not triggered.", "points": 0, "feedback": "Never split transactions to bypass the ₹50,000 PAN rule—that constitutes structuring.", "nextStep": 1 },
+            { "label": "Inform him politely that PAN (or Form 60 where eligible) is mandatory for single-day cash deposits of ₹50,000 or more.", "points": 1, "feedback": "Correct! Rule 114B / RBI KYC mandates PAN for cash deposits >= ₹50,000.", "nextStep": 1 }
+          ]
+        },
+        {
+          "prompt": "He returns with his PAN card. What should you do before issuing the stamped counterfoil?",
+          "options": [
+            { "label": "Verify PAN against customer record/CBS, count notes via sorter for counterfeit check, and issue stamped receipt.", "points": 1, "feedback": "Proper counter control and customer verification completed.", "nextStep": null },
+            { "label": "Skip counting if he looks in a hurry.", "points": 0, "feedback": "Counting and counterfeit screening at the teller window is mandatory.", "nextStep": null }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-3",
+      "difficulty": "easy",
+      "title": "Cheque Deposit & Stale Cheque Check",
+      "customer": "Kavitha Menon",
+      "steps": [
+        {
+          "prompt": "Kavitha presents a CTS cheque dated 10-July for deposit on 20-November (over 4 months later).",
+          "options": [
+            { "label": "Accept it for clearing; cheques are valid for 6 months.", "points": 0, "feedback": "Incorrect—under RBI rules, cheque validity is 3 months from the date of issue.", "nextStep": 1 },
+            { "label": "Explain politely that the cheque is stale (past 3-month validity) and advise requesting a fresh cheque from the drawer.", "points": 1, "feedback": "Accurate! Saves the customer cheque return charges.", "nextStep": 1 }
+          ]
+        },
+        {
+          "prompt": "She asks how she can receive future payments instantly without waiting for cheque clearing.",
+          "options": [
+            { "label": "Explain NEFT/IMPS or RTGS (for >= ₹2,00,000) using her account number & IFSC.", "points": 1, "feedback": "Helpful digital banking education.", "nextStep": null },
+            { "label": "Tell her cash is the only instant option.", "points": 0, "feedback": "Digital rails (UPI/IMPS/RTGS) are fast and traceable.", "nextStep": null }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-4",
+      "difficulty": "medium",
+      "title": "Dishonoured Cheque & Section 138 Guidance",
+      "customer": "Kiran Enterprises (Current Account)",
+      "steps": [
+        {
+          "prompt": "A ₹1,80,000 cheque deposited by Kiran Enterprises returns unpaid with reason 'Funds Insufficient'. What must the branch hand over?",
+          "options": [
+            { "label": "Return the original dishonoured cheque along with the official Bank Cheque Return Memo stating date and reason.", "points": 1, "feedback": "Correct—the Return Memo establishes the statutory timeline for legal notice.", "nextStep": 1 },
+            { "label": "Destroy the cheque so it isn't presented again.", "points": 0, "feedback": "The payee needs the original cheque and Return Memo for legal recourse.", "nextStep": 1 }
+          ]
+        },
+        {
+          "prompt": "Kiran asks about the deadline to send a legal demand notice under Section 138 of the NI Act.",
+          "options": [
+            { "label": "Inform him generally that Section 138 specifies a written demand notice within 30 days of receiving the Return Memo (advise consulting a legal professional).", "points": 1, "feedback": "Accurate educational guidance with appropriate legal disclaimer.", "nextStep": null },
+            { "label": "Tell him he has 1 year to send the notice.", "points": 0, "feedback": "Incorrect—the statutory notice window is 30 days from receipt of the return memo.", "nextStep": null }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-5",
+      "difficulty": "medium",
+      "title": "UPI Fraud Alert at Customer Service Desk",
+      "customer": "Ramesh Kumar (Distressed Customer)",
+      "steps": [
+        {
+          "prompt": "Ramesh rushed in saying ₹38,000 was debited 10 minutes ago after he scanned a QR code sent by a fake buyer promising to 'send' him money.",
+          "options": [
+            { "label": "Ask him to wait 7 working days before raising a complaint.", "points": 0, "feedback": "Delay hurts fund recovery chances; immediate reporting is critical.", "nextStep": 1 },
+            { "label": "Immediately block/freeze compromised UPI/card channels, log a cyber-fraud complaint (1930 / cybercrime.gov.in) & bank dispute ticket with transaction reference.", "points": 1, "feedback": "Spot on! Fast channel freeze and 1930 reporting maximize freeze-window recovery.", "nextStep": 1 }
+          ]
+        },
+        {
+          "prompt": "Before he leaves, what key digital-safety lesson should you share?",
+          "options": [
+            { "label": "Remind him that UPI PIN / scanning a QR code is ONLY needed to PAY money, never to RECEIVE money.", "points": 1, "feedback": "Clear, memorable awareness prevents repeat social-engineering fraud.", "nextStep": null },
+            { "label": "Tell him to share his OTP with branch staff on WhatsApp later.", "points": 0, "feedback": "Never share OTPs or PINs with anyone, including bank staff.", "nextStep": null }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-6",
+      "difficulty": "medium",
+      "title": "Senior Citizen FD vs Equity Advisory Suitability",
+      "customer": "Lakshmi Amma (Age 68, Retired)",
+      "steps": [
+        {
+          "prompt": "Lakshmi Amma wants steady quarterly income and capital safety for ₹12,00,000 pension proceeds. A junior sales rep suggests a high-risk thematic equity fund.",
+          "options": [
+            { "label": "Push the thematic equity fund for higher commission.", "points": 0, "feedback": "Mis-selling! Violates suitability and fiduciary responsibility.", "nextStep": 1 },
+            { "label": "Explain volatility risk transparently and compare Senior Citizen FD / SCSS / low-risk debt options aligned to her capital-safety goal.", "points": 1, "feedback": "Ethical, suitability-first advisory.", "nextStep": 1 }
+          ]
+        },
+        {
+          "prompt": "She asks about deposit safety up to ₹12,00,000 in one bank.",
+          "options": [
+            { "label": "Explain DICGC insurance covers up to ₹5,00,000 per depositor per bank (Principal + Interest) and discuss diversification across banks/Govt schemes.", "points": 1, "feedback": "Accurate, transparent risk disclosure.", "nextStep": null },
+            { "label": "Claim DICGC covers ₹50 lakhs per account.", "points": 0, "feedback": "Incorrect—DICGC limit is ₹5,00,000 per depositor per bank.", "nextStep": null }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-7",
+      "difficulty": "hard",
+      "title": "Suspected Smurfing / Structuring Investigation",
+      "customer": "Multiple Walk-in Depositors",
+      "steps": [
+        {
+          "prompt": "Over two hours, three different individuals deposit ₹49,000 cash each into the same newly opened current account without clear business invoices.",
+          "options": [
+            { "label": "Accept all deposits normally since each slip is under ₹50,000.", "points": 0, "feedback": "Ignoring split deposits into one new account misses classic AML smurfing indicators.", "nextStep": 1 },
+            { "label": "Process carefully while flagging the pattern immediately to Branch Manager / Principal Officer for AML STR review.", "points": 1, "feedback": "Correct! Never tip off the customer while escalating AML alerts internally.", "nextStep": 1 }
+          ]
+        },
+        {
+          "prompt": "Should you tell the depositor directly that you are reporting them as a money launderer?",
+          "options": [
+            { "label": "No—maintain strict non-tipping-off confidentiality and let the Compliance/AML team handle statutory reporting.", "points": 1, "feedback": "Under PMLA rules, tipping off a subject is prohibited.", "nextStep": null },
+            { "label": "Yes, warn them loudly at the counter.", "points": 0, "feedback": "Tipping off violates AML protocol.", "nextStep": null }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-8",
+      "difficulty": "hard",
+      "title": "Customer Complaint Escalation & Ombudsman Timeline",
+      "customer": "Suresh Pillai (Failed ATM Cash Dispense)",
+      "steps": [
+        {
+          "prompt": "Suresh's account was debited ₹10,000 at an ATM 4 days ago, but no cash came out. He is angry at the branch desk.",
+          "options": [
+            { "label": "Stay calm, acknowledge frustration, log a formal grievance ticket with reference number, and explain RBI auto-reversal timelines (T+5 days).", "points": 1, "feedback": "Empathy + documented SLA builds trust.", "nextStep": 1 },
+            { "label": "Tell him ATMs belong to another network so the bank cannot help.", "points": 0, "feedback": "The card-issuing bank is always responsible for accepting and resolving the customer's dispute.", "nextStep": 1 }
+          ]
+        },
+        {
+          "prompt": "If the bank does not resolve his grievance within 30 days, what statutory escalation avenue exists?",
+          "options": [
+            { "label": "Inform him of the RBI Integrated Ombudsman Scheme (cms.rbi.org.in) after 30 days or unsatisfactory reply.", "points": 1, "feedback": "Transparent statutory escalation awareness.", "nextStep": null },
+            { "label": "Tell him there is no external escalation.", "points": 0, "feedback": "Incorrect—RBI Integrated Ombudsman handles unresolved banking complaints.", "nextStep": null }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-9",
+      "difficulty": "hard",
+      "title": "MSME Current Account & Loan Enquiry Suitability",
+      "customer": "Kochi Spice Exports (New MSME)",
+      "steps": [
+        {
+          "prompt": "A spice exporter asks for a business account with unlimited vendor payments and short-term working capital flexibility.",
+          "options": [
+            { "label": "Recommend a Savings Account because it earns interest.", "points": 0, "feedback": "Savings accounts are not meant for high-frequency commercial/business transactions.", "nextStep": 1 },
+            { "label": "Explain a Business Current Account (zero interest, high transaction limits) plus Cash Credit / Overdraft options subject to financial appraisal.", "points": 1, "feedback": "Accurate product-to-need matching.", "nextStep": 1 }
+          ]
+        },
+        {
+          "prompt": "Which key documents should you ask the MSME to prepare for a working capital appraisal?",
+          "options": [
+            { "label": "GST returns, 2–3 years financial statements/ITRs, 12-month bank statements, Udyam registration, and KYC.", "points": 1, "feedback": "Complete, realistic credit checklist.", "nextStep": null },
+            { "label": "Only a handwritten profit estimate.", "points": 0, "feedback": "Banks require verifiable GST, ITR, and bank-statement cash flows.", "nextStep": null }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "br-10",
+      "difficulty": "medium",
+      "title": "Cash Withdrawal & High-Value Signature Verification",
+      "customer": "Bearer Cheque Presenter",
+      "steps": [
+        {
+          "prompt": "An unknown courier presents a ₹95,000 bearer cheque signed by an elderly account holder; the signature looks slightly shaky compared to CBS.",
+          "options": [
+            { "label": "Pay immediately since it is a bearer cheque.", "points": 0, "feedback": "Paying without verifying a doubtful high-value signature risks fraud loss.", "nextStep": 1 },
+            { "label": "Perform maker-checker review and call the account holder on the registered phone number for positive confirmation before payment.", "points": 1, "feedback": "Proper Positive Pay / dual-control verification protects the customer.", "nextStep": 1 }
+          ]
+        },
+        {
+          "prompt": "What should you also record when paying a high-value bearer cheque?",
+          "options": [
+            { "label": "Verify and record the presenter's ID/signature on the reverse of the cheque per bank cash SOP.", "points": 1, "feedback": "Maintains complete bearer-cash audit trail.", "nextStep": null },
+            { "label": "No record is needed for bearer cheques.", "points": 0, "feedback": "Presenter identification on high-value bearer cheques is standard internal control.", "nextStep": null }
+          ]
+        }
+      ]
+    }
+  ]
+}

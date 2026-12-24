@@ -1,0 +1,191 @@
+{
+  "id": "uoc-2024-25__COM2MN110",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2MN110",
+  "normalizedCourseCode": "COM2MN110",
+  "printedCourseCode": "COM2MN110",
+  "altMinorCode": null,
+  "officialCourseTitle": "E-BUSINESS STRATEGIES",
+  "titleComparison": {
+    "syllabusHeaderTitle": "E-BUSINESS STRATEGIES",
+    "structureCatalogTitle": "E-Business Strategies",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "printedTypeOfCourse": "Minor",
+  "specializationOrGroup": "Group E: BUSINESS ANALYTICS AND INTELLIGENCE / E2: BUSINESS INFORMATION SYSTEM",
+  "semester": 2,
+  "printedSemester": "II",
+  "academicLevel": "100-199",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total Hours | per week | per week per week | 4 3 - 2 75",
+    "moduleHoursSum": 45,
+    "openEndedHours": null
+  },
+  "prerequisites": null,
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course provides a comprehensive overview of e-business, covering its origins, need, features, development, and economic impact, alongside an exploration of various e-commerce business models, electronic payment systems, and legal, privacy, and security considerations, equipping learners with essential knowledge and understanding to navigate the digital marketplace effectively.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations/ Quizzes/ Assignment/Seminar"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Examination Assignment"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Exam"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": null,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "INTRODUCTION TO E BUSINESS 1 Origin, Overview of E-Business 2 Need and factors affecting Electronic Business 3 Features of Electronic Business 4 Information Services; Shopping Services; Virtual Enterprises 5 Development and the economic influence of the e-business.",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "ECOMMERCE BUSINESS MODELS 6. Retailing in E-Commerce - Introduction 7. Business to Consumer (B2C), Business to Business (B2B), Consumer to Consumer (C2C), Peer to Peer Business Models, M- Commerce Business Models 8. Sharing economy, Value Proposition, Revenue Model, Market Opportunity 9. Competitive Advantage, Market Strategy, Organizational Development",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "ELECTRONIC PAYMENT SYSTEMS 10.Electronic Data Interchange 11. Paying via the Net, Payment Protocols, Payment Gateways, Payment and Content Management 12. Role of Application Service Providers (ASPs) in Payment via the Internet 13.Electronic Payment Systems (Cash, Check, Credit Card, Stored Value, Accumulating Balance) 14.Working of Online Credit Card",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "LEGAL, PRIVACY ISSUES, SECURITY AND FUTURE 15. Web security: Introduction; Firewalls and transaction security 16. Indian e-Commerce Scenario; IT Act, Legal issues in E commerce Practicum: It is recommended to conduct the following practical exercises 1. Provide students with real-life case studies of successful e- commerce businesses across different sectors and guide them in analyzing the business models, revenue streams, market strategies, and competitive advantages of these companies. 2. Conduct a workshop on legal and privacy issues in e- commerce, focusing on relevant laws, regulations, and compliance requirements",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": null
+      },
+      {
+        "moduleNo": "I",
+        "title": "INTRODUCTION TO E BUSINESS 1 Origin, Overview of E-Business 2 Need and factors affecting Electronic Business 3 Features of Electronic Business 4 Information Services; Shopping Services; Virtual Enterprises 5 Development and the economic influence of the e-business.",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "ECOMMERCE BUSINESS MODELS 6. Retailing in E-Commerce - Introduction 7. Business to Consumer (B2C), Business to Business (B2B), Consumer to Consumer (C2C), Peer to Peer Business Models, M- Commerce Business Models 8. Sharing economy, Value Proposition, Revenue Model, Market Opportunity 9. Competitive Advantage, Market Strategy, Organizational Development",
+        "marks": 20
+      },
+      {
+        "moduleNo": "III",
+        "title": "ELECTRONIC PAYMENT SYSTEMS 10.Electronic Data Interchange 11. Paying via the Net, Payment Protocols, Payment Gateways, Payment and Content Management 12. Role of Application Service Providers (ASPs) in Payment via the Internet 13.Electronic Payment Systems (Cash, Check, Credit Card, Stored Value, Accumulating Balance) 14.Working of Online Credit Card",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "LEGAL, PRIVACY ISSUES, SECURITY AND FUTURE 15. Web security: Introduction; Firewalls and transaction security 16. Indian e-Commerce Scenario; IT Act, Legal issues in E commerce Practicum: It is recommended to conduct the following practical exercises 1. Provide students with real-life case studies of successful e- commerce businesses across different sectors and guide them in analyzing the business models, revenue streams, market strategies, and competitive advantages of these companies. 2. Conduct a workshop on legal and privacy issues in e- commerce, focusing on relevant laws, regulations, and compliance requirements",
+        "marks": 15
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations/ Quizzes/ Assignment/Seminar",
+      "Examination Assignment",
+      "Project Exam"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Laudon & Traver - Electronic Commerce Business, Technology, Society, Pearson Education, 3rd Ed.",
+      "2. Kalakota R- Electronic Commerce - Frontiers of E-Commerce, Pearson Education, 2007, 3rd Ed.",
+      "3. Jae K Shim et al., The Handbook of e-commerce.",
+      "4. Bharat Bhaskar, Electronic – commerce- Framework, Technologies and applications.",
+      "5. Krishnamurthy- E-Commerce Management: Text and Cases– Vikas Publishing House",
+      "6. Vince, C., & Cripe, B. (2008). Reshaping your business with web 2.0. New Delhi: McGraw Hill Computing",
+      "7. Rayudu - E-Business - Himalaya Publications"
+    ],
+    "sectionHeading": "Reference book:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 303,
+    "pdfPageEnd": 306,
+    "printedPageStart": 301,
+    "printedPageEnd": 304
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

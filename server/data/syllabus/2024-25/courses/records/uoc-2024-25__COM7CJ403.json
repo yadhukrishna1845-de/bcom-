@@ -1,0 +1,184 @@
+{
+  "id": "uoc-2024-25__COM7CJ403",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM7CJ403",
+  "normalizedCourseCode": "COM7CJ403",
+  "printedCourseCode": "COM7CJ403",
+  "altMinorCode": null,
+  "officialCourseTitle": "FORENSIC ACCOUNTING",
+  "titleComparison": {
+    "syllabusHeaderTitle": "FORENSIC ACCOUNTING",
+    "structureCatalogTitle": "Forensic Accounting",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "printedTypeOfCourse": "Major",
+  "specializationOrGroup": null,
+  "semester": 7,
+  "printedSemester": "VII",
+  "academicLevel": "400-499",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week | per week per week | 4 3 - 2 75",
+    "moduleHoursSum": 45,
+    "openEndedHours": null
+  },
+  "prerequisites": "Basic understanding of auditing principles and practices is important for understanding how financial audits are conducted and how auditors detect fraud and irregularities",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course provides a comprehensive understanding of the principles, techniques, and practices used in forensic accounting to identify, investigate, and mitigate financial fraud and misconduct.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U An",
+      "knowledgeCategory": "C P",
+      "evaluationTools": "Examination Seminar Assignment Case analysis Presentation"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Assignments/ Seminars"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Examination /"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": "Assignments"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Forensic Accounting 1 Introduction - Meaning and Definition – History and Evolution of Forensic Accounting – Characteristics of Forensic Accounting – Objectives of Forensic Accounting 2 Forensic Accountant - Functions of a Forensic Accountant – Qualifications and Qualities required by a Forensic Accountant – Difference between Financial Auditor and Forensic Accountant 3 Advantages and Disadvantages of Forensic Accounting – Scopes and Opportunities of Forensic Accounting",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "White Collar Crimes 4 Introduction – Meaning and Definition – Classification of Financial Crimes – History of Organized Crimes 5 Frauds – Meaning and Definition – Essential elements of Frauds – types of Frauds – Fraudsters –Fraud Triangle – Hollinger Clark Theory 6 Money Laundering – History and Evolution of Money Laundering - Stages in money Laundering – Impact of Money Laundering on Society – Role of Financial Institutions – Organisations fighting against money laundering",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Financial Crime Detection and Prevention 7 Red Flag detection – Whistle Blowing – Deception Identification Techniques – Internal Control System in an organisation – Auditing Process 8 Anti- Money Laundering – Fraud Prevention methods – Fraud Risk Assessment – Fraud Risk Management – Fraud related responsibilities of related parties – Tools and techniques used for fraud detection 9 Data Analytics – Meaning and Definition - Use of Data Analytics in Forensic Accounting – Importance of Data Analytics in Forensic Accounting –Difference between Data Analytics and Data Analysis - Digital Evidence and types",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "The Process 10 Preliminary steps in Forensic Accounting – Rights and duties of Parties – Conflict of Interests – Aim and scope of Investigation - Process of Forensic Accounting 11 Investigation – Planning an Investigation – Collecting Evidence – Interview theory – Barriers to an Effective Interview – Information Sources – Damage Calculation 12 Reporting – Reports – meaning and definition – salient features and structure of a good report – Role of an Investigation report – Best practices in Fraud Investigation Reports – Components of reports - Samples 13 Litigation – Meaning and definition – Court proceedings – Forensic accountant as an expert witness - Testimony Practicum: It is recommended to conduct the following practical exercises Recommended to conduct the following: 1.Analyzing real-life case studies of financial fraud or misconduct to understand the methods used, the red flags to look out for, and the investigative techniques employed. 2. Project report writing: Developing the ability to write clear and concise reports detailing findings from forensic investigations, including evidence gathered, analysis performed, and conclusions drawn. 3.Discuss advanced themes in Forensic Accounting 4.Preparation of a report on the most recent case of financial fraud and forensic accounting procedure",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": 70,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Introduction to Forensic Accounting 1 Introduction - Meaning and Definition – History and Evolution of Forensic Accounting – Characteristics of Forensic Accounting – Objectives of Forensic Accounting 2 Forensic Accountant - Functions of a Forensic Accountant – Qualifications and Qualities required by a Forensic Accountant – Difference between Financial Auditor and Forensic Accountant 3 Advantages and Disadvantages of Forensic Accounting – Scopes and Opportunities of Forensic Accounting",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "White Collar Crimes 4 Introduction – Meaning and Definition – Classification of Financial Crimes – History of Organized Crimes 5 Frauds – Meaning and Definition – Essential elements of Frauds – types of Frauds – Fraudsters –Fraud Triangle – Hollinger Clark Theory 6 Money Laundering – History and Evolution of Money Laundering - Stages in money Laundering – Impact of Money Laundering on Society – Role of Financial Institutions – Organisations fighting against money laundering",
+        "marks": 15
+      },
+      {
+        "moduleNo": "III",
+        "title": "Financial Crime Detection and Prevention 7 Red Flag detection – Whistle Blowing – Deception Identification Techniques – Internal Control System in an organisation – Auditing Process 8 Anti- Money Laundering – Fraud Prevention methods – Fraud Risk Assessment – Fraud Risk Management – Fraud related responsibilities of related parties – Tools and techniques used for fraud detection 9 Data Analytics – Meaning and Definition - Use of Data Analytics in Forensic Accounting – Importance of Data Analytics in Forensic Accounting –Difference between Data Analytics and Data Analysis - Digital Evidence and types",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "The Process 10 Preliminary steps in Forensic Accounting – Rights and duties of Parties – Conflict of Interests – Aim and scope of Investigation - Process of Forensic Accounting 11 Investigation – Planning an Investigation – Collecting Evidence – Interview theory – Barriers to an Effective Interview – Information Sources – Damage Calculation 12 Reporting – Reports – meaning and definition – salient features and structure of a good report – Role of an Investigation report – Best practices in Fraud Investigation Reports – Components of reports - Samples 13 Litigation – Meaning and definition – Court proceedings – Forensic accountant as an expert witness - Testimony Practicum: It is recommended to conduct the following practical exercises Recommended to conduct the following: 1.Analyzing real-life case studies of financial fraud or misconduct to understand the methods used, the red flags to look out for, and the investigative techniques employed. 2. Project report writing: Developing the ability to write clear and concise reports detailing findings from forensic investigations, including evidence gathered, analysis performed, and conclusions drawn. 3.Discuss advanced themes in Forensic Accounting 4.Preparation of a report on the most recent case of financial fraud and forensic accounting procedure",
+        "marks": 20
+      }
+    ],
+    "coEvaluationTools": [
+      "Examination Seminar Assignment Case analysis Presentation",
+      "Project Assignments/ Seminars",
+      "Project Examination /",
+      "Assignments"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Howard Silverstone, Michael Sheetz, Stephen Pedneault, Frank Rudewicz (2012), ForensicAccounting and Fraud Investigation, The CPE Store",
+      "2. Asha A, Sarah Palmer, (2023), “Introduction to Financial Forensics”, Notion Press.",
+      "3. Ian Ross (2016), Exposing Fraud: Skills, Process and Practicalities, Wiley",
+      "3.Greg Shields (2020), Forensic Accounting, Bravex",
+      "4.Petter Gottschalk (2018), Investigating White Collar Crime: Evaluation of Fraud Examination, Springer",
+      "5.Sunder Gee (2015), Fraud and Fraud Detection: A Data Analytics Approach, Wiley"
+    ],
+    "sectionHeading": "References:"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 98,
+    "pdfPageEnd": 101,
+    "printedPageStart": 96,
+    "printedPageEnd": 99
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

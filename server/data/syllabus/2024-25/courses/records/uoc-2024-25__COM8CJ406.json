@@ -1,0 +1,155 @@
+{
+  "id": "uoc-2024-25__COM8CJ406",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8CJ406",
+  "normalizedCourseCode": "COM8CJ406",
+  "printedCourseCode": "COM8CJ406/COM8MN406",
+  "altMinorCode": "COM8MN406",
+  "officialCourseTitle": "STRATEGIC MANAGEMENT",
+  "titleComparison": {
+    "syllabusHeaderTitle": "STRATEGIC MANAGEMENT",
+    "structureCatalogTitle": "Strategic Management",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "printedTypeOfCourse": "Major",
+  "specializationOrGroup": null,
+  "semester": 8,
+  "printedSemester": "VIII",
+  "academicLevel": "400-499",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": 2,
+    "hoursPerWeek": 5,
+    "totalHours": 75,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week | per week per week | 4 3 2 75",
+    "moduleHoursSum": 30,
+    "openEndedHours": null
+  },
+  "prerequisites": "An understanding of business fundamentals, including finance, marketing, operations, and organizational behavior, is helpful for studying strategic management effectively.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "Strategic management involves analyzing, planning, and executing initiatives to ensure an organization's long-term success and competitive advantage within its industry.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U An",
+      "knowledgeCategory": "C P",
+      "evaluationTools": "Examinations Seminar Project Examinations"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "An",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Assignment Case study"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "p",
+      "evaluationTools": "Project Exam Project"
+    },
+    {
+      "coCode": "CO4",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Case study Exam Project"
+    },
+    {
+      "coCode": "CO5",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "INTRODUCTION TO STRATEGIC MANAGEMENT 1 Introduction to Strategy-overview of strategic management- meaning- characteristics -Types of strategies. 2 Strategic management process model 3 Concept of vision-meaning of mission-difference between vision & mission, , 4 Characteristics of good mission statements 5 Meaning of objectives and goals-Critical Success Factors (CSF)- Key Performance Indicators (KPI)-Key Result Areas (KRA) ANALYSING THE ENVIRONMENT 6 Meaning of external environment-External environmental analysis. 7 Macro environment and industry analysis 8 Porter’s Five Forces analysis-competitor analysis 9 Meaning of internal environment-SWOT Analysis-Resource based view of a firm. 10 Competitive advantage-core competence-characteristics of core competencies 11 Value chain analysis using Porter’s model: Primary and secondary activities. 12 Business Portfolio Analysis. IMPLEMENTATION,EVALUATION AND CONTROL OF STRATEGY 13 Strategy implementation-Resource allocation, leadership in strategic management-Strategy, structure and organization culture-strategies for managing change 14 Evaluation of strategy-use of Balanced Score Card, -Six Sigma process (concepts only), 15 Controls-premise- surveillance-implementation and strategic alert control RECENT DEVELOPMENTS IN STRATEGY 16 Blue ocean strategy-Difference between blue & red ocean strategies, - principles of blue ocean strategy-strategy canvas & value curves-four action framework 17 Business models: Meaning & components-new business models for internet economy-E-commerce business models and strategies-internet strategies for traditional business. 18 New business models for internet economy- -internet strategies for traditional business. 19 E-commerce business models and strategies 20 Sustainability and strategic management-Corporate social responsibility and sustainability-integrating social & environmental sustainability issues in strategic management. 21 Triple bottom line-people-planet-profits. Practicum: It is recommended to conduct the following practical exercises 1 Perform a SWOT analysis to evaluate the internal strengths and weaknesses, along with external opportunities and threats, of a minimum of two companies. 2 Conduct debates and discussions on strategic issues to encourage critical thinking and analysis. 3 Identify the key performance indicators (KPIs) of at least two companies 4 Conducting strategic planning exercises to develop strategic plans and assess their feasibility and effectiveness.",
+      "hours": 30,
+      "marks": 3,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": 2
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "INTRODUCTION TO STRATEGIC MANAGEMENT 1 Introduction to Strategy-overview of strategic management- meaning- characteristics -Types of strategies. 2 Strategic management process model 3 Concept of vision-meaning of mission-difference between vision & mission, , 4 Characteristics of good mission statements 5 Meaning of objectives and goals-Critical Success Factors (CSF)- Key Performance Indicators (KPI)-Key Result Areas (KRA) ANALYSING THE ENVIRONMENT 6 Meaning of external environment-External environmental analysis. 7 Macro environment and industry analysis 8 Porter’s Five Forces analysis-competitor analysis 9 Meaning of internal environment-SWOT Analysis-Resource based view of a firm. 10 Competitive advantage-core competence-characteristics of core competencies 11 Value chain analysis using Porter’s model: Primary and secondary activities. 12 Business Portfolio Analysis. IMPLEMENTATION,EVALUATION AND CONTROL OF STRATEGY 13 Strategy implementation-Resource allocation, leadership in strategic management-Strategy, structure and organization culture-strategies for managing change 14 Evaluation of strategy-use of Balanced Score Card, -Six Sigma process (concepts only), 15 Controls-premise- surveillance-implementation and strategic alert control RECENT DEVELOPMENTS IN STRATEGY 16 Blue ocean strategy-Difference between blue & red ocean strategies, - principles of blue ocean strategy-strategy canvas & value curves-four action framework 17 Business models: Meaning & components-new business models for internet economy-E-commerce business models and strategies-internet strategies for traditional business. 18 New business models for internet economy- -internet strategies for traditional business. 19 E-commerce business models and strategies 20 Sustainability and strategic management-Corporate social responsibility and sustainability-integrating social & environmental sustainability issues in strategic management. 21 Triple bottom line-people-planet-profits. Practicum: It is recommended to conduct the following practical exercises 1 Perform a SWOT analysis to evaluate the internal strengths and weaknesses, along with external opportunities and threats, of a minimum of two companies. 2 Conduct debates and discussions on strategic issues to encourage critical thinking and analysis. 3 Identify the key performance indicators (KPIs) of at least two companies 4 Conducting strategic planning exercises to develop strategic plans and assess their feasibility and effectiveness.",
+        "marks": 3
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Seminar Project Examinations",
+      "Project Assignment Case study",
+      "Project Exam Project",
+      "Case study Exam Project"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Hill,CharlesW.L.andR.Jones,Gareth,Strategicmanagement:Anintegratedapproach, Cengage",
+      "2. Wheelen, Thomas Land Hunger,DavidJ, Concepts in Strategic Management &Business Policy, Pearson",
+      "3. AzharKazmi, Strategic Management,Tata McGraw Hill",
+      "4. SrinivasanR,StrategicManagement:TheIndianContext,PrenticeHallofIndia",
+      "5. MasonCarpenter,GerardSanders,PrashantSalwan,ConceptsandCas esStrategic Management- A dynamic Perspective, Pearson Education, India",
+      "6. Glueck,W Fand Lavch,L.R Business policy and Strategic Management,Mc Graw Hill,New Delhi.",
+      "7. Gregory G. Dessand Alex Miller, Strategic Management, Mc Graw Hill,India",
+      "8. SrivastavaRM,StrategicManagement:Concepts,SkillsandPractices,PrenticeHallof India"
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 108,
+    "pdfPageEnd": 111,
+    "printedPageStart": 106,
+    "printedPageEnd": 109
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (3) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (30) + Open-ended hrs (0) = 30 != totalHours (75)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

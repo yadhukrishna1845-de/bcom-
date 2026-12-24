@@ -1,0 +1,258 @@
+{
+  "id": "uoc-2024-25__COM6EJ307-4",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ307(4)",
+  "normalizedCourseCode": "COM6EJ307(4)",
+  "printedCourseCode": "COM6EJ307 (4)",
+  "altMinorCode": null,
+  "officialCourseTitle": "OFFICE AUTOMATION TOOLS",
+  "titleComparison": {
+    "syllabusHeaderTitle": "OFFICE AUTOMATION TOOLS",
+    "structureCatalogTitle": "Office Automation Tools",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "printedTypeOfCourse": "Major- elective",
+  "specializationOrGroup": "COMPUTER APPLICATIONS",
+  "semester": 6,
+  "printedSemester": "VI",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": null,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details per week per week per week Hours | 4 4 - 60",
+    "moduleHoursSum": 30,
+    "openEndedHours": null
+  },
+  "prerequisites": "Students should have a fundamental understanding of how to operate a computer, including skills such as navigating through different operating systems Office Automation Tools is a specialized course designed to equip",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "students with the necessary skills and knowledge to efficiently utilize software applications that automate and streamline office tasks and processes.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Demonstrate basic understanding regarding office automation software like MS Word, Excel, etc.",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations Assignment"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Shows the skill to use office automation software",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project Exam"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Critically analyses and appreciates the concepts of AI and its applications",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment Project Exam"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "e",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "MS-Word",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "MS-Word: Word Basics - Starting word - Creating a new document - Opening pre existing document - The parts of a word window - Typing text - Selecting text - Deleting text -Undo - Redo – Repeat- Inserting text - Replacing text - Formatting text - Cut - Copy -Paste - Formatting Text and Documents - Auto format - Line spacing - Margins - Borders and Shading.",
+          "hours": 3,
+          "topics": [
+            "MS",
+            "Word: Word Basics",
+            "Starting word",
+            "Creating a new document",
+            "Opening pre existing document",
+            "The parts of a word window",
+            "Typing text",
+            "Selecting text",
+            "Deleting text",
+            "Undo",
+            "Redo",
+            "Repeat",
+            "Inserting text",
+            "Replacing text",
+            "Formatting text",
+            "Cut",
+            "Copy",
+            "Paste",
+            "Formatting Text and Documents",
+            "Auto format",
+            "Line spacing",
+            "Margins",
+            "Borders and Shading."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Headers and Footers: Definition - Creating basic headers and footers - Tables - Creating table - Adding, changing, deleting rows - Inserting, changing, deleting column - Graphics - Importing graphics - Clipart - Insert picture - Clip Art Gallery - Drawing objects - Text in drawing.",
+          "hours": 4,
+          "topics": [
+            "Headers and Footers: Definition",
+            "Creating basic headers and footers",
+            "Tables",
+            "Creating table",
+            "Adding, changing, deleting rows",
+            "Inserting, changing, deleting column",
+            "Graphics",
+            "Importing graphics",
+            "Clipart",
+            "Insert picture",
+            "Clip Art Gallery",
+            "Drawing objects",
+            "Text in drawing."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Templates: Template types - Using templates - Exploring templates - Modifying templates - Macros: Record in macros - Editing macros - Running a macro -",
+          "hours": 2,
+          "topics": [
+            "Templates: Template types",
+            "Using templates",
+            "Exploring templates",
+            "Modifying templates",
+            "Macros: Record in macros",
+            "Editing macros",
+            "Running a macro -"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Mail Merge: Mail Merge concept - Main document - Data sources - Merging data source and main document - Overview of word menu options - Word basic tool bar.",
+          "hours": 3,
+          "topics": [
+            "Mail Merge: Mail Merge concept",
+            "Main document",
+            "Data sources",
+            "Merging data source and main document",
+            "Overview of word menu options",
+            "Word basic tool bar."
+          ]
+        }
+      ],
+      "rawContent": "Unit 1: MS-Word: Word Basics - Starting word - Creating a new document - Opening pre existing document - The parts of a word window - Typing text - Selecting text - Deleting text -Undo - Redo – Repeat- Inserting text - Replacing text - Formatting text - Cut - Copy -Paste - Formatting Text and Documents - Auto format - Line spacing - Margins - Borders and Shading.\nUnit 2: Headers and Footers: Definition - Creating basic headers and footers - Tables - Creating table - Adding, changing, deleting rows - Inserting, changing, deleting column - Graphics - Importing graphics - Clipart - Insert picture - Clip Art Gallery - Drawing objects - Text in drawing.\nUnit 3: Templates: Template types - Using templates - Exploring templates - Modifying templates - Macros: Record in macros - Editing macros - Running a macro -\nUnit 4: Mail Merge: Mail Merge concept - Main document - Data sources - Merging data source and main document - Overview of word menu options - Word basic tool bar."
+    },
+    {
+      "moduleNo": "II",
+      "title": "MS EXCEL",
+      "hours": 18,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "MS EXCEL: Electronic Spreadsheet – Creating and rearranging worksheet - Structure of spreadsheet and its applications to accounting, finance, and marketing functions of business - Creating a dynamic / sensitive worksheet - Concept of absolute and relative cell",
+          "hours": 8,
+          "topics": [
+            "MS EXCEL: Electronic Spreadsheet",
+            "Creating and rearranging worksheet",
+            "Structure of spreadsheet and its applications to accounting, finance, and marketing functions of business",
+            "Creating a dynamic / sensitive worksheet",
+            "Concept of absolute and relative cell"
+          ]
+        }
+      ],
+      "rawContent": "Unit 5: MS EXCEL: Electronic Spreadsheet – Creating and rearranging worksheet - Structure of spreadsheet and its applications to accounting, finance, and marketing functions of business - Creating a dynamic / sensitive worksheet - Concept of absolute and relative cell"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": 70,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "e",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "MS-Word",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "MS EXCEL",
+        "marks": 20
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Assignment",
+      "Project Exam",
+      "Assignment Project Exam"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "6 Using built in functions – Mathematical, statistical and financial 10 functions – Conditional formatting –filters- Charts – Pivot table and pivot chart - Goal seeking and solver tools - Sharing data with other desktop applications - Strategies of creating error free worksheet. III Ms-Power Point 10 20 7 Ms-Power Point: Power point - Basics - Terminology - Getting started 10",
+      "- Views -Creating presentations - Using auto content wizard - Using blank presentation option -Using design template option - Adding slides Deleting a slide - Importing images from the outside world - Drawing in power point - Transition and build effects - Deleting a slide - Numbering a slide - Saving presentation - Closing IV The Internet and its Basic Concepts 8 15 8 The Internet and its Basic Concepts: Internet concept - History - 4 Development in India - Technological foundation of internet - Distributed computing - Client-server computing - Internet protocol suite - Application of distributed computing - - 9 Artificial Intelligence and Chat GPT- AI Technology- Application of 4 AI in Business -open AI Platforms – AI tools and prompting V OPEN ENDED 12 Prepare tutorial videos for office automation tools (MS-Word, MS Excel and MS PowerPoint) 12 Develop a mini-software using MS Excel for practical applications. Design various application forms and certificates using MS Word.",
+      "1. Ron Mansfield, Working in Microsoft office, Tata Me Graw Mill (2008)",
+      "2. Ed Bott, woody Leonard, Using Microsoft Office 2007, Pearson Education (2007)",
+      "3. R.K.Taxali, PC Software Made Simple.",
+      "4. Stephen L.Nelson , Office 2000 Complete Reference.",
+      "5. Joyce Cox ,Polly Orban, Quick course in Microsoft Office."
+    ],
+    "sectionHeading": "reference"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 153,
+    "pdfPageEnd": 155,
+    "printedPageStart": 151,
+    "printedPageEnd": 153
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (105) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (30) + Open-ended hrs (0) = 30 != totalHours (60)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

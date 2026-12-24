@@ -1,0 +1,554 @@
+[
+  {
+    "id": "q01",
+    "category": "Personal interests",
+    "weight": 1.3,
+    "question": "Which area of commerce feels most engaging when you study or read case stories?",
+    "options": [
+      {
+        "id": "q01_a",
+        "label": "Balancing books, statutory accounting, and corporate reporting",
+        "desc": "Financial statements, Tally, Ind AS, and closing ledgers",
+        "deptScores": { "accounting": 5, "auditing": 3, "taxation": 2 },
+        "roleBoosts": { "accountant": 4, "accounts-executive": 4, "bookkeeper-payroll": 3 },
+        "skills": ["Financial Accounting", "MS Excel"]
+      },
+      {
+        "id": "q01_b",
+        "label": "Banking systems, lending decisions, and investment portfolios",
+        "desc": "Credit checks, interest rates, insurance, and wealth planning",
+        "deptScores": { "banking": 5, "tech": 1, "government": 1 },
+        "roleBoosts": { "bank-po": 4, "credit-analyst": 4, "wealth-advisor": 4 },
+        "skills": ["Credit Appraisal", "Financial Markets"]
+      },
+      {
+        "id": "q01_c",
+        "label": "People management, brand growth, and running business operations",
+        "desc": "HR hiring, sales pitching, customer acquisition, and logistics",
+        "deptScores": { "corporate": 4, "hr-management": 4, "marketing-sales": 4, "logistics-scm": 3 },
+        "roleBoosts": { "hr-executive": 4, "bde": 4, "operations-executive": 4 },
+        "skills": ["Communication", "Operations"]
+      },
+      {
+        "id": "q01_d",
+        "label": "Public policy, government audits, and central banking exams",
+        "desc": "SSC CGL, CAG audit, RBI, and civil/PSU finance tracks",
+        "deptScores": { "government": 5, "auditing": 2, "taxation": 2 },
+        "roleBoosts": { "income-tax-inspector": 4, "assistant-audit-officer": 4, "rbi-officer": 4 },
+        "skills": ["Quantitative Aptitude", "Public Finance"]
+      },
+      {
+        "id": "q01_e",
+        "label": "Data dashboards, ERP systems, and digital commerce",
+        "desc": "Power BI, SQL, SAP FICO, FinTech, and financial modelling",
+        "deptScores": { "tech": 5, "accounting": 2 },
+        "roleBoosts": { "business-data-analyst": 4, "sap-fico-consultant": 4, "financial-data-analyst": 4 },
+        "skills": ["Data Analytics", "ERP & BI Tools"]
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "category": "Accounting knowledge",
+    "weight": 1.2,
+    "question": "How comfortable are you with double-entry journal rules, Trial Balances, and adjusting entries?",
+    "options": [
+      {
+        "id": "q02_a",
+        "label": "Very confident — I enjoy tracing debits, credits, and reconciliations",
+        "desc": "Strong foundation in Financial Accounting papers",
+        "deptScores": { "accounting": 5, "auditing": 4, "taxation": 3 },
+        "roleBoosts": { "accountant": 4, "junior-auditor": 4, "external-auditor": 4 },
+        "skills": ["Journal & Ledger", "Bank Reconciliation"]
+      },
+      {
+        "id": "q02_b",
+        "label": "Moderate — I understand basics and prefer using software or ratios",
+        "desc": "Prefer applying accounting numbers for business insights",
+        "deptScores": { "banking": 3, "tech": 3, "corporate": 3 },
+        "roleBoosts": { "financial-analyst": 3, "credit-analyst": 3, "sap-fico-consultant": 3 },
+        "skills": ["Ratio Analysis", "MS Excel"]
+      },
+      {
+        "id": "q02_c",
+        "label": "Basic — I prefer people-oriented, marketing, or operational work",
+        "desc": "Strength lies outside detailed ledger posting",
+        "deptScores": { "marketing-sales": 4, "hr-management": 4, "corporate": 3 },
+        "roleBoosts": { "digital-marketing-executive": 3, "talent-acquisition-specialist": 4, "sales-executive": 4 },
+        "skills": ["Stakeholder Communication", "Market Strategy"]
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "category": "Financial analysis",
+    "weight": 1.25,
+    "question": "When you look at a company's Profit & Loss statement and Balance Sheet, what interests you most?",
+    "options": [
+      {
+        "id": "q03_a",
+        "label": "Calculating margins, ROE, cash flows, and forecasting future performance",
+        "desc": "Valuation, FP&A, and investor analysis",
+        "deptScores": { "accounting": 4, "tech": 4, "banking": 3 },
+        "roleBoosts": { "financial-analyst": 5, "investment-analyst": 5, "financial-modeling-analyst": 5 },
+        "skills": ["Financial Modelling", "Ratio Analysis"]
+      },
+      {
+        "id": "q03_b",
+        "label": "Checking whether debt levels and cash flows are safe enough to lend",
+        "desc": "Creditworthiness, DSCR, FOIR, and risk control",
+        "deptScores": { "banking": 5, "tech": 2 },
+        "roleBoosts": { "credit-analyst": 5, "risk-analyst": 4, "bank-po": 3 },
+        "skills": ["Credit Risk", "Cash Flow Scrutiny"]
+      },
+      {
+        "id": "q03_c",
+        "label": "Breaking down unit costs, inventory holding cost, and waste",
+        "desc": "Cost sheets, break-even, and operational margins",
+        "deptScores": { "accounting": 3, "logistics-scm": 4, "corporate": 3 },
+        "roleBoosts": { "cost-accountant": 5, "supply-chain-analyst": 4, "operations-executive": 3 },
+        "skills": ["Costing", "Working Capital"]
+      },
+      {
+        "id": "q03_d",
+        "label": "Using statements mainly as background context for sales or HR strategy",
+        "desc": "Revenue targets, budgets, and team headcount planning",
+        "deptScores": { "marketing-sales": 3, "hr-management": 3, "corporate": 4 },
+        "roleBoosts": { "bde": 3, "hr-analyst": 3, "management-trainee": 4 },
+        "skills": ["Business Acumen", "Budget Planning"]
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "category": "Banking interests",
+    "weight": 1.1,
+    "question": "How appealing is a career in retail banking, lending, insurance, or wealth advisory?",
+    "options": [
+      {
+        "id": "q04_a",
+        "label": "Highly appealing — I want to grow inside a bank, NBFC, or wealth firm",
+        "desc": "Branch operations, HNI advisory, or credit underwriting",
+        "deptScores": { "banking": 5, "government": 2 },
+        "roleBoosts": { "bank-po": 4, "relationship-manager": 4, "wealth-advisor": 4, "banking-executive": 4 },
+        "skills": ["Banking Products", "KYC & AML"]
+      },
+      {
+        "id": "q04_b",
+        "label": "Interested specifically in risk, insurance pricing, or FinTech payments",
+        "desc": "Actuarial/underwriting logic and digital banking products",
+        "deptScores": { "banking": 3, "tech": 4 },
+        "roleBoosts": { "insurance-underwriter": 5, "insurance-advisor": 4, "fintech-associate": 4, "risk-analyst": 4 },
+        "skills": ["Risk Assessment", "FinTech Systems"]
+      },
+      {
+        "id": "q04_c",
+        "label": "Low interest — I prefer corporate, tax, audit, or tech roles",
+        "desc": "Not targeting bank branches or insurance",
+        "deptScores": { "accounting": 2, "taxation": 2, "tech": 2, "corporate": 2 },
+        "roleBoosts": {},
+        "skills": []
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "category": "Taxation interests",
+    "weight": 1.15,
+    "question": "What is your attitude toward GST rules, TDS sections, and Income Tax computations?",
+    "options": [
+      {
+        "id": "q05_a",
+        "label": "I enjoy decoding tax laws, ITC reconciliations, and saving tax legally",
+        "desc": "GSTR-1/3B/2B, Sec 115BAC, and tax compliance",
+        "deptScores": { "taxation": 5, "accounting": 3, "government": 2 },
+        "roleBoosts": { "tax-gst-executive": 5, "tax-consultant": 5, "gst-practitioner": 5, "tax-analyst": 5 },
+        "skills": ["GST Compliance", "Income Tax Act"]
+      },
+      {
+        "id": "q05_b",
+        "label": "I want tax enforcement authority in government service",
+        "desc": "CBDT Income Tax or State Commercial Tax department",
+        "deptScores": { "government": 5, "taxation": 3 },
+        "roleBoosts": { "income-tax-inspector": 5, "commercial-tax-officer": 5 },
+        "skills": ["Tax Investigation", "Statutory Law"]
+      },
+      {
+        "id": "q05_c",
+        "label": "I prefer basic awareness while focusing on analytics, HR, or marketing",
+        "desc": "Only handle tax indirectly",
+        "deptScores": { "tech": 2, "hr-management": 2, "marketing-sales": 2, "logistics-scm": 2 },
+        "roleBoosts": {},
+        "skills": []
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "category": "Auditing interests",
+    "weight": 1.15,
+    "question": "Do you enjoy spotting discrepancies, verifying documents, and checking whether rules were followed?",
+    "options": [
+      {
+        "id": "q06_a",
+        "label": "Yes — finding hidden errors and control gaps feels rewarding",
+        "desc": "Vouching, sampling, CARO, and internal controls",
+        "deptScores": { "auditing": 5, "accounting": 3, "government": 2 },
+        "roleBoosts": { "internal-auditor": 5, "external-auditor": 5, "junior-auditor": 5, "audit-assistant": 5, "assistant-audit-officer": 4 },
+        "skills": ["Vouching & Verification", "Internal Controls"]
+      },
+      {
+        "id": "q06_b",
+        "label": "Somewhat — useful for credit checks or operational quality audits",
+        "desc": "Compliance and process verification",
+        "deptScores": { "banking": 2, "corporate": 2, "logistics-scm": 2 },
+        "roleBoosts": { "credit-analyst": 2, "operations-executive": 3 },
+        "skills": ["Process Audit", "Compliance"]
+      },
+      {
+        "id": "q06_c",
+        "label": "No — I prefer creative growth, selling, or building products",
+        "desc": "Less drawn to compliance checklists",
+        "deptScores": { "marketing-sales": 3, "corporate": 2, "tech": 2 },
+        "roleBoosts": { "startup-founder": 3, "digital-marketing-executive": 3 },
+        "skills": ["Growth Strategy", "Creativity"]
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "category": "Marketing interests",
+    "weight": 1.15,
+    "question": "Which commercial growth activity sounds most exciting to you?",
+    "options": [
+      {
+        "id": "q07_a",
+        "label": "Running digital ad campaigns, measuring CTR/ROAS, and growing online sales",
+        "desc": "Google Ads, Meta, SEO, and marketplace funnels",
+        "deptScores": { "marketing-sales": 5, "tech": 4 },
+        "roleBoosts": { "digital-marketing-executive": 5, "marketing-analyst": 4, "ecommerce-ops-specialist": 4 },
+        "skills": ["Performance Marketing", "Campaign ROI"]
+      },
+      {
+        "id": "q07_b",
+        "label": "Pitching clients face-to-face, handling objections, and closing B2B deals",
+        "desc": "CRM pipeline, account growth, and negotiation",
+        "deptScores": { "marketing-sales": 4, "corporate": 4, "banking": 2 },
+        "roleBoosts": { "sales-executive": 5, "bde": 5, "relationship-manager": 4 },
+        "skills": ["B2B Negotiation", "CRM Pipeline"]
+      },
+      {
+        "id": "q07_c",
+        "label": "Designing a new venture from scratch and spotting customer gaps",
+        "desc": "Entrepreneurship, unit economics, and pitching",
+        "deptScores": { "corporate": 4, "marketing-sales": 3 },
+        "roleBoosts": { "startup-founder": 5, "bde": 3 },
+        "skills": ["Venture Building", "Unit Economics"]
+      },
+      {
+        "id": "q07_d",
+        "label": "None of these — I prefer finance, audit, tax, or back-end analytics",
+        "desc": "Non-sales specialist track",
+        "deptScores": { "accounting": 2, "auditing": 2, "taxation": 2, "government": 2 },
+        "roleBoosts": {},
+        "skills": []
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "category": "Management interests",
+    "weight": 1.15,
+    "question": "If placed inside a mid-sized company, which team would you enjoy coordinating?",
+    "options": [
+      {
+        "id": "q08_a",
+        "label": "People & HR — hiring talent, onboarding, payroll, and workplace culture",
+        "desc": "Interviews, ATS pipelines, PF/ESIC, and HR metrics",
+        "deptScores": { "hr-management": 5, "corporate": 3 },
+        "roleBoosts": { "hr-executive": 5, "talent-acquisition-specialist": 5, "hr-analyst": 4, "bookkeeper-payroll": 2 },
+        "skills": ["Talent Screening", "Payroll Compliance"]
+      },
+      {
+        "id": "q08_b",
+        "label": "Supply Chain & Logistics — inventory, procurement, and timely dispatches",
+        "desc": "EOQ, vendor quotes, warehouse SLAs, and freight",
+        "deptScores": { "logistics-scm": 5, "corporate": 3 },
+        "roleBoosts": { "supply-chain-coordinator": 5, "supply-chain-analyst": 5, "logistics-coordinator": 5, "procurement-executive": 5 },
+        "skills": ["Inventory Planning", "Vendor Negotiation"]
+      },
+      {
+        "id": "q08_c",
+        "label": "Business Operations & Management — cross-team SLAs and strategy execution",
+        "desc": "Process bottlenecks, MIS reporting, and leadership tracks",
+        "deptScores": { "corporate": 5 },
+        "roleBoosts": { "operations-executive": 5, "management-trainee": 5, "business-analyst": 4 },
+        "skills": ["Process Improvement", "Project Coordination"]
+      },
+      {
+        "id": "q08_d",
+        "label": "Finance & Audit Control — budgets, tax filings, and financial governance",
+        "desc": "CFO office or audit assurance",
+        "deptScores": { "accounting": 4, "auditing": 3, "taxation": 2 },
+        "roleBoosts": { "finance-manager": 4, "accountant": 3 },
+        "skills": ["Financial Governance", "Budgeting"]
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "category": "Technology interests",
+    "weight": 1.25,
+    "question": "How eager are you to learn modern software tools like SQL, Power BI, SAP FICO, or FinTech analytics?",
+    "options": [
+      {
+        "id": "q09_a",
+        "label": "Very eager — I want a tech-enabled commerce career",
+        "desc": "BI dashboards, ERP systems, automation, and analytics",
+        "deptScores": { "tech": 5, "marketing-sales": 2, "logistics-scm": 2 },
+        "roleBoosts": { "business-data-analyst": 5, "sap-fico-consultant": 5, "financial-data-analyst": 5, "fintech-associate": 5, "hr-analyst": 3 },
+        "skills": ["SQL & Power BI", "SAP FICO"]
+      },
+      {
+        "id": "q09_b",
+        "label": "Selective — Excel, Tally, GST portals, and e-commerce panels are enough",
+        "desc": "Practical business software without heavy coding",
+        "deptScores": { "accounting": 3, "taxation": 3, "corporate": 3, "banking": 2 },
+        "roleBoosts": { "accounts-executive": 3, "gst-practitioner": 3, "ecommerce-ops-specialist": 4 },
+        "skills": ["MS Excel", "TallyPrime"]
+      },
+      {
+        "id": "q09_c",
+        "label": "Prefer exam preparation, field advisory, or people interactions over software",
+        "desc": "Minimal software specialization",
+        "deptScores": { "government": 3, "banking": 2, "hr-management": 2 },
+        "roleBoosts": { "income-tax-inspector": 2, "sales-executive": 2 },
+        "skills": ["Interpersonal Skills", "Exam Aptitude"]
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "category": "Analytical thinking",
+    "weight": 1.2,
+    "question": "A retail business sees revenue rise 18% while net profit drops 6%. What is your natural first move?",
+    "options": [
+      {
+        "id": "q10_a",
+        "label": "Slice SKU-level dataset by region, discount, and COGS to pinpoint margin leakage",
+        "desc": "Data-driven root-cause investigation",
+        "deptScores": { "tech": 4, "accounting": 3, "marketing-sales": 2 },
+        "roleBoosts": { "business-data-analyst": 5, "financial-analyst": 4, "marketing-analyst": 4, "financial-data-analyst": 4 },
+        "skills": ["Root-Cause Analysis", "Variance Modeling"]
+      },
+      {
+        "id": "q10_b",
+        "label": "Audit expense vouchers, GST input mismatches, and vendor overbilling",
+        "desc": "Control & accounting verification",
+        "deptScores": { "auditing": 4, "accounting": 4, "taxation": 2 },
+        "roleBoosts": { "internal-auditor": 5, "junior-auditor": 4, "cost-accountant": 4 },
+        "skills": ["Audit Scrutiny", "Cost Control"]
+      },
+      {
+        "id": "q10_c",
+        "label": "Check warehouse stockouts, freight surcharges, and supplier defect rates",
+        "desc": "Supply chain & procurement lens",
+        "deptScores": { "logistics-scm": 5, "corporate": 3 },
+        "roleBoosts": { "supply-chain-analyst": 5, "procurement-executive": 4, "operations-executive": 4 },
+        "skills": ["Supply Chain Analytics", "Procurement"]
+      },
+      {
+        "id": "q10_d",
+        "label": "Review ad spend ROAS, sales discounting habits, and customer churn",
+        "desc": "Commercial & revenue quality lens",
+        "deptScores": { "marketing-sales": 4, "banking": 1 },
+        "roleBoosts": { "digital-marketing-executive": 4, "bde": 3, "business-analyst": 3 },
+        "skills": ["Unit Economics", "Funnel Analysis"]
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "category": "Communication skills",
+    "weight": 1.1,
+    "question": "Which communication style feels most natural to you?",
+    "options": [
+      {
+        "id": "q11_a",
+        "label": "Persuading clients, building rapport, and presenting ideas confidently",
+        "desc": "Client-facing pitches, interviews, and negotiations",
+        "deptScores": { "marketing-sales": 4, "banking": 4, "hr-management": 3, "corporate": 3 },
+        "roleBoosts": { "relationship-manager": 5, "bde": 5, "sales-executive": 5, "wealth-advisor": 4, "talent-acquisition-specialist": 4 },
+        "skills": ["Persuasion", "Client Advisory"]
+      },
+      {
+        "id": "q11_b",
+        "label": "Writing clear analytical reports, audit memos, and executive summaries",
+        "desc": "Structured written & boardroom clarity",
+        "deptScores": { "accounting": 3, "auditing": 4, "tech": 3, "government": 3 },
+        "roleBoosts": { "business-analyst": 4, "assistant-audit-officer": 4, "financial-analyst": 4, "risk-analyst": 4 },
+        "skills": ["Report Drafting", "Data Storytelling"]
+      },
+      {
+        "id": "q11_c",
+        "label": "Coordinating calmly across teams, vendors, and operational desks",
+        "desc": "Clear follow-ups, SLAs, and conflict resolution",
+        "deptScores": { "corporate": 4, "logistics-scm": 4, "hr-management": 3 },
+        "roleBoosts": { "operations-executive": 5, "logistics-coordinator": 4, "hr-executive": 4 },
+        "skills": ["Cross-Team Coordination", "Vendor Communication"]
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "category": "Problem-solving",
+    "weight": 1.15,
+    "question": "How do you prefer to solve complex business problems?",
+    "options": [
+      {
+        "id": "q12_a",
+        "label": "Apply statutory frameworks, standards, and compliance rules precisely",
+        "desc": "Rule-guided, structured problem solving",
+        "deptScores": { "taxation": 4, "auditing": 4, "government": 4, "accounting": 3 },
+        "roleBoosts": { "tax-consultant": 4, "external-auditor": 4, "commercial-tax-officer": 4, "rbi-officer": 3 },
+        "skills": ["Regulatory Interpretation", "Compliance"]
+      },
+      {
+        "id": "q12_b",
+        "label": "Build spreadsheet models and run sensitivity scenarios",
+        "desc": "Quantitative simulation and trade-offs",
+        "deptScores": { "tech": 4, "accounting": 4, "banking": 3 },
+        "roleBoosts": { "financial-modeling-analyst": 5, "risk-analyst": 4, "credit-analyst": 4 },
+        "skills": ["Sensitivity Modeling", "Quantitative Logic"]
+      },
+      {
+        "id": "q12_c",
+        "label": "Experiment fast, test with customers/suppliers, and iterate",
+        "desc": "Pragmatic, execution-first problem solving",
+        "deptScores": { "corporate": 4, "marketing-sales": 4, "logistics-scm": 3 },
+        "roleBoosts": { "startup-founder": 5, "ecommerce-ops-specialist": 4, "management-trainee": 4 },
+        "skills": ["Agile Execution", "Customer Discovery"]
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "category": "Preferred working environment",
+    "weight": 1.1,
+    "question": "What kind of workplace and daily rhythm suits you best?",
+    "options": [
+      {
+        "id": "q13_a",
+        "label": "Public-sector office, central bank, or statutory audit department",
+        "desc": "High stability, defined authority, and public service",
+        "deptScores": { "government": 5, "banking": 2 },
+        "roleBoosts": { "rbi-officer": 5, "psu-finance-trainee": 5, "junior-accounts-assistant": 5, "bank-po": 3 },
+        "skills": ["Public Sector Readiness", "Policy Awareness"]
+      },
+      {
+        "id": "q13_b",
+        "label": "Corporate finance team, Big 4, or CA/tax practice firm",
+        "desc": "Structured deadlines, month-end closes, and client engagements",
+        "deptScores": { "accounting": 4, "auditing": 4, "taxation": 4 },
+        "roleBoosts": { "accountant": 4, "junior-auditor": 4, "tax-analyst": 4, "finance-manager": 4 },
+        "skills": ["Month-End Close", "Client Documentation"]
+      },
+      {
+        "id": "q13_c",
+        "label": "Hybrid tech startup, consulting, or digital analytics team",
+        "desc": "Modern tools, fast sprints, and cross-functional teams",
+        "deptScores": { "tech": 5, "marketing-sales": 3, "hr-management": 2 },
+        "roleBoosts": { "business-data-analyst": 4, "fintech-associate": 4, "digital-marketing-executive": 4, "sap-fico-consultant": 4 },
+        "skills": ["Digital Collaboration", "Analytics"]
+      },
+      {
+        "id": "q13_d",
+        "label": "Field-active client visits, plant hubs, or business development",
+        "desc": "Dynamic movement between offices, hubs, and clients",
+        "deptScores": { "logistics-scm": 4, "marketing-sales": 3, "corporate": 3, "banking": 2 },
+        "roleBoosts": { "logistics-coordinator": 4, "sales-executive": 4, "relationship-manager": 4, "supply-chain-coordinator": 4 },
+        "skills": ["Field Coordination", "Client Meetings"]
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "category": "Career goals",
+    "weight": 1.25,
+    "question": "What is your top 3-year goal after graduating with a B.Com degree?",
+    "options": [
+      {
+        "id": "q14_a",
+        "label": "Crack a prestigious Government / PSU / Banking Officer exam",
+        "desc": "Willing to commit 6–14 months to competitive exam prep",
+        "deptScores": { "government": 5, "banking": 3 },
+        "roleBoosts": { "income-tax-inspector": 5, "assistant-audit-officer": 5, "rbi-officer": 5, "bank-po": 5, "commercial-tax-officer": 5 },
+        "skills": ["Competitive Exam Strategy", "Time Management"]
+      },
+      {
+        "id": "q14_b",
+        "label": "Pursue CA / CMA / ACCA / CFA while gaining finance or audit experience",
+        "desc": "Deep long-term specialization in finance, tax, or audit",
+        "deptScores": { "accounting": 5, "auditing": 4, "taxation": 4 },
+        "roleBoosts": { "financial-analyst": 4, "external-auditor": 4, "tax-consultant": 4, "cost-accountant": 4, "investment-analyst": 4 },
+        "skills": ["Professional Exams", "Technical Finance"]
+      },
+      {
+        "id": "q14_c",
+        "label": "Get hired quickly via short job-ready certifications (3–6 months)",
+        "desc": "Enter corporate, FinTech, analytics, HR, or marketing immediately",
+        "deptScores": { "tech": 4, "corporate": 4, "marketing-sales": 4, "hr-management": 4, "logistics-scm": 3 },
+        "roleBoosts": { "business-data-analyst": 4, "hr-executive": 4, "digital-marketing-executive": 4, "accounts-executive": 4, "operations-executive": 4 },
+        "skills": ["Job-Ready Tools", "Portfolio Projects"]
+      },
+      {
+        "id": "q14_d",
+        "label": "Build leadership experience for an MBA or start my own business",
+        "desc": "Broad commercial exposure across sales, ops, and finance",
+        "deptScores": { "corporate": 5, "marketing-sales": 3 },
+        "roleBoosts": { "management-trainee": 5, "startup-founder": 5, "business-analyst": 4, "bde": 4 },
+        "skills": ["Leadership", "Business Strategy"]
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "category": "Professional learning preferences",
+    "weight": 1.1,
+    "question": "How do you learn new professional skills fastest?",
+    "options": [
+      {
+        "id": "q15_a",
+        "label": "Solving realistic accounting vouchers, tax returns, and audit cases",
+        "desc": "Hands-on compliance and numerical accuracy",
+        "deptScores": { "accounting": 4, "taxation": 4, "auditing": 4 },
+        "roleBoosts": { "accountant": 3, "gst-practitioner": 4, "audit-assistant": 4 },
+        "skills": ["Practical Bookkeeping", "Tax Filing"]
+      },
+      {
+        "id": "q15_b",
+        "label": "Analyzing real datasets, charts, and spreadsheet models",
+        "desc": "Interactive KPI and valuation sandboxes",
+        "deptScores": { "tech": 5, "banking": 2 },
+        "roleBoosts": { "financial-data-analyst": 4, "business-data-analyst": 4, "financial-modeling-analyst": 4, "risk-analyst": 4 },
+        "skills": ["Data Modeling", "BI Visualization"]
+      },
+      {
+        "id": "q15_c",
+        "label": "Role-playing customer calls, interviews, and team negotiations",
+        "desc": "Scenario simulations and live feedback",
+        "deptScores": { "banking": 3, "hr-management": 4, "marketing-sales": 4, "corporate": 3 },
+        "roleBoosts": { "relationship-manager": 4, "hr-executive": 4, "sales-executive": 4, "insurance-advisor": 4 },
+        "skills": ["Scenario Handling", "Active Listening"]
+      },
+      {
+        "id": "q15_d",
+        "label": "Timed mock tests, structured syllabi, and daily current affairs drills",
+        "desc": "Disciplined exam-oriented preparation",
+        "deptScores": { "government": 5, "banking": 3 },
+        "roleBoosts": { "income-tax-inspector": 4, "junior-accounts-assistant": 4, "bank-clerk": 4, "psu-finance-trainee": 4 },
+        "skills": ["Speed & Accuracy", "Mock Testing"]
+      }
+    ]
+  }
+]

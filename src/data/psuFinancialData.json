@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "sourceLabel": "educational-simulation",
+    "disclaimer": "Educational PSU finance model inspired by power-sector operations (like NTPC). Synthetic figures only; not an official NTPC or Government of India financial report."
+  },
+  "enterprises": [
+    {
+      "id": "psu-power-easy",
+      "difficulty": "easy",
+      "name": "Bharati Power Generation Corp — Thermal Unit (Sample PSU Model)",
+      "fy": "FY 2025-26 (Educational Simulation)",
+      "installedCapacityMW": 2400,
+      "plfPct": 78.5,
+      "summary": {
+        "revenue": 1450,
+        "operatingExpenses": 1060,
+        "ebitda": 390,
+        "interestExpense": 85,
+        "capex": 320,
+        "totalDebt": 1400,
+        "netCashFlow": 115
+      },
+      "budgetItems": [
+        { "id": "b1", "line": "Generation Tariff Revenue", "nature": "revenue", "budget": 1400, "actual": 1450 },
+        { "id": "b2", "line": "Coal & Fuel Procurement Cost", "nature": "expense", "budget": 780, "actual": 825 },
+        { "id": "b3", "line": "Plant O&M Maintenance Cost", "nature": "expense", "budget": 240, "actual": 235 },
+        { "id": "b4", "line": "Solar Repowering Capex", "nature": "expense", "budget": 350, "actual": 320 }
+      ]
+    },
+    {
+      "id": "psu-power-med",
+      "difficulty": "medium",
+      "name": "Vindhya Clean Grid PSU Ltd (Sample PSU Model)",
+      "fy": "FY 2025-26 (Educational Simulation)",
+      "installedCapacityMW": 4000,
+      "plfPct": 74.2,
+      "summary": {
+        "revenue": 2280,
+        "operatingExpenses": 1710,
+        "ebitda": 570,
+        "interestExpense": 140,
+        "capex": 640,
+        "totalDebt": 2650,
+        "netCashFlow": -45
+      },
+      "budgetItems": [
+        { "id": "b1", "line": "Power Purchase Agreement Revenue", "nature": "revenue", "budget": 2400, "actual": 2280 },
+        { "id": "b2", "line": "Imported Fuel & Logistics", "nature": "expense", "budget": 1150, "actual": 1290 },
+        { "id": "b3", "line": "Employee & Administrative Cost", "nature": "expense", "budget": 430, "actual": 420 },
+        { "id": "b4", "line": "FGD Environmental Retrofit Capex", "nature": "expense", "budget": 520, "actual": 640 }
+      ]
+    },
+    {
+      "id": "psu-power-hard",
+      "difficulty": "hard",
+      "name": "Surya Grid & Hydro PSU Enterprise (Sample PSU Model)",
+      "fy": "FY 2025-26 (Educational Simulation)",
+      "installedCapacityMW": 6200,
+      "plfPct": 81.0,
+      "summary": {
+        "revenue": 3620,
+        "operatingExpenses": 2610,
+        "ebitda": 1010,
+        "interestExpense": 210,
+        "capex": 980,
+        "totalDebt": 4100,
+        "netCashFlow": 260
+      },
+      "budgetItems": [
+        { "id": "b1", "line": "Regulated Capacity & Energy Sales", "nature": "revenue", "budget": 3500, "actual": 3620 },
+        { "id": "b2", "line": "Primary Fuel & Transmission Wheeling", "nature": "expense", "budget": 1820, "actual": 1890 },
+        { "id": "b3", "line": "Routine Turbine Overhaul Cost", "nature": "expense", "budget": 750, "actual": 720 },
+        { "id": "b4", "line": "Pumped Storage Capex Outlay", "nature": "expense", "budget": 900, "actual": 980 }
+      ],
+      "trendYears": [
+        { "year": "FY24", "revenue": 3100, "opex": 2290, "operatingMarginPct": 26.1 },
+        { "year": "FY25", "revenue": 3380, "opex": 2460, "operatingMarginPct": 27.2 },
+        { "year": "FY26", "revenue": 3620, "opex": 2610, "operatingMarginPct": 27.9 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "uoc-2024-25__COM2FM106-2",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2FM106(2)",
+  "normalizedCourseCode": "COM2FM106(2)",
+  "printedCourseCode": "COM2FM106 (2)",
+  "altMinorCode": null,
+  "officialCourseTitle": "EVENT MANAGEMENT",
+  "titleComparison": {
+    "syllabusHeaderTitle": "EVENT MANAGEMENT",
+    "structureCatalogTitle": "Event Management",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MDC",
+  "courseCategoryLabel": "Multi-Disciplinary Course (MDC)",
+  "printedTypeOfCourse": "Multi Disciplinary Course",
+  "specializationOrGroup": null,
+  "semester": 2,
+  "printedSemester": "II",
+  "academicLevel": "100 - 199",
+  "credits": 3,
+  "teachingHours": {
+    "lecturePerWeek": 3,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 3 3 - - 45",
+    "moduleHoursSum": 36,
+    "openEndedHours": 9
+  },
+  "prerequisites": "A basic understanding of various aspects of management",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course familiarises the students about the basic principles and practices of event management.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U Ap",
+      "knowledgeCategory": "C P",
+      "evaluationTools": "Quiz/ Assignment/ Seminar Examination Quiz/"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Assignment/ Seminar/ Examination Project"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Events 1 Meaning and of definition of events 2 Characteristics and advantages of events 3 Broad classification of events 4 Essential Qualities and Skills required for Event Manager 5 Role of an Event Manager 6 Five Cs of event management 7 Event management as a career",
+      "hours": 8,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Concept and Design of events 8 Developing Event Concept 9 Analyzing the event concept 10 Designing the event 11 Logistics of event concept",
+      "hours": 9,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Staging an Event 12 Choosing an event site 13 Developing theme 14 Conducting rehearsals 15 Providing services 16 Arranging catering 17 Managing the environment",
+      "hours": 11,
+      "marks": 14,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Event close-down and evaluation 18 Closedown 19 Event evaluation 20 Sources of information for evaluation of event 21 Event divestment and legacies",
+      "hours": 8,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module-MICE in India",
+      "hours": 9,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "Components ,significance and role of MICE MICE Destinations in India Current scenario of MICE In India"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module-MICE in India",
+      "hours": 9,
+      "content": "Components ,significance and role of MICE MICE Destinations in India Current scenario of MICE In India"
+    },
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 25,
+    "externalMarks": 50,
+    "totalMarks": 75,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Introduction to Events 1 Meaning and of definition of events 2 Characteristics and advantages of events 3 Broad classification of events 4 Essential Qualities and Skills required for Event Manager 5 Role of an Event Manager 6 Five Cs of event management 7 Event management as a career",
+        "marks": 12
+      },
+      {
+        "moduleNo": "II",
+        "title": "Concept and Design of events 8 Developing Event Concept 9 Analyzing the event concept 10 Designing the event 11 Logistics of event concept",
+        "marks": 12
+      },
+      {
+        "moduleNo": "III",
+        "title": "Staging an Event 12 Choosing an event site 13 Developing theme 14 Conducting rehearsals 15 Providing services 16 Arranging catering 17 Managing the environment",
+        "marks": 14
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Event close-down and evaluation 18 Closedown 19 Event evaluation 20 Sources of information for evaluation of event 21 Event divestment and legacies",
+        "marks": 12
+      }
+    ],
+    "coEvaluationTools": [
+      "Quiz/ Assignment/ Seminar Examination Quiz/",
+      "Assignment/ Seminar/ Examination Project"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (25 internal + 50 external = 75 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Hoyle, L.H., CAE and CMP, (2013). Event Marketing. India: Wiley India Pvt Ltd. • Natalie Johnson (2014). Event Planning Tips: The Straight Scoop on How to Run a Successful Event (Event Planning, Event Planning Book, Event Planning Business) Kindle Edition.",
+      "2. Robincon, P., Wale, D. & Dickson, G. (2010). Events Management ‘Ed’. London : CABI",
+      "3. Saurav Mittal (2017). Event Management: Ultimate Guide To Successful Meetings, Corporate Events, Conferences, Management & Marketing For Successful Events: Become an event planning pro & create a successful event series. Kindle Edition."
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 361,
+    "pdfPageEnd": 363,
+    "printedPageStart": 359,
+    "printedPageEnd": 361
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

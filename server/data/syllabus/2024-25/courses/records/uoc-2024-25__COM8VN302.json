@@ -1,0 +1,136 @@
+{
+  "id": "uoc-2024-25__COM8VN302",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8VN302",
+  "normalizedCourseCode": "COM8VN302",
+  "printedCourseCode": "COM8VN302",
+  "altMinorCode": null,
+  "officialCourseTitle": "Tourism Marketing",
+  "titleComparison": {
+    "syllabusHeaderTitle": "Tourism Marketing",
+    "structureCatalogTitle": "Tourism Marketing",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "VOCATIONAL_MINOR",
+  "courseCategoryLabel": "Vocational Minor",
+  "printedTypeOfCourse": "Minor",
+  "specializationOrGroup": "Group F: TOURISM MANAGEMENT / F2: HOSPITALITY MANAGEMENT",
+  "semester": 8,
+  "printedSemester": "VIII",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 4,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - 60",
+    "moduleHoursSum": null,
+    "openEndedHours": null
+  },
+  "prerequisites": null,
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course provides a comprehensive understanding of tourism marketing, including the concepts and definitions, characteristics of tourism products, consumer behavior, market segmentation, pricing strategies, and distribution channels essential for effective tourism management.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "",
+      "cognitiveLevel": "U An",
+      "knowledgeCategory": "C Instructor-created exams/seminar/assignment P Seminar/Presentation/",
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "examination p Course project",
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "",
+      "cognitiveLevel": null,
+      "knowledgeCategory": "Case analysis",
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "e Introduction to Tourism Marketing 1. Tourism Marketing: Concept and Definition- Definition of Tourism Marketing-Scope and Importance of Tourism Marketing- Evolution of Tourism Marketing 2. Tourism Product: Concept and Definition- Definition of Tourism Product- Components of Tourism Products- Differentiating Tourism Products from Other Products 3. Characteristics of Tourism Products 4. Tourism as a Service-Understanding Tourism as a Service Industry-Service Quality in Tourism 5. Role of Marketing in Tourism-Marketing Strategies in Tourism- Digital Marketing in Tourism-Role of Social Media in Tourism Marketing Tourist Consumer Behaviour 6. Introduction to Tourist Consumer Behaviour- Definition and Importance- Factors Influencing Tourist Behaviour 7. Needs of a Tourist- Maslow’s Hierarchy of Needs Applied to Tourism-Psychological and Social Needs 8. Risks Involved in Travel Purchase-Types of Risks (Financial, Physical, Performance, Social)-Risk Mitigation Strategies 9. Travel Consumer Journey- Stages of the Consumer Journey- Pre-Travel, Travel, and Post-Travel Stages 10. Tourist Decision Making Process 11. Motivators and Deterrents for Tourists- Motivational Fac- tors (Push and Pull Factors)-Deterrents (Barriers to Travel) Market Segmentation and Target Marketing 12. Introduction to Market Segmentation and Target Mar- keting-Definition and Importance-Market Segmentation Process 13. Segmentation in Tourism-Types of Market Segmentation (Geographic, Demographic, Psychographic, Behavioral)-Impor- tance of Segmentation in Tourism 14. Segmentation and Targeting Approaches in Tourism-Cri- teria for Effective Segmentation-Target Market Selection- Posi- tioning Strategies in Tourism 15. Segmentation Factors Tourism Pricing and Distribution Channels 16. Pricing in Tourism: Meaning and Definition- Definition of Pricing-Pricing in the Context of Tourism 17. Objectives of Pricing-Revenue Maximization-Market Penetra- tion-Market Skimming-Competitive Pricing 18. Factors Influencing Pricing 19. Methods of Pricing-Cost-Based Pricing-Value-Based Pricing- Competition-Based Pricing 20. Pricing Strategies-Differential Pricing-Dynamic Pricing-Psy- chological Pricing-Discount and Allowance Pricing 21. Distribution Channels: Definition, Nature, and Impor- tance-Definition of Distribution Channels- Nature of Tourism Distribution Channels- Importance of Distribution Channels in Tourism",
+      "hours": null,
+      "marks": null,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": null,
+      "marks": 12,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "Emerging trends in tourism marketing"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": null,
+      "content": "Emerging trends in tourism marketing"
+    },
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "e Introduction to Tourism Marketing 1. Tourism Marketing: Concept and Definition- Definition of Tourism Marketing-Scope and Importance of Tourism Marketing- Evolution of Tourism Marketing 2. Tourism Product: Concept and Definition- Definition of Tourism Product- Components of Tourism Products- Differentiating Tourism Products from Other Products 3. Characteristics of Tourism Products 4. Tourism as a Service-Understanding Tourism as a Service Industry-Service Quality in Tourism 5. Role of Marketing in Tourism-Marketing Strategies in Tourism- Digital Marketing in Tourism-Role of Social Media in Tourism Marketing Tourist Consumer Behaviour 6. Introduction to Tourist Consumer Behaviour- Definition and Importance- Factors Influencing Tourist Behaviour 7. Needs of a Tourist- Maslow’s Hierarchy of Needs Applied to Tourism-Psychological and Social Needs 8. Risks Involved in Travel Purchase-Types of Risks (Financial, Physical, Performance, Social)-Risk Mitigation Strategies 9. Travel Consumer Journey- Stages of the Consumer Journey- Pre-Travel, Travel, and Post-Travel Stages 10. Tourist Decision Making Process 11. Motivators and Deterrents for Tourists- Motivational Fac- tors (Push and Pull Factors)-Deterrents (Barriers to Travel) Market Segmentation and Target Marketing 12. Introduction to Market Segmentation and Target Mar- keting-Definition and Importance-Market Segmentation Process 13. Segmentation in Tourism-Types of Market Segmentation (Geographic, Demographic, Psychographic, Behavioral)-Impor- tance of Segmentation in Tourism 14. Segmentation and Targeting Approaches in Tourism-Cri- teria for Effective Segmentation-Target Market Selection- Posi- tioning Strategies in Tourism 15. Segmentation Factors Tourism Pricing and Distribution Channels 16. Pricing in Tourism: Meaning and Definition- Definition of Pricing-Pricing in the Context of Tourism 17. Objectives of Pricing-Revenue Maximization-Market Penetra- tion-Market Skimming-Competitive Pricing 18. Factors Influencing Pricing 19. Methods of Pricing-Cost-Based Pricing-Value-Based Pricing- Competition-Based Pricing 20. Pricing Strategies-Differential Pricing-Dynamic Pricing-Psy- chological Pricing-Discount and Allowance Pricing 21. Distribution Channels: Definition, Nature, and Impor- tance-Definition of Distribution Channels- Nature of Tourism Distribution Channels- Importance of Distribution Channels in Tourism",
+        "marks": null
+      }
+    ],
+    "coEvaluationTools": [],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Marketing for Hospitality and Tourism\" by Philip Kotler, John T. Bowen, and James C. Makens",
+      "2. Tourism: Principles and Practices\" by Sampad Kumar Swain and Jitendra Mohan Mishra -by Oxford University Press"
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 328,
+    "pdfPageEnd": 330,
+    "printedPageStart": 326,
+    "printedPageEnd": 328
+  },
+  "extractionQuality": {
+    "status": "complete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

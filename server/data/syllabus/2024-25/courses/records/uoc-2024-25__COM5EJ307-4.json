@@ -1,0 +1,209 @@
+{
+  "id": "uoc-2024-25__COM5EJ307-4",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ307(4)",
+  "normalizedCourseCode": "COM5EJ307(4)",
+  "printedCourseCode": "COM5EJ307(4)",
+  "altMinorCode": null,
+  "officialCourseTitle": "COMPUTER APPLICATIONS IN BUSINESS",
+  "titleComparison": {
+    "syllabusHeaderTitle": "COMPUTER APPLICATIONS IN BUSINESS",
+    "structureCatalogTitle": "Computer Applications in Business",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "printedTypeOfCourse": "Major elective",
+  "specializationOrGroup": "COMPUTER APPLICATIONS",
+  "semester": 5,
+  "printedSemester": "V",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": null,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details per week per week per week Hours | 4 4 - 60",
+    "moduleHoursSum": 48,
+    "openEndedHours": 12
+  },
+  "prerequisites": "Students should have a fundamental understanding of how to operate a computer, navigate through different operating systems Computer Applications in Business is a comprehensive course designed Course to equip students with the necessary skills and knowledge to effectively Summary utilize computer technology in various business settings.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Demonstrate a basic understanding regarding Computer Applications in Business",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Examinations Assignment Seminar"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Shows the skill to create web sites using HTML Critically analyses and",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Project"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "appreciates the concepts of e-commerce and digital payment systems and the need for digital security",
+      "cognitiveLevel": "E",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Examinations Assignment Project"
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "e",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Computer systems 1 Computer Systems and web sites: Computer Network-Types of networks, LAN, WAN, MAN, PAN, BAN, SAN & CAN. 2 Business and web sites – introduction to web design – concepts – principles involved in developing a website - golden rules of web designing-page design-home page-web standards-Role of websites in a business",
+      "hours": 15,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "HTML 3 Elements of HTML- Basic structure of an HTML Document-creating an HTML Document-HTMLTags-working with text-working with Lists, Tables, Hyperlinks, images and multimedia- Cascading Style Sheet 4 Web publishing or hosting-creating the website-saving the site- working on the web site-themes-website for business growth",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "E-Commerce & Digital payments 5 E-Commerce, Business Models - B2B, B2C, B2G, C2C &B2E– Requirements of e-commerce website – Modes of delivery 6 Digital payments: USSD,NUUP,AEPS,UPI,Debitcard,Creditcard,pre- paidcards,InternetBanking,Mobilebanking,e-wallets– POSTerminals,M-POS,V-POS.",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Digital Security 7 SecuritythreatsinInternet&e-Commerce,Virus&Trojanhorses,Phishing, Hacking, Spyware-Security Measures, Antivirus, Firewall, Encryption 8 Bio-metrics–Precautions while using Internet & e-payments – IT Act, Major Provisions of IT Act.",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "Practical applications using HTML - Web designing – Developing business websites using HTML"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 12,
+      "content": "Practical applications using HTML - Web designing – Developing business websites using HTML"
+    },
+    "practicumMentions": [],
+    "activities": [
+      "Module V (Open-Ended): Practical applications using HTML - Web designing – Developing business websites using HTML"
+    ],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": 70,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "e",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "Computer systems 1 Computer Systems and web sites: Computer Network-Types of networks, LAN, WAN, MAN, PAN, BAN, SAN & CAN. 2 Business and web sites – introduction to web design – concepts – principles involved in developing a website - golden rules of web designing-page design-home page-web standards-Role of websites in a business",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "HTML 3 Elements of HTML- Basic structure of an HTML Document-creating an HTML Document-HTMLTags-working with text-working with Lists, Tables, Hyperlinks, images and multimedia- Cascading Style Sheet 4 Web publishing or hosting-creating the website-saving the site- working on the web site-themes-website for business growth",
+        "marks": 20
+      },
+      {
+        "moduleNo": "III",
+        "title": "E-Commerce & Digital payments 5 E-Commerce, Business Models - B2B, B2C, B2G, C2C &B2E– Requirements of e-commerce website – Modes of delivery 6 Digital payments: USSD,NUUP,AEPS,UPI,Debitcard,Creditcard,pre- paidcards,InternetBanking,Mobilebanking,e-wallets– POSTerminals,M-POS,V-POS.",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Digital Security 7 SecuritythreatsinInternet&e-Commerce,Virus&Trojanhorses,Phishing, Hacking, Spyware-Security Measures, Antivirus, Firewall, Encryption 8 Bio-metrics–Precautions while using Internet & e-payments – IT Act, Major Provisions of IT Act.",
+        "marks": 15
+      }
+    ],
+    "coEvaluationTools": [
+      "Examinations Assignment Seminar",
+      "Project",
+      "Examinations Assignment Project"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1. Rajaraman , Introduction to Information Technology, PHI",
+      "2. Jennifer Niederst Robbins, ―Learning web design:A beginner‘s Guide to HTML,CSS,Java script.and web Graphics‖ ,O‘ Reilly Media,Inc",
+      "3. John Duckett, ―HTML and CSS Design and build websites‖,John Wiley&Sons",
+      "4. Rajaraman , Fundamentals of Computers 4/E, PHI",
+      "5. PTSJ Joseph, E-Commerce: An Indian perspective, PHI",
+      "6. Ananya Misra, E-Commerce, B.K Publications Pvt.Ltd.",
+      "7. P. Mohan , Fundamentals of Computers, Himalaya Publishing House",
+      "8. Dennis P. Curtin , Information Technology, McGraw Hill Internationa"
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 149,
+    "pdfPageEnd": 151,
+    "printedPageStart": 147,
+    "printedPageEnd": 149
+  },
+  "extractionQuality": {
+    "status": "partial",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)",
+      "courseSummary"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (140) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

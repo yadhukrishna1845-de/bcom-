@@ -1,0 +1,164 @@
+{
+  "metadata": {
+    "verifiedDate": "2026-12-15",
+    "note": "Official exam patterns for SSC CGL Tier 1, RRB NTPC CBT 1, and RBI Assistant Prelims match official authority notifications checked 2026-12-15. Practice sprints use original questions and apply each exam's exact per-question positive and negative marking rules. State PSC configs are editable sample patterns."
+  },
+  "exams": [
+    {
+      "id": "ssc-cgl-t1",
+      "category": "SSC CGL",
+      "name": "SSC CGL — Tier I",
+      "authority": "Staff Selection Commission (ssc.gov.in)",
+      "stage": "Tier I (CBT Screening)",
+      "version": "2026-v1",
+      "effectiveDate": "2026-01-01",
+      "officialQuestions": 100,
+      "officialTotalMarks": 200,
+      "officialDurationMinutes": 60,
+      "practiceSprintMinutes": 15,
+      "positiveMarks": 2,
+      "negativeMarks": 0.5,
+      "unattemptedMarks": 0,
+      "sectionalTiming": false,
+      "sections": [
+        { "subject": "Reasoning", "officialQuestions": 25, "officialMarks": 50 },
+        { "subject": "General Awareness", "officialQuestions": 25, "officialMarks": 50 },
+        { "subject": "Quantitative Aptitude", "officialQuestions": 25, "officialMarks": 50 },
+        { "subject": "English", "officialQuestions": 25, "officialMarks": 50 }
+      ],
+      "verificationStatus": "official-source",
+      "sourceReference": "https://ssc.gov.in"
+    },
+    {
+      "id": "rrb-ntpc-cbt1",
+      "category": "RRB NTPC",
+      "name": "RRB NTPC — CBT 1",
+      "authority": "Railway Recruitment Boards (rrbcdg.gov.in)",
+      "stage": "CBT Stage 1 (Screening)",
+      "version": "2026-v1",
+      "effectiveDate": "2026-01-01",
+      "officialQuestions": 100,
+      "officialTotalMarks": 100,
+      "officialDurationMinutes": 90,
+      "practiceSprintMinutes": 20,
+      "positiveMarks": 1,
+      "negativeMarks": 0.33,
+      "unattemptedMarks": 0,
+      "sectionalTiming": false,
+      "sections": [
+        { "subject": "General Awareness", "officialQuestions": 40, "officialMarks": 40 },
+        { "subject": "Quantitative Aptitude", "officialQuestions": 30, "officialMarks": 30 },
+        { "subject": "Reasoning", "officialQuestions": 30, "officialMarks": 30 }
+      ],
+      "verificationStatus": "official-source",
+      "sourceReference": "https://www.rrbcdg.gov.in"
+    },
+    {
+      "id": "rbi-asst-prelims",
+      "category": "RBI",
+      "name": "RBI Assistant — Prelims",
+      "authority": "Reserve Bank of India (rbi.org.in)",
+      "stage": "Preliminary Exam (Sectional Timing)",
+      "version": "2026-v1",
+      "effectiveDate": "2026-01-01",
+      "officialQuestions": 100,
+      "officialTotalMarks": 100,
+      "officialDurationMinutes": 60,
+      "practiceSprintMinutes": 15,
+      "positiveMarks": 1,
+      "negativeMarks": 0.25,
+      "unattemptedMarks": 0,
+      "sectionalTiming": true,
+      "sections": [
+        { "subject": "English", "officialQuestions": 30, "officialMarks": 30, "minutes": 20 },
+        { "subject": "Quantitative Aptitude", "officialQuestions": 35, "officialMarks": 35, "minutes": 20 },
+        { "subject": "Reasoning", "officialQuestions": 35, "officialMarks": 35, "minutes": 20 }
+      ],
+      "verificationStatus": "official-source",
+      "sourceReference": "https://www.rbi.org.in"
+    },
+    {
+      "id": "kerala-psc-degree",
+      "category": "State PSC",
+      "stateName": "Kerala PSC",
+      "name": "State PSC — Kerala Degree Level Prelims (Sample Config)",
+      "authority": "Kerala Public Service Commission (Sample Model)",
+      "stage": "Preliminary OMR/CBT Model",
+      "version": "sample-2026",
+      "effectiveDate": "2026-01-01",
+      "officialQuestions": 100,
+      "officialTotalMarks": 100,
+      "officialDurationMinutes": 75,
+      "practiceSprintMinutes": 15,
+      "positiveMarks": 1,
+      "negativeMarks": 0.33,
+      "unattemptedMarks": 0,
+      "sectionalTiming": false,
+      "sections": [
+        { "subject": "General Awareness", "officialQuestions": 60, "officialMarks": 60 },
+        { "subject": "Quantitative Aptitude", "officialQuestions": 20, "officialMarks": 20 },
+        { "subject": "Reasoning", "officialQuestions": 10, "officialMarks": 10 },
+        { "subject": "English", "officialQuestions": 10, "officialMarks": 10 }
+      ],
+      "verificationStatus": "sample-data",
+      "sourceReference": "Check live Kerala PSC notification syllabus before exam"
+    },
+    {
+      "id": "uppsc-pcs-sample",
+      "category": "State PSC",
+      "stateName": "UPPSC / State Civil",
+      "name": "State PSC — UPPSC GS Paper I (Sample Config)",
+      "authority": "State Public Service Commission (Sample Model)",
+      "stage": "Prelims GS Model",
+      "version": "sample-2026",
+      "effectiveDate": "2026-01-01",
+      "officialQuestions": 150,
+      "officialTotalMarks": 200,
+      "officialDurationMinutes": 120,
+      "practiceSprintMinutes": 15,
+      "positiveMarks": 1.33,
+      "negativeMarks": 0.44,
+      "unattemptedMarks": 0,
+      "sectionalTiming": false,
+      "sections": [
+        { "subject": "General Awareness", "officialQuestions": 120, "officialMarks": 160 },
+        { "subject": "Quantitative Aptitude", "officialQuestions": 15, "officialMarks": 20 },
+        { "subject": "Reasoning", "officialQuestions": 15, "officialMarks": 20 }
+      ],
+      "verificationStatus": "sample-data",
+      "sourceReference": "Verify official state PSC gazette notification"
+    }
+  ],
+  "questions": [
+    { "id": "MQ-01", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims", "kerala-psc-degree", "uppsc-pcs-sample"], "subject": "Quantitative Aptitude", "topic": "Percentage", "difficulty": "easy", "question": "If the price of an accounting textbook increases by 20% from ₹500 and then falls by 10%, what is the net price?", "options": ["₹540", "₹550", "₹560", "₹520"], "correctIndex": 0, "explanation": "500 × 1.20 = 600; 600 × 0.90 = ₹540.", "sourceLabel": "sample-data" },
+    { "id": "MQ-02", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims", "kerala-psc-degree"], "subject": "Quantitative Aptitude", "topic": "Profit and Loss", "difficulty": "easy", "question": "A trader buys goods for ₹2,400 and sells them at a 25% profit on cost. What is the selling price?", "options": ["₹2,800", "₹3,000", "₹3,100", "₹2,900"], "correctIndex": 1, "explanation": "2,400 + (25% of 2,400 = 600) = ₹3,000.", "sourceLabel": "sample-data" },
+    { "id": "MQ-03", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims", "uppsc-pcs-sample"], "subject": "Quantitative Aptitude", "topic": "Ratio and Proportion", "difficulty": "easy", "question": "Two partners share profits in the ratio 3:5. If total profit is ₹48,000, what is the larger share?", "options": ["₹18,000", "₹24,000", "₹30,000", "₹32,000"], "correctIndex": 2, "explanation": "5 / (3 + 5) × 48,000 = 5 × 6,000 = ₹30,000.", "sourceLabel": "sample-data" },
+    { "id": "MQ-04", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims", "kerala-psc-degree"], "subject": "Quantitative Aptitude", "topic": "Average", "difficulty": "medium", "question": "Average monthly expenses for Jan–Apr were ₹12,000. May expense was ₹17,000. What is the 5-month average?", "options": ["₹12,500", "₹13,000", "₹13,500", "₹14,000"], "correctIndex": 1, "explanation": "(12,000 × 4 + 17,000) / 5 = 65,000 / 5 = ₹13,000.", "sourceLabel": "sample-data" },
+    { "id": "MQ-05", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims", "uppsc-pcs-sample"], "subject": "Quantitative Aptitude", "topic": "Time and Work", "difficulty": "medium", "question": "A finishes an audit in 12 days and B in 24 days. Together, how many days do they take?", "options": ["6 days", "8 days", "9 days", "10 days"], "correctIndex": 1, "explanation": "Combined rate = 1/12 + 1/24 = 3/24 = 1/8 per day -> 8 days.", "sourceLabel": "sample-data" },
+    { "id": "MQ-06", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims", "kerala-psc-degree"], "subject": "Quantitative Aptitude", "topic": "Simple and Compound Interest", "difficulty": "medium", "question": "What is the Compound Interest on ₹10,000 for 2 years at 10% p.a. compounded annually?", "options": ["₹2,000", "₹2,100", "₹2,200", "₹1,900"], "correctIndex": 1, "explanation": "10,000 × (1.1)^2 - 10,000 = 12,100 - 10,000 = ₹2,100.", "sourceLabel": "sample-data" },
+    { "id": "MQ-07", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims"], "subject": "Quantitative Aptitude", "topic": "Speed, Time and Distance", "difficulty": "medium", "question": "A cargo train 200 m long passes a signal pole in 10 seconds. What is its speed in km/h?", "options": ["54 km/h", "60 km/h", "72 km/h", "80 km/h"], "correctIndex": 2, "explanation": "Speed = 200/10 = 20 m/s = 20 × 18/5 = 72 km/h.", "sourceLabel": "sample-data" },
+    { "id": "MQ-08", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims", "uppsc-pcs-sample"], "subject": "Quantitative Aptitude", "topic": "Data Interpretation", "difficulty": "hard", "question": "Company revenue rose from ₹40 Cr in FY24 to ₹52 Cr in FY25 while costs stayed ₹32 Cr. By what percentage did gross profit increase?", "options": ["100%", "150%", "120%", "80%"], "correctIndex": 1, "explanation": "FY24 profit = 40 - 32 = 8 Cr; FY25 profit = 52 - 32 = 20 Cr. Increase = (12/8) × 100 = 150%.", "sourceLabel": "sample-data" },
+
+    { "id": "MQ-09", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims", "kerala-psc-degree", "uppsc-pcs-sample"], "subject": "Reasoning", "topic": "Number Series", "difficulty": "easy", "question": "Find the missing term: 4, 9, 19, 39, 79, ?", "options": ["149", "159", "169", "139"], "correctIndex": 1, "explanation": "Pattern: ×2 + 1 -> 79 × 2 + 1 = 159.", "sourceLabel": "sample-data" },
+    { "id": "MQ-10", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims", "kerala-psc-degree"], "subject": "Reasoning", "topic": "Coding and Decoding", "difficulty": "easy", "question": "If BANK is coded as CBOL (each letter +1), how is AUDIT coded?", "options": ["BVEJU", "BVEJV", "BVFJU", "AUFJU"], "correctIndex": 0, "explanation": "A->B, U->V, D->E, I->J, T->U => BVEJU.", "sourceLabel": "sample-data" },
+    { "id": "MQ-11", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims", "uppsc-pcs-sample"], "subject": "Reasoning", "topic": "Analogy", "difficulty": "easy", "question": "Auditor : Vouchers :: Doctor : ?", "options": ["Hospital", "Stethoscope", "Symptoms", "Medicine"], "correctIndex": 2, "explanation": "An Auditor examines vouchers/records; a Doctor examines symptoms to diagnose.", "sourceLabel": "sample-data" },
+    { "id": "MQ-12", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims"], "subject": "Reasoning", "topic": "Blood Relations", "difficulty": "medium", "question": "Pointing to a photograph, Rohan says, 'He is the only son of my grandfather's only son.' Who is in the photograph?", "options": ["Rohan's uncle", "Rohan's father", "Rohan himself", "Rohan's cousin"], "correctIndex": 2, "explanation": "Grandfather's only son = Rohan's father; father's only son = Rohan himself.", "sourceLabel": "sample-data" },
+    { "id": "MQ-13", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims", "kerala-psc-degree"], "subject": "Reasoning", "topic": "Direction Sense", "difficulty": "medium", "question": "Priya walks 6 km North, turns East and walks 8 km. How far is she from the starting point?", "options": ["14 km", "12 km", "10 km", "8 km"], "correctIndex": 2, "explanation": "Pythagorean hypotenuse sqrt(6^2 + 8^2) = 10 km.", "sourceLabel": "sample-data" },
+    { "id": "MQ-14", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "rbi-asst-prelims", "uppsc-pcs-sample"], "subject": "Reasoning", "topic": "Syllogism", "difficulty": "hard", "question": "Statements: All ledgers are books. Some books are audited. Conclusions: I. Some ledgers are audited. II. Some books are ledgers.", "options": ["Only I follows", "Only II follows", "Both I and II follow", "Neither follows"], "correctIndex": 1, "explanation": "Since all ledgers are books, some books must be ledgers (II). I is possible but not definite.", "sourceLabel": "sample-data" },
+
+    { "id": "MQ-15", "examIds": ["ssc-cgl-t1", "rbi-asst-prelims", "kerala-psc-degree"], "subject": "English", "topic": "Grammar", "difficulty": "easy", "question": "Identify the correct sentence:", "options": ["Neither of the auditors were present.", "Neither of the auditors was present.", "Neither of the auditor was present.", "Neither of the auditors are present."], "correctIndex": 1, "explanation": "'Neither of + plural noun' takes a singular verb ('was').", "sourceLabel": "sample-data" },
+    { "id": "MQ-16", "examIds": ["ssc-cgl-t1", "rbi-asst-prelims", "kerala-psc-degree"], "subject": "English", "topic": "Synonyms", "difficulty": "easy", "question": "Choose the closest synonym of 'PRUDENT' in financial reporting:", "options": ["Reckless", "Cautious", "Hasty", "Indifferent"], "correctIndex": 1, "explanation": "Prudent means wise, careful, and cautious in judgment.", "sourceLabel": "sample-data" },
+    { "id": "MQ-17", "examIds": ["ssc-cgl-t1", "rbi-asst-prelims"], "subject": "English", "topic": "Antonyms", "difficulty": "medium", "question": "Choose the antonym of 'SOLVENT':", "options": ["Liquid", "Prosperous", "Bankrupt", "Credible"], "correctIndex": 2, "explanation": "Solvent means able to pay debts; bankrupt/insolvent is its opposite.", "sourceLabel": "sample-data" },
+    { "id": "MQ-18", "examIds": ["ssc-cgl-t1", "rbi-asst-prelims", "kerala-psc-degree"], "subject": "English", "topic": "Sentence Correction", "difficulty": "medium", "question": "Replace the bracketed phrase: 'The committee [has submitted their] report yesterday.'", "options": ["submitted its", "has submitted its", "have submitted their", "No improvement"], "correctIndex": 0, "explanation": "'Yesterday' calls for simple past ('submitted'), and collective singular 'committee' takes 'its'.", "sourceLabel": "sample-data" },
+    { "id": "MQ-19", "examIds": ["ssc-cgl-t1", "rbi-asst-prelims"], "subject": "English", "topic": "Reading Comprehension", "difficulty": "hard", "question": "Passage: 'Accrual accounting matches expenses to the periods in which related revenues arise, preventing timing distortions.' What does the author imply?", "options": ["Cash receipts equal profit", "Timing matching improves performance accuracy", "Accruals ignore invoices", "Cash basis violates banking law"], "correctIndex": 1, "explanation": "The sentence explicitly states matching avoids timing distortions in reported performance.", "sourceLabel": "sample-data" },
+
+    { "id": "MQ-20", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "kerala-psc-degree", "uppsc-pcs-sample"], "subject": "General Awareness", "topic": "Indian Economy", "difficulty": "easy", "question": "Which body acts as the central bank and monetary policy authority of India?", "options": ["SEBI", "NABARD", "Reserve Bank of India (RBI)", "Finance Commission"], "correctIndex": 2, "explanation": "The RBI is India's central bank under the RBI Act, 1934.", "sourceLabel": "sample-data" },
+    { "id": "MQ-21", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "kerala-psc-degree", "uppsc-pcs-sample"], "subject": "General Awareness", "topic": "Indian Polity", "difficulty": "easy", "question": "Under which Article of the Constitution of India is the Comptroller and Auditor General (CAG) appointed?", "options": ["Article 110", "Article 148", "Article 280", "Article 324"], "correctIndex": 1, "explanation": "Article 148 establishes the independent office of the CAG of India.", "sourceLabel": "sample-data" },
+    { "id": "MQ-22", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "kerala-psc-degree", "uppsc-pcs-sample"], "subject": "General Awareness", "topic": "Indian Economy", "difficulty": "medium", "question": "GST in India was introduced through which Constitutional Amendment Act?", "options": ["100th Amendment", "101st Amendment", "102nd Amendment", "99th Amendment"], "correctIndex": 1, "explanation": "The 101st Constitutional Amendment Act, 2016 introduced GST.", "sourceLabel": "sample-data" },
+    { "id": "MQ-23", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "kerala-psc-degree", "uppsc-pcs-sample"], "subject": "General Awareness", "topic": "Indian Polity", "difficulty": "medium", "question": "Which Article provides for the Constitution of the Finance Commission?", "options": ["Article 265", "Article 280", "Article 300A", "Article 356"], "correctIndex": 1, "explanation": "Article 280 empowers the President to constitute the Finance Commission every five years.", "sourceLabel": "sample-data" },
+    { "id": "MQ-24", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "kerala-psc-degree", "uppsc-pcs-sample"], "subject": "General Awareness", "topic": "History", "difficulty": "medium", "question": "In which year was the Imperial Bank of India nationalised and renamed the State Bank of India?", "options": ["1949", "1955", "1969", "1980"], "correctIndex": 1, "explanation": "SBI came into existence on 1 July 1955 under the SBI Act, 1955.", "sourceLabel": "sample-data" },
+    { "id": "MQ-25", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "kerala-psc-degree", "uppsc-pcs-sample"], "subject": "General Awareness", "topic": "Geography", "difficulty": "easy", "question": "Which Indian river basin has the largest catchment area in India?", "options": ["Godavari", "Ganga", "Krishna", "Mahanadi"], "correctIndex": 1, "explanation": "The Ganga basin covers over a quarter of India's geographical area.", "sourceLabel": "sample-data" },
+    { "id": "MQ-26", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "kerala-psc-degree", "uppsc-pcs-sample"], "subject": "General Awareness", "topic": "General Science", "difficulty": "easy", "question": "Which SI unit measures electric power consumption?", "options": ["Joule", "Watt", "Volt", "Ampere"], "correctIndex": 1, "explanation": "Electric power is measured in Watts (Joules per second).", "sourceLabel": "sample-data" },
+    { "id": "MQ-27", "examIds": ["ssc-cgl-t1", "rrb-ntpc-cbt1", "uppsc-pcs-sample"], "subject": "General Awareness", "topic": "Indian Economy", "difficulty": "hard", "question": "Which of the following is a Revenue Receipt rather than a Capital Receipt in the Union Budget?", "options": ["Borrowing from market", "Disinvestment proceeds", "Corporate Income Tax collections", "Recovery of loans"], "correctIndex": 2, "explanation": "Taxes are non-redeemable revenue receipts that neither create a liability nor reduce assets.", "sourceLabel": "sample-data" }
+  ]
+}

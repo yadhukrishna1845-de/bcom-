@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "sourceClassification": "official-source",
+    "verifiedDate": "2026-12-15",
+    "notes": "EPF statutory ceiling noted under both pre-Sep-2026 (₹15,000) and revised Code on Social Security Sep-2026 (₹25,000) configurations. State Professional Tax differs by state; included schedules are configurable educational models.",
+    "references": [
+      "EPFO / Code on Social Security, 2020",
+      "ESIC Chapter IV Rules",
+      "State Professional Tax Schedules (Illustrative Educational Model)"
+    ]
+  },
+  "configurations": [
+    {
+      "id": "fy-2026-27-updated",
+      "label": "FY 2026-27 (Revised EPF ₹25,000 Ceiling — Eff. Sep 2026)",
+      "effectiveDate": "2026-09-17",
+      "epfWageCeiling": 25000,
+      "epfEmployeePct": 12,
+      "epfEmployerEpsPct": 8.33,
+      "epfEmployerEpfPct": 3.67,
+      "epfEmployerAdminPct": 1.0,
+      "esiGrossCeiling": 21000,
+      "esiEmployeePct": 0.75,
+      "esiEmployerPct": 3.25,
+      "sourceLabel": "official-source"
+    },
+    {
+      "id": "fy-2025-26-legacy",
+      "label": "FY 2025-26 (Standard ₹15,000 EPF Ceiling)",
+      "effectiveDate": "2025-04-01",
+      "epfWageCeiling": 15000,
+      "epfEmployeePct": 12,
+      "epfEmployerEpsPct": 8.33,
+      "epfEmployerEpfPct": 3.67,
+      "epfEmployerAdminPct": 1.0,
+      "esiGrossCeiling": 21000,
+      "esiEmployeePct": 0.75,
+      "esiEmployerPct": 3.25,
+      "sourceLabel": "official-source"
+    }
+  ],
+  "stateProfessionalTax": [
+    {
+      "state": "Maharashtra (Sample Educational Slab)",
+      "sourceLabel": "sample-data",
+      "monthlySlabs": [
+        { "minGross": 0, "maxGross": 7500, "tax": 0 },
+        { "minGross": 7501, "maxGross": 10000, "tax": 175 },
+        { "minGross": 10001, "maxGross": 99999999, "tax": 200 }
+      ]
+    },
+    {
+      "state": "Karnataka (Sample Educational Slab)",
+      "sourceLabel": "sample-data",
+      "monthlySlabs": [
+        { "minGross": 0, "maxGross": 24999, "tax": 0 },
+        { "minGross": 25000, "maxGross": 99999999, "tax": 200 }
+      ]
+    },
+    {
+      "state": "Kerala Municipal (Half-Yearly Equated Monthly Illustrative)",
+      "sourceLabel": "sample-data",
+      "monthlySlabs": [
+        { "minGross": 0, "maxGross": 1999, "tax": 0 },
+        { "minGross": 2000, "maxGross": 9999, "tax": 50 },
+        { "minGross": 10000, "maxGross": 16666, "tax": 125 },
+        { "minGross": 16667, "maxGross": 99999999, "tax": 208 }
+      ]
+    },
+    {
+      "state": "Delhi (No State Professional Tax)",
+      "sourceLabel": "sample-data",
+      "monthlySlabs": [
+        { "minGross": 0, "maxGross": 99999999, "tax": 0 }
+      ]
+    }
+  ],
+  "sampleEmployees": [
+    {
+      "empId": "EMP-101",
+      "name": "Anitha Menon (Sample)",
+      "designation": "Accounts Executive",
+      "basic": 14000,
+      "hra": 4200,
+      "da": 0,
+      "conveyance": 1200,
+      "specialAllowance": 800,
+      "otherAllowances": 0,
+      "tdsMonthly": 0,
+      "otherDeductions": 0
+    },
+    {
+      "empId": "EMP-102",
+      "name": "Rahul Sharma (Sample)",
+      "designation": "Financial Analyst",
+      "basic": 28000,
+      "hra": 11200,
+      "da": 0,
+      "conveyance": 1600,
+      "specialAllowance": 9200,
+      "otherAllowances": 0,
+      "tdsMonthly": 1500,
+      "otherDeductions": 500
+    }
+  ]
+}

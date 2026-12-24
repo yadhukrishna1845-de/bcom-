@@ -1,0 +1,51 @@
+{
+  "sourceLabel": "sample-data",
+  "disclaimer": "All bank names and ratios below are simulated educational sample datasets for CAMEL learning, not actual regulatory ratings.",
+  "banks": [
+    {
+      "id": "sim-bank-a",
+      "name": "Horizon Private Bank (Sample)",
+      "tier": "Strong Capital & Earnings",
+      "indicators": {
+        "car": 17.2,
+        "gnpa": 1.3,
+        "pcr": 78,
+        "costToIncome": 40.5,
+        "roa": 1.8,
+        "nim": 4.1,
+        "liquidRatio": 23.0,
+        "ltd": 79.0
+      }
+    },
+    {
+      "id": "sim-bank-b",
+      "name": "Coastal Regional Bank (Sample)",
+      "tier": "Moderate Asset Stress",
+      "indicators": {
+        "car": 13.0,
+        "gnpa": 4.8,
+        "pcr": 58,
+        "costToIncome": 54.0,
+        "roa": 0.85,
+        "nim": 2.9,
+        "liquidRatio": 16.5,
+        "ltd": 91.0
+      }
+    },
+    {
+      "id": "sim-bank-c",
+      "name": "Metro Cooperative Bank (Sample)",
+      "tier": "High Cost & Liquidity Watch",
+      "indicators": {
+        "car": 10.4,
+        "gnpa": 7.6,
+        "pcr": 44,
+        "costToIncome": 66.0,
+        "roa": 0.35,
+        "nim": 2.1,
+        "liquidRatio": 11.0,
+        "ltd": 99.0
+      }
+    }
+  ]
+}

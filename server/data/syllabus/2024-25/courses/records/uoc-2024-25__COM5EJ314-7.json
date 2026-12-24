@@ -1,0 +1,187 @@
+{
+  "id": "uoc-2024-25__COM5EJ314-7",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ314(7)",
+  "normalizedCourseCode": "COM5EJ314(7)",
+  "printedCourseCode": "COM5EJ314(7)",
+  "altMinorCode": null,
+  "officialCourseTitle": "INDIRECT TAXES LAW AND PRACTICE",
+  "titleComparison": {
+    "syllabusHeaderTitle": "INDIRECT TAXES LAW AND PRACTICE",
+    "structureCatalogTitle": "Indirect Tax Laws and Practice",
+    "exactMatchCaseInsensitive": false
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "printedTypeOfCourse": "Major Elective",
+  "specializationOrGroup": "TAXATION",
+  "semester": 6,
+  "printedSemester": "VI",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 4,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
+    "moduleHoursSum": 48,
+    "openEndedHours": 12
+  },
+  "prerequisites": "Students should have a foundational understanding of taxation principles, concepts, and terminology.",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "Indirect Tax Law and Practice is a specialized course designed to provide students with a comprehensive understanding of indirect taxation principles, laws, and practices. CO Cognitive Knowledge Evaluation CO Statement Level* Category# Tools used Acquire a comprehensive Examinations CO understanding of the principles Assignment 1 and concepts underlying indirect U C tax laws and practices. Analyze the impact of indirect Examinations C02 taxes on business operations, An P Assignment financial transactions, Project Exam Demonstrate proficiency in Case analysis interpreting and applying indirect CO tax laws, regulations, and 3 Ap P guidelines in various business scenarios. * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive Knowledge (M)",
+  "courseOutcomes": [],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Modul Uni Content e t",
+      "hours": null,
+      "marks": 70,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Indirect Taxes 1 Direct and Indirect Taxes – Indirect Taxes – Concept and Features 2 Types of Indirect Taxes – Indirect Taxes – Merits and Demerits 3 Goods and Services Tax Introduction 4 Customs Duty- Introduction - Scope of Customs Law 5 Meaning of Customs Duty – important definitions.",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "II",
+      "title": "Goods and Service Tax 6 Framework of GST - Dual GST –– CGST- SGST- UTGST- IGST 7 Legislative frame work - classification of Goods and services 8 Composition scheme - registration – exemptions – seamless flow of credit 9 Intra state supply – inter-state supply – GST common portal 10 GSPs and ASPs – Compensation cess- taxes subsumed in GST – benefits of GST",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Input tax credit 11 Input – Input services - input tax 12 – Eligibility for taking input tax credit 13 Blocked credits – Methods of reversal of credits 14 Distribution of credit by input service distributor 15 Computation of input tax credit – common credit – reversal – Apportionment",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Customs duty 16 Customs Authorities–– Taxable event of Import/Export of goods 17 – types of Customs Duties - Classification and valuation of goods 18 Export Procedures – Import Procedures – 19 Provisions governing import and export of goods – baggage rules 20 Exemptions from customs duties – penalty refund and recovery",
+      "hours": 15,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "Contemporary topics in indirect taxation Case study related to effect of GST on a manufacturing concern."
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended",
+      "hours": 12,
+      "content": "Contemporary topics in indirect taxation Case study related to effect of GST on a manufacturing concern."
+    },
+    "practicumMentions": [],
+    "activities": [
+      "Module V (Open-Ended): Contemporary topics in indirect taxation Case study related to effect of GST on a manufacturing concern."
+    ],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "Modul Uni Content e t",
+        "marks": 70
+      },
+      {
+        "moduleNo": "I",
+        "title": "Introduction to Indirect Taxes 1 Direct and Indirect Taxes – Indirect Taxes – Concept and Features 2 Types of Indirect Taxes – Indirect Taxes – Merits and Demerits 3 Goods and Services Tax Introduction 4 Customs Duty- Introduction - Scope of Customs Law 5 Meaning of Customs Duty – important definitions.",
+        "marks": 15
+      },
+      {
+        "moduleNo": "II",
+        "title": "Goods and Service Tax 6 Framework of GST - Dual GST –– CGST- SGST- UTGST- IGST 7 Legislative frame work - classification of Goods and services 8 Composition scheme - registration – exemptions – seamless flow of credit 9 Intra state supply – inter-state supply – GST common portal 10 GSPs and ASPs – Compensation cess- taxes subsumed in GST – benefits of GST",
+        "marks": 20
+      },
+      {
+        "moduleNo": "III",
+        "title": "Input tax credit 11 Input – Input services - input tax 12 – Eligibility for taking input tax credit 13 Blocked credits – Methods of reversal of credits 14 Distribution of credit by input service distributor 15 Computation of input tax credit – common credit – reversal – Apportionment",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Customs duty 16 Customs Authorities–– Taxable event of Import/Export of goods 17 – types of Customs Duties - Classification and valuation of goods 18 Export Procedures – Import Procedures – 19 Provisions governing import and export of goods – baggage rules 20 Exemptions from customs duties – penalty refund and recovery",
+        "marks": 15
+      }
+    ],
+    "coEvaluationTools": [],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1) Handbook on Goods and Services Tax – CA Pushpendra Sisodia, Bharat Law House",
+      "2) Indirect Taxes - H.C Mehrotra, Sahitya Bhavan Publications, New Delhi",
+      "3) Indirect Taxes - Vinod K Singania,Taxmann‘s Publications, New Delhi",
+      "4)All about GST- V S Datey- Taxmann Publications.",
+      "5) Customs Law- V S Datey- Taxmann publications",
+      "6) Customs Law & Foreign Trade Policy – V S Datey - Taxmann publications",
+      "7) Foreign Trade And Export-Import Policy Of India Hardcover - Madhusudana H.S.- New Century Publications",
+      "8)Self Study Guide to Indirect Taxes - Ravi Kumar Somani - Asia Law House"
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 175,
+    "pdfPageEnd": 177,
+    "printedPageStart": 173,
+    "printedPageEnd": 175
+  },
+  "extractionQuality": {
+    "status": "partial",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)",
+      "courseOutcomes"
+    ],
+    "flags": [
+      {
+        "code": "TITLE_VARIANT_VS_CATALOG",
+        "detail": "Syllabus header: \"INDIRECT TAXES LAW AND PRACTICE\" | structure.json catalog: \"Indirect Tax Laws and Practice\""
+      },
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (140) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

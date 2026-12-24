@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "sourceLabel": "sample-data",
+    "unit": "₹ Lakhs",
+    "note": "Educational integrated 3-statement financial model with exact accounting linkages (no forced plug adjustments)."
+  },
+  "companyName": "Sahyadri Consumer Products Ltd (Sample Model)",
+  "openingBalanceSheet": {
+    "cash": 500,
+    "accountsReceivable": 400,
+    "inventory": 300,
+    "otherCurrentAssets": 100,
+    "ppeNet": 1700,
+    "accountsPayable": 250,
+    "shortTermDebt": 150,
+    "longTermDebt": 1000,
+    "shareCapital": 1000,
+    "retainedEarnings": 600
+  },
+  "baseYearRevenue": 3200,
+  "scenarios": {
+    "base": {
+      "label": "Base Case",
+      "revenueGrowthPct": 12,
+      "cogsPctOfRevenue": 62,
+      "opexPctOfRevenue": 18,
+      "depreciationPctOfGrossPpe": 10,
+      "interestRatePct": 9,
+      "taxRatePct": 25,
+      "capexPctOfRevenue": 7,
+      "arDays": 45,
+      "invDays": 55,
+      "apDays": 40,
+      "annualDebtRepayment": 80,
+      "newDebtIssued": 50,
+      "dividendPayoutPct": 20
+    },
+    "optimistic": {
+      "label": "Optimistic Case",
+      "revenueGrowthPct": 18,
+      "cogsPctOfRevenue": 59,
+      "opexPctOfRevenue": 16,
+      "depreciationPctOfGrossPpe": 10,
+      "interestRatePct": 8.5,
+      "taxRatePct": 25,
+      "capexPctOfRevenue": 8,
+      "arDays": 40,
+      "invDays": 48,
+      "apDays": 42,
+      "annualDebtRepayment": 100,
+      "newDebtIssued": 0,
+      "dividendPayoutPct": 20
+    },
+    "pessimistic": {
+      "label": "Pessimistic Case",
+      "revenueGrowthPct": 5,
+      "cogsPctOfRevenue": 66,
+      "opexPctOfRevenue": 21,
+      "depreciationPctOfGrossPpe": 10,
+      "interestRatePct": 10,
+      "taxRatePct": 25,
+      "capexPctOfRevenue": 5,
+      "arDays": 58,
+      "invDays": 68,
+      "apDays": 34,
+      "annualDebtRepayment": 60,
+      "newDebtIssued": 120,
+      "dividendPayoutPct": 10
+    }
+  }
+}

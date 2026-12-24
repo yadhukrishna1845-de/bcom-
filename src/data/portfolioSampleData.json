@@ -1,0 +1,39 @@
+{
+  "sourceLabel": "sample-data",
+  "disclaimer": "All expected returns and projections are hypothetical educational assumptions, not guaranteed market returns or investment advice.",
+  "scenarios": [
+    {
+      "id": "conservative",
+      "label": "Conservative",
+      "equityReturn": 9.5,
+      "debtReturn": 6.8,
+      "goldReturn": 7.0,
+      "cashReturn": 4.5,
+      "description": "Capital preservation bias with lower volatility assumptions."
+    },
+    {
+      "id": "moderate",
+      "label": "Moderate",
+      "equityReturn": 12.0,
+      "debtReturn": 7.5,
+      "goldReturn": 8.0,
+      "cashReturn": 5.0,
+      "description": "Balanced long-term growth and fixed-income stability."
+    },
+    {
+      "id": "aggressive",
+      "label": "Aggressive",
+      "equityReturn": 14.5,
+      "debtReturn": 7.8,
+      "goldReturn": 8.5,
+      "cashReturn": 5.0,
+      "description": "Higher growth assumption with higher market drawdown sensitivity."
+    }
+  ],
+  "defaultHoldings": [
+    { "id": "h1", "name": "Nifty 50 Index / Equity Fund (Sample)", "category": "Equity", "amount": 500000, "expectedReturnPct": 12.0, "risk": "High" },
+    { "id": "h2", "name": "Corporate Bond / Debt Fund (Sample)", "category": "Debt", "amount": 250000, "expectedReturnPct": 7.5, "risk": "Low" },
+    { "id": "h3", "name": "Sovereign / Gold ETF (Sample)", "category": "Gold", "amount": 150000, "expectedReturnPct": 8.0, "risk": "Moderate" },
+    { "id": "h4", "name": "Fixed Deposit & Liquid Cash (Sample)", "category": "Cash", "amount": 100000, "expectedReturnPct": 5.5, "risk": "Low" }
+  ]
+}

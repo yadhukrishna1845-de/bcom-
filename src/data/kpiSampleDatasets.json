@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "sourceLabel": "sample-data",
+    "note": "Synthetic CSV-ready datasets for in-browser Business Intelligence & KPI dashboard construction."
+  },
+  "datasets": [
+    {
+      "id": "monthly-sales",
+      "name": "Monthly Regional Sales (Sample)",
+      "columns": ["Month", "Region", "Category", "Sales", "Expenses", "Orders", "Customers"],
+      "rows": [
+        { "Month": "Jan", "Region": "South", "Category": "Software", "Sales": 420000, "Expenses": 210000, "Orders": 120, "Customers": 95 },
+        { "Month": "Jan", "Region": "West", "Category": "Hardware", "Sales": 310000, "Expenses": 220000, "Orders": 85, "Customers": 72 },
+        { "Month": "Feb", "Region": "South", "Category": "Software", "Sales": 480000, "Expenses": 225000, "Orders": 135, "Customers": 108 },
+        { "Month": "Feb", "Region": "North", "Category": "Services", "Sales": 290000, "Expenses": 170000, "Orders": 74, "Customers": 60 },
+        { "Month": "Mar", "Region": "West", "Category": "Software", "Sales": 530000, "Expenses": 240000, "Orders": 150, "Customers": 115 },
+        { "Month": "Mar", "Region": "East", "Category": "Hardware", "Sales": 260000, "Expenses": 195000, "Orders": 68, "Customers": 54 }
+      ]
+    },
+    {
+      "id": "employee-performance",
+      "name": "Employee Sales & Output (Sample)",
+      "columns": ["Employee", "Department", "Region", "Sales", "Expenses", "Orders"],
+      "rows": [
+        { "Employee": "Aarav M", "Department": "Enterprise", "Region": "South", "Sales": 380000, "Expenses": 65000, "Orders": 24 },
+        { "Employee": "Diya N", "Department": "SME", "Region": "West", "Sales": 410000, "Expenses": 72000, "Orders": 42 },
+        { "Employee": "Rohan K", "Department": "Enterprise", "Region": "North", "Sales": 295000, "Expenses": 58000, "Orders": 19 },
+        { "Employee": "Meera T", "Department": "SME", "Region": "South", "Sales": 345000, "Expenses": 54000, "Orders": 36 }
+      ]
+    },
+    {
+      "id": "customer-transactions",
+      "name": "Customer Transactions Log (Sample)",
+      "columns": ["Month", "Category", "Region", "Sales", "Orders", "Customers"],
+      "rows": [
+        { "Month": "Oct", "Category": "FMCG", "Region": "West", "Sales": 185000, "Orders": 320, "Customers": 210 },
+        { "Month": "Oct", "Category": "Electronics", "Region": "South", "Sales": 410000, "Orders": 95, "Customers": 88 },
+        { "Month": "Nov", "Category": "FMCG", "Region": "North", "Sales": 235000, "Orders": 410, "Customers": 290 },
+        { "Month": "Nov", "Category": "Apparel", "Region": "East", "Sales": 195000, "Orders": 180, "Customers": 140 }
+      ]
+    },
+    {
+      "id": "business-expenses",
+      "name": "Department Business Expenses (Sample)",
+      "columns": ["Month", "Department", "Category", "Expenses", "Orders"],
+      "rows": [
+        { "Month": "Q1", "Department": "Finance", "Category": "Software", "Expenses": 92000, "Orders": 12 },
+        { "Month": "Q1", "Department": "Marketing", "Category": "Ads", "Expenses": 215000, "Orders": 18 },
+        { "Month": "Q2", "Department": "Operations", "Category": "Logistics", "Expenses": 178000, "Orders": 44 },
+        { "Month": "Q2", "Department": "HR", "Category": "Training", "Expenses": 64000, "Orders": 8 }
+      ]
+    },
+    {
+      "id": "product-inventory",
+      "name": "Product Inventory Valuation (Sample)",
+      "columns": ["Product", "Category", "Region", "InventoryValue", "Orders"],
+      "rows": [
+        { "Product": "Barcode Printer", "Category": "Hardware", "Region": "West", "InventoryValue": 145000, "Orders": 32 },
+        { "Product": "POS Terminal", "Category": "Hardware", "Region": "South", "InventoryValue": 290000, "Orders": 48 },
+        { "Product": "Thermal Paper", "Category": "Consumables", "Region": "North", "InventoryValue": 52000, "Orders": 190 },
+        { "Product": "UPS Backup", "Category": "Electronics", "Region": "East", "InventoryValue": 118000, "Orders": 22 }
+      ]
+    },
+    {
+      "id": "marketing-performance",
+      "name": "Marketing Funnel Performance (Sample)",
+      "columns": ["Month", "Category", "Region", "Sales", "Expenses", "Customers"],
+      "rows": [
+        { "Month": "Oct", "Category": "Search Ads", "Region": "All India", "Sales": 320000, "Expenses": 95000, "Customers": 145 },
+        { "Month": "Oct", "Category": "Meta Social", "Region": "South", "Sales": 240000, "Expenses": 88000, "Customers": 130 },
+        { "Month": "Nov", "Category": "Email", "Region": "West", "Sales": 165000, "Expenses": 22000, "Customers": 98 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "uoc-2024-25__COM6EJ316-8",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ316(8)",
+  "normalizedCourseCode": "COM6EJ316(8)",
+  "printedCourseCode": "COM6EJ316 (8)",
+  "altMinorCode": null,
+  "officialCourseTitle": "FINANCIAL ADVISORY SERVICES IN INVESTMENT BANKING",
+  "titleComparison": {
+    "syllabusHeaderTitle": "FINANCIAL ADVISORY SERVICES IN INVESTMENT BANKING",
+    "structureCatalogTitle": "Financial Advisory Services in Investment Banking",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "printedTypeOfCourse": "Major (Elective)",
+  "specializationOrGroup": "INVESTMENT BANKING",
+  "semester": 6,
+  "printedSemester": "VI",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 4,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week | per week per week | 4 4 - - 60",
+    "moduleHoursSum": null,
+    "openEndedHours": null
+  },
+  "prerequisites": null,
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "The aim of this course is to equip students with a fundamental understanding of the essential financial advisory services offered by investment banks. The course helps students to understand the intricate workings of financial advisory, gaining insight into the diverse range of services provided by investment banks. From facilitating mergers and acquisitions to advising on capital restructuring and strategic investments, students will explore a broad spectrum of advisory services offered by investment banks.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop a comprehensive understanding of financial advisory services provided by investment banks, including mergers and acquisitions",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Written examination Assignment"
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Acquire knowledge of various advisory methods and strategies used by investment banks to assist clients in making strategic financial decisions",
+      "cognitiveLevel": "U",
+      "knowledgeCategory": "C",
+      "evaluationTools": "Written examination Assignment Project"
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Develop skills in building and managing client relationships, including effective communication, client needs assessment, and providing tailored financial advice and solutions.",
+      "cognitiveLevel": "Ap",
+      "knowledgeCategory": "P",
+      "evaluationTools": "Written examination Assignment Project Case analysis"
+    }
+  ],
+  "modules": [],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": null,
+    "practicumMentions": [],
+    "activities": [],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [],
+    "coEvaluationTools": [
+      "Written examination Assignment",
+      "Written examination Assignment Project",
+      "Written examination Assignment Project Case analysis"
+    ],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [],
+    "sectionHeading": null
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 195,
+    "pdfPageEnd": 200,
+    "printedPageStart": 193,
+    "printedPageEnd": 198
+  },
+  "extractionQuality": {
+    "status": "incomplete",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)",
+      "modules",
+      "references"
+    ],
+    "flags": [],
+    "needsManualReview": true
+  }
+}

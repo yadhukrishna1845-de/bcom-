@@ -1,0 +1,32 @@
+{
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "effectiveFromAdmissionYear": 2024,
+  "applicableAdmissionBatches": ["2024-25", "2025-26"],
+  "isPrimary": false,
+  "university": "University of Calicut",
+  "faculty": "Faculty of Commerce and Management Studies",
+  "programme": "B.Com Honours",
+  "regulation": "CUFYUGP Regulations 2024",
+  "universityOrder": {
+    "orderNo": "U.O.No. 3843/2025/Admn",
+    "date": "07.03.2025",
+    "fileRefNo": "102105/GA - IV - E3/2018/Admn",
+    "priorOrderRead": "U.O.No. 14045/2024/Admn Dated 13.09.2024",
+    "modificationsSummary": [
+      "COM2CJ101 (Financial Accounting): Deleted 'Simple problems' from modules; removed 'Theory Only' restriction for conversion method.",
+      "COM2MN103 (Accounting Standards for Financial Reporting): Replaced AS6 (Depreciation) with Ind AS 16 (Property, Plant and Equipment).",
+      "COM3MN203 (Corporate Financial Statements): Replaced 'plant, property and equipment' with AS36 (Impairment of Assets)."
+    ]
+  },
+  "sourceDocument": {
+    "path": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "sha256": "4f6abf783d8c521202a33a68122a0535961afb4c67f7c034f887406d43f69f18",
+    "fileSizeBytes": 1795650,
+    "totalPdfPages": 438,
+    "pdfPageOffset": 2,
+    "rawIndexPath": "server/data/syllabus/_raw/2024-25/index.json"
+  },
+  "stage": "2B",
+  "extractedAt": "2026-12-23"
+}

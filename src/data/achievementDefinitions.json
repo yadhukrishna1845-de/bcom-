@@ -1,0 +1,25 @@
+[
+  { "id": "first-step", "name": "First Step", "description": "Complete your first scored practice lab.", "category": "Getting Started", "condition": "Complete 1 lab", "target": 1, "icon": "Footprints" },
+  { "id": "curious-learner", "name": "Curious Learner", "description": "Complete learning activities across three distinct departments.", "category": "Getting Started", "condition": "Engage with 3 departments", "target": 3, "icon": "Compass" },
+  { "id": "career-explorer", "name": "Career Explorer", "description": "Complete the 15-question Career Finder assessment.", "category": "Getting Started", "condition": "Complete Career Finder", "target": 1, "icon": "Map" },
+
+  { "id": "accounting-starter", "name": "Accounting Starter", "description": "Complete an Accounting & Finance laboratory.", "category": "Academic", "condition": "1 Accounting lab completed", "target": 1, "icon": "BookOpen" },
+  { "id": "finance-explorer", "name": "Finance Explorer", "description": "Complete three Accounting, Banking, or Financial Modeling activities.", "category": "Academic", "condition": "3 finance activities completed", "target": 3, "icon": "TrendingUp" },
+  { "id": "banking-beginner", "name": "Banking Beginner", "description": "Complete a Banking & Insurance laboratory.", "category": "Academic", "condition": "1 Banking lab completed", "target": 1, "icon": "Landmark" },
+  { "id": "audit-investigator", "name": "Audit Investigator", "description": "Complete an Accounting or Government Audit simulation.", "category": "Academic", "condition": "Complete Audit Challenge or CAG Audit", "target": 1, "icon": "SearchCheck" },
+  { "id": "tax-learner", "name": "Tax Learner", "description": "Complete a GST, Income Tax, or Commercial Tax exercise.", "category": "Academic", "condition": "Complete Tax Workbench or Commercial Tax", "target": 1, "icon": "Receipt" },
+
+  { "id": "rising-star", "name": "Rising Star", "description": "Score at least 70% in a completed laboratory.", "category": "Performance", "condition": "Score >= 70%", "target": 70, "icon": "Star" },
+  { "id": "high-achiever", "name": "High Achiever", "description": "Score at least 90% in a completed laboratory.", "category": "Performance", "condition": "Score >= 90%", "target": 90, "icon": "Award" },
+  { "id": "consistent-learner", "name": "Consistent Learner", "description": "Complete five scored learning activities.", "category": "Performance", "condition": "5 scored attempts", "target": 5, "icon": "CheckCircle2" },
+  { "id": "perfect-attempt", "name": "Perfect Attempt", "description": "Achieve 100% in a scored activity.", "category": "Performance", "condition": "Score = 100%", "target": 100, "icon": "Trophy" },
+
+  { "id": "career-planner", "name": "Career Planner", "description": "Save three career roles to your personalised shortlist.", "category": "Career & Tech", "condition": "Save 3 roles", "target": 3, "icon": "Bookmark" },
+  { "id": "business-analyst", "name": "Business Analyst", "description": "Complete the CSV / Sample KPI Dashboard Builder lab.", "category": "Career & Tech", "condition": "Complete KPI Dashboard lab", "target": 1, "icon": "BarChart3" },
+  { "id": "digital-finance-explorer", "name": "Digital Finance Explorer", "description": "Complete the SAP FICO P2P Flow Training Simulation.", "category": "Career & Tech", "condition": "Complete SAP P2P lab", "target": 1, "icon": "Cpu" },
+  { "id": "financial-modeller", "name": "Financial Modeller", "description": "Complete the Three-Statement Financial Modeling Sandbox.", "category": "Career & Tech", "condition": "Complete 3-Statement Model lab", "target": 1, "icon": "Layers" },
+
+  { "id": "three-day-streak", "name": "Three-Day Streak", "description": "Record meaningful learning activity on 3 consecutive days.", "category": "Consistency", "condition": "3 consecutive active days", "target": 3, "icon": "Flame" },
+  { "id": "seven-day-streak", "name": "Seven-Day Streak", "description": "Record meaningful learning activity on 7 consecutive days.", "category": "Consistency", "condition": "7 consecutive active days", "target": 7, "icon": "Zap" },
+  { "id": "dedicated-learner", "name": "Dedicated Learner", "description": "Complete ten meaningful learning activities across the portal.", "category": "Consistency", "condition": "10 meaningful activities", "target": 10, "icon": "Medal" }
+]

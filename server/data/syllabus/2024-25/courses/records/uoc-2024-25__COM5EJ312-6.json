@@ -1,0 +1,158 @@
+{
+  "id": "uoc-2024-25__COM5EJ312-6",
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ312(6)",
+  "normalizedCourseCode": "COM5EJ312(6)",
+  "printedCourseCode": "COM5EJ312 (6)",
+  "altMinorCode": null,
+  "officialCourseTitle": "FUNDAMENTALS OF ISLAMIC COMMERCIAL LAW",
+  "titleComparison": {
+    "syllabusHeaderTitle": "FUNDAMENTALS OF ISLAMIC COMMERCIAL LAW",
+    "structureCatalogTitle": "Fundamentals of Islamic Commercial Law",
+    "exactMatchCaseInsensitive": true
+  },
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "printedTypeOfCourse": "Major-Elective",
+  "specializationOrGroup": "ISLAMIC FINANCE",
+  "semester": 5,
+  "printedSemester": "V",
+  "academicLevel": "300-399",
+  "credits": 4,
+  "teachingHours": {
+    "lecturePerWeek": 4,
+    "tutorialPerWeek": null,
+    "practicalPerWeek": null,
+    "hoursPerWeek": 4,
+    "totalHours": 60,
+    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
+    "moduleHoursSum": 25,
+    "openEndedHours": 12
+  },
+  "prerequisites": "Basic knowledge about Commercial Law & Islamic Commerce",
+  "courseObjectives": null,
+  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "courseSummary": "This course covers foundational principles, including the sources and objectives of Islamic Shariah, wealth and ownership concepts, and the goals of economic activities. CO CO Statement Cognitive Knowledge Evaluation Tools Level* Category# used CO1 Gain a thorough understanding of U C Examinations the fundamental principles of Quiz Assignment Islamic law as they apply to commercial transactions, including contracts, property rights, and economic activities. CO2 Learn to apply Islamic legal An P Examination principles and rules to various Assignment aspects of commercial law CO3 Explore the ethical dimensions of E P Project commercial transactions in Islamic Exam law * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive Knowledge (M) Modul Uni Content Hr Marks e t s 70 I Fundamentals of Islamic finance 10 15 1 Fundamentals of Islamic finance, sources and Objectives of Islamic 2 shariah 2 wealth and ownership in Islamic perspective 2 3 Goals of economic activities in Islamic perspective 3 4 The broad purposes of Shariah, The distinction between Islamic Laws 3 - Ibadath and Muamalath and its applicability in real life II Islamic law of contract 16 20 5 Islamic law of contract 2",
+  "courseOutcomes": [],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "6 elements of contracts 7 offer and acceptance 8 elements of subject matter-mutual consent 9 Prohibition of Two Mutually Contingent Contracts 10 Types of Contracts -Valid Contracts -Voidable (Fasid) Contracts and Void (Batil) Contracts 11 commutative and non-commutative contracts",
+      "hours": 3,
+      "marks": null,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "III",
+      "title": "Trading in Islamic commercial law 12 Introduction to Trading in Islam 13 Requirements of a valid sale contract 14 conditional sales and two bargain in one sales 15 ethics of sale contract 16 Zakath",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Loan and debt in Islamic commercial law 17 Introduction to Loan and debt in Islamic commercial law 18 Rules of debt contract 19 time value of money in loans and debts 20 Termination of a loan contract",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [],
+      "rawContent": ""
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module: Suggested Topics",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [],
+      "rawContent": "1 Academic Visit to any Islamic Financial Institutions Calculation of zakath Any two case studies relating to the course"
+    }
+  ],
+  "practicalComponentsAndActivities": {
+    "openEndedModule": {
+      "moduleNo": "V",
+      "title": "Open Ended Module: Suggested Topics",
+      "hours": 12,
+      "content": "1 Academic Visit to any Islamic Financial Institutions Calculation of zakath Any two case studies relating to the course"
+    },
+    "practicumMentions": [],
+    "activities": [
+      "Module V (Open-Ended): 1 Academic Visit to any Islamic Financial Institutions Calculation of zakath Any two case studies relating to the course"
+    ],
+    "practicalHoursPerWeek": null
+  },
+  "evaluationAndAssessment": {
+    "internalMarks": 30,
+    "externalMarks": 70,
+    "totalMarks": 100,
+    "externalTotalMarksFromTable": null,
+    "moduleMarksBreakdown": [
+      {
+        "moduleNo": "I",
+        "title": "6 elements of contracts 7 offer and acceptance 8 elements of subject matter-mutual consent 9 Prohibition of Two Mutually Contingent Contracts 10 Types of Contracts -Valid Contracts -Voidable (Fasid) Contracts and Void (Batil) Contracts 11 commutative and non-commutative contracts",
+        "marks": null
+      },
+      {
+        "moduleNo": "III",
+        "title": "Trading in Islamic commercial law 12 Introduction to Trading in Islam 13 Requirements of a valid sale contract 14 conditional sales and two bargain in one sales 15 ethics of sale contract 16 Zakath",
+        "marks": 20
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Loan and debt in Islamic commercial law 17 Introduction to Loan and debt in Islamic commercial law 18 Rules of debt contract 19 time value of money in loans and debts 20 Termination of a loan contract",
+        "marks": 15
+      }
+    ],
+    "coEvaluationTools": [],
+    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+  },
+  "references": {
+    "prescribed": [],
+    "suggested": [],
+    "all": [
+      "1) Hubbard, R. G. (2005). Money, the Financial System and the Economy (5th ed.). Boston: Pearson Addison-Wesley.",
+      "2) Ibn ‘Ashur, M. A.-T. (2001-1421AH). Maqasid al-Shariah al-Islamiyyah. Jordan: Dar-al- Nafa_is. 3) Ibn Hajar, al-A. (1928). Bulugh al-Maram min Adillah al-Ahkam. Matba‘ah al- Salafiyyah.",
+      "4) IbnQayyim, a.-J. (n.d.). I„l_m al-Muwaqq_„in Vol. 3. Cairo: Id_rahalTib_‘ah al- Mun_riyyah.",
+      "5) Iqbal, Z. (June 1997). Islamic Financial Systems. Finance & Development, Vol. 34, 42-45.",
+      "6) Iqbal, Z. &Mirakhor, A. (2007). An Introduction to Islamic Finance: Theory and Practice. Singapore: John Wiley & Sons (Asia).",
+      "7) Kahf, M. (Ed.) (1998). Lessons in Islamic Economics Vol. 1. Jeddah: Islamic Research and Training Institute (IRTI). Seminar Proceedings No. 41.",
+      "8) Kamali, M. H. (1998). Al-Maqasid al-Shari‘ah: The Objectives of Islamic Law. The Muslim Lawyer, Vol.3(1), 1-7."
+    ],
+    "sectionHeading": "References"
+  },
+  "source": {
+    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+    "pdfPageStart": 167,
+    "pdfPageEnd": 169,
+    "printedPageStart": 165,
+    "printedPageEnd": 167
+  },
+  "extractionQuality": {
+    "status": "partial",
+    "missingFields": [
+      "courseObjectives (official PDF uses Course Summary)",
+      "courseOutcomes"
+    ],
+    "flags": [
+      {
+        "code": "MODULE_MARKS_SUM_DIFF",
+        "detail": "Sum of module marks (35) != expected external marks (70)"
+      },
+      {
+        "code": "MODULE_HOURS_SUM_DIFF",
+        "detail": "Module hrs (25) + Open-ended hrs (12) = 37 != totalHours (60)"
+      },
+      {
+        "code": "MODULE_WITHOUT_UNITS",
+        "detail": "One or more non-open-ended modules had 0 parsed units."
+      }
+    ],
+    "needsManualReview": true
+  }
+}

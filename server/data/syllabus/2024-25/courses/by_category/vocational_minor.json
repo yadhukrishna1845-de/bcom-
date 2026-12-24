@@ -1,0 +1,1523 @@
+{
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "versionLabel": "2024-25",
+  "category": "vocational_minor",
+  "count": 8,
+  "courses": [
+    {
+      "id": "uoc-2024-25__COM1VN101",
+      "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+      "versionLabel": "2024-25",
+      "recordType": "taught_course",
+      "officialCourseCode": "COM1VN101",
+      "normalizedCourseCode": "COM1VN101",
+      "printedCourseCode": "COM1VN101",
+      "altMinorCode": null,
+      "officialCourseTitle": "FUNDAMENTALS OF TRAVEL AND TOURISM",
+      "titleComparison": {
+        "syllabusHeaderTitle": "FUNDAMENTALS OF TRAVEL AND TOURISM",
+        "structureCatalogTitle": "Fundamentals of Travel and Tourism",
+        "exactMatchCaseInsensitive": true
+      },
+      "courseCategory": "VOCATIONAL_MINOR",
+      "courseCategoryLabel": "Vocational Minor",
+      "printedTypeOfCourse": "Vocational Minor",
+      "specializationOrGroup": "Group F: TOURISM MANAGEMENT / F1: TRAVEL AND TOURISM MANAGEMENT",
+      "semester": 1,
+      "printedSemester": "I",
+      "academicLevel": "100-199",
+      "credits": 4,
+      "teachingHours": {
+        "lecturePerWeek": 3,
+        "tutorialPerWeek": null,
+        "practicalPerWeek": 2,
+        "hoursPerWeek": 5,
+        "totalHours": 75,
+        "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
+        "moduleHoursSum": 45,
+        "openEndedHours": null
+      },
+      "prerequisites": "A basic understanding about various tourism products and services.",
+      "courseObjectives": null,
+      "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+      "courseSummary": "This course introduces students to the fundamental principles, concepts, and practices within the travel and tourism industry. It covers a broad spectrum of topics to equip students with the necessary knowledge and skills to pursue careers in various sectors of the industry.",
+      "courseOutcomes": [
+        {
+          "coCode": "CO1",
+          "statement": "the fundamental in Travel &",
+          "cognitiveLevel": "U",
+          "knowledgeCategory": "C",
+          "evaluationTools": "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination"
+        },
+        {
+          "coCode": "CO2",
+          "statement": "",
+          "cognitiveLevel": "Ap",
+          "knowledgeCategory": "P",
+          "evaluationTools": "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination"
+        },
+        {
+          "coCode": "CO3",
+          "statement": "",
+          "cognitiveLevel": "E",
+          "knowledgeCategory": "P",
+          "evaluationTools": "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination"
+        },
+        {
+          "coCode": "CO4",
+          "statement": "",
+          "cognitiveLevel": "E",
+          "knowledgeCategory": "P",
+          "evaluationTools": "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination"
+        }
+      ],
+      "modules": [
+        {
+          "moduleNo": "I",
+          "title": "Modul Uni Content e t",
+          "hours": null,
+          "marks": 70,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "I",
+          "title": "An overview of Tourism 1 Definition and Related concepts- Tourism - Tourist, Traveler, Visitor, Excursionist 2 Tourism System - Evolution and History of Tourism- Evolution of Indian Tourism 3 Significance and Reasons for growth of Tourism 4 Inter disciplinary approaches to tourism",
+          "hours": 10,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "II",
+          "title": "Typology of Tourism 5 Classification of Tourism: International Tourism- Domestic tourism- Inbound and Outbound Tourism- Intra-regional and Inter regional Tourism 6 Leisure and Business Tourism- Mass and Niche tourism Cultural Tourism- Historical Tourism- Indigenous Tourism- Film Induced Tourism- Literary Tourism- Music Tourism Wine Tourism- Gastronomy Tourism- Ethnic Tourism-Pilgrimage tourism- Red / Black / Dark / Doom Tourism- Yoga tourism- Industrial Tourism- Alternative Tourism-",
+          "hours": 12,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "III",
+          "title": "Motivation for Travelling and Demand for Tourism 7 Tourism Motivation: Introduction – Travel Motivators- Types 8 Travel Motivation Theories 9 Demand for Tourism- Indicators and Determinants – Measuring demand for tourism 10 Tourism Statistics- Volume Statistics- Value Statistics- Visitor profile 11",
+          "hours": 12,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "IV",
+          "title": "Transportation & Tourism 12 Concept of transportation- Inter relationship between Tourism and Transportation - Role of transport in Tourism 13 Modes of Transportation in India-Road, Rail, Air& Water. 14 Role of road transportation-Classification of roads in India 15 Rail transport- Types of trains -Luxury trains, Tourist trains 16 Air transport-Role and importance- International Airports in India- Major airlines 17 Water Transportation-Coastal shipping, inland waterways, Sea transport-Cruise Tourism Practicum: It is recommended to conduct the following practical exercises 1 Recommended to conduct the following: Group discussion on Luxury trains-Vande Bharat trains- Metro trains- Electric and CNG vehicles-Inland navigation- Regional air connectivity-UDAN Scheme -River cruises 2 Organize field trips to relevant destinations, travel agencies to give students first hand exposure to the industry and encourage them to interact with industry professionals 3 Present real-life case studies that require students to analyze and solve problems commonly faced in the travel and tourism sector. 4 Assign projects that require students to plan and execute various aspects of tourism. 5 Arrange seminars and workshops",
+          "hours": 11,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        }
+      ],
+      "practicalComponentsAndActivities": {
+        "openEndedModule": null,
+        "practicumMentions": [],
+        "activities": [],
+        "practicalHoursPerWeek": 2
+      },
+      "evaluationAndAssessment": {
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "totalMarks": 100,
+        "externalTotalMarksFromTable": null,
+        "moduleMarksBreakdown": [
+          {
+            "moduleNo": "I",
+            "title": "Modul Uni Content e t",
+            "marks": 70
+          },
+          {
+            "moduleNo": "I",
+            "title": "An overview of Tourism 1 Definition and Related concepts- Tourism - Tourist, Traveler, Visitor, Excursionist 2 Tourism System - Evolution and History of Tourism- Evolution of Indian Tourism 3 Significance and Reasons for growth of Tourism 4 Inter disciplinary approaches to tourism",
+            "marks": 15
+          },
+          {
+            "moduleNo": "II",
+            "title": "Typology of Tourism 5 Classification of Tourism: International Tourism- Domestic tourism- Inbound and Outbound Tourism- Intra-regional and Inter regional Tourism 6 Leisure and Business Tourism- Mass and Niche tourism Cultural Tourism- Historical Tourism- Indigenous Tourism- Film Induced Tourism- Literary Tourism- Music Tourism Wine Tourism- Gastronomy Tourism- Ethnic Tourism-Pilgrimage tourism- Red / Black / Dark / Doom Tourism- Yoga tourism- Industrial Tourism- Alternative Tourism-",
+            "marks": 15
+          },
+          {
+            "moduleNo": "III",
+            "title": "Motivation for Travelling and Demand for Tourism 7 Tourism Motivation: Introduction – Travel Motivators- Types 8 Travel Motivation Theories 9 Demand for Tourism- Indicators and Determinants – Measuring demand for tourism 10 Tourism Statistics- Volume Statistics- Value Statistics- Visitor profile 11",
+            "marks": 20
+          },
+          {
+            "moduleNo": "IV",
+            "title": "Transportation & Tourism 12 Concept of transportation- Inter relationship between Tourism and Transportation - Role of transport in Tourism 13 Modes of Transportation in India-Road, Rail, Air& Water. 14 Role of road transportation-Classification of roads in India 15 Rail transport- Types of trains -Luxury trains, Tourist trains 16 Air transport-Role and importance- International Airports in India- Major airlines 17 Water Transportation-Coastal shipping, inland waterways, Sea transport-Cruise Tourism Practicum: It is recommended to conduct the following practical exercises 1 Recommended to conduct the following: Group discussion on Luxury trains-Vande Bharat trains- Metro trains- Electric and CNG vehicles-Inland navigation- Regional air connectivity-UDAN Scheme -River cruises 2 Organize field trips to relevant destinations, travel agencies to give students first hand exposure to the industry and encourage them to interact with industry professionals 3 Present real-life case studies that require students to analyze and solve problems commonly faced in the travel and tourism sector. 4 Assign projects that require students to plan and execute various aspects of tourism. 5 Arrange seminars and workshops",
+            "marks": 20
+          }
+        ],
+        "coEvaluationTools": [
+          "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination"
+        ],
+        "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+      },
+      "references": {
+        "prescribed": [],
+        "suggested": [],
+        "all": [
+          "1.Basics of Tourism-Kamra & Chand, Kaniskha Publishers, New Delhi",
+          "2.M.R. Dileep, (2018). Tourism-Concept, Theory and Practice, IK International, New Delhi.",
+          "3.Sunetra Roday, Archana Biwal& Vandana Joshi(2009) ,Tourism operations and Management, Oxford University"
+        ],
+        "sectionHeading": "References:"
+      },
+      "source": {
+        "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+        "pdfPageStart": 311,
+        "pdfPageEnd": 313,
+        "printedPageStart": 309,
+        "printedPageEnd": 311
+      },
+      "extractionQuality": {
+        "status": "complete",
+        "missingFields": [
+          "courseObjectives (official PDF uses Course Summary)"
+        ],
+        "flags": [
+          {
+            "code": "MODULE_MARKS_SUM_DIFF",
+            "detail": "Sum of module marks (140) != expected external marks (70)"
+          },
+          {
+            "code": "MODULE_HOURS_SUM_DIFF",
+            "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+          },
+          {
+            "code": "MODULE_WITHOUT_UNITS",
+            "detail": "One or more non-open-ended modules had 0 parsed units."
+          }
+        ],
+        "needsManualReview": true
+      }
+    },
+    {
+      "id": "uoc-2024-25__COM2VN101",
+      "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+      "versionLabel": "2024-25",
+      "recordType": "taught_course",
+      "officialCourseCode": "COM2VN101",
+      "normalizedCourseCode": "COM2VN101",
+      "printedCourseCode": "COM2VN101",
+      "altMinorCode": null,
+      "officialCourseTitle": "TOURISM BUSINESS",
+      "titleComparison": {
+        "syllabusHeaderTitle": "TOURISM BUSINESS",
+        "structureCatalogTitle": "Tourism Business",
+        "exactMatchCaseInsensitive": true
+      },
+      "courseCategory": "VOCATIONAL_MINOR",
+      "courseCategoryLabel": "Vocational Minor",
+      "printedTypeOfCourse": "Vocational Minor",
+      "specializationOrGroup": "Group F: TOURISM MANAGEMENT / F1: TRAVEL AND TOURISM MANAGEMENT",
+      "semester": 2,
+      "printedSemester": "II",
+      "academicLevel": "100-199",
+      "credits": 4,
+      "teachingHours": {
+        "lecturePerWeek": 3,
+        "tutorialPerWeek": null,
+        "practicalPerWeek": 2,
+        "hoursPerWeek": 5,
+        "totalHours": 75,
+        "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
+        "moduleHoursSum": 45,
+        "openEndedHours": null
+      },
+      "prerequisites": "A basic knowledge about various fundamental principles of tourism",
+      "courseObjectives": null,
+      "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+      "courseSummary": "Tourism Business course is designed to provide students with a comprehensive understanding of the business side of the tourism industry",
+      "courseOutcomes": [
+        {
+          "coCode": "CO1",
+          "statement": "",
+          "cognitiveLevel": "U An",
+          "knowledgeCategory": "C P",
+          "evaluationTools": "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination Seminar Presentation /"
+        },
+        {
+          "coCode": "CO2",
+          "statement": "",
+          "cognitiveLevel": "E",
+          "knowledgeCategory": "P",
+          "evaluationTools": "/Assignments/ Discussions Instructor-created exams /"
+        },
+        {
+          "coCode": "CO3",
+          "statement": "",
+          "cognitiveLevel": null,
+          "knowledgeCategory": null,
+          "evaluationTools": "/Seminar/Debate Project"
+        }
+      ],
+      "modules": [
+        {
+          "moduleNo": "I",
+          "title": "Modul Uni Content e t",
+          "hours": null,
+          "marks": 70,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "I",
+          "title": "Tourism Industry 1 Introduction and Concepts of tourism industry 2 Business Environment 3 Components of tourism industry 4 Destination and Attractions 5 Government Organizations- National Tourism Organization (NTO) 6 Intermediaries and Travel distribution channels 7 Transportation- Importance and Modes 8 Accommodation and Hospitality- - 9 Food & Beverages-Entertainment & Recreation 10 Shopping-Infrastructure- general and tourist specific infrastructure",
+          "hours": 12,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "II",
+          "title": "Travel Business 13 Travel Business or Industry- Meaning and Related Concept- 14 Travel agency and tour operator- Definition -differences 15 Types of Travel agency and Tour operator - role, functions, and responsibilities 16 E-intermediaries",
+          "hours": 10,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "III",
+          "title": "Tourism Destination 17 Tourism Destination: Definition- Concept and Common Characteristics - 18 Components of destinations 19 Types of destinations 20 Core and Periphery Attractions 21 Seasonality 22 Tourism Destination Life Cycle (TALC) -Case Study 23 Strategies for Destination Marketing & Promotion",
+          "hours": 12,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "IV",
+          "title": "Benefits & Impacts of Tourism on Destinations 24 Benefits of Tourism: An overview of Economic, Social, Cultural and Environmental Benefits 25 Economic Benefits: Economic growth and diversification, Local entrepreneurship development, Redistribution of wealth, Direct, Indirect, and Induced benefits, Multiplier Effect 26 Social benefits of tourism and Positive cultural impacts 27 Environmental benefits of tourism. 28 Negative impacts of Tourism: An overview of Economic, Social, Cultural and Environmental impacts 29 Economic impacts 30 Social impacts 31 Environmental impact 32 Cultural Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following: Present real-world case studies that require students to analyze and solve problems relevant to tourism businesses. After visiting the following places, prepare a report: Kappad Beach, Wayanad, Fort Kochi, Bekal, Silent Valley Park, etc. 2 Conduct a field visit to any of the nearby tourist destination and prepare a report about the visit. 3 Organize visits to tourism-related businesses, such as hotels, travel agencies, tour operators, or attractions. 4 Assign projects that require students to investigate current trends, challenges, and opportunities in the tourism business. 5 Conduct role-playing activities to simulate real-world interactions in tourism business scenarios.",
+          "hours": 11,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        }
+      ],
+      "practicalComponentsAndActivities": {
+        "openEndedModule": null,
+        "practicumMentions": [],
+        "activities": [],
+        "practicalHoursPerWeek": 2
+      },
+      "evaluationAndAssessment": {
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "totalMarks": 100,
+        "externalTotalMarksFromTable": null,
+        "moduleMarksBreakdown": [
+          {
+            "moduleNo": "I",
+            "title": "Modul Uni Content e t",
+            "marks": 70
+          },
+          {
+            "moduleNo": "I",
+            "title": "Tourism Industry 1 Introduction and Concepts of tourism industry 2 Business Environment 3 Components of tourism industry 4 Destination and Attractions 5 Government Organizations- National Tourism Organization (NTO) 6 Intermediaries and Travel distribution channels 7 Transportation- Importance and Modes 8 Accommodation and Hospitality- - 9 Food & Beverages-Entertainment & Recreation 10 Shopping-Infrastructure- general and tourist specific infrastructure",
+            "marks": 20
+          },
+          {
+            "moduleNo": "II",
+            "title": "Travel Business 13 Travel Business or Industry- Meaning and Related Concept- 14 Travel agency and tour operator- Definition -differences 15 Types of Travel agency and Tour operator - role, functions, and responsibilities 16 E-intermediaries",
+            "marks": 15
+          },
+          {
+            "moduleNo": "III",
+            "title": "Tourism Destination 17 Tourism Destination: Definition- Concept and Common Characteristics - 18 Components of destinations 19 Types of destinations 20 Core and Periphery Attractions 21 Seasonality 22 Tourism Destination Life Cycle (TALC) -Case Study 23 Strategies for Destination Marketing & Promotion",
+            "marks": 20
+          },
+          {
+            "moduleNo": "IV",
+            "title": "Benefits & Impacts of Tourism on Destinations 24 Benefits of Tourism: An overview of Economic, Social, Cultural and Environmental Benefits 25 Economic Benefits: Economic growth and diversification, Local entrepreneurship development, Redistribution of wealth, Direct, Indirect, and Induced benefits, Multiplier Effect 26 Social benefits of tourism and Positive cultural impacts 27 Environmental benefits of tourism. 28 Negative impacts of Tourism: An overview of Economic, Social, Cultural and Environmental impacts 29 Economic impacts 30 Social impacts 31 Environmental impact 32 Cultural Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following: Present real-world case studies that require students to analyze and solve problems relevant to tourism businesses. After visiting the following places, prepare a report: Kappad Beach, Wayanad, Fort Kochi, Bekal, Silent Valley Park, etc. 2 Conduct a field visit to any of the nearby tourist destination and prepare a report about the visit. 3 Organize visits to tourism-related businesses, such as hotels, travel agencies, tour operators, or attractions. 4 Assign projects that require students to investigate current trends, challenges, and opportunities in the tourism business. 5 Conduct role-playing activities to simulate real-world interactions in tourism business scenarios.",
+            "marks": 15
+          }
+        ],
+        "coEvaluationTools": [
+          "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination Seminar Presentation /",
+          "/Assignments/ Discussions Instructor-created exams /",
+          "/Seminar/Debate Project"
+        ],
+        "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+      },
+      "references": {
+        "prescribed": [],
+        "suggested": [],
+        "all": [
+          "1.Goeldner, C., & Ritchie, J.R. (2011). Tourism, Principles, Practices, Philosophies. New Jersey: John Wiley.",
+          "2.Swain, S.K. & Mishra, J.M. (2011). Tourism Principles and Practices. New Delhi: Oxford University Press.",
+          "3.M.R. Dileep, (2018). Tourism-Concept, Theory and Practice, IK International, New Delhi. Sunetra Roday, Archana Biwal& Vandana Joshi(2009) ,TOURISM OPERATIONS AND MANAGEMENT, Oxford University",
+          "4.Venu Vasudevan, Vijayakumar B, Saroop Roy BR (2017), An Introduction to the Business of Tourism, Sage Publications"
+        ],
+        "sectionHeading": "References:"
+      },
+      "source": {
+        "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+        "pdfPageStart": 313,
+        "pdfPageEnd": 316,
+        "printedPageStart": 311,
+        "printedPageEnd": 314
+      },
+      "extractionQuality": {
+        "status": "complete",
+        "missingFields": [
+          "courseObjectives (official PDF uses Course Summary)"
+        ],
+        "flags": [
+          {
+            "code": "MODULE_MARKS_SUM_DIFF",
+            "detail": "Sum of module marks (140) != expected external marks (70)"
+          },
+          {
+            "code": "MODULE_HOURS_SUM_DIFF",
+            "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+          },
+          {
+            "code": "MODULE_WITHOUT_UNITS",
+            "detail": "One or more non-open-ended modules had 0 parsed units."
+          }
+        ],
+        "needsManualReview": true
+      }
+    },
+    {
+      "id": "uoc-2024-25__COM3VN201",
+      "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+      "versionLabel": "2024-25",
+      "recordType": "taught_course",
+      "officialCourseCode": "COM3VN201",
+      "normalizedCourseCode": "COM3VN201",
+      "printedCourseCode": "COM3VN201",
+      "altMinorCode": null,
+      "officialCourseTitle": "TRAVEL FORMALITIES AND DOCUMENTATION",
+      "titleComparison": {
+        "syllabusHeaderTitle": "TRAVEL FORMALITIES AND DOCUMENTATION",
+        "structureCatalogTitle": "Travel Formalities and Documentation",
+        "exactMatchCaseInsensitive": true
+      },
+      "courseCategory": "VOCATIONAL_MINOR",
+      "courseCategoryLabel": "Vocational Minor",
+      "printedTypeOfCourse": "Vocational Minor",
+      "specializationOrGroup": "Group F: TOURISM MANAGEMENT / F1: TRAVEL AND TOURISM MANAGEMENT",
+      "semester": 3,
+      "printedSemester": "III",
+      "academicLevel": "200-299",
+      "credits": 4,
+      "teachingHours": {
+        "lecturePerWeek": 3,
+        "tutorialPerWeek": null,
+        "practicalPerWeek": 2,
+        "hoursPerWeek": 5,
+        "totalHours": 75,
+        "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
+        "moduleHoursSum": 45,
+        "openEndedHours": null
+      },
+      "prerequisites": "A basic idea about various concepts of travel and tourism",
+      "courseObjectives": null,
+      "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+      "courseSummary": "Students will gain in-depth knowledge about various travel formalities and other regulations for international travel",
+      "courseOutcomes": [
+        {
+          "coCode": "CO1",
+          "statement": "the process",
+          "cognitiveLevel": "U E",
+          "knowledgeCategory": "C Instructor-created exams / Quiz/Seminar/Assignment P Assuagement /",
+          "evaluationTools": null
+        },
+        {
+          "coCode": "CO2",
+          "statement": "role of travel",
+          "cognitiveLevel": "Ap",
+          "knowledgeCategory": "Discussion/Debate/ External examination P Seminar Presentation",
+          "evaluationTools": null
+        },
+        {
+          "coCode": "CO3",
+          "statement": "",
+          "cognitiveLevel": "Ap",
+          "knowledgeCategory": "Assignment Examinations P Examination",
+          "evaluationTools": null
+        },
+        {
+          "coCode": "CO4",
+          "statement": "",
+          "cognitiveLevel": null,
+          "knowledgeCategory": "Project",
+          "evaluationTools": null
+        }
+      ],
+      "modules": [
+        {
+          "moduleNo": "I",
+          "title": "Modul Uni Content e t",
+          "hours": null,
+          "marks": 70,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "I",
+          "title": "Travel Documentation and Formalities 1 Introduction-Travel Documents for International travel -Passport, Visa, Other Travel Documents, Health travel documents, Travel itinerary details- Travel and Medical insurance- Proof of medical and Travel insurance 2 Air Ticket - Types, Reading & Interpreting an Air Ticket 3 Familiarization with Travel Information Manual Automatic (TIMATIC)",
+          "hours": 10,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "II",
+          "title": "Travel Facilitation 4 Introduction- Role and importance of travel facilitation- 5 Visa Facilitation 6 Facilitation by travel agents, tour operators and tour escort 7 Airport Facilitation 8 Tourist Information Centre-Tourist Police 9 Medical Travel Value Facilitator-Role and Accreditation procedure",
+          "hours": 12,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "III",
+          "title": "Regulations Applicable to Foreigners in India 10 Passports-types-Documents required and procedure for application 11 Types of Visas granted- Documents required and Extension of Visa 12 Reasons for rejection of Visas-Procedure for application 13 Registration of Foreigners at FRRO",
+          "hours": 9,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "IV",
+          "title": "Air Customs and Related Regulations 14 Customs declaration-ATITHI mobile app-Channels of clearance-Green and Red Channel 15 Duty free allowances and entitlements - 16 Dutiable goods-Import of alcohol and cigarette as baggage- 17 Import of Foreign Exchange/Currency 18 Prohibited and Restricted Goods- 19 Penal Provisions 20 Immigration and Emigration Procedures Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following 1. Try to handle requests for fresh application, renewal for passports 2. Demonstrate the online passport application procedure 2 Demonstrate the use of ATITHI mobile app with the help of YouTube Video 3 Conduct workshops that focus on different types of travel documents, including passports, visas, travel insurance, and vaccination records. Provide hands-on experience in checking, verifying, and processing these documents. 4 Develop scenarios that mimic real-life situations where students need to verify the authenticity of travel documents. 5 Familiarize students with online systems and tools used for passport and visa processing",
+          "hours": 14,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        }
+      ],
+      "practicalComponentsAndActivities": {
+        "openEndedModule": null,
+        "practicumMentions": [],
+        "activities": [],
+        "practicalHoursPerWeek": 2
+      },
+      "evaluationAndAssessment": {
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "totalMarks": 100,
+        "externalTotalMarksFromTable": null,
+        "moduleMarksBreakdown": [
+          {
+            "moduleNo": "I",
+            "title": "Modul Uni Content e t",
+            "marks": 70
+          },
+          {
+            "moduleNo": "I",
+            "title": "Travel Documentation and Formalities 1 Introduction-Travel Documents for International travel -Passport, Visa, Other Travel Documents, Health travel documents, Travel itinerary details- Travel and Medical insurance- Proof of medical and Travel insurance 2 Air Ticket - Types, Reading & Interpreting an Air Ticket 3 Familiarization with Travel Information Manual Automatic (TIMATIC)",
+            "marks": 15
+          },
+          {
+            "moduleNo": "II",
+            "title": "Travel Facilitation 4 Introduction- Role and importance of travel facilitation- 5 Visa Facilitation 6 Facilitation by travel agents, tour operators and tour escort 7 Airport Facilitation 8 Tourist Information Centre-Tourist Police 9 Medical Travel Value Facilitator-Role and Accreditation procedure",
+            "marks": 20
+          },
+          {
+            "moduleNo": "III",
+            "title": "Regulations Applicable to Foreigners in India 10 Passports-types-Documents required and procedure for application 11 Types of Visas granted- Documents required and Extension of Visa 12 Reasons for rejection of Visas-Procedure for application 13 Registration of Foreigners at FRRO",
+            "marks": 15
+          },
+          {
+            "moduleNo": "IV",
+            "title": "Air Customs and Related Regulations 14 Customs declaration-ATITHI mobile app-Channels of clearance-Green and Red Channel 15 Duty free allowances and entitlements - 16 Dutiable goods-Import of alcohol and cigarette as baggage- 17 Import of Foreign Exchange/Currency 18 Prohibited and Restricted Goods- 19 Penal Provisions 20 Immigration and Emigration Procedures Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following 1. Try to handle requests for fresh application, renewal for passports 2. Demonstrate the online passport application procedure 2 Demonstrate the use of ATITHI mobile app with the help of YouTube Video 3 Conduct workshops that focus on different types of travel documents, including passports, visas, travel insurance, and vaccination records. Provide hands-on experience in checking, verifying, and processing these documents. 4 Develop scenarios that mimic real-life situations where students need to verify the authenticity of travel documents. 5 Familiarize students with online systems and tools used for passport and visa processing",
+            "marks": 20
+          }
+        ],
+        "coEvaluationTools": [],
+        "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+      },
+      "references": {
+        "prescribed": [],
+        "suggested": [],
+        "all": [
+          "1.https://fdocuments.in/document/travel-formalities-and-regulation.html",
+          "2.Venu Vasudevan, Vijayakumar B, Saroop Roy BR (2017), An Introduction to the Business of Tourism, Sage Publications",
+          "3.https://old.cbic.gov.in/resources//htdocs-cbec/customs/guide-to-travellers.pdf",
+          "4.https://www.indembassyuae.gov.in/pdf/trvler-guide_ason05feb2015.pdf"
+        ],
+        "sectionHeading": "References:"
+      },
+      "source": {
+        "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+        "pdfPageStart": 316,
+        "pdfPageEnd": 318,
+        "printedPageStart": 314,
+        "printedPageEnd": 316
+      },
+      "extractionQuality": {
+        "status": "complete",
+        "missingFields": [
+          "courseObjectives (official PDF uses Course Summary)"
+        ],
+        "flags": [
+          {
+            "code": "MODULE_MARKS_SUM_DIFF",
+            "detail": "Sum of module marks (140) != expected external marks (70)"
+          },
+          {
+            "code": "MODULE_HOURS_SUM_DIFF",
+            "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+          },
+          {
+            "code": "MODULE_WITHOUT_UNITS",
+            "detail": "One or more non-open-ended modules had 0 parsed units."
+          }
+        ],
+        "needsManualReview": true
+      }
+    },
+    {
+      "id": "uoc-2024-25__COM8VN301",
+      "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+      "versionLabel": "2024-25",
+      "recordType": "taught_course",
+      "officialCourseCode": "COM8VN301",
+      "normalizedCourseCode": "COM8VN301",
+      "printedCourseCode": "COM8VN301",
+      "altMinorCode": null,
+      "officialCourseTitle": "Emerging Trends in Tourism Business",
+      "titleComparison": {
+        "syllabusHeaderTitle": "Emerging Trends in Tourism Business",
+        "structureCatalogTitle": "Emerging Trends in Tourism Business",
+        "exactMatchCaseInsensitive": true
+      },
+      "courseCategory": "VOCATIONAL_MINOR",
+      "courseCategoryLabel": "Vocational Minor",
+      "printedTypeOfCourse": "Minor",
+      "specializationOrGroup": "Group F: TOURISM MANAGEMENT / F1: TRAVEL AND TOURISM MANAGEMENT",
+      "semester": 8,
+      "printedSemester": "VIII",
+      "academicLevel": "300-399",
+      "credits": 4,
+      "teachingHours": {
+        "lecturePerWeek": null,
+        "tutorialPerWeek": 4,
+        "practicalPerWeek": null,
+        "hoursPerWeek": 4,
+        "totalHours": 60,
+        "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - 60",
+        "moduleHoursSum": 48,
+        "openEndedHours": 12
+      },
+      "prerequisites": null,
+      "courseObjectives": null,
+      "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+      "courseSummary": "This course covers emerging trends in tourism, government initiatives, special interest tourism, and medical tourism, emphasizing their definitions, significance, and associated challenges. Students will gain insights into diverse tourism trends, understand government schemes, analyze special interest tourism types, and explore the concepts, processes, and challenges of medical tourism, particularly in India.",
+      "courseOutcomes": [
+        {
+          "coCode": "CO1",
+          "statement": "",
+          "cognitiveLevel": "U",
+          "knowledgeCategory": "C",
+          "evaluationTools": "Examinations/Review Questions/Quizzes/ Assignment"
+        },
+        {
+          "coCode": "CO2",
+          "statement": "",
+          "cognitiveLevel": "An",
+          "knowledgeCategory": "P",
+          "evaluationTools": "Project Examination"
+        },
+        {
+          "coCode": "CO3",
+          "statement": "",
+          "cognitiveLevel": "Ap An",
+          "knowledgeCategory": "P P",
+          "evaluationTools": "Project Case analysis"
+        },
+        {
+          "coCode": "CO4",
+          "statement": "",
+          "cognitiveLevel": null,
+          "knowledgeCategory": null,
+          "evaluationTools": "Assignment Project"
+        }
+      ],
+      "modules": [
+        {
+          "moduleNo": "I",
+          "title": "e",
+          "hours": null,
+          "marks": 70,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "I",
+          "title": "Emerging Trends in Tourism 1. Introduction-Definition of emerging trends in tourism 2. Special Thrust Areas-Overview of various emerging trends in tourism:Volunteer Tourism- Thana Tourism-Space Tourism- Impact of Climate Change on Tourism 3. Government Initiatives in Tourism-Overview of key government schemes and initiatives:Swadesh Darshan Scheme-PRASAD Scheme- UDAN Scheme-National Green Tourism Mission",
+          "hours": 10,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "II",
+          "title": "Special Interest Tourism and its Resources 4. Introduction to Special Interest Tourism-Definition and scope of special interest tourism- Importance in diversifying tourism offerings 5. Types and Features of Special Interest Tourism-Exploration of various types of special interest tourism (e.g., adventure tourism, ecotourism, cultural tourism)- Unique features and characteristics of each type 6. Significance of Special Interest Tourism-Economic, social, and environmental significance of special interest tourism- 7. Disadvantages of Special Interest Tourism",
+          "hours": 12,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "III",
+          "title": "Developing and Designing Special Interest Tourism 11. Understanding the Market- Market research techniques and methodologies 12. Analyzing the Potential- Evaluation of market demand, competition, and feasibility 13. Designing Special Interest Tourism-Conceptualization and development of special interest tourism products and experiences",
+          "hours": 13,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "IV",
+          "title": "Medical Tourism 18. Concept of Health, Wellness, and Medical Tourism-Definition and scope of medical tourism- Distinction between health, wellness, and medical tourism products 19. Types of Medical Tourism 20. Reasons for Medical Travel 21. Medical Tourism Products 22. Medical Tourism Process 23. Medical Tourism in India- Overview of India's medical tourism industry, including key destinations, hospitals, and specialties",
+          "hours": 13,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "V",
+          "title": "Open Ended Module",
+          "hours": 12,
+          "marks": null,
+          "isOpenEnded": true,
+          "units": [],
+          "rawContent": "Advanced topics in the area GROUP 12.HOSPITALITY MANAGEMENT"
+        }
+      ],
+      "practicalComponentsAndActivities": {
+        "openEndedModule": {
+          "moduleNo": "V",
+          "title": "Open Ended Module",
+          "hours": 12,
+          "content": "Advanced topics in the area GROUP 12.HOSPITALITY MANAGEMENT"
+        },
+        "practicumMentions": [],
+        "activities": [],
+        "practicalHoursPerWeek": null
+      },
+      "evaluationAndAssessment": {
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "totalMarks": 100,
+        "externalTotalMarksFromTable": 70,
+        "moduleMarksBreakdown": [
+          {
+            "moduleNo": "I",
+            "title": "e",
+            "marks": 70
+          },
+          {
+            "moduleNo": "I",
+            "title": "Emerging Trends in Tourism 1. Introduction-Definition of emerging trends in tourism 2. Special Thrust Areas-Overview of various emerging trends in tourism:Volunteer Tourism- Thana Tourism-Space Tourism- Impact of Climate Change on Tourism 3. Government Initiatives in Tourism-Overview of key government schemes and initiatives:Swadesh Darshan Scheme-PRASAD Scheme- UDAN Scheme-National Green Tourism Mission",
+            "marks": 15
+          },
+          {
+            "moduleNo": "II",
+            "title": "Special Interest Tourism and its Resources 4. Introduction to Special Interest Tourism-Definition and scope of special interest tourism- Importance in diversifying tourism offerings 5. Types and Features of Special Interest Tourism-Exploration of various types of special interest tourism (e.g., adventure tourism, ecotourism, cultural tourism)- Unique features and characteristics of each type 6. Significance of Special Interest Tourism-Economic, social, and environmental significance of special interest tourism- 7. Disadvantages of Special Interest Tourism",
+            "marks": 20
+          },
+          {
+            "moduleNo": "III",
+            "title": "Developing and Designing Special Interest Tourism 11. Understanding the Market- Market research techniques and methodologies 12. Analyzing the Potential- Evaluation of market demand, competition, and feasibility 13. Designing Special Interest Tourism-Conceptualization and development of special interest tourism products and experiences",
+            "marks": 20
+          },
+          {
+            "moduleNo": "IV",
+            "title": "Medical Tourism 18. Concept of Health, Wellness, and Medical Tourism-Definition and scope of medical tourism- Distinction between health, wellness, and medical tourism products 19. Types of Medical Tourism 20. Reasons for Medical Travel 21. Medical Tourism Products 22. Medical Tourism Process 23. Medical Tourism in India- Overview of India's medical tourism industry, including key destinations, hospitals, and specialties",
+            "marks": 15
+          }
+        ],
+        "coEvaluationTools": [
+          "Examinations/Review Questions/Quizzes/ Assignment",
+          "Project Examination",
+          "Project Case analysis",
+          "Assignment Project"
+        ],
+        "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+      },
+      "references": {
+        "prescribed": [],
+        "suggested": [],
+        "all": [],
+        "sectionHeading": null
+      },
+      "source": {
+        "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+        "pdfPageStart": 318,
+        "pdfPageEnd": 321,
+        "printedPageStart": 316,
+        "printedPageEnd": 319
+      },
+      "extractionQuality": {
+        "status": "partial",
+        "missingFields": [
+          "courseObjectives (official PDF uses Course Summary)",
+          "references"
+        ],
+        "flags": [
+          {
+            "code": "MODULE_MARKS_SUM_DIFF",
+            "detail": "Sum of module marks (140) != expected external marks (70)"
+          },
+          {
+            "code": "MODULE_WITHOUT_UNITS",
+            "detail": "One or more non-open-ended modules had 0 parsed units."
+          }
+        ],
+        "needsManualReview": true
+      }
+    },
+    {
+      "id": "uoc-2024-25__COM1VN102",
+      "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+      "versionLabel": "2024-25",
+      "recordType": "taught_course",
+      "officialCourseCode": "COM1VN102",
+      "normalizedCourseCode": "COM1VN102",
+      "printedCourseCode": "COM1VN102",
+      "altMinorCode": null,
+      "officialCourseTitle": "FOUNDATIONS OF HOSPITALITY",
+      "titleComparison": {
+        "syllabusHeaderTitle": "FOUNDATIONS OF HOSPITALITY",
+        "structureCatalogTitle": "Foundations of Hospitality",
+        "exactMatchCaseInsensitive": true
+      },
+      "courseCategory": "VOCATIONAL_MINOR",
+      "courseCategoryLabel": "Vocational Minor",
+      "printedTypeOfCourse": "Vocational Minor",
+      "specializationOrGroup": "Group F: TOURISM MANAGEMENT / F2: HOSPITALITY MANAGEMENT",
+      "semester": 1,
+      "printedSemester": "I",
+      "academicLevel": "100-199",
+      "credits": 4,
+      "teachingHours": {
+        "lecturePerWeek": 3,
+        "tutorialPerWeek": null,
+        "practicalPerWeek": 2,
+        "hoursPerWeek": 5,
+        "totalHours": 75,
+        "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
+        "moduleHoursSum": 45,
+        "openEndedHours": null
+      },
+      "prerequisites": null,
+      "courseObjectives": null,
+      "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+      "courseSummary": "This course provides students with a comprehensive understanding of the various facets of hospitality services.",
+      "courseOutcomes": [
+        {
+          "coCode": "CO1",
+          "statement": "",
+          "cognitiveLevel": "U Ap",
+          "knowledgeCategory": "C Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination P Assignment",
+          "evaluationTools": null
+        },
+        {
+          "coCode": "CO2",
+          "statement": "",
+          "cognitiveLevel": "U",
+          "knowledgeCategory": "Project C Seminar/ Assignments/",
+          "evaluationTools": null
+        },
+        {
+          "coCode": "CO3",
+          "statement": "analyse the",
+          "cognitiveLevel": "An",
+          "knowledgeCategory": "External Examination P Examination",
+          "evaluationTools": null
+        },
+        {
+          "coCode": "CO4",
+          "statement": "trends in",
+          "cognitiveLevel": null,
+          "knowledgeCategory": "Project",
+          "evaluationTools": null
+        }
+      ],
+      "modules": [
+        {
+          "moduleNo": "I",
+          "title": "Modul Uni Content e t",
+          "hours": null,
+          "marks": 70,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "I",
+          "title": "Introduction to Hospitality Industry 1 Overview and Historical Development 2 Distinctive Characteristics of Hospitality Industry 3 Domestic and International Hotel Chains & their brands (Brief Overview)- 4 Hotel organization- An overview of core areas of a hotel 5 Organization structure and Major departments of a hotel",
+          "hours": 11,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "II",
+          "title": "Classification of Hotels 6 Classification of Hotels: Need and Importance 7 HRACC(Hotel & Restaurant Approval and Classification Committee) 8 Various Bases for Classifying Hotels 9 Star Classification of Hotels-Size- Location- Clientele- Level of Service- Length of Stay- Basis of Ownership 10 Time Share & Condominium - 11 Alternative Accommodation",
+          "hours": 12,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "III",
+          "title": "Guest Rooms, Room Tariff and Meal Plans 12 Types of Guest Rooms and Room sizes 13 Room Tariff- Definition and factors affecting room tariff 14 Bases of Charging in hotels 15 Different types of room rates 16 Methods for Pricing Room Rate 17 Meal Plans",
+          "hours": 10,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "IV",
+          "title": "Recent Trends in Hospitality industry 18 Renewable Energy 19 Sustainability 20 Health & Well-being 21 Safety & Hygiene 22 Digitalized Guest Experiences (Mobile Check in- Contactless Payment- Voice Control- Biometrics) 23 Hyper Personalization Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following: Conduct a field visit to five-star hotel nearby college and understand the functions of various departments and prepare a brief report about it. 2 Practical assignments 3 Develop scenarios that require students to handle various guest service situations. 4 Organize practical sessions in a simulated restaurant setting 5 Arrange visits to hotels, resorts, or other hospitality establishments. Provide opportunities for students to observe operational practices, interact with professionals, and ask questions 6 Conduct guest feedback analysis.Analyze real guest reviews and discuss strategies for addressing positive and negative comments.",
+          "hours": 12,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        }
+      ],
+      "practicalComponentsAndActivities": {
+        "openEndedModule": null,
+        "practicumMentions": [],
+        "activities": [],
+        "practicalHoursPerWeek": 2
+      },
+      "evaluationAndAssessment": {
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "totalMarks": 100,
+        "externalTotalMarksFromTable": null,
+        "moduleMarksBreakdown": [
+          {
+            "moduleNo": "I",
+            "title": "Modul Uni Content e t",
+            "marks": 70
+          },
+          {
+            "moduleNo": "I",
+            "title": "Introduction to Hospitality Industry 1 Overview and Historical Development 2 Distinctive Characteristics of Hospitality Industry 3 Domestic and International Hotel Chains & their brands (Brief Overview)- 4 Hotel organization- An overview of core areas of a hotel 5 Organization structure and Major departments of a hotel",
+            "marks": 15
+          },
+          {
+            "moduleNo": "II",
+            "title": "Classification of Hotels 6 Classification of Hotels: Need and Importance 7 HRACC(Hotel & Restaurant Approval and Classification Committee) 8 Various Bases for Classifying Hotels 9 Star Classification of Hotels-Size- Location- Clientele- Level of Service- Length of Stay- Basis of Ownership 10 Time Share & Condominium - 11 Alternative Accommodation",
+            "marks": 20
+          },
+          {
+            "moduleNo": "III",
+            "title": "Guest Rooms, Room Tariff and Meal Plans 12 Types of Guest Rooms and Room sizes 13 Room Tariff- Definition and factors affecting room tariff 14 Bases of Charging in hotels 15 Different types of room rates 16 Methods for Pricing Room Rate 17 Meal Plans",
+            "marks": 15
+          },
+          {
+            "moduleNo": "IV",
+            "title": "Recent Trends in Hospitality industry 18 Renewable Energy 19 Sustainability 20 Health & Well-being 21 Safety & Hygiene 22 Digitalized Guest Experiences (Mobile Check in- Contactless Payment- Voice Control- Biometrics) 23 Hyper Personalization Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following: Conduct a field visit to five-star hotel nearby college and understand the functions of various departments and prepare a brief report about it. 2 Practical assignments 3 Develop scenarios that require students to handle various guest service situations. 4 Organize practical sessions in a simulated restaurant setting 5 Arrange visits to hotels, resorts, or other hospitality establishments. Provide opportunities for students to observe operational practices, interact with professionals, and ask questions 6 Conduct guest feedback analysis.Analyze real guest reviews and discuss strategies for addressing positive and negative comments.",
+            "marks": 20
+          }
+        ],
+        "coEvaluationTools": [],
+        "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+      },
+      "references": {
+        "prescribed": [],
+        "suggested": [],
+        "all": [
+          "1.Raghubalan, G. & Raghubalan, S.: Hotel Housekeeping operations and Management.",
+          "2.Introduction to Hospitality Management, John Walker, Pearson, Noida, 2011.",
+          "3.Discovering Hospitality and Tourism, Jack D. Ninemeier & Joe Perdue, Pearson, Noida,2011"
+        ],
+        "sectionHeading": "References:"
+      },
+      "source": {
+        "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+        "pdfPageStart": 321,
+        "pdfPageEnd": 323,
+        "printedPageStart": 319,
+        "printedPageEnd": 321
+      },
+      "extractionQuality": {
+        "status": "complete",
+        "missingFields": [
+          "courseObjectives (official PDF uses Course Summary)"
+        ],
+        "flags": [
+          {
+            "code": "MODULE_MARKS_SUM_DIFF",
+            "detail": "Sum of module marks (140) != expected external marks (70)"
+          },
+          {
+            "code": "MODULE_HOURS_SUM_DIFF",
+            "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+          },
+          {
+            "code": "MODULE_WITHOUT_UNITS",
+            "detail": "One or more non-open-ended modules had 0 parsed units."
+          }
+        ],
+        "needsManualReview": true
+      }
+    },
+    {
+      "id": "uoc-2024-25__COM2VN102",
+      "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+      "versionLabel": "2024-25",
+      "recordType": "taught_course",
+      "officialCourseCode": "COM2VN102",
+      "normalizedCourseCode": "COM2VN102",
+      "printedCourseCode": "COM2VN102",
+      "altMinorCode": null,
+      "officialCourseTitle": "FRONT OFFICE MANAGEMENT",
+      "titleComparison": {
+        "syllabusHeaderTitle": "FRONT OFFICE MANAGEMENT",
+        "structureCatalogTitle": "Front Office Management",
+        "exactMatchCaseInsensitive": true
+      },
+      "courseCategory": "VOCATIONAL_MINOR",
+      "courseCategoryLabel": "Vocational Minor",
+      "printedTypeOfCourse": "Vocational Minor",
+      "specializationOrGroup": "Group F: TOURISM MANAGEMENT / F2: HOSPITALITY MANAGEMENT",
+      "semester": 2,
+      "printedSemester": "II",
+      "academicLevel": "100-199",
+      "credits": 4,
+      "teachingHours": {
+        "lecturePerWeek": 3,
+        "tutorialPerWeek": null,
+        "practicalPerWeek": 2,
+        "hoursPerWeek": 5,
+        "totalHours": 75,
+        "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
+        "moduleHoursSum": 45,
+        "openEndedHours": null
+      },
+      "prerequisites": "Basic idea about hotel industry",
+      "courseObjectives": null,
+      "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+      "courseSummary": "The students will gain an understanding about the operational aspects of Front office management.",
+      "courseOutcomes": [
+        {
+          "coCode": "CO1",
+          "statement": "structure",
+          "cognitiveLevel": "E U",
+          "knowledgeCategory": "P C",
+          "evaluationTools": "Quiz/Seminar/ Assignments/ Discussion/ External Examination Quiz/Seminar/"
+        },
+        {
+          "coCode": "CO2",
+          "statement": "",
+          "cognitiveLevel": "U",
+          "knowledgeCategory": "C",
+          "evaluationTools": "Assignments/ Discussion/ External Examination Seminar/ Assignments/"
+        },
+        {
+          "coCode": "CO3",
+          "statement": "",
+          "cognitiveLevel": "U",
+          "knowledgeCategory": "C",
+          "evaluationTools": "Discussion/ External Examination Assignment"
+        },
+        {
+          "coCode": "CO4",
+          "statement": "",
+          "cognitiveLevel": "Ap",
+          "knowledgeCategory": "P",
+          "evaluationTools": "Project Project"
+        },
+        {
+          "coCode": "CO5",
+          "statement": "",
+          "cognitiveLevel": null,
+          "knowledgeCategory": null,
+          "evaluationTools": null
+        }
+      ],
+      "modules": [
+        {
+          "moduleNo": "I",
+          "title": "Modul Uni Content e t",
+          "hours": null,
+          "marks": 70,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "I",
+          "title": "Introduction to Front Office 1 Role and importance of Front Office in Hotel Operation 2 Functional areas of Front office 3 Sections and lay out of Front Office Department 4 Organization of front office staff -Duties and responsibilities -Front Office Manager, Reservation Assistant, Receptionist, Information Assistant, Cashier, Telephone Operator, Bell Boy, Door Attendant 5 Qualities and Attributes of front office Personnel",
+          "hours": 15,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "II",
+          "title": "Guest Cycle & Reservation 6 Stages of guest Cycle- Pre- arrival- Arrival - Occupancy_ Departure- Post Departure 7 Reservation-Importance-Types, modes, and sources 8 Processing Reservation requests- Cancellation and Amendments Overbooking",
+          "hours": 12,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "III",
+          "title": "Guest Registration 9 Registration: Pre- Registration Activities and Registration Process – (GRC (F Form) and C Form Passport and Visa) - Guest 10 Registration Records 11 Registration Process 12 Check -in procedures in manual and semi-automated hotels- Guests with confirmed reservation-VIPs-Walk -in guests- Groups/Crews - Scanty Baggage Guest-Foreign Guests-Self Check-in terminals",
+          "hours": 12,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "IV",
+          "title": "Guest Check-out / Departure Procedures 13 Check-out procedure in manual or semi-automated system-Normal Check-out procedure 14 Express Check-out - Late check-out- Self heck-out 15 Collecting feedbacks from guest – procedures Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following: Role Plays / case studies covering the following scenarios: 1. Handling guest reservation requests, amendments, and cancellation 2. Guest check-in - Scanty baggage, Group, VIP etc 3. Handling Guest Complaints 4. Receiving Guests with confirmed reservation 2 Present real-world problem-solving scenarios related to front office management. 3 Direct to prepare a course project 4 Introduce students to technology tools used in front office management, such as mobile apps and allow students to explore and practice using technologies. 5 Debate, discussions 6 Practical assignments",
+          "hours": 6,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        }
+      ],
+      "practicalComponentsAndActivities": {
+        "openEndedModule": null,
+        "practicumMentions": [],
+        "activities": [],
+        "practicalHoursPerWeek": 2
+      },
+      "evaluationAndAssessment": {
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "totalMarks": 100,
+        "externalTotalMarksFromTable": null,
+        "moduleMarksBreakdown": [
+          {
+            "moduleNo": "I",
+            "title": "Modul Uni Content e t",
+            "marks": 70
+          },
+          {
+            "moduleNo": "I",
+            "title": "Introduction to Front Office 1 Role and importance of Front Office in Hotel Operation 2 Functional areas of Front office 3 Sections and lay out of Front Office Department 4 Organization of front office staff -Duties and responsibilities -Front Office Manager, Reservation Assistant, Receptionist, Information Assistant, Cashier, Telephone Operator, Bell Boy, Door Attendant 5 Qualities and Attributes of front office Personnel",
+            "marks": 20
+          },
+          {
+            "moduleNo": "II",
+            "title": "Guest Cycle & Reservation 6 Stages of guest Cycle- Pre- arrival- Arrival - Occupancy_ Departure- Post Departure 7 Reservation-Importance-Types, modes, and sources 8 Processing Reservation requests- Cancellation and Amendments Overbooking",
+            "marks": 20
+          },
+          {
+            "moduleNo": "III",
+            "title": "Guest Registration 9 Registration: Pre- Registration Activities and Registration Process – (GRC (F Form) and C Form Passport and Visa) - Guest 10 Registration Records 11 Registration Process 12 Check -in procedures in manual and semi-automated hotels- Guests with confirmed reservation-VIPs-Walk -in guests- Groups/Crews - Scanty Baggage Guest-Foreign Guests-Self Check-in terminals",
+            "marks": 15
+          },
+          {
+            "moduleNo": "IV",
+            "title": "Guest Check-out / Departure Procedures 13 Check-out procedure in manual or semi-automated system-Normal Check-out procedure 14 Express Check-out - Late check-out- Self heck-out 15 Collecting feedbacks from guest – procedures Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following: Role Plays / case studies covering the following scenarios: 1. Handling guest reservation requests, amendments, and cancellation 2. Guest check-in - Scanty baggage, Group, VIP etc 3. Handling Guest Complaints 4. Receiving Guests with confirmed reservation 2 Present real-world problem-solving scenarios related to front office management. 3 Direct to prepare a course project 4 Introduce students to technology tools used in front office management, such as mobile apps and allow students to explore and practice using technologies. 5 Debate, discussions 6 Practical assignments",
+            "marks": 15
+          }
+        ],
+        "coEvaluationTools": [
+          "Quiz/Seminar/ Assignments/ Discussion/ External Examination Quiz/Seminar/",
+          "Assignments/ Discussion/ External Examination Seminar/ Assignments/",
+          "Discussion/ External Examination Assignment",
+          "Project Project"
+        ],
+        "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+      },
+      "references": {
+        "prescribed": [],
+        "suggested": [],
+        "all": [
+          "1. Tewari, J.R. (2009), Hotel front office operations and Management, Oxford publication New Delhi"
+        ],
+        "sectionHeading": "References:"
+      },
+      "source": {
+        "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+        "pdfPageStart": 323,
+        "pdfPageEnd": 325,
+        "printedPageStart": 321,
+        "printedPageEnd": 323
+      },
+      "extractionQuality": {
+        "status": "complete",
+        "missingFields": [
+          "courseObjectives (official PDF uses Course Summary)"
+        ],
+        "flags": [
+          {
+            "code": "MODULE_MARKS_SUM_DIFF",
+            "detail": "Sum of module marks (140) != expected external marks (70)"
+          },
+          {
+            "code": "MODULE_HOURS_SUM_DIFF",
+            "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+          },
+          {
+            "code": "MODULE_WITHOUT_UNITS",
+            "detail": "One or more non-open-ended modules had 0 parsed units."
+          }
+        ],
+        "needsManualReview": true
+      }
+    },
+    {
+      "id": "uoc-2024-25__COM3VN202",
+      "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+      "versionLabel": "2024-25",
+      "recordType": "taught_course",
+      "officialCourseCode": "COM3VN202",
+      "normalizedCourseCode": "COM3VN202",
+      "printedCourseCode": "COM3VN202",
+      "altMinorCode": null,
+      "officialCourseTitle": "DIGITAL TRANSFORMATION IN TOURISM",
+      "titleComparison": {
+        "syllabusHeaderTitle": "DIGITAL TRANSFORMATION IN TOURISM",
+        "structureCatalogTitle": "Digital Transformation in Tourism",
+        "exactMatchCaseInsensitive": true
+      },
+      "courseCategory": "VOCATIONAL_MINOR",
+      "courseCategoryLabel": "Vocational Minor",
+      "printedTypeOfCourse": "Vocational Minor",
+      "specializationOrGroup": "Group F: TOURISM MANAGEMENT / F2: HOSPITALITY MANAGEMENT",
+      "semester": 3,
+      "printedSemester": "III",
+      "academicLevel": "200-299",
+      "credits": 4,
+      "teachingHours": {
+        "lecturePerWeek": 3,
+        "tutorialPerWeek": null,
+        "practicalPerWeek": 2,
+        "hoursPerWeek": 5,
+        "totalHours": 75,
+        "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
+        "moduleHoursSum": 45,
+        "openEndedHours": null
+      },
+      "prerequisites": "Basic idea about digital technology and its usages",
+      "courseObjectives": null,
+      "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+      "courseSummary": "The students will gain an in-depth understanding on various digital applications in tourism and hospitality industry.",
+      "courseOutcomes": [
+        {
+          "coCode": "CO1",
+          "statement": "",
+          "cognitiveLevel": "E E",
+          "knowledgeCategory": "P Quiz/Seminar/ Assignments/ Discussion/ External Examination P",
+          "evaluationTools": "Instructor-created exams / Instructor-created exams /"
+        },
+        {
+          "coCode": "CO2",
+          "statement": "",
+          "cognitiveLevel": "U",
+          "knowledgeCategory": "Quiz/Seminar/ Assignments/ Discussion/Debate/ External Examination C",
+          "evaluationTools": "Instructor-created exams /"
+        },
+        {
+          "coCode": "CO3",
+          "statement": "",
+          "cognitiveLevel": null,
+          "knowledgeCategory": "Quiz/Seminar/ Assignments/ Discussion/ External Examination",
+          "evaluationTools": null
+        }
+      ],
+      "modules": [
+        {
+          "moduleNo": "I",
+          "title": "Modul Uni Content e t",
+          "hours": null,
+          "marks": 70,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "I",
+          "title": "Introduction to Digital Transformation in Tourism 1 Digital Transformation: Concepts and scope 2 Stages of digital transformation 3 Digital Trends in Hospitality Industry- AI(Artificial Intelligence) and Chat GPT, Chatbot, IoT(Internet of Things),VR(Virtual reality) & AR(Augmented Reality), Voice on Search, Robotics",
+          "hours": 12,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "II",
+          "title": "Digital Tourists 4 Digital Tourists- Meaning & definition 5 Digital Touch Points in Tourism and Hospitality Industry 6 5 stages of Travel Consumer Journey 7 Tourism Apps- Advantages & Features of Mobile applications 8 Mobile apps as a marketing tool 9 Digital interpretation 10 Use of audio / video guides and apps",
+          "hours": 12,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "III",
+          "title": "Digital Economy in Tourism 11 Concept and main elements of digital economy in tourism 12 Digital platforms in hotel industry 13 Essential features of a tourism business website 14 Online payment modes-internet and mobile banking, cards, wallets, m payment interface, sharing economy platforms, blockchain technology and crypto currency",
+          "hours": 12,
+          "marks": 20,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "IV",
+          "title": "Digitalization in Hotels 15 Digitalization in Hotels: Advantages and applications in daily operations 16 Property Management system (PMS) and interfaces 17 Systems used in Point of Sale (House Keeping, Front office, Restaurant etc.) Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following: Conduct a debate on the challenges faced in adoption of digitization 2 Conduct at least two case study on international hotel brands - Marriott, Accor and Radisson hotels in India 3 Use online booking platforms and simulations to teach students how to make reservations for accommodations, flights, and activities. Conduct group discussions. 4 Conduct workshops on digital marketing strategies specific to the travel and tourism industry. 5 Arrange visits to technology companies specializing in travel solutions. Provide students with exposure to the latest innovations and trends in the digital technology sector",
+          "hours": 9,
+          "marks": 15,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        }
+      ],
+      "practicalComponentsAndActivities": {
+        "openEndedModule": null,
+        "practicumMentions": [],
+        "activities": [],
+        "practicalHoursPerWeek": 2
+      },
+      "evaluationAndAssessment": {
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "totalMarks": 100,
+        "externalTotalMarksFromTable": null,
+        "moduleMarksBreakdown": [
+          {
+            "moduleNo": "I",
+            "title": "Modul Uni Content e t",
+            "marks": 70
+          },
+          {
+            "moduleNo": "I",
+            "title": "Introduction to Digital Transformation in Tourism 1 Digital Transformation: Concepts and scope 2 Stages of digital transformation 3 Digital Trends in Hospitality Industry- AI(Artificial Intelligence) and Chat GPT, Chatbot, IoT(Internet of Things),VR(Virtual reality) & AR(Augmented Reality), Voice on Search, Robotics",
+            "marks": 15
+          },
+          {
+            "moduleNo": "II",
+            "title": "Digital Tourists 4 Digital Tourists- Meaning & definition 5 Digital Touch Points in Tourism and Hospitality Industry 6 5 stages of Travel Consumer Journey 7 Tourism Apps- Advantages & Features of Mobile applications 8 Mobile apps as a marketing tool 9 Digital interpretation 10 Use of audio / video guides and apps",
+            "marks": 20
+          },
+          {
+            "moduleNo": "III",
+            "title": "Digital Economy in Tourism 11 Concept and main elements of digital economy in tourism 12 Digital platforms in hotel industry 13 Essential features of a tourism business website 14 Online payment modes-internet and mobile banking, cards, wallets, m payment interface, sharing economy platforms, blockchain technology and crypto currency",
+            "marks": 20
+          },
+          {
+            "moduleNo": "IV",
+            "title": "Digitalization in Hotels 15 Digitalization in Hotels: Advantages and applications in daily operations 16 Property Management system (PMS) and interfaces 17 Systems used in Point of Sale (House Keeping, Front office, Restaurant etc.) Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following: Conduct a debate on the challenges faced in adoption of digitization 2 Conduct at least two case study on international hotel brands - Marriott, Accor and Radisson hotels in India 3 Use online booking platforms and simulations to teach students how to make reservations for accommodations, flights, and activities. Conduct group discussions. 4 Conduct workshops on digital marketing strategies specific to the travel and tourism industry. 5 Arrange visits to technology companies specializing in travel solutions. Provide students with exposure to the latest innovations and trends in the digital technology sector",
+            "marks": 15
+          }
+        ],
+        "coEvaluationTools": [
+          "Instructor-created exams / Instructor-created exams /",
+          "Instructor-created exams /"
+        ],
+        "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+      },
+      "references": {
+        "prescribed": [],
+        "suggested": [],
+        "all": [
+          "1.Dredge, D., Phi, G., Mahadevan, R., Meehan, E. & Popescu, E.S. (2018), Digitalization in Tourism: In-depth analysis of challenges and opportunities.",
+          "2.Diana Foris, Adriana Florescu, Tiberi Foris and Sorin Barabas (2020). Improving the Management of Tourist Destinations: A New Approach to Strategic Management at the DMO Level by Integrating Lean Techniques",
+          "3.Khurramov O.K. The Highlight Priorities for The Development of Digital Tourism in Uzbekistan.",
+          "4.ToninoPencarelli (2020). The digital revolution in the travel and tourism industry",
+          "5. OECD (2020). Preparing tourism businesses for the digital future, Chapter 2, OECD Global Tourism Trends and Policies 2020"
+        ],
+        "sectionHeading": "References:"
+      },
+      "source": {
+        "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+        "pdfPageStart": 325,
+        "pdfPageEnd": 327,
+        "printedPageStart": 323,
+        "printedPageEnd": 325
+      },
+      "extractionQuality": {
+        "status": "complete",
+        "missingFields": [
+          "courseObjectives (official PDF uses Course Summary)"
+        ],
+        "flags": [
+          {
+            "code": "MODULE_MARKS_SUM_DIFF",
+            "detail": "Sum of module marks (140) != expected external marks (70)"
+          },
+          {
+            "code": "MODULE_HOURS_SUM_DIFF",
+            "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
+          },
+          {
+            "code": "MODULE_WITHOUT_UNITS",
+            "detail": "One or more non-open-ended modules had 0 parsed units."
+          }
+        ],
+        "needsManualReview": true
+      }
+    },
+    {
+      "id": "uoc-2024-25__COM8VN302",
+      "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+      "versionLabel": "2024-25",
+      "recordType": "taught_course",
+      "officialCourseCode": "COM8VN302",
+      "normalizedCourseCode": "COM8VN302",
+      "printedCourseCode": "COM8VN302",
+      "altMinorCode": null,
+      "officialCourseTitle": "Tourism Marketing",
+      "titleComparison": {
+        "syllabusHeaderTitle": "Tourism Marketing",
+        "structureCatalogTitle": "Tourism Marketing",
+        "exactMatchCaseInsensitive": true
+      },
+      "courseCategory": "VOCATIONAL_MINOR",
+      "courseCategoryLabel": "Vocational Minor",
+      "printedTypeOfCourse": "Minor",
+      "specializationOrGroup": "Group F: TOURISM MANAGEMENT / F2: HOSPITALITY MANAGEMENT",
+      "semester": 8,
+      "printedSemester": "VIII",
+      "academicLevel": "300-399",
+      "credits": 4,
+      "teachingHours": {
+        "lecturePerWeek": 4,
+        "tutorialPerWeek": null,
+        "practicalPerWeek": null,
+        "hoursPerWeek": 4,
+        "totalHours": 60,
+        "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - 60",
+        "moduleHoursSum": null,
+        "openEndedHours": null
+      },
+      "prerequisites": null,
+      "courseObjectives": null,
+      "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+      "courseSummary": "This course provides a comprehensive understanding of tourism marketing, including the concepts and definitions, characteristics of tourism products, consumer behavior, market segmentation, pricing strategies, and distribution channels essential for effective tourism management.",
+      "courseOutcomes": [
+        {
+          "coCode": "CO1",
+          "statement": "",
+          "cognitiveLevel": "U An",
+          "knowledgeCategory": "C Instructor-created exams/seminar/assignment P Seminar/Presentation/",
+          "evaluationTools": null
+        },
+        {
+          "coCode": "CO2",
+          "statement": "",
+          "cognitiveLevel": "Ap",
+          "knowledgeCategory": "examination p Course project",
+          "evaluationTools": null
+        },
+        {
+          "coCode": "CO3",
+          "statement": "",
+          "cognitiveLevel": null,
+          "knowledgeCategory": "Case analysis",
+          "evaluationTools": null
+        }
+      ],
+      "modules": [
+        {
+          "moduleNo": "I",
+          "title": "e Introduction to Tourism Marketing 1. Tourism Marketing: Concept and Definition- Definition of Tourism Marketing-Scope and Importance of Tourism Marketing- Evolution of Tourism Marketing 2. Tourism Product: Concept and Definition- Definition of Tourism Product- Components of Tourism Products- Differentiating Tourism Products from Other Products 3. Characteristics of Tourism Products 4. Tourism as a Service-Understanding Tourism as a Service Industry-Service Quality in Tourism 5. Role of Marketing in Tourism-Marketing Strategies in Tourism- Digital Marketing in Tourism-Role of Social Media in Tourism Marketing Tourist Consumer Behaviour 6. Introduction to Tourist Consumer Behaviour- Definition and Importance- Factors Influencing Tourist Behaviour 7. Needs of a Tourist- Maslow’s Hierarchy of Needs Applied to Tourism-Psychological and Social Needs 8. Risks Involved in Travel Purchase-Types of Risks (Financial, Physical, Performance, Social)-Risk Mitigation Strategies 9. Travel Consumer Journey- Stages of the Consumer Journey- Pre-Travel, Travel, and Post-Travel Stages 10. Tourist Decision Making Process 11. Motivators and Deterrents for Tourists- Motivational Fac- tors (Push and Pull Factors)-Deterrents (Barriers to Travel) Market Segmentation and Target Marketing 12. Introduction to Market Segmentation and Target Mar- keting-Definition and Importance-Market Segmentation Process 13. Segmentation in Tourism-Types of Market Segmentation (Geographic, Demographic, Psychographic, Behavioral)-Impor- tance of Segmentation in Tourism 14. Segmentation and Targeting Approaches in Tourism-Cri- teria for Effective Segmentation-Target Market Selection- Posi- tioning Strategies in Tourism 15. Segmentation Factors Tourism Pricing and Distribution Channels 16. Pricing in Tourism: Meaning and Definition- Definition of Pricing-Pricing in the Context of Tourism 17. Objectives of Pricing-Revenue Maximization-Market Penetra- tion-Market Skimming-Competitive Pricing 18. Factors Influencing Pricing 19. Methods of Pricing-Cost-Based Pricing-Value-Based Pricing- Competition-Based Pricing 20. Pricing Strategies-Differential Pricing-Dynamic Pricing-Psy- chological Pricing-Discount and Allowance Pricing 21. Distribution Channels: Definition, Nature, and Impor- tance-Definition of Distribution Channels- Nature of Tourism Distribution Channels- Importance of Distribution Channels in Tourism",
+          "hours": null,
+          "marks": null,
+          "isOpenEnded": false,
+          "units": [],
+          "rawContent": ""
+        },
+        {
+          "moduleNo": "V",
+          "title": "Open Ended Module",
+          "hours": null,
+          "marks": 12,
+          "isOpenEnded": true,
+          "units": [],
+          "rawContent": "Emerging trends in tourism marketing"
+        }
+      ],
+      "practicalComponentsAndActivities": {
+        "openEndedModule": {
+          "moduleNo": "V",
+          "title": "Open Ended Module",
+          "hours": null,
+          "content": "Emerging trends in tourism marketing"
+        },
+        "practicumMentions": [],
+        "activities": [],
+        "practicalHoursPerWeek": null
+      },
+      "evaluationAndAssessment": {
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "totalMarks": 100,
+        "externalTotalMarksFromTable": null,
+        "moduleMarksBreakdown": [
+          {
+            "moduleNo": "I",
+            "title": "e Introduction to Tourism Marketing 1. Tourism Marketing: Concept and Definition- Definition of Tourism Marketing-Scope and Importance of Tourism Marketing- Evolution of Tourism Marketing 2. Tourism Product: Concept and Definition- Definition of Tourism Product- Components of Tourism Products- Differentiating Tourism Products from Other Products 3. Characteristics of Tourism Products 4. Tourism as a Service-Understanding Tourism as a Service Industry-Service Quality in Tourism 5. Role of Marketing in Tourism-Marketing Strategies in Tourism- Digital Marketing in Tourism-Role of Social Media in Tourism Marketing Tourist Consumer Behaviour 6. Introduction to Tourist Consumer Behaviour- Definition and Importance- Factors Influencing Tourist Behaviour 7. Needs of a Tourist- Maslow’s Hierarchy of Needs Applied to Tourism-Psychological and Social Needs 8. Risks Involved in Travel Purchase-Types of Risks (Financial, Physical, Performance, Social)-Risk Mitigation Strategies 9. Travel Consumer Journey- Stages of the Consumer Journey- Pre-Travel, Travel, and Post-Travel Stages 10. Tourist Decision Making Process 11. Motivators and Deterrents for Tourists- Motivational Fac- tors (Push and Pull Factors)-Deterrents (Barriers to Travel) Market Segmentation and Target Marketing 12. Introduction to Market Segmentation and Target Mar- keting-Definition and Importance-Market Segmentation Process 13. Segmentation in Tourism-Types of Market Segmentation (Geographic, Demographic, Psychographic, Behavioral)-Impor- tance of Segmentation in Tourism 14. Segmentation and Targeting Approaches in Tourism-Cri- teria for Effective Segmentation-Target Market Selection- Posi- tioning Strategies in Tourism 15. Segmentation Factors Tourism Pricing and Distribution Channels 16. Pricing in Tourism: Meaning and Definition- Definition of Pricing-Pricing in the Context of Tourism 17. Objectives of Pricing-Revenue Maximization-Market Penetra- tion-Market Skimming-Competitive Pricing 18. Factors Influencing Pricing 19. Methods of Pricing-Cost-Based Pricing-Value-Based Pricing- Competition-Based Pricing 20. Pricing Strategies-Differential Pricing-Dynamic Pricing-Psy- chological Pricing-Discount and Allowance Pricing 21. Distribution Channels: Definition, Nature, and Impor- tance-Definition of Distribution Channels- Nature of Tourism Distribution Channels- Importance of Distribution Channels in Tourism",
+            "marks": null
+          }
+        ],
+        "coEvaluationTools": [],
+        "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
+      },
+      "references": {
+        "prescribed": [],
+        "suggested": [],
+        "all": [
+          "1. Marketing for Hospitality and Tourism\" by Philip Kotler, John T. Bowen, and James C. Makens",
+          "2. Tourism: Principles and Practices\" by Sampad Kumar Swain and Jitendra Mohan Mishra -by Oxford University Press"
+        ],
+        "sectionHeading": "References"
+      },
+      "source": {
+        "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
+        "pdfPageStart": 328,
+        "pdfPageEnd": 330,
+        "printedPageStart": 326,
+        "printedPageEnd": 328
+      },
+      "extractionQuality": {
+        "status": "complete",
+        "missingFields": [
+          "courseObjectives (official PDF uses Course Summary)"
+        ],
+        "flags": [
+          {
+            "code": "MODULE_WITHOUT_UNITS",
+            "detail": "One or more non-open-ended modules had 0 parsed units."
+          }
+        ],
+        "needsManualReview": true
+      }
+    }
+  ]
+}
