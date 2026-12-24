@@ -5,6 +5,7 @@ export class GeminiClientError extends Error {
     super(message);
     this.code = code;
     this.status = status;
+    this.isPublic = true;
   }
 }
 

@@ -202,7 +202,11 @@ export function createDatabase(dbPath = ":memory:") {
   }
   const db = new DatabaseSync(dbPath);
   if (dbPath !== ":memory:") {
-    db.exec("PRAGMA journal_mode = WAL;");
+    try {
+      db.exec("PRAGMA journal_mode = WAL;");
+    } catch {
+      // Serverless /tmp filesystems may not support WAL; fall back to default journal mode
+    }
   }
   db.exec(SCHEMA_SQL);
   return db;

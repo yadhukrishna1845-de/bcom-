@@ -5,7 +5,10 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export const SERVER_ENV_PATH = path.resolve(__dirname, "../../.env");
-const DEFAULT_DB_PATH = path.resolve(__dirname, "../../data/commercia.db");
+export const IS_VERCEL = Boolean(process.env.VERCEL);
+const DEFAULT_DB_PATH = IS_VERCEL
+  ? "/tmp/commercia.db"
+  : path.resolve(__dirname, "../../data/commercia.db");
 
 // Explicitly load server/.env regardless of process.cwd()
 export const ENV_FILE_EXISTS = fs.existsSync(SERVER_ENV_PATH);
@@ -20,7 +23,7 @@ export function getEnvConfig(overrides = {}) {
     geminiApiKey: overrides.geminiApiKey ?? (process.env.GEMINI_API_KEY || "").trim(),
     geminiModel: overrides.geminiModel ?? (process.env.GEMINI_MODEL || "gemini-2.5-flash").trim(),
     port: Number(overrides.port ?? process.env.PORT ?? 5000),
-    nodeEnv: overrides.nodeEnv ?? (process.env.NODE_ENV || "development").trim(),
+    nodeEnv: overrides.nodeEnv ?? (process.env.NODE_ENV || (IS_VERCEL ? "production" : "development")).trim(),
     clientOrigin: overrides.clientOrigin ?? (process.env.CLIENT_ORIGIN || "http://localhost:5173").trim(),
     dbPath: overrides.dbPath ?? (process.env.DATABASE_PATH || DEFAULT_DB_PATH).trim(),
     jwtSecret:
@@ -31,7 +34,8 @@ export function getEnvConfig(overrides = {}) {
     rateLimitMax: Number(overrides.rateLimitMax ?? process.env.RATE_LIMIT_MAX ?? 15),
     maxMessageLength: Number(overrides.maxMessageLength ?? process.env.MAX_MESSAGE_LENGTH ?? 4000),
     maxHistoryMessages: Number(overrides.maxHistoryMessages ?? process.env.MAX_HISTORY_MESSAGES ?? 12),
-    geminiTimeoutMs: Number(overrides.geminiTimeoutMs ?? process.env.GEMINI_TIMEOUT_MS ?? 25000)
+    geminiTimeoutMs: Number(overrides.geminiTimeoutMs ?? process.env.GEMINI_TIMEOUT_MS ?? 25000),
+    isVercel: overrides.isVercel ?? IS_VERCEL
   };
   return cfg;
 }

@@ -52,8 +52,15 @@ export function createApp({ envOverrides = {}, geminiClientOverride = null, dbOv
 
   const allowedOrigins = envConfig.clientOrigin
     .split(",")
-    .map((o) => o.trim())
+    .map((o) => o.trim().replace(/\/+$/, ""))
     .filter(Boolean);
+
+  if (process.env.VERCEL_URL) {
+    allowedOrigins.push(`https://${process.env.VERCEL_URL}`);
+  }
+  if (process.env.VERCEL_PROJECT_PRODUCTION_URL) {
+    allowedOrigins.push(`https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`);
+  }
 
   app.use(
     cors({
@@ -89,10 +96,10 @@ export function createApp({ envOverrides = {}, geminiClientOverride = null, dbOv
     res.status(404).json(formatError("NOT_FOUND", "Endpoint not found."));
   });
 
-  // Optional single-service production static hosting: if ../dist exists, serve the SPA on the same origin
+  // Optional single-service production static hosting (skipped on Vercel where Edge CDN serves dist/)
   const __dirname = path.dirname(fileURLToPath(import.meta.url));
   const distDir = path.resolve(__dirname, "../../dist");
-  if (envConfig.nodeEnv === "production" && fs.existsSync(path.join(distDir, "index.html"))) {
+  if (!envConfig.isVercel && envConfig.nodeEnv === "production" && fs.existsSync(path.join(distDir, "index.html"))) {
     app.use(express.static(distDir));
     app.get("*", (_req, res) => {
       res.sendFile(path.join(distDir, "index.html"));
