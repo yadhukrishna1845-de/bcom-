@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { createApp } from "../src/app.js";
-import { GeminiClientError } from "../src/config/gemini.js";
+import { GeminiClientError, createGeminiClient, sanitizeSecretErrorMessage } from "../src/config/gemini.js";
 
 function startEphemeral(app) {
   return new Promise((resolve) => {
@@ -136,4 +136,62 @@ test("POST /api/santa-ai and /api/labs/chat accept syllabus, practical-labs, and
   } finally {
     server.close();
   }
+});
+
+test("createGeminiClient retries once on transient 503 overload and redacts secrets in logs", async () => {
+  const redacted = sanitizeSecretErrorMessage(
+    new Error("Bad key AIzaSyFAKEKEY1234567890abcdef rejected"),
+    "AIzaSyFAKEKEY1234567890abcdef"
+  );
+  assert.ok(!redacted.includes("AIzaSy"));
+  assert.ok(redacted.includes("[REDACTED_KEY]"));
+
+  let calls = 0;
+  const retryingClient = createGeminiClient("fake-test-key", {
+    retryDelayMs: 10,
+    aiOverride: {
+      models: {
+        async generateContent() {
+          calls += 1;
+          if (calls === 1) {
+            const err = new Error("503 Service Unavailable: overloaded");
+            err.status = 503;
+            throw err;
+          }
+          return { text: "Recovered after retry!" };
+        }
+      }
+    }
+  });
+  const reply = await retryingClient.generateReply({
+    model: "gemini-2.5-flash",
+    systemInstruction: "test",
+    contents: [],
+    timeoutMs: 5000
+  });
+  assert.equal(calls, 2);
+  assert.equal(reply, "Recovered after retry!");
+
+  const alwaysOverloaded = createGeminiClient("fake-test-key", {
+    retryDelayMs: 10,
+    aiOverride: {
+      models: {
+        async generateContent() {
+          const err = new Error("Model overloaded");
+          err.status = 503;
+          throw err;
+        }
+      }
+    }
+  });
+  await assert.rejects(
+    () =>
+      alwaysOverloaded.generateReply({
+        model: "gemini-2.5-flash",
+        systemInstruction: "test",
+        contents: [],
+        timeoutMs: 5000
+      }),
+    (err) => err.status === 503 && err.code === "GEMINI_OVERLOADED"
+  );
 });

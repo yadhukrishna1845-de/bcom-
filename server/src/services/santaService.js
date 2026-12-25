@@ -343,9 +343,16 @@ export function createSantaService({ envConfig, geminiClientOverride = null, db 
   return {
     async askSanta(params) {
       if (!client) {
+        if (process.env.NODE_ENV !== "test") {
+          console.error(
+            `[SANTA AI] API_UNAVAILABLE: GEMINI_API_KEY is ${
+              envConfig.geminiApiKey ? "still set to placeholder" : "missing/empty"
+            } in process.env (model=${envConfig.geminiModel || "gemini-2.5-flash"}).`
+          );
+        }
         throw new GeminiClientError(
           "API_UNAVAILABLE",
-          "SANTA AI is currently unavailable. Please try again later.",
+          "SANTA AI is not configured yet: set GEMINI_API_KEY in Vercel Environment Variables (or server/.env) and redeploy.",
           503
         );
       }
