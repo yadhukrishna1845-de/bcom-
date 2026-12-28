@@ -36,7 +36,7 @@ function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-export function createGeminiClient(apiKey, { aiOverride = null, retryDelayMs = 800 } = {}) {
+export function createGeminiClient(apiKey, { aiOverride = null, retryDelayMs = 350 } = {}) {
   const cleanKey = String(apiKey || "").trim();
   if (!aiOverride && (!cleanKey || cleanKey === "your_gemini_api_key")) {
     return null;
@@ -58,14 +58,21 @@ export function createGeminiClient(apiKey, { aiOverride = null, retryDelayMs = 8
     });
 
     try {
+      const config = {
+        systemInstruction,
+        temperature: 0.35,
+        maxOutputTokens: 768
+      };
+      // Disable thinking overhead on gemini-2.5-flash for near-instant tutor replies
+      if (String(model || "").startsWith("gemini-2.5-flash")) {
+        config.thinkingConfig = { thinkingBudget: 0 };
+      }
+
       const result = await Promise.race([
         ai.models.generateContent({
           model,
           contents,
-          config: {
-            systemInstruction,
-            temperature: 0.4
-          }
+          config
         }),
         timeoutPromise
       ]);

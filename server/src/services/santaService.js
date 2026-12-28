@@ -236,7 +236,7 @@ export function createSantaService({ envConfig, geminiClientOverride = null, db 
 
     // 5. RAG Retrieval from SQLite knowledge_chunks
     const ragResult = retriever
-      ? retriever.retrieve(message, { context: safeContext, intent, topK: 4 })
+      ? retriever.retrieve(message, { context: safeContext, intent, topK: 3 })
       : { chunks: [], citations: [], topScore: 0, grounded: false };
 
     // 6. Read-Only Student Dashboard Context (only if authenticated userId present)
