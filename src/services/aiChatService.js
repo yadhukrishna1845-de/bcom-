@@ -59,14 +59,20 @@ export async function checkSantaHealth({ baseUrl } = {}) {
         reason: `Health check returned HTTP ${res.status}.`
       };
     }
+    const aiConfigured = Boolean(payload.aiConfigured ?? payload.geminiConfigured);
+    const aiProvider = payload.aiProvider || (aiConfigured ? "gemini" : "none");
+    const aiModel = payload.aiModel || payload.geminiModel || "gemini-2.5-flash";
     return {
       reachable: true,
+      aiConfigured,
+      aiProvider,
+      aiModel,
       geminiConfigured: Boolean(payload.geminiConfigured),
       geminiModel: payload.geminiModel || "gemini-2.5-flash",
-      status: payload.geminiConfigured ? "live" : "key-missing",
-      reason: payload.geminiConfigured
-        ? "Connected to live Gemini backend."
-        : "Backend is running, but GEMINI_API_KEY is missing or placeholder in server/.env."
+      status: aiConfigured ? "live" : "key-missing",
+      reason: aiConfigured
+        ? `Connected to live ${aiProvider === "openai" ? "OpenAI-compatible" : "Gemini"} backend (${aiModel}).`
+        : "Backend is running, but neither OPENAI_API_KEY nor GEMINI_API_KEY is configured in server/.env or Vercel."
     };
   } catch (err) {
     return {

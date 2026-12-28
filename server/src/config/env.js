@@ -20,6 +20,13 @@ if (ENV_FILE_EXISTS) {
 
 export function getEnvConfig(overrides = {}) {
   const cfg = {
+    aiProvider: (overrides.aiProvider ?? process.env.AI_PROVIDER ?? "auto").trim().toLowerCase(),
+    openaiApiKey: overrides.openaiApiKey ?? (process.env.OPENAI_API_KEY || "").trim(),
+    openaiBaseUrl: (overrides.openaiBaseUrl ?? (process.env.OPENAI_BASE_URL || "https://api.openai.com/v1"))
+      .trim()
+      .replace(/\/+$/, ""),
+    openaiModel: overrides.openaiModel ?? (process.env.OPENAI_MODEL || "gpt-4o-mini").trim(),
+    openaiTimeoutMs: Number(overrides.openaiTimeoutMs ?? process.env.OPENAI_TIMEOUT_MS ?? 20000),
     geminiApiKey: overrides.geminiApiKey ?? (process.env.GEMINI_API_KEY || "").trim(),
     geminiModel: overrides.geminiModel ?? (process.env.GEMINI_MODEL || "gemini-2.5-flash").trim(),
     port: Number(overrides.port ?? process.env.PORT ?? 5000),
@@ -40,17 +47,75 @@ export function getEnvConfig(overrides = {}) {
   return cfg;
 }
 
+export function isOpenAiConfigured(cfg = getEnvConfig()) {
+  return Boolean(cfg.openaiApiKey && cfg.openaiApiKey !== "your_openai_api_key");
+}
+
 export function isGeminiConfigured(cfg = getEnvConfig()) {
   return Boolean(cfg.geminiApiKey && cfg.geminiApiKey !== "your_gemini_api_key");
 }
 
+export function getActiveAiProvider(cfg = getEnvConfig()) {
+  const pref = String(cfg.aiProvider || "auto").toLowerCase();
+  const hasOpenAi = isOpenAiConfigured(cfg);
+  const hasGemini = isGeminiConfigured(cfg);
+
+  if (pref === "openai") {
+    return {
+      provider: hasOpenAi ? "openai" : "none",
+      model: cfg.openaiModel || "gpt-4o-mini",
+      baseUrl: cfg.openaiBaseUrl || "https://api.openai.com/v1",
+      configured: hasOpenAi
+    };
+  }
+  if (pref === "gemini") {
+    return {
+      provider: hasGemini ? "gemini" : "none",
+      model: cfg.geminiModel || "gemini-2.5-flash",
+      baseUrl: null,
+      configured: hasGemini
+    };
+  }
+  // auto: prefer OpenAI-compatible provider when OPENAI_API_KEY is present (fast endpoints like Groq/Cerebras/OpenRouter)
+  if (hasOpenAi) {
+    return {
+      provider: "openai",
+      model: cfg.openaiModel || "gpt-4o-mini",
+      baseUrl: cfg.openaiBaseUrl || "https://api.openai.com/v1",
+      configured: true
+    };
+  }
+  if (hasGemini) {
+    return {
+      provider: "gemini",
+      model: cfg.geminiModel || "gemini-2.5-flash",
+      baseUrl: null,
+      configured: true
+    };
+  }
+  return {
+    provider: "none",
+    model: cfg.openaiModel || cfg.geminiModel || "gpt-4o-mini",
+    baseUrl: null,
+    configured: false
+  };
+}
+
 export function validateStartupEnv(cfg = getEnvConfig()) {
   const errors = [];
-  if (!isGeminiConfigured(cfg)) {
-    errors.push("GEMINI_API_KEY is missing or still set to placeholder in server/.env.");
+  const hasOpenAi = isOpenAiConfigured(cfg);
+  const hasGemini = isGeminiConfigured(cfg);
+
+  if (!hasOpenAi && !hasGemini) {
+    errors.push(
+      "Neither OPENAI_API_KEY nor GEMINI_API_KEY is configured in environment."
+    );
   }
-  if (!cfg.geminiModel) {
+  if (!cfg.geminiModel && hasGemini) {
     errors.push("GEMINI_MODEL must be specified (e.g., gemini-2.5-flash).");
+  }
+  if (!cfg.openaiModel && hasOpenAi) {
+    errors.push("OPENAI_MODEL must be specified (e.g., llama-3.3-70b-versatile or gpt-4o-mini).");
   }
   return {
     valid: errors.length === 0,

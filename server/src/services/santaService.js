@@ -1,4 +1,6 @@
 import { GeminiClientError, createGeminiClient } from "../config/gemini.js";
+import { createOpenAiCompatibleClient } from "../config/openaiClient.js";
+import { getActiveAiProvider } from "../config/env.js";
 import { createRagRetriever } from "../rag/retriever.js";
 import { executeDeterministicTools } from "../santa/deterministicTools.js";
 import {
@@ -170,7 +172,27 @@ export function buildDeterministicGroundedReply({
 }
 
 export function createSantaService({ envConfig, geminiClientOverride = null, db = null }) {
-  const client = geminiClientOverride || createGeminiClient(envConfig.geminiApiKey);
+  const activeMeta = geminiClientOverride
+    ? { provider: "gemini", model: envConfig.geminiModel || "gemini-2.5-flash", configured: true }
+    : getActiveAiProvider(envConfig);
+
+  let client = null;
+  if (geminiClientOverride) {
+    client = geminiClientOverride;
+  } else if (activeMeta.provider === "openai") {
+    client = createOpenAiCompatibleClient({
+      apiKey: envConfig.openaiApiKey,
+      baseUrl: envConfig.openaiBaseUrl
+    });
+  } else if (activeMeta.provider === "gemini") {
+    client = createGeminiClient(envConfig.geminiApiKey);
+  }
+
+  const activeModel = activeMeta.model;
+  const activeTimeoutMs =
+    activeMeta.provider === "openai"
+      ? envConfig.openaiTimeoutMs || 20000
+      : envConfig.geminiTimeoutMs || 25000;
   const retriever = db ? createRagRetriever(db) : null;
 
   async function evaluatePipeline({
@@ -319,10 +341,10 @@ export function createSantaService({ envConfig, geminiClientOverride = null, db 
     ];
 
     const rawReply = await client.generateReply({
-      model: envConfig.geminiModel,
+      model: activeModel,
       systemInstruction,
       contents: turns,
-      timeoutMs: envConfig.geminiTimeoutMs || 25000
+      timeoutMs: activeTimeoutMs
     });
 
     return {
@@ -345,14 +367,12 @@ export function createSantaService({ envConfig, geminiClientOverride = null, db 
       if (!client) {
         if (process.env.NODE_ENV !== "test") {
           console.error(
-            `[SANTA AI] API_UNAVAILABLE: GEMINI_API_KEY is ${
-              envConfig.geminiApiKey ? "still set to placeholder" : "missing/empty"
-            } in process.env (model=${envConfig.geminiModel || "gemini-2.5-flash"}).`
+            `[SANTA AI] API_UNAVAILABLE: Neither OPENAI_API_KEY nor GEMINI_API_KEY is configured in process.env (AI_PROVIDER=${envConfig.aiProvider || "auto"}).`
           );
         }
         throw new GeminiClientError(
           "API_UNAVAILABLE",
-          "SANTA AI is not configured yet: set GEMINI_API_KEY in Vercel Environment Variables (or server/.env) and redeploy.",
+          "SANTA AI is not configured yet: add OPENAI_API_KEY (+ OPENAI_BASE_URL & OPENAI_MODEL) or GEMINI_API_KEY in Vercel Environment Variables and redeploy.",
           503
         );
       }

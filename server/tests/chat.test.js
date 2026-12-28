@@ -2,6 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { createApp } from "../src/app.js";
 import { GeminiClientError, createGeminiClient, sanitizeSecretErrorMessage } from "../src/config/gemini.js";
+import { createOpenAiCompatibleClient, redactAiSecret } from "../src/config/openaiClient.js";
+import { getActiveAiProvider } from "../src/config/env.js";
 
 function startEphemeral(app) {
   return new Promise((resolve) => {
@@ -194,4 +196,95 @@ test("createGeminiClient retries once on transient 503 overload and redacts secr
       }),
     (err) => err.status === 503 && err.code === "GEMINI_OVERLOADED"
   );
+});
+
+test("OpenAI-compatible client supports custom base URLs, retries 503, handles 401/429, and redacts keys", async () => {
+  const redacted = redactAiSecret(new Error("Invalid Bearer gsk_FAKEKEY1234567890abcdef"));
+  assert.ok(!redacted.includes("gsk_FAKEKEY"));
+  assert.ok(redacted.includes("[REDACTED_KEY]"));
+
+  let capturedUrl = "";
+  let capturedBody = null;
+  let attempts = 0;
+
+  const client = createOpenAiCompatibleClient({
+    apiKey: "gsk_TEST_KEY_12345",
+    baseUrl: "https://api.groq.com/openai/v1/",
+    retryDelayMs: 10,
+    fetchImpl: async (url, init) => {
+      capturedUrl = url;
+      capturedBody = JSON.parse(init.body);
+      attempts += 1;
+      if (attempts === 1) {
+        return new Response(JSON.stringify({ error: { message: "Overloaded" } }), {
+          status: 503,
+          headers: { "Content-Type": "application/json" }
+        });
+      }
+      return new Response(
+        JSON.stringify({
+          choices: [{ message: { content: "Fast Groq reply!" } }]
+        }),
+        { status: 200, headers: { "Content-Type": "application/json" } }
+      );
+    }
+  });
+
+  const reply = await client.generateReply({
+    model: "llama-3.3-70b-versatile",
+    systemInstruction: "Be concise.",
+    contents: [{ role: "user", parts: [{ text: "What is Current Ratio?" }] }]
+  });
+  assert.equal(attempts, 2);
+  assert.equal(capturedUrl, "https://api.groq.com/openai/v1/chat/completions");
+  assert.equal(capturedBody.model, "llama-3.3-70b-versatile");
+  assert.equal(capturedBody.messages[0].role, "system");
+  assert.equal(capturedBody.messages[1].role, "user");
+  assert.equal(reply, "Fast Groq reply!");
+
+  const activeOpenAi = getActiveAiProvider({
+    aiProvider: "auto",
+    openaiApiKey: "gsk_real_key_value",
+    openaiBaseUrl: "https://api.groq.com/openai/v1",
+    openaiModel: "llama-3.3-70b-versatile",
+    geminiApiKey: "AIza_backup"
+  });
+  assert.equal(activeOpenAi.provider, "openai");
+  assert.equal(activeOpenAi.configured, true);
+
+  const authFailClient = createOpenAiCompatibleClient({
+    apiKey: "sk-bad-key",
+    retryDelayMs: 10,
+    fetchImpl: async () =>
+      new Response(JSON.stringify({ error: { message: "Invalid API key" } }), {
+        status: 401,
+        headers: { "Content-Type": "application/json" }
+      })
+  });
+  await assert.rejects(
+    () => authFailClient.generateReply({ model: "gpt-4o-mini", systemInstruction: "s", contents: [] }),
+    (err) => err.status === 401 && err.code === "AI_AUTH_ERROR"
+  );
+
+  // /api/health reports OpenAI-compatible provider cleanly without leaking key
+  const app = createApp({
+    envOverrides: {
+      aiProvider: "auto",
+      openaiApiKey: "gsk_secret_do_not_leak",
+      openaiBaseUrl: "https://api.groq.com/openai/v1",
+      openaiModel: "llama-3.3-70b-versatile"
+    }
+  });
+  const { server, baseUrl } = await startEphemeral(app);
+  try {
+    const res = await fetch(`${baseUrl}/api/health`);
+    const body = await res.json();
+    assert.equal(res.status, 200);
+    assert.equal(body.aiConfigured, true);
+    assert.equal(body.aiProvider, "openai");
+    assert.equal(body.aiModel, "llama-3.3-70b-versatile");
+    assert.ok(!JSON.stringify(body).includes("gsk_secret_do_not_leak"));
+  } finally {
+    server.close();
+  }
 });

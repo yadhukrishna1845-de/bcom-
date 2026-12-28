@@ -1,4 +1,5 @@
 import { Router } from "express";
+import { getActiveAiProvider, isGeminiConfigured, isOpenAiConfigured } from "../config/env.js";
 
 export function createHealthRouter({ db, envConfig = null } = {}) {
   const router = Router();
@@ -19,15 +20,21 @@ export function createHealthRouter({ db, envConfig = null } = {}) {
       }
     }
 
-    const geminiConfigured = envConfig
-      ? Boolean(envConfig.geminiApiKey && envConfig.geminiApiKey !== "your_gemini_api_key")
-      : false;
+    const activeAi = envConfig
+      ? getActiveAiProvider(envConfig)
+      : { provider: "none", model: "gemini-2.5-flash", configured: false };
+    const geminiConfigured = envConfig ? isGeminiConfigured(envConfig) : false;
+    const openaiConfigured = envConfig ? isOpenAiConfigured(envConfig) : false;
 
     res.status(200).json({
       success: true,
       status: "healthy",
       service: "SANTA AI",
       platform: "COMMERCIA Full-Stack API",
+      aiConfigured: activeAi.configured,
+      aiProvider: activeAi.provider,
+      aiModel: activeAi.model,
+      openaiConfigured,
       geminiConfigured,
       geminiModel: envConfig?.geminiModel || "gemini-2.5-flash",
       database: db ? (dbHealthy ? "connected" : "error") : "none",

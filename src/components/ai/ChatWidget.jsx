@@ -133,7 +133,9 @@ export default function ChatWidget() {
                 }`}
               />
               {backendStatus?.status === "live"
-                ? "Live Gemini"
+                ? backendStatus?.aiProvider === "openai"
+                  ? "Live AI (Fast)"
+                  : "Live Gemini"
                 : backendStatus?.status === "key-missing"
                 ? "Key Missing"
                 : backendStatus?.status === "unreachable"
