@@ -102,8 +102,11 @@ export default function LoginPage() {
                     {auth.user?.email}
                   </span>
                 </div>
-                <div className="mt-1.5 text-xs text-[#626879] dark:text-[#D4D7E5]">
-                  Primary Track: <strong className="text-[#080B35] dark:text-white">{auth.user?.primaryTrack}</strong>
+                <div className="mt-1.5 flex flex-wrap items-center gap-2 text-xs text-[#626879] dark:text-[#D4D7E5]">
+                  <span>Primary Track: <strong className="text-[#080B35] dark:text-white">{auth.user?.primaryTrack}</strong></span>
+                  <span className="rounded-full bg-[#7957F5]/15 px-2.5 py-0.5 text-[11px] font-bold uppercase text-[#5C3CD6] dark:text-[#CFC2FF]">
+                    Role: {auth.user?.role || "student"}
+                  </span>
                 </div>
               </div>
 
@@ -206,15 +209,15 @@ export default function LoginPage() {
                     htmlFor="login-email"
                     className="block text-xs font-bold uppercase tracking-wider text-[#626879] dark:text-[#D4D7E5]"
                   >
-                    Email Address
+                    {mode === "login" ? "Email or Username" : "Email Address"}
                   </label>
                   <input
                     id="login-email"
-                    type="email"
+                    type={mode === "login" ? "text" : "email"}
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="student@commercia.edu"
+                    placeholder={mode === "login" ? "student@commercia.edu, faculty, or admin" : "student@commercia.edu"}
                     className="mt-1.5 w-full rounded-xl border border-[#080B35]/15 bg-[#F8FAFC] px-4 py-2.5 text-sm text-[#10122F] outline-none transition focus:border-[#1A7DF0] focus:bg-white dark:border-white/15 dark:bg-[#080B35] dark:text-white"
                   />
                 </div>
@@ -280,20 +283,51 @@ export default function LoginPage() {
                   <button
                     type="button"
                     onClick={handleUseDemo}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-[#7957F5]/30 bg-[#7957F5]/10 px-4 py-2.5 text-xs font-bold text-[#7957F5] transition hover:bg-[#7957F5]/20 dark:text-[#D4D7E5]"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[#7957F5]/30 bg-[#7957F5]/10 px-3.5 py-2 text-xs font-bold text-[#7957F5] transition hover:bg-[#7957F5]/20 dark:text-[#D4D7E5]"
                   >
-                    <Sparkles className="h-3.5 w-3.5" /> Fill Demo Student
+                    <Sparkles className="h-3.5 w-3.5" /> Student
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setMode("login");
+                      setEmail("faculty");
+                      setPassword("fac123");
+                      setError("");
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[#15D4D9]/40 bg-[#15D4D9]/10 px-3.5 py-2 text-xs font-bold text-[#0B7C80] transition hover:bg-[#15D4D9]/20 dark:text-[#15D4D9]"
+                  >
+                    Faculty
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setMode("login");
+                      setEmail("admin");
+                      setPassword("admin123");
+                      setError("");
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[#080B35]/20 bg-[#080B35]/5 px-3.5 py-2 text-xs font-bold text-[#10122F] transition hover:bg-[#080B35]/15 dark:border-white/20 dark:bg-white/10 dark:text-white"
+                  >
+                    Admin
                   </button>
                 </div>
               </form>
 
-              <div className="mt-5 rounded-xl border border-[#080B35]/8 bg-[#F8FAFC] px-4 py-3 text-xs text-[#626879] dark:border-white/10 dark:bg-[#080B35] dark:text-[#D4D7E5]">
-                Demo account: <strong className="text-[#080B35] dark:text-white">student@commercia.edu</strong> /{" "}
-                <strong className="text-[#080B35] dark:text-white">Commercia@123</strong> &bull; Or continue in{" "}
-                <Link to="/dashboard" className="font-bold text-[#1A7DF0] underline">
-                  Guest Mode
-                </Link>
-                .
+              <div className="mt-5 space-y-1 rounded-xl border border-[#080B35]/8 bg-[#F8FAFC] px-4 py-3 text-xs text-[#626879] dark:border-white/10 dark:bg-[#080B35] dark:text-[#D4D7E5]">
+                <div>
+                  Demo Student: <strong className="text-[#080B35] dark:text-white">student@commercia.edu</strong> /{" "}
+                  <strong className="text-[#080B35] dark:text-white">Commercia@123</strong> &bull;{" "}
+                  <Link to="/dashboard" className="font-bold text-[#1A7DF0] underline">
+                    Guest Mode
+                  </Link>
+                </div>
+                <div>
+                  Demo Faculty: <strong className="text-[#080B35] dark:text-white">faculty</strong> /{" "}
+                  <strong className="text-[#080B35] dark:text-white">fac123</strong> &bull; Demo Admin:{" "}
+                  <strong className="text-[#080B35] dark:text-white">admin</strong> /{" "}
+                  <strong className="text-[#080B35] dark:text-white">admin123</strong>
+                </div>
               </div>
             </>
           )}

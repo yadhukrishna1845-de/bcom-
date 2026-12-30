@@ -206,6 +206,8 @@ export function seedSyllabusDatabase(db, { hashPasswordFn } = {}) {
     };
     ensureUser("faculty@commercia.edu", "Faculty@123", "Demo Faculty", "faculty", "Commerce Faculty");
     ensureUser("admin@commercia.edu", "Admin@123", "Syllabus Admin", "admin", "Academic Administration");
+    ensureUser("faculty", "fac123", "Demo Faculty", "faculty", "Commerce Faculty");
+    ensureUser("admin", "admin123", "Demo Admin", "admin", "Academic Administration");
   }
 
   // Seed starter curriculum-linked assignments if empty

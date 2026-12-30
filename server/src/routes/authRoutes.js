@@ -10,7 +10,7 @@ const registerSchema = z.object({
 });
 
 const loginSchema = z.object({
-  email: z.string().trim().email("Please enter a valid email address."),
+  email: z.string().trim().min(2, "Please enter a valid email or username.").max(120),
   password: z.string().min(1, "Password is required.")
 });
 
