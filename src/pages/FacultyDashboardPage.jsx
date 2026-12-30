@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import { CheckCircle2, ClipboardList, Plus, ShieldAlert, Users } from "lucide-react";
 import Breadcrumbs from "../components/Breadcrumbs";
 import { useApp } from "../context/AppContext";
@@ -6,6 +7,8 @@ import { facultyApi } from "../services/apiClient";
 
 export default function FacultyDashboardPage() {
   const { auth } = useApp();
+  const userRole = auth?.isAuthenticated ? String(auth?.user?.role || "student").toLowerCase() : null;
+  const isAuthorized = userRole === "faculty" || userRole === "admin";
   const [overview, setOverview] = useState(null);
   const [error, setError] = useState("");
   const [msg, setMsg] = useState("");
@@ -33,8 +36,56 @@ export default function FacultyDashboardPage() {
   };
 
   useEffect(() => {
-    if (auth?.isAuthenticated) load();
-  }, [auth?.isAuthenticated]);
+    if (isAuthorized) {
+      load();
+    } else {
+      setOverview(null);
+    }
+  }, [isAuthorized]);
+
+  if (auth?.loading) {
+    return (
+      <div className="mx-auto max-w-4xl px-4 py-16 text-center text-sm font-semibold text-[#555B70] dark:text-[#D4D7E5]">
+        Checking account permissions...
+      </div>
+    );
+  }
+
+  if (!isAuthorized) {
+    return (
+      <div className="mx-auto max-w-3xl space-y-6 px-4 py-12 sm:px-6">
+        <Breadcrumbs items={[{ label: "Home", to: "/" }, { label: "Faculty Dashboard" }]} />
+        <div className="flex flex-col items-start gap-4 rounded-3xl border border-amber-300 bg-amber-50 p-8 text-amber-950 dark:border-amber-700/50 dark:bg-amber-950/30 dark:text-amber-100">
+          <div className="flex items-center gap-3">
+            <ShieldAlert className="h-7 w-7 shrink-0 text-amber-600 dark:text-amber-400" />
+            <h1 className="text-2xl font-black">Access Restricted</h1>
+          </div>
+          <p className="text-sm leading-relaxed">
+            The <strong>Faculty Dashboard</strong> is restricted to authorized faculty and administrator accounts.
+            {auth?.isAuthenticated
+              ? " Your current account does not have permission to view this section."
+              : " Please sign in with an authorized faculty or admin account to continue."}
+          </p>
+          <div className="flex flex-wrap gap-3 pt-1">
+            {!auth?.isAuthenticated && (
+              <Link
+                to="/login"
+                className="rounded-xl bg-[#7957F5] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#6442E2]"
+              >
+                Sign In
+              </Link>
+            )}
+            <Link
+              to="/"
+              className="rounded-xl border border-amber-400 px-5 py-2.5 text-xs font-bold text-amber-900 hover:bg-amber-100 dark:text-amber-100 dark:hover:bg-amber-900/40"
+            >
+              Back to Home
+            </Link>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   const handleCreate = async (e) => {
     e.preventDefault();
@@ -72,14 +123,12 @@ export default function FacultyDashboardPage() {
         </p>
       </div>
 
-      {(!auth?.isAuthenticated || error) && (
+      {error && (
         <div className="flex items-start gap-3 rounded-2xl border border-amber-300 bg-amber-50 p-5 text-sm text-amber-900 dark:border-amber-700/50 dark:bg-amber-950/30 dark:text-amber-200">
           <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0" />
           <div>
-            <p className="font-bold">Role-Protected Faculty Console</p>
-            <p className="mt-1 text-xs">
-              {error || "Please sign in with a faculty or admin account (e.g., faculty@commercia.edu / Faculty@123)."}
-            </p>
+            <p className="font-bold">Unable to Load Faculty Console</p>
+            <p className="mt-1 text-xs">{error}</p>
           </div>
         </div>
       )}

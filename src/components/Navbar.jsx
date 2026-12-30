@@ -38,17 +38,32 @@ const LEARNING_PATHS_GROUPS = [
       { label: "26-Company Library", sub: "Banking vs Corporate Ind AS analysis", to: "/companies", pill: "bg-[#C9F77B]" },
       { label: "15-Q Career Finder", sub: "Weighted commerce career matcher", to: "/career-finder", pill: "bg-[#F4EC00]" },
       { label: "Career Dashboard", sub: "Progress, streaks, scores & badges", to: "/dashboard", pill: "bg-[#7957F5]" },
-      { label: "Faculty Dashboard", sub: "Assignments, grading & student cohort", to: "/faculty", pill: "bg-[#D92BEA]" },
-      { label: "Admin Governance", sub: "Version mapping & extraction audit", to: "/admin", pill: "bg-[#10122F]" }
+      { label: "Faculty Dashboard", sub: "Assignments, grading & student cohort", to: "/faculty", pill: "bg-[#D92BEA]", roles: ["faculty", "admin"] },
+      { label: "Admin Governance", sub: "Version mapping & extraction audit", to: "/admin", pill: "bg-[#10122F]", roles: ["admin"] }
     ]
   }
 ];
+
+function isItemVisibleForRole(item, isLoggedIn, userRole) {
+  if (!item.roles || item.roles.length === 0) return true;
+  if (!isLoggedIn || !userRole) return false;
+  return item.roles.includes(String(userRole).toLowerCase());
+}
 
 const LEARNING_PATHS_QUICK = LEARNING_PATHS_GROUPS.flatMap((g) => g.items);
 
 export default function Navbar() {
   const { state, auth, syncStatus, toggleTheme } = useApp();
   const isLoggedIn = Boolean(auth?.isAuthenticated);
+  const userRole = isLoggedIn ? String(auth?.user?.role || "student").toLowerCase() : null;
+  const visiblePathGroups = useMemo(
+    () =>
+      LEARNING_PATHS_GROUPS.map((group) => ({
+        ...group,
+        items: group.items.filter((item) => isItemVisibleForRole(item, isLoggedIn, userRole))
+      })).filter((group) => group.items.length > 0),
+    [isLoggedIn, userRole]
+  );
   const shortUserName = auth?.user?.displayName?.split(" ")[0] || "Account";
   const { pathname } = useLocation();
   const isHome = pathname === "/";
@@ -257,7 +272,7 @@ export default function Navbar() {
                 {pathsOpen && (
                   <div className="absolute left-1/2 top-full z-50 w-[820px] max-w-[calc(100vw-2rem)] -translate-x-1/2 pt-2">
                     <div className="grid grid-cols-3 gap-3 rounded-3xl border border-[#080B35]/10 bg-white p-4 shadow-[0_24px_60px_rgba(8,11,53,0.16)] dark:border-white/15 dark:bg-[#111648]">
-                      {LEARNING_PATHS_GROUPS.map((group) => (
+                      {visiblePathGroups.map((group) => (
                         <div key={group.title} className="min-w-0">
                           <div className="mb-2 px-2.5 text-[10px] font-black uppercase tracking-wider text-[#7957F5] dark:text-[#15D4D9]">
                             {group.title}
@@ -436,7 +451,7 @@ export default function Navbar() {
 
                 {mobilePathsOpen && (
                   <div className="space-y-3 px-2 pb-3">
-                    {LEARNING_PATHS_GROUPS.map((group) => (
+                    {visiblePathGroups.map((group) => (
                       <div key={`drawer-grp-${group.title}`}>
                         <div className="mb-1 px-3 text-[10px] font-black uppercase tracking-wider text-[#7957F5] dark:text-[#15D4D9]">
                           {group.title}
