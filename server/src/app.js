@@ -6,6 +6,7 @@ import cors from "cors";
 import helmet from "helmet";
 import compression from "compression";
 import { getEnvConfig } from "./config/env.js";
+import { createSupabaseClient } from "./config/supabase.js";
 import { createDatabase } from "./db/database.js";
 import { seedDatabase } from "./db/seed.js";
 import { seedSyllabusDatabase } from "./db/syllabusSeeder.js";
@@ -15,6 +16,7 @@ import { createCatalogService } from "./services/catalogService.js";
 import { createStudentService } from "./services/studentService.js";
 import { createSyllabusService } from "./services/syllabusService.js";
 import { createAcademicService } from "./services/academicService.js";
+import { createSupabaseSyncService } from "./services/supabaseSyncService.js";
 import { createAuthMiddleware } from "./middleware/authMiddleware.js";
 import { createChatRateLimiter } from "./middleware/rateLimiter.js";
 import { createChatRequestValidator } from "./middleware/requestValidation.js";
@@ -49,6 +51,11 @@ export function createApp({ envOverrides = {}, geminiClientOverride = null, open
   const studentService = createStudentService(db, authService);
   const syllabusService = createSyllabusService(db);
   const academicService = createAcademicService(db, syllabusService);
+  const supabaseClient = createSupabaseClient({
+    url: envConfig.supabaseUrl,
+    serviceRoleKey: envConfig.supabaseServiceRoleKey
+  });
+  const supabaseSyncService = createSupabaseSyncService(db, supabaseClient);
   const authMiddleware = createAuthMiddleware(authService);
 
   if (envConfig.nodeEnv === "production") {
@@ -98,7 +105,7 @@ export function createApp({ envOverrides = {}, geminiClientOverride = null, open
   app.use("/api", createAuthRouter({ authService, authMiddleware }));
   app.use("/api", createCatalogRouter({ catalogService }));
   app.use("/api", createSyllabusRouter({ syllabusService }));
-  app.use("/api", createAcademicRouter({ academicService, syllabusService, authMiddleware }));
+  app.use("/api", createAcademicRouter({ academicService, syllabusService, authMiddleware, supabaseSyncService }));
   app.use("/api", createStudentRouter({ studentService, authMiddleware }));
   app.use("/api", authMiddleware.optionalAuth, createChatRouter({ rateLimiter, validator, santaService, studentService }));
 

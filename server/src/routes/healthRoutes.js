@@ -1,6 +1,8 @@
 import { Router } from "express";
 import { getActiveAiProvider, isGeminiConfigured, isOpenAiConfigured } from "../config/env.js";
 
+import { isSupabaseConfigured } from "../config/supabase.js";
+
 export function createHealthRouter({ db, envConfig = null } = {}) {
   const router = Router();
   router.get("/health", (_req, res) => {
@@ -38,6 +40,8 @@ export function createHealthRouter({ db, envConfig = null } = {}) {
       geminiConfigured,
       geminiModel: envConfig?.geminiModel || "gemini-3.5-flash-lite",
       database: db ? (dbHealthy ? "connected" : "error") : "none",
+      supabaseConfigured: envConfig ? isSupabaseConfigured(envConfig) : false,
+      databaseMode: envConfig && isSupabaseConfigured(envConfig) ? "sqlite+supabase" : "sqlite",
       catalog: counts
     });
   });

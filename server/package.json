@@ -9,6 +9,7 @@
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
     "ingest": "node src/rag/ingestCli.js",
+    "migrate:supabase": "node scripts/migrateToSupabase.mjs",
     "test": "node --test tests/*.test.js"
   },
   "dependencies": {

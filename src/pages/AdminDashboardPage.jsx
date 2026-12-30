@@ -12,6 +12,8 @@ export default function AdminDashboardPage() {
   const userRole = auth?.isAuthenticated ? String(auth?.user?.role || "student").toLowerCase() : null;
   const isAuthorized = userRole === "admin";
   const [overview, setOverview] = useState(null);
+  const [supabaseStatus, setSupabaseStatus] = useState(null);
+  const [syncingSupabase, setSyncingSupabase] = useState(false);
   const [error, setError] = useState("");
   const [msg, setMsg] = useState("");
 
@@ -24,6 +26,25 @@ export default function AdminDashboardPage() {
         setError(res.error?.message || "Authorized Administrator access required.");
       }
     });
+    adminApi.getSupabaseStatus().then((res) => {
+      if (res.ok) setSupabaseStatus(res.data?.supabase || null);
+    });
+  };
+
+  const handleSyncSupabase = async () => {
+    setSyncingSupabase(true);
+    setMsg("");
+    const res = await adminApi.syncSupabase();
+    setSyncingSupabase(false);
+    if (res.ok) {
+      const c = res.data?.result?.counts || {};
+      setMsg(
+        `Synced to Supabase: ${c.syllabus_courses || 0} courses, ${c.syllabus_model_papers || 0} model papers, ${c.knowledge_chunks || 0} RAG chunks.`
+      );
+      load();
+    } else {
+      setMsg(res.error?.message || "Supabase sync failed.");
+    }
   };
 
   useEffect(() => {
@@ -121,6 +142,48 @@ export default function AdminDashboardPage() {
 
       {overview && (
         <div className="space-y-6">
+          {/* Supabase Cloud Sync Card */}
+          <div className="rounded-3xl border border-[#15D4D9]/35 bg-[#F2FEFE] p-6 dark:border-[#15D4D9]/30 dark:bg-[#0B1E3E]">
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <div className="flex items-center gap-2">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#15D4D9]/20 px-3 py-1 text-[11px] font-bold text-[#0B6D70] dark:text-[#8DF3F5]">
+                    <Database className="h-3.5 w-3.5" />
+                    Supabase PostgreSQL Sync
+                  </span>
+                  <span
+                    className={`rounded-full px-2.5 py-0.5 text-[10px] font-bold ${
+                      supabaseStatus?.reachable
+                        ? "bg-emerald-100 text-emerald-800"
+                        : supabaseStatus?.configured
+                        ? "bg-rose-100 text-rose-800"
+                        : "bg-amber-100 text-amber-900"
+                    }`}
+                  >
+                    {supabaseStatus?.reachable
+                      ? "Connected"
+                      : supabaseStatus?.configured
+                      ? "Error / Check schema.sql"
+                      : "SQLite-Only (Not Configured)"}
+                  </span>
+                </div>
+                <p className="mt-2 text-xs text-[#2B4E52] dark:text-[#D0EBF0]">
+                  {supabaseStatus?.configured
+                    ? `Host: ${supabaseStatus.host} — Click Sync to push both syllabus versions, 254 courses, model papers, catalog & RAG chunks.`
+                    : "To enable cloud Postgres: run server/supabase/schema.sql in Supabase SQL Editor, then set SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY in server/.env."}
+                </p>
+              </div>
+              <button
+                type="button"
+                disabled={!supabaseStatus?.configured || syncingSupabase}
+                onClick={handleSyncSupabase}
+                className="rounded-xl bg-[#10122F] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#1F2560] disabled:opacity-50 dark:bg-[#15D4D9] dark:text-[#080B35]"
+              >
+                {syncingSupabase ? "Syncing..." : "Sync to Supabase"}
+              </button>
+            </div>
+          </div>
+
           {/* Version Cards */}
           <div className="grid gap-4 md:grid-cols-2">
             {overview.versions.map((v) => (

@@ -181,7 +181,9 @@ export const facultyApi = {
 
 export const adminApi = {
   getOverview: () => apiRequest("/api/admin/overview"),
-  updateMapping: (payload) => apiRequest("/api/admin/admission-mappings", { method: "PUT", body: payload })
+  updateMapping: (payload) => apiRequest("/api/admin/admission-mappings", { method: "PUT", body: payload }),
+  getSupabaseStatus: () => apiRequest("/api/admin/supabase/status"),
+  syncSupabase: () => apiRequest("/api/admin/supabase/sync", { method: "POST" })
 };
 
 export function emitStorageSynced() {

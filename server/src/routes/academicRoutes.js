@@ -79,7 +79,7 @@ const mappingUpdateSchema = z.object({
   flaggedNote: z.string().max(500).optional()
 });
 
-export function createAcademicRouter({ academicService, syllabusService, authMiddleware }) {
+export function createAcademicRouter({ academicService, syllabusService, authMiddleware, supabaseSyncService = null }) {
   const router = Router();
 
   // --- Student Academic Profile & Progress (authenticated) ---
@@ -249,6 +249,37 @@ export function createAcademicRouter({ academicService, syllabusService, authMid
         }
         const mappings = syllabusService.updateAdmissionMapping({ ...parsed.data, actor: req.user });
         return res.status(200).json({ success: true, mappings });
+      } catch (err) {
+        return next(err);
+      }
+    }
+  );
+
+  router.get(
+    "/admin/supabase/status",
+    authMiddleware.requireAuth,
+    authMiddleware.requireRole("admin"),
+    async (_req, res) => {
+      if (!supabaseSyncService) {
+        return res.status(200).json({ success: true, supabase: { configured: false, reachable: false, status: "not_configured" } });
+      }
+      const base = supabaseSyncService.getStatus();
+      const ping = await supabaseSyncService.checkConnection();
+      return res.status(200).json({ success: true, supabase: { ...base, ...ping } });
+    }
+  );
+
+  router.post(
+    "/admin/supabase/sync",
+    authMiddleware.requireAuth,
+    authMiddleware.requireRole("admin"),
+    async (_req, res, next) => {
+      try {
+        if (!supabaseSyncService) {
+          return res.status(503).json(formatError("SUPABASE_NOT_CONFIGURED", "Supabase sync service is unavailable."));
+        }
+        const result = await supabaseSyncService.syncAllToSupabase();
+        return res.status(200).json({ success: true, result });
       } catch (err) {
         return next(err);
       }
