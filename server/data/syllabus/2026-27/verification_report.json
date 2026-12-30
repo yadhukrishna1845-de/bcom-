@@ -45,6 +45,18 @@
       "location": "PDF Page 459",
       "field": "Low-text trailing page",
       "finding": "Only 1 low-text page (page 459, 3 chars). All curriculum pages extracted cleanly."
+    },
+    {
+      "severity": "warning",
+      "location": "PDF Page 1 (Order U.O.No. 6775/2026/Admn) vs PDF Page 3 (Cover)",
+      "field": "Commencement year wording inconsistency",
+      "finding": "Official Order states implementation 'with effect from 2026 Admission onwards' (and references U.O.No. 13138/2025/Admn dated 18.09.2025), whereas Cover prints '2026-27 ADMISSION ONWARDS'. Flagged for authorized administrator verification before changing admission-year mapping."
+    },
+    {
+      "severity": "info",
+      "location": "PDF Page 1 (Order) vs PDF Page 24 (Minor Grouping Table)",
+      "field": "Minor Group F naming variation",
+      "finding": "Order p.1 refers to 'Business and Finance Studies' while Grouping Table p.24 prints 'Business and Financial Studies (F)'. Preserved verbatim for admin review."
     }
   ]
 }

@@ -1,0 +1,331 @@
+{
+  "id": "uoc-2026-27__COM8MN312",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8MN312",
+  "normalizedCourseCode": "COM8MN312",
+  "printedCourseCode": "COM8MN312",
+  "officialCourseTitle": "Financial Management for Business",
+  "catalogTitle": "Financial Management for Business",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "F2: ACCOUNTING AND FINANCE",
+  "semester": 8,
+  "academicLevel": "300–399",
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Students should have basic understanding of financial",
+  "courseSummary": "This course introduces the fundamental principles of Financial Management with emphasis on investment, financing, working capital decisions, and financial analysis, enabling students to apply financial reasoning to business decision- making in practical contexts.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Explain the concepts, objectives, U C Examination / and scope of Financial   Quiz / Management and analyse basic   Assignment financial statements using fundamental ratios.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Apply cost-volume-profit analysis and working capital   Case study / concepts for short-term financial   Seminar decision-making.",
+      "cognitiveLevel": "An C Assignment /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Evaluate simple capital investment proposals using basic   Presentation capital budgeting techniques.",
+      "cognitiveLevel": "Ap P Project /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Examine financing alternatives and understand the relationship   Quiz / between risk, return, and capital   Assignment structure in business decisions.",
+      "cognitiveLevel": "U C Examination /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Foundations of Financial Management",
+      "hours": 12,
+      "marks": 18,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning, Scope of Financial Management - Objectives: Profit Maximization – Wealth Maximization - Role of Financial Manager - Types of Financial Decisions: Investment – Financing - Working Capital - Finance function in different forms of business",
+          "hours": 4,
+          "topics": [
+            "Meaning",
+            "Scope of Financial Management",
+            "Objectives: Profit Maximization",
+            "Wealth",
+            "Maximization",
+            "Role of Financial Manager",
+            "Types of Financial Decisions: Investment",
+            "Financing",
+            "Working Capital",
+            "Finance function",
+            "in different forms of business"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Basic Financial Statements - Income Statement – 4 structure and meaning - Balance Sheet – structure and meaning - Concept of Assets, Liabilities, Equity - Difference between Profit and Cash - Relationship between Income Statement and Balance Sheet - Concept of working capital from Balance Sheet",
+          "hours": null,
+          "topics": [
+            "Basic Financial Statements",
+            "Income Statement",
+            "structure and meaning",
+            "Balance Sheet",
+            "Concept of Assets",
+            "Liabilities",
+            "Equity",
+            "Difference between Profit",
+            "and Cash",
+            "Relationship between Income",
+            "Statement and Balance Sheet",
+            "Concept of",
+            "working capital from Balance Sheet"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Basic Financial Analysis - Liquidity Ratios (Current, Quick) - Profitability Ratios (Gross, Net, ROA) - Solvency Ratio (Debt-Equity) - Simple interpretation",
+          "hours": 4,
+          "topics": [
+            "Basic Financial Analysis",
+            "Liquidity Ratios",
+            "(Current",
+            "Quick)",
+            "Profitability Ratios (Gross",
+            "Net",
+            "ROA)",
+            "Solvency Ratio (Debt",
+            "Equity)",
+            "Simple interpretation"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Cost Behaviour and Operating Decisions",
+      "hours": 12,
+      "marks": 18,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Cost Concepts for Decision Making - Fixed Cost 4 - Variable Cost – Contribution - Break-even concept - Relevant and Irrelevant cost Opportunity cost (concept only)",
+          "hours": null,
+          "topics": [
+            "Cost Concepts for Decision Making",
+            "Fixed Cost 4",
+            "Variable Cost",
+            "Contribution",
+            "Break",
+            "even",
+            "concept",
+            "Relevant and Irrelevant cost",
+            "Opportunity cost (concept only)"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Break-Even and Profit Planning- BEP (Units and Sales value) - Margin of Safety - Target Profit - Graphical presentation of BEP",
+          "hours": 5,
+          "topics": [
+            "Break",
+            "Even and Profit Planning",
+            "BEP (Units",
+            "and Sales value)",
+            "Margin of Safety",
+            "Target",
+            "Profit",
+            "Graphical presentation of BEP"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Business Risk and Operating Leverage - Meaning of Business Risk - Operating Leverage (concept only) - Impact of cost structure - Degree of Operating Leverage",
+          "hours": 3,
+          "topics": [
+            "Business Risk and Operating Leverage",
+            "Meaning of Business Risk",
+            "Operating Leverage",
+            "(concept only)",
+            "Impact of cost structure",
+            "Degree of Operating Leverage"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Working Capital Management",
+      "hours": 11,
+      "marks": 16,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Working Capital – Meaning and Concepts - Gross and Net Working Capital - Operating Cycle–Determinants - Permanent vs Temporary working capital - Financing of working capital (short-term vs long-term)",
+          "hours": 4,
+          "topics": [
+            "Working Capital",
+            "Meaning and Concepts",
+            "Gross and Net Working Capital",
+            "Operating",
+            "Cycle",
+            "Determinants",
+            "Permanent vs Temporary",
+            "working capital",
+            "Financing of working capital",
+            "(short",
+            "term vs long",
+            "term)"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Cash and Receivables Management - Cash Budget (simple format) - Credit policy basics - Ageing schedule (concept only)- Simple cash management techniques",
+          "hours": 4,
+          "topics": [
+            "Cash and Receivables Management",
+            "Cash",
+            "Budget (simple format)",
+            "Credit policy basics",
+            "Ageing schedule (concept only)",
+            "Simple cash",
+            "management techniques"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Inventory Management - Need for inventory control - EOQ (basic formula only) - Reorder level",
+          "hours": 3,
+          "topics": [
+            "Inventory Management",
+            "Need for inventory",
+            "control",
+            "EOQ (basic formula only)",
+            "Reorder",
+            "level"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "nvestment and Financing Decisions",
+      "hours": 13,
+      "marks": 18,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Capital Budgeting – Introduction - Meaning and importance - Steps in capital budgeting - Types of investment decisions - Capital rationing (concept only)",
+          "hours": 4,
+          "topics": [
+            "Capital Budgeting",
+            "Introduction",
+            "Meaning and",
+            "importance",
+            "Steps in capital budgeting",
+            "Types",
+            "of investment decisions",
+            "Capital rationing",
+            "(concept only)"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Capital Budgeting Techniques - Payback Period - Accounting Rate of Return - Net Present Value (simple problems only) - Profitability Index (concept only, no problems) - Limitations of each technique",
+          "hours": 5,
+          "topics": [
+            "Capital Budgeting Techniques",
+            "Payback Period",
+            "Accounting Rate of Return",
+            "Net Present Value",
+            "(simple problems only)",
+            "Profitability Index",
+            "(concept only",
+            "no problems)",
+            "Limitations of",
+            "each technique"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Financing Decisions - Sources of long-term finance:Equity – Debt - Retained Earnings - Concept of Cost of Capital -Basic idea of Capital Structure - Trading on equity (concept only) -Basic introduction to Financial Leverage",
+          "hours": 4,
+          "topics": [
+            "Financing Decisions",
+            "Sources of long",
+            "term",
+            "finance:Equity",
+            "Debt",
+            "Retained Earnings",
+            "Concept of Cost of Capital",
+            "Basic idea of",
+            "Capital Structure",
+            "Trading on equity (concept",
+            "only)",
+            "Basic introduction to Financial Leverage"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "OPEN ENDED MODULE 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Financial Planning for a Small Business - Estimation of cost - Revenue projection - Cash flow estimation. Investment and Funding Plan - Break-even calculation - Selection of financing mix - Risk identification",
+          "hours": null,
+          "topics": [
+            "Financial Planning for a Small Business",
+            "Estimation of cost",
+            "Revenue projection",
+            "Cash",
+            "flow estimation.",
+            "Investment and Funding Plan",
+            "Break",
+            "even",
+            "calculation",
+            "Selection of financing mix",
+            "Risk",
+            "identification"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Khan, M. Y., & Jain, P. K. (2020). Financial management: Text, problems and cases (8th ed.). McGraw Hill Education (India).",
+    "Pandey, I. M. (2021). Financial management (12th ed.). Vikas Publishing House.",
+    "Chandra, P. (2019). Financial management: Theory and practice (10th ed.). McGraw Hill Education (India).",
+    "Maheshwari, S. N., & Maheshwari, S. K. (2018). Financial management: Principles and practice. Sultan Chand & Sons.",
+    "Brigham, E. F., & Houston, J. F. (2022). Fundamentals of financial management (16th ed.). Cengage Learning.",
+    "Gitman, L. J., Zutter, C. J., & Smart, S. B. (2019). Principles of managerial finance (15th ed.). Pearson.",
+    "Ross, S. A., Westerfield, R., & Jordan, B. D. (2021). Fundamentals of corporate finance (13th ed.). McGraw Hill.",
+    "Van Horne, J. C., & Wachowicz, J. M. (2013). Fundamentals of financial management (13th ed.). Pearson. VOCATIONAL MINOR COURSE: GROUP (G) TOURISM MANAGEMENTMANAGEMENT GROUP GI.TRAVEL AND TOURISM MANAGEMENT"
+  ],
+  "rawTextExcerpt": "Course Code COM8MN312\nCourse Title Financial Management for Business\nType of Course Minor\nSemester 8\nAcademic Level 300–399\nCourse Details Credit Lecture per | Tutorial Practical Total\nweek | per | per | Hours\nweek | week\n4 4 60\nPre-requisites Students should have basic understanding of financial\nconcepts, accounting fundamentals, and personal finance\nprinciples acquired during earlier semesters, including\nfamiliarity with financial statements and simple financial\ncalculations.\nCourse Summary This course introduces the fundamental principles of Financial\nManagement with emphasis on investment, financing,\nworking capital decisions, and financial analysis, enabling\nstudents to apply financial reasoning to business decision-\nmaking in practical contexts.\nCourse Outcomes (CO)\nCO CO Statement Cognitive Knowledge | Evaluation\nLevel | Category | Tools\nCO1 Explain the concepts, objectives, U C Examination /\nand scope of Financial | Quiz /\nManagement and analyse basic | Assignment\nfinancial statements using\nfundamental ratios.\nCO2 Apply cost-volume-profit | An C Assignment /\nanalysis and working capital | Case study /\nconcepts for short-term financial | Seminar\ndecision-making.\nCO3 Evaluate simple capital | Ap P Project /\ninvestment proposals using basic | Presentation\ncapital budgeting techniques.\nCO4 Examine financing alternatives | U C Examination /\nand understand the relationship | Quiz /\nbetween risk, return, and capital | Assignment\nstructure in business decisions.\n*-Remember(R),Understand(U),Apply(Ap),Analyse(An),Evaluate(E),Create(C) # -\nFactual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDETAILED SYLLABUS\nMODULE UNIT CONTENT HOURS MARKS\n60 | 70\nFoundations of Financial Management 12 18\n1 Meaning, Scope of Financial Management - | 4\nI | Objectives: Profit Maximization – Wealth\nMaximization - Role of Financial Manager -\nTypes of Financial Decisions: Investment –\nFinancing - Working Capital - Finance function\nin different forms of business\n2 Basic Financial Statements - Income Statement – 4\nstructure and meaning - Balance Sheet –\nstructure and meaning - Concept of Assets,\nLiabilities, Equity - Difference between Profit\nand Cash - Relationship between Income\nStatement and Balance Sheet - Concept of\nworking capital from Balance Sheet\n3 Basic Financial Analysis - Liquidity Ratios | 4\n(Current, Quick) - Profitability Ratios (Gross,\nNet, ROA) - Solvency Ratio (Debt-Equity) -\nSimple interpretation\nCost Behaviour and Operating Decisions 12 18\nII | 4 Cost Concepts for Decision Making - Fixed Cost 4\n- Variable Cost – Contribution - Break-even\nconcept - Relevant and Irrelevant cost\nOpportunity cost (concept only)\n5 Break-Even and Profit Planning- BEP (Units | 5\nand Sales value) - Margin of Safety - Target\nProfit - Graphical presentation of BEP\n6 Business Risk and Operating Leverage - | 3\nMeaning of Business Risk - Operating Leverage\n(concept only) - Impact of cost structure -\nDegree of Operating Leverage\nWorking Capital Management 11 16\nIII | 7 Working Capital – Meaning and Concepts - | 4\nGross and Net Working Capital - Operating\nCycle–Determinants - Permanent vs Temporary\nworking capital - Financing of working capital\n(short-term vs long-term)\n8 Cash and Receivables Management - Cash | 4\nBudget (simple format) - Credit policy basics -\nAgeing schedule (concept only)- Simple cash\nmanagement techniques\n9 Inventory Management - Need for inventory | 3\ncontrol - EOQ (basic formula only) - Reorder\nlevel\nInvestment and Financing Decisions 13 18\nIV | 10 Capital Budgeting – Introduction - Meaning and | 4\nimportance - Steps in capital budgeting - Types\nof investment decisions - Capital rationing\n(concept only)\n11 Capital Budgeting Techniques - Payback Period | 5\n- Accounting Rate of Return - Net Present Value\n(simple problems only) - Profitability Index\n(concept only, no problems) - Limitations of\neach technique\n12 Financing Decisions - Sources of long-term | 4\nfinance:Equity – Debt - Retained Earnings -\nConcept of Cost of Capital -Basic idea of\nCapital Structure - Trading on equity (concept\nonly) -Basic introduction to Financial Leverage\nV OPEN ENDED MODULE | 12\nFinancial Planning for a Small Business -\nEstimation of cost - Revenue projection - Cash\nflow estimation.\nInvestment and Funding Plan - Break-even\ncalculation - Selection of financing mix - Risk\nidentification\nReferences\n6. Khan, M. Y., & Jain, P. K. (2020). Financial management: Text, problems and cases (8th\ned.). McGraw Hill Education (India).\n7. Pandey, I. M. (2021). Financial management (12th ed.). Vikas Publishing House.\n8. Chandra, P. (2019). Financial management: Theory and practice (10th ed.). McGraw Hill\nEducation (India).\n9. Maheshwari, S. N., & Maheshwari, S. K. (2018). Financial management: Principles and\npractice. Sultan Chand & Sons.\n10. Brigham, E. F., & Houston, J. F. (2022). Fundamentals of financial management (16th\ned.). Cengage Learning.\n11. Gitman, L. J., Zutter, C. J., & Smart, S. B. (2019). Principles of managerial finance (15th\ned.). Pearson.\n12. Ross, S. A., Westerfield, R., & Jordan, B. D. (2021). Fundamentals of corporate finance\n(13th ed.). McGraw Hill.\n13. Van Horne, J. C., & Wachowicz, J. M. (2013). Fundamentals of financial management\n(13th ed.). Pearson.\nVOCATIONAL MINOR COURSE: GROUP (G) TOURISM MANAGEMENTMANAGEMENT\nGROUP GI.TRAVEL AND TOURISM MANAGEMENT",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 334,
+  "pdfPageEnd": 337,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

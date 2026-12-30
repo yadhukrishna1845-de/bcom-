@@ -4,215 +4,357 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM6EJ303(2)",
-  "normalizedCourseCode": "COM6EJ303(2)",
+  "normalizedCourseCode": "COM6EJ303",
   "printedCourseCode": "COM6EJ303(2)",
-  "altMinorCode": null,
   "officialCourseTitle": "BANKING AND INTERNATIONAL FINANCE",
-  "titleComparison": {
-    "syllabusHeaderTitle": "BANKING AND INTERNATIONAL FINANCE",
-    "structureCatalogTitle": "Banking and International Finance",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Banking and International Finance",
   "courseCategory": "MAJOR_ELECTIVE",
-  "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major / Elective",
-  "specializationOrGroup": "BANKING AND INSURANCE",
+  "courseCategoryLabel": "Major / Elective",
+  "specializationOrGroup": "undefined: BANKING AND INSURANCE",
   "semester": 6,
-  "printedSemester": "VI",
   "academicLevel": "300 - 399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 5,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 5,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 5 - 60",
-    "moduleHoursSum": 48,
-    "openEndedHours": 12
-  },
+  "hoursPerWeek": 4,
+  "totalHours": 60,
   "prerequisites": "Understanding of fundamental financial concepts is needed.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
   "courseSummary": "This course provides students with a comprehensive understanding of the financial systems, international markets, and the role of financial institutions in a global context.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U U",
-      "knowledgeCategory": "C C",
-      "evaluationTools": "Instructor- created exams / Quiz Instructor-"
+      "statement": "Develop a deep understanding of operations of various types of banks   Quiz",
+      "cognitiveLevel": "U C Instructor- the structure, functions, and",
+      "knowledgeCategory": "created exams /",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "C",
-      "evaluationTools": "created exams / Quiz, Seminars Examinations"
+      "statement": "Acquire a thorough understanding financial markets   Quiz, Seminars",
+      "cognitiveLevel": "U C Instructor- of domestic and international",
+      "knowledgeCategory": "created exams /",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Mini Project / Seminar Assignment"
+      "statement": "Understand the regulatory industry at both domestic and   Seminar international levels",
+      "cognitiveLevel": "An C Examinations frameworks governing the financial",
+      "knowledgeCategory": "Mini Project /",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "of international financial such as the an understanding about",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "F",
-      "evaluationTools": "Exam Instructor-"
+      "statement": "Gain insight into the functions and institutions, such as the International Monetary Fund",
+      "cognitiveLevel": "An C Assignment roles of international financial",
+      "knowledgeCategory": "Exam",
+      "evaluationTools": null
     },
     {
       "coCode": "CO5",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "created exams / Quiz Assignment"
+      "statement": "Develop an understanding about of transactions   Quiz Assignment",
+      "cognitiveLevel": "An F Instructor- Foreign Exchange Market and types",
+      "knowledgeCategory": "created exams /",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "e",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "International Banking 1 International Banking – Nature and Background of International Banks – Evolution of International Banking in India 2 International Finance - International Finance centres, Cross Border Finance, Off Shore Market, International Banking Services 3 International Financial Institutions – IMF, IBRD, BIS, IFC, ADB, WTO, IDA 4 NRI Accounts – Types - Foreign Currency Accounts – Types - RFC (Domestic Accounts) – EEFC Accounts 5 EXIM Bank – ECGC",
+      "title": "International Banking",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "International Banking – Nature and Background of International Banks – Evolution of International Banking in India",
+          "hours": 2,
+          "topics": [
+            "International Banking",
+            "Nature and Background of International Banks",
+            "Evolution of International Banking in India"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "International Finance - International Finance centres, Cross Border Finance, Off Shore Market, International Banking Services",
+          "hours": 3,
+          "topics": [
+            "International Finance",
+            "International Finance centres",
+            "Cross Border",
+            "Finance",
+            "Off Shore Market",
+            "International Banking Services"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "International Financial Institutions – IMF, IBRD, BIS, IFC, ADB, WTO, IDA",
+          "hours": 2,
+          "topics": [
+            "International Financial Institutions",
+            "IMF",
+            "IBRD",
+            "BIS",
+            "IFC",
+            "ADB",
+            "WTO",
+            "IDA"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "NRI Accounts – Types - Foreign Currency Accounts – Types - RFC (Domestic Accounts) – EEFC Accounts",
+          "hours": 3,
+          "topics": [
+            "NRI Accounts",
+            "Types",
+            "Foreign Currency Accounts",
+            "RFC",
+            "(Domestic Accounts)",
+            "EEFC Accounts"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "EXIM Bank – ECGC 2",
+          "hours": null,
+          "topics": [
+            "EXIM Bank",
+            "ECGC 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Foreign Exchange 6 Foreign Exchange Meaning– History of exchange control in India – Administrative set up of foreign exchange in India 7 Functions of Foreign Exchange Department – Features of Foreign Exchange Regulation Act, 1973 (FERA) - Foreign Exchange Management Act, 1999 - Foreign Exchange Dealers' Association of India (FEDAI) 8 Foreign Exchange Currency Accounts -Nostro Account - Vostro Account - Loro Account 9 Liberalised Remittance Scheme (LRS)–Retail Foreign Exchange Transactions 10 Trade Finance – Advance Remittance – Direct Remittance – Bill collection – Letter of Credit – Bank Guarantee/ SBLC – Packing Credit in Foreign Currency",
+      "title": "I Foreign Exchange",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Foreign Exchange Meaning– History of exchange control in India – Administrative set up of foreign exchange in India",
+          "hours": 2,
+          "topics": [
+            "Foreign Exchange Meaning",
+            "History of exchange control in India",
+            "Administrative set up of foreign exchange in India"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Functions of Foreign Exchange Department – Features of Foreign Exchange Regulation Act, 1973 (FERA) - Foreign Exchange Management Act, 1999 - Foreign Exchange Dealers' Association of India (FEDAI)",
+          "hours": 3,
+          "topics": [
+            "Functions of Foreign Exchange Department",
+            "Features of Foreign",
+            "Exchange Regulation Act",
+            "1973 (FERA)",
+            "Foreign Exchange Management",
+            "Act",
+            "1999",
+            "Foreign Exchange Dealers' Association of India (FEDAI)"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Foreign Exchange Currency Accounts -Nostro Account - Vostro Account - Loro Account",
+          "hours": 2,
+          "topics": [
+            "Foreign Exchange Currency Accounts",
+            "Nostro Account",
+            "Vostro Account",
+            "Loro Account"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Liberalised Remittance Scheme (LRS)–Retail Foreign Exchange Transactions",
+          "hours": 2,
+          "topics": [
+            "Liberalised Remittance Scheme (LRS)",
+            "Retail Foreign Exchange",
+            "Transactions"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Trade Finance – Advance Remittance – Direct Remittance – Bill collection – Letter of Credit – Bank Guarantee/ SBLC – Packing Credit in Foreign Currency",
+          "hours": 3,
+          "topics": [
+            "Trade Finance",
+            "Advance Remittance",
+            "Direct Remittance",
+            "Bill collection",
+            "Letter of Credit",
+            "Bank Guarantee/ SBLC",
+            "Packing Credit in Foreign",
+            "Currency"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "International Exchange System 11 Introduction – Exchange Rate – Fixed Floating Exchange Rates- Exchange Rate System - Prior to IMF Exchange Rate System - Under IMF 12 Factors influencing Exchange Rates – Currency Exchange Rates - Classification of External Value of Rupee – Convertibility of Rupee – Recent Developments 13 Balance of Payment - Definition – Components of Balance of Payment - Disequilibrium in balance of payments - Corrections of disequilibrium",
+      "title": "II International Exchange System",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Introduction – Exchange Rate – Fixed Floating Exchange Rates- Exchange Rate System - Prior to IMF Exchange Rate System - Under IMF",
+          "hours": 3,
+          "topics": [
+            "Introduction",
+            "Exchange Rate",
+            "Fixed Floating Exchange Rates",
+            "Exchange",
+            "Rate System",
+            "Prior to IMF Exchange Rate System",
+            "Under IMF"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Factors influencing Exchange Rates – Currency Exchange Rates - Classification of External Value of Rupee – Convertibility of Rupee – Recent Developments",
+          "hours": 5,
+          "topics": [
+            "Factors influencing Exchange Rates",
+            "Currency Exchange Rates",
+            "Classification of External Value of Rupee",
+            "Convertibility of Rupee",
+            "Recent Developments"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Balance of Payment - Definition – Components of Balance of Payment - Disequilibrium in balance of payments - Corrections of disequilibrium",
+          "hours": 4,
+          "topics": [
+            "Balance of Payment",
+            "Definition",
+            "Components of Balance of Payment",
+            "Disequilibrium in balance of payments",
+            "Corrections of disequilibrium"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Foreign Exchange Markets 14 Introduction – Features – Participants in Foreign Exchange Market 15 Users of Foreign Exchange Market - Hedgers – Speculators – Arbitrageurs 16 Settlement of Transaction – SWIFT, CHIPS, CHAPS, Fedwire 17 Transactions in Inter Bank – Types of Transactions – SPOT Transaction, Forward Transaction, SWAP Transaction, Non-Deliverable Forwards Transactions",
+      "title": "V Foreign Exchange Markets",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Introduction – Features – Participants in Foreign Exchange Market 3",
+          "hours": null,
+          "topics": [
+            "Introduction",
+            "Features",
+            "Participants in Foreign Exchange Market 3"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Users of Foreign Exchange Market - Hedgers – Speculators – Arbitrageurs 3",
+          "hours": null,
+          "topics": [
+            "Users of Foreign Exchange Market",
+            "Hedgers",
+            "Speculators",
+            "Arbitrageurs 3"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Settlement of Transaction – SWIFT, CHIPS, CHAPS, Fedwire 3",
+          "hours": null,
+          "topics": [
+            "Settlement of Transaction",
+            "SWIFT",
+            "CHIPS",
+            "CHAPS",
+            "Fedwire 3"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Transactions in Inter Bank – Types of Transactions – SPOT Transaction, Forward Transaction, SWAP Transaction, Non-Deliverable Forwards Transactions",
+          "hours": 3,
+          "topics": [
+            "Transactions in Inter Bank",
+            "Types of Transactions",
+            "SPOT Transaction",
+            "Forward Transaction",
+            "SWAP Transaction",
+            "Non",
+            "Deliverable Forwards",
+            "Transactions"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "OPEN ENDED MODULE",
+      "title": "OPEN ENDED MODULE 12",
       "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "1 Study on the external value of Rupee and convertibility and prepare a report 2 Visit a bank to study about the international banking services offered by them and prepare a report 3 Prepare a list of banks offering international trade finance services and study the services rendered 4 Prepare a project on Liberalised Remittance Scheme"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Study on the external value of Rupee and convertibility and prepare a report",
+          "hours": null,
+          "topics": [
+            "Study on the external value of Rupee and convertibility and prepare a",
+            "report"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Visit a bank to study about the international banking services offered by them and prepare a report",
+          "hours": null,
+          "topics": [
+            "Visit a bank to study about the international banking services offered by",
+            "them and prepare a report"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Prepare a list of banks offering international trade finance services and study the services rendered",
+          "hours": null,
+          "topics": [
+            "Prepare a list of banks offering international trade finance services and",
+            "study the services rendered"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Prepare a project on Liberalised Remittance Scheme",
+          "hours": null,
+          "topics": [
+            "Prepare a project on Liberalised Remittance Scheme"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "OPEN ENDED MODULE",
-      "hours": 12,
-      "content": "1 Study on the external value of Rupee and convertibility and prepare a report 2 Visit a bank to study about the international banking services offered by them and prepare a report 3 Prepare a list of banks offering international trade finance services and study the services rendered 4 Prepare a project on Liberalised Remittance Scheme"
-    },
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "e",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "International Banking 1 International Banking – Nature and Background of International Banks – Evolution of International Banking in India 2 International Finance - International Finance centres, Cross Border Finance, Off Shore Market, International Banking Services 3 International Financial Institutions – IMF, IBRD, BIS, IFC, ADB, WTO, IDA 4 NRI Accounts – Types - Foreign Currency Accounts – Types - RFC (Domestic Accounts) – EEFC Accounts 5 EXIM Bank – ECGC",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Foreign Exchange 6 Foreign Exchange Meaning– History of exchange control in India – Administrative set up of foreign exchange in India 7 Functions of Foreign Exchange Department – Features of Foreign Exchange Regulation Act, 1973 (FERA) - Foreign Exchange Management Act, 1999 - Foreign Exchange Dealers' Association of India (FEDAI) 8 Foreign Exchange Currency Accounts -Nostro Account - Vostro Account - Loro Account 9 Liberalised Remittance Scheme (LRS)–Retail Foreign Exchange Transactions 10 Trade Finance – Advance Remittance – Direct Remittance – Bill collection – Letter of Credit – Bank Guarantee/ SBLC – Packing Credit in Foreign Currency",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "International Exchange System 11 Introduction – Exchange Rate – Fixed Floating Exchange Rates- Exchange Rate System - Prior to IMF Exchange Rate System - Under IMF 12 Factors influencing Exchange Rates – Currency Exchange Rates - Classification of External Value of Rupee – Convertibility of Rupee – Recent Developments 13 Balance of Payment - Definition – Components of Balance of Payment - Disequilibrium in balance of payments - Corrections of disequilibrium",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Foreign Exchange Markets 14 Introduction – Features – Participants in Foreign Exchange Market 15 Users of Foreign Exchange Market - Hedgers – Speculators – Arbitrageurs 16 Settlement of Transaction – SWIFT, CHIPS, CHAPS, Fedwire 17 Transactions in Inter Bank – Types of Transactions – SPOT Transaction, Forward Transaction, SWAP Transaction, Non-Deliverable Forwards Transactions",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Instructor- created exams / Quiz Instructor-",
-      "created exams / Quiz, Seminars Examinations",
-      "Mini Project / Seminar Assignment",
-      "Exam Instructor-",
-      "created exams / Quiz Assignment"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Luc Soenen: Foreign Exchange Management, McGraw-Hill Primis Custom Publishing.",
-      "3. Robert J. Hodrick:The Empirical Evidence on the Efficiency of Forward and Futures Foreign Exchange Markets,Gordon & Breach Publishing Group.",
-      "4. Loosigian, Allan: Foreign Exchange Futures: A Guide to International Currency",
-      "5. Cheol S. Eun and Bruce G. Resnick , International Financial Management"
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 134,
-    "pdfPageEnd": 136,
-    "printedPageStart": 132,
-    "printedPageEnd": 134
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Luc Soenen: Foreign Exchange Management, McGraw-Hill Primis Custom Publishing.",
+    "Robert J. Hodrick:The Empirical Evidence on the Efficiency of Forward and Futures Foreign Exchange Markets,Gordon & Breach Publishing Group.",
+    "Loosigian, Allan: Foreign Exchange Futures: A Guide to International Currency",
+    "Cheol S. Eun and Bruce G. Resnick , International Financial Management"
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ303(2)\nCourse Title BANKING AND INTERNATIONAL FINANCE\nType of Course Major / Elective\nSemester VI\nAcademic Level 300 - 399\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 5 - 60\nPre-requisites Understanding of fundamental financial concepts is needed.\nCourse | This course provides students with a comprehensive understanding of\nSummary | the financial systems, international markets, and the role of financial\ninstitutions in a global context.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO | Develop a deep understanding of | U C Instructor-\n1 | the structure, functions, and | created exams /\noperations of various types of banks | Quiz\nCO | Acquire a thorough understanding | U C Instructor-\n2 | of domestic and international | created exams /\nfinancial markets | Quiz, Seminars\nCO | Understand the regulatory | An C Examinations\n3 | frameworks governing the financial | Mini Project /\nindustry at both domestic and | Seminar\ninternational levels\nCO | Gain insight into the functions and | An C Assignment\n4 | roles of international financial | Exam\ninstitutions, such as the\nInternational Monetary Fund\nCO | Develop an understanding about | An F Instructor-\n5 | Foreign Exchange Market and types | created exams /\nof transactions | Quiz\nAssignment\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModul Unit Content Hrs Marks\ne | 70\nI International Banking 12 15\n1 International Banking – Nature and Background of International Banks – | 2\nEvolution of International Banking in India\n2 International Finance - International Finance centres, Cross Border | 3\nFinance, Off Shore Market, International Banking Services\n3 International Financial Institutions – IMF, IBRD, BIS, IFC, ADB, WTO, | 2\nIDA\n4 NRI Accounts – Types - Foreign Currency Accounts – Types - RFC | 3\n(Domestic Accounts) – EEFC Accounts\n5 EXIM Bank – ECGC 2\nII Foreign Exchange 12 20\n6 Foreign Exchange Meaning– History of exchange control in India – | 2\nAdministrative set up of foreign exchange in India\n7 Functions of Foreign Exchange Department – Features of Foreign | 3\nExchange Regulation Act, 1973 (FERA) - Foreign Exchange Management\nAct, 1999 - Foreign Exchange Dealers' Association of India (FEDAI)\n8 Foreign Exchange Currency Accounts -Nostro Account - Vostro Account - | 2\nLoro Account\n9 Liberalised Remittance Scheme (LRS)–Retail Foreign Exchange | 2\nTransactions\n10 Trade Finance – Advance Remittance – Direct Remittance – Bill collection | 3\n– Letter of Credit – Bank Guarantee/ SBLC – Packing Credit in Foreign\nCurrency\nIII International Exchange System 12 20\n11 Introduction – Exchange Rate – Fixed Floating Exchange Rates- Exchange | 3\nRate System - Prior to IMF Exchange Rate System - Under IMF\n12 Factors influencing Exchange Rates – Currency Exchange Rates - | 5\nClassification of External Value of Rupee – Convertibility of Rupee –\nRecent Developments\n13 Balance of Payment - Definition – Components of Balance of Payment - | 4\nDisequilibrium in balance of payments - Corrections of disequilibrium\nIV Foreign Exchange Markets 12 15\n14 Introduction – Features – Participants in Foreign Exchange Market 3\n15 Users of Foreign Exchange Market - Hedgers – Speculators – Arbitrageurs 3\n16 Settlement of Transaction – SWIFT, CHIPS, CHAPS, Fedwire 3\n17 Transactions in Inter Bank – Types of Transactions – SPOT Transaction, | 3\nForward Transaction, SWAP Transaction, Non-Deliverable Forwards\nTransactions\nV OPEN ENDED MODULE 12\n1 Study on the external value of Rupee and convertibility and prepare a\nreport\n2 Visit a bank to study about the international banking services offered by\nthem and prepare a report\n3 Prepare a list of banks offering international trade finance services and\nstudy the services rendered\n4 Prepare a project on Liberalised Remittance Scheme\nReferences\n1. Luc Soenen: Foreign Exchange Management, McGraw-Hill Primis Custom Publishing.\n3. Robert J. Hodrick:The Empirical Evidence on the Efficiency of Forward and\nFutures Foreign Exchange Markets,Gordon & Breach Publishing Group.\n4. Loosigian, Allan: Foreign Exchange Futures: A Guide to International Currency\n5. Cheol S. Eun and Bruce G. Resnick , International Financial Management",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 134,
+  "pdfPageEnd": 136,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

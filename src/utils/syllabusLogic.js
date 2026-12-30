@@ -17,6 +17,36 @@ export const SYLLABUS_CATEGORIES = [
   "Foundation"
 ];
 
+export const SYLLABUS_FILTER_PILLS = [
+  "All",
+  "Major Core",
+  "Elective",
+  "Minor",
+  "MDC",
+  "SEC",
+  "VAC",
+  "Foundation"
+];
+
+export const RESEARCH_COURSE_CODES = new Set([
+  "COM6CJ306",
+  "COM8CJ489",
+  "COM8CJ449",
+  "COM8CJ499"
+]);
+
+export function getPathwayById(data, pathwayId) {
+  const pathways = Array.isArray(data?.programme?.pathways)
+    ? data.programme.pathways
+    : [];
+  return (
+    pathways.find((p) => p.id === pathwayId) ||
+    pathways.find((p) => p.id === "honours-4yr") ||
+    pathways[0] ||
+    null
+  );
+}
+
 /**
  * Normalizes text for resilient course-code & alias search:
  * lowercases, normalizes slashes/spacing so "COM1CJ101 / COM1MN100"
@@ -62,10 +92,25 @@ export function getMinorGroupsForRevision(
   { includeUpcoming = false } = {}
 ) {
   const groups = Array.isArray(data?.minorGroups) ? data.minorGroups : [];
-  if (revisionId === "2026-27" || includeUpcoming) {
-    return groups;
-  }
-  return groups.filter((g) => g.addedInRevision !== "2026-27");
+  const filtered =
+    revisionId === "2026-27" || includeUpcoming
+      ? groups
+      : groups.filter((g) => g.addedInRevision !== "2026-27");
+
+  // Official 2026-27 order (U.O. 6775/2026/Admn) re-lettered Vocational Minor Tourism Management from Group F to Group G.
+  return filtered.map((g) => {
+    if (revisionId === "2026-27" && g.id === "group-f-tourism-vocational") {
+      return {
+        ...g,
+        code: "Group G (Vocational)",
+        tracks: (g.tracks || []).map((t) => ({
+          ...t,
+          code: t.code === "F1" ? "G1" : t.code === "F2" ? "G2" : t.code
+        }))
+      };
+    }
+    return g;
+  });
 }
 
 export function getUpcomingMinorGroups(data, revisionId) {
@@ -118,26 +163,109 @@ export function matchesSyllabusQuery(item, rawQuery) {
  * combining core/elective/foundation courses with concrete Minor track courses and
  * Sem V–VI Elective specialisation track entries.
  */
-export function buildUnifiedSemesterEntries(data, revisionId) {
-  const baseCourses = (Array.isArray(data?.courses) ? data.courses : []).map(
-    (course) => ({
-      ...course,
-      modules: Array.isArray(course.modules) ? course.modules : [],
-      referenceBooks: Array.isArray(course.referenceBooks)
-        ? course.referenceBooks
-        : [],
-      entryType: "course",
-      evaluationPattern: getEvaluationPattern(data, course.evaluationPatternId),
-      totalHours: getTotalCourseHours(course),
-      activeRevisionNote: course.revisionNotes?.[revisionId] || null
+export function buildUnifiedSemesterEntries(data, revisionId, pathwayId = null) {
+  const activePathway = pathwayId ? getPathwayById(data, pathwayId) : null;
+  const allowedSemesters = activePathway?.semesters?.length
+    ? new Set(activePathway.semesters.map(Number))
+    : null;
+
+  const decorateForPathway = (entry) => {
+    if (!pathwayId) return entry;
+    const code = entry.code || "";
+    if (pathwayId === "degree-3yr") {
+      if (code === "COM6CJ349") {
+        return { ...entry, pathwayBadge: "Required Exit Internship (2 Cr)" };
+      }
+      return entry;
+    }
+    if (pathwayId === "honours-research-4yr") {
+      if (code === "COM8CJ449") {
+        return {
+          ...entry,
+          displayCode: "COM8CJ499",
+          title: "Research Project / Dissertation (Honours with Research)",
+          pathwayBadge: "Mandatory Research Dissertation (12 Cr)",
+          isResearchCore: true,
+          note: "Mandatory 12-credit research project/dissertation (360 Hours, 300 Marks: 90 Internal + 210 External) replacing COM8CJ406–408."
+        };
+      }
+      if (code === "COM8CJ489") {
+        return {
+          ...entry,
+          pathwayBadge: "Mandatory Research Methodology (4 Cr)",
+          isResearchCore: true
+        };
+      }
+      if (code === "COM6CJ306") {
+        return {
+          ...entry,
+          pathwayBadge: "Research Foundation (4 Cr)",
+          isResearchCore: true
+        };
+      }
+      if (code === "COM8CJ406" || code === "COM8CJ407" || code === "COM8CJ408") {
+        return {
+          ...entry,
+          pathwayBadge: "Replaced by COM8CJ499 Dissertation"
+        };
+      }
+    }
+    if (pathwayId === "honours-4yr") {
+      if (code === "COM8CJ449") {
+        return {
+          ...entry,
+          pathwayBadge: "Optional Honours Project (12 Cr)"
+        };
+      }
+      if (code === "COM8CJ406" || code === "COM8CJ407" || code === "COM8CJ408") {
+        return {
+          ...entry,
+          pathwayBadge: "Core Set (or 12-Cr Project)"
+        };
+      }
+      if (code === "COM8CJ489") {
+        return {
+          ...entry,
+          pathwayBadge: "Research Track Alternative"
+        };
+      }
+    }
+    return entry;
+  };
+
+  const baseCourses = (Array.isArray(data?.courses) ? data.courses : [])
+    .filter((course) => {
+      if (allowedSemesters && !allowedSemesters.has(Number(course.semester))) {
+        return false;
+      }
+      if (pathwayId === "honours-research-4yr") {
+        // Keep the research dissertation + methodology prominent; hide non-research Sem VIII general electives
+        if (course.category === "Elective" && course.semester === 8) return false;
+      }
+      return true;
     })
-  );
+    .map((course) =>
+      decorateForPathway({
+        ...course,
+        modules: Array.isArray(course.modules) ? course.modules : [],
+        referenceBooks: Array.isArray(course.referenceBooks)
+          ? course.referenceBooks
+          : [],
+        entryType: "course",
+        evaluationPattern: getEvaluationPattern(data, course.evaluationPatternId),
+        totalHours: getTotalCourseHours(course),
+        activeRevisionNote: course.revisionNotes?.[revisionId] || null
+      })
+    );
 
   const minorCourses = [];
   const visibleMinorGroups = getMinorGroupsForRevision(data, revisionId);
   for (const group of visibleMinorGroups) {
     for (const track of Array.isArray(group.tracks) ? group.tracks : []) {
       for (const mc of Array.isArray(track.courses) ? track.courses : []) {
+        if (allowedSemesters && !allowedSemesters.has(Number(mc.semester))) {
+          continue;
+        }
         minorCourses.push({
           id: `minor-${String(mc.code).toLowerCase()}`,
           semester: mc.semester,
@@ -171,27 +299,29 @@ export function buildUnifiedSemesterEntries(data, revisionId) {
       ? data.electiveSpecialisations
       : []
   ).flatMap((spec) =>
-    (Array.isArray(spec.semesters) ? spec.semesters : []).map((sem) => {
-      const semCodes = (Array.isArray(spec.codes) ? spec.codes : []).filter((c) =>
-        c.startsWith(`COM${sem}EJ`)
-      );
-      return {
-        id: `elective-${spec.id}-s${sem}`,
-        semester: sem,
-        code: semCodes.length > 0 ? semCodes.join(", ") : spec.rangeLabel,
-        title: `${spec.name} Specialisation Electives`,
-        credits: spec.creditsEach || 4,
-        category: "Elective",
-        specialisation: spec.name,
-        evaluationPatternId: "major-pattern-a",
-        evaluationPattern: getEvaluationPattern(data, "major-pattern-a"),
-        note: `${spec.creditsEach || 4} Credits each. Major Elective Specialisation ${spec.number} (${spec.rangeLabel}).`,
-        modules: [],
-        referenceBooks: [],
-        totalHours: 0,
-        entryType: "elective-track"
-      };
-    })
+    (Array.isArray(spec.semesters) ? spec.semesters : [])
+      .filter((sem) => !allowedSemesters || allowedSemesters.has(Number(sem)))
+      .map((sem) => {
+        const semCodes = (Array.isArray(spec.codes) ? spec.codes : []).filter((c) =>
+          c.startsWith(`COM${sem}EJ`)
+        );
+        return {
+          id: `elective-${spec.id}-s${sem}`,
+          semester: sem,
+          code: semCodes.length > 0 ? semCodes.join(", ") : spec.rangeLabel,
+          title: `${spec.name} Specialisation Electives`,
+          credits: spec.creditsEach || 4,
+          category: "Elective",
+          specialisation: spec.name,
+          evaluationPatternId: "major-pattern-a",
+          evaluationPattern: getEvaluationPattern(data, "major-pattern-a"),
+          note: `${spec.creditsEach || 4} Credits each. Major Elective Specialisation ${spec.number} (${spec.rangeLabel}).`,
+          modules: [],
+          referenceBooks: [],
+          totalHours: 0,
+          entryType: "elective-track"
+        };
+      })
   );
 
   const catOrder = { "Major Core": 1, Elective: 2, Minor: 3, Foundation: 4 };
@@ -213,8 +343,16 @@ export function filterSyllabusEntries(
     if (semester !== "all" && semester !== "" && semester != null) {
       if (Number(item.semester) !== Number(semester)) return false;
     }
-    if (category && category !== "All" && item.category !== category) {
-      return false;
+    if (category && category !== "All") {
+      if (category === "MDC" || category === "SEC" || category === "VAC") {
+        if (item.foundationType !== category) return false;
+      } else if (category === "Research") {
+        if (!item.isResearchCore && !RESEARCH_COURSE_CODES.has(item.code) && !RESEARCH_COURSE_CODES.has(item.altCode)) {
+          return false;
+        }
+      } else if (item.category !== category) {
+        return false;
+      }
     }
     if (!matchesSyllabusQuery(item, query)) return false;
     return true;

@@ -5,149 +5,284 @@
   "recordType": "taught_course",
   "officialCourseCode": "COM8CJ408",
   "normalizedCourseCode": "COM8CJ408",
-  "printedCourseCode": "COM8CJ408/COM8MN408",
-  "altMinorCode": "COM8MN408",
+  "printedCourseCode": "COM8CJ408",
   "officialCourseTitle": "STRATEGIC FINANCIAL MANAGEMENT",
-  "titleComparison": {
-    "syllabusHeaderTitle": "STRATEGIC FINANCIAL MANAGEMENT",
-    "structureCatalogTitle": "Strategic Financial Management",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Strategic Financial Management",
   "courseCategory": "MAJOR",
   "courseCategoryLabel": "Major",
-  "printedTypeOfCourse": "Major",
   "specializationOrGroup": null,
   "semester": 8,
-  "printedSemester": "VIII",
   "academicLevel": "400-499",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": null,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details per week per week | 4 4 - 60",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": "Studying strategic financial management requires a theoretical foundation in finance, accounting, economics, and business management",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Studying strategic financial management requires a theoretical",
   "courseSummary": "This course covers advanced topics in finance with a focus on the strategic aspects of financial decision-making within organizations.",
-  "courseOutcomes": [
-    {
-      "coCode": "CO1",
-      "statement": "Understand the role of financial management in achieving the strategic objectives of the organization..",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations Assignment"
-    },
-    {
-      "coCode": "CO2",
-      "statement": "Develop strong analytical skills to assess financial data, evaluate investment opportunities, and make informed decisions.",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations Project Assignment"
-    },
-    {
-      "coCode": "CO3",
-      "statement": "Expose students to the latest trends in Strategic Financial Management",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Examinations Case study"
-    },
-    {
-      "coCode": "CO4",
-      "statement": "Apply financial forecasting and scenario analysis techniques to support strategic decision-making.",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Exam"
-    }
-  ],
+  "courseOutcomes": [],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Lease Financial strategy 6 Leasing concept–Types 7 Financial evaluation of leasing 8 Lessee's point of view 9 leasing versus buying 10 NPV method 11 Equivalent loan method – Evaluation from lesser's point of view 12 NPV and IRR methods Financial strategy for capital structure 13 Leverage effect and shareholders risk 14 Capital structure planning and policy 15 Financial options and the value of the firm 16 Dividend policy and the value of the firm. 17 factors affecting dividend policy Take over strategy 18 Types of takeovers 19 Takeover defences, Reverse takeover 20 Takeover regulations of SEBI 21 Take over procedures 22 Distress restructuring strategy – Sell offs – Spin offs 23 Leveraged buy outs",
-      "hours": null,
-      "marks": 2,
+      "title": "ntroduction to Strategic Financial Management",
+      "hours": 8,
+      "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Overview of financial management objectives and functions-Role of financial management in strategic planning",
+          "hours": null,
+          "topics": [
+            "Overview of financial management objectives and functions",
+            "Role of",
+            "financial management in strategic planning"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Blue Ocean Strategy, Real - Time Strategic Planning 1",
+          "hours": null,
+          "topics": [
+            "Blue Ocean Strategy",
+            "Real",
+            "Time Strategic Planning 1"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Organic Model of Strategic Planning ,Economic Value Added (EVA) 2",
+          "hours": null,
+          "topics": [
+            "Organic Model of Strategic Planning",
+            "Economic Value Added (EVA) 2"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Shareholder value creation (SCV) 2",
+          "hours": null,
+          "topics": [
+            "Shareholder value creation (SCV) 2"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Sustainable Growth Rate (SGR) 1",
+          "hours": null,
+          "topics": [
+            "Sustainable Growth Rate (SGR) 1"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Open-ended module",
-      "hours": null,
-      "marks": 12,
+      "title": "Lease Financial strategy",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Leasing concept–Types 2",
+          "hours": null,
+          "topics": [
+            "Leasing concept",
+            "Types 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Financial evaluation of leasing 2",
+          "hours": null,
+          "topics": [
+            "Financial evaluation of leasing 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Lessee's point of view 1",
+          "hours": null,
+          "topics": [
+            "Lessee's point of view 1"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "leasing versus buying 1",
+          "hours": null,
+          "topics": [
+            "leasing versus buying 1"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "NPV method 2",
+          "hours": null,
+          "topics": [
+            "NPV method 2"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Equivalent loan method – Evaluation from lesser's point of view 1",
+          "hours": null,
+          "topics": [
+            "Equivalent loan method",
+            "Evaluation from lesser's point of view 1"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "NPV and IRR methods 1",
+          "hours": null,
+          "topics": [
+            "NPV and IRR methods 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Financial strategy for capital structure",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Leverage effect and shareholders risk 3",
+          "hours": null,
+          "topics": [
+            "Leverage effect and shareholders risk 3"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Capital structure planning and policy 3",
+          "hours": null,
+          "topics": [
+            "Capital structure planning and policy 3"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Financial options and the value of the firm 3",
+          "hours": null,
+          "topics": [
+            "Financial options and the value of the firm 3"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Dividend policy and the value of the firm. 3",
+          "hours": null,
+          "topics": [
+            "Dividend policy and the value of the firm. 3"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "factors affecting dividend policy 3",
+          "hours": null,
+          "topics": [
+            "factors affecting dividend policy 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Take over strategy",
+      "hours": 15,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "Types of takeovers 2",
+          "hours": null,
+          "topics": [
+            "Types of takeovers 2"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Takeover defences, Reverse takeover 3",
+          "hours": null,
+          "topics": [
+            "Takeover defences",
+            "Reverse takeover 3"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Takeover regulations of SEBI 2",
+          "hours": null,
+          "topics": [
+            "Takeover regulations of SEBI 2"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Take over procedures 3",
+          "hours": null,
+          "topics": [
+            "Take over procedures 3"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Distress restructuring strategy – Sell offs – Spin offs 2",
+          "hours": null,
+          "topics": [
+            "Distress restructuring strategy",
+            "Sell offs",
+            "Spin offs 2"
+          ]
+        },
+        {
+          "unitNo": "23",
+          "content": "Leveraged buy outs 3",
+          "hours": null,
+          "topics": [
+            "Leveraged buy outs 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open-ended module 12",
+      "hours": 12,
+      "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "Suggested topics: Contemporary issues in financial management Technological innovations and their impact Sustainable finance and ESG considerations"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Suggested topics: Contemporary issues in financial management Technological innovations and their impact Sustainable finance and ESG considerations",
+          "hours": null,
+          "topics": [
+            "Suggested topics:",
+            "Contemporary issues in financial management",
+            "Technological innovations and their impact",
+            "Sustainable finance and ESG considerations"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "II",
-      "title": "Open-ended module",
-      "hours": null,
-      "content": "Suggested topics: Contemporary issues in financial management Technological innovations and their impact Sustainable finance and ESG considerations"
-    },
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Lease Financial strategy 6 Leasing concept–Types 7 Financial evaluation of leasing 8 Lessee's point of view 9 leasing versus buying 10 NPV method 11 Equivalent loan method – Evaluation from lesser's point of view 12 NPV and IRR methods Financial strategy for capital structure 13 Leverage effect and shareholders risk 14 Capital structure planning and policy 15 Financial options and the value of the firm 16 Dividend policy and the value of the firm. 17 factors affecting dividend policy Take over strategy 18 Types of takeovers 19 Takeover defences, Reverse takeover 20 Takeover regulations of SEBI 21 Take over procedures 22 Distress restructuring strategy – Sell offs – Spin offs 23 Leveraged buy outs",
-        "marks": 2
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations Assignment",
-      "Examinations Project Assignment",
-      "Project Examinations Case study",
-      "Project Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. \"Strategic Financial Management: Theory and Practice\" by Prasanna Chandra ,McGraw Hill Education",
-      "2. Strategic Financial Management: Application of Corporate Finance\" by Rajesh Makkar, Pearson Education Ind",
-      "3. Strategic Financial Management: Exercises\" by Robert Alan Hill"
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 115,
-    "pdfPageEnd": 117,
-    "printedPageStart": 113,
-    "printedPageEnd": 115
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (2) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "\"Strategic Financial Management: Theory and Practice\" by Prasanna Chandra ,McGraw Hill Education",
+    "Strategic Financial Management: Application of Corporate Finance\" by Rajesh Makkar, Pearson Education Ind",
+    "Strategic Financial Management: Exercises\" by Robert Alan Hill"
+  ],
+  "rawTextExcerpt": "Course Code COM8CJ408/COM8MN408\nCourse Title STRATEGIC FINANCIAL MANAGEMENT\nType of Course Major\nSemester VIII\nAcademic Level 400-499\nTutorial | Practical\nLecture | Total\nCredit\nper week | Hours\nCourse Details | per week | per week\n4 4 - 60\nPre-requisites Studying strategic financial management requires a theoretical\nfoundation in finance, accounting, economics, and business management\nCourse | This course covers advanced topics in finance with a focus on the\nSummary | strategic aspects of financial decision-making within organizations.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nUnderstand the role of\nExaminations\nfinancial management in\nCO\nachieving the strategic | U C | Assignment\nobjectives of the\norganization..\nDevelop strong analytical\nExaminations\nskills to assess financial\nCO\ndata, evaluate investment An P | Project\nopportunities, and make\nAssignment\ninformed decisions.\nProject\nExpose students to the\nCO\nlatest trends in Strategic | An P | Examinations\nFinancial Management\nCase study\nApply financial\nforecasting and scenario\nProject\nCO\nanalysis techniques to | Ap P\nExam\nsupport strategic\ndecision-making.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nModul | Uni | Content Hr | Marks\ne | t | s\nIntroduction to Strategic Financial Management 8 15\n1 Overview of financial management objectives and functions-Role of\nfinancial management in strategic planning\n2 Blue Ocean Strategy, Real - Time Strategic Planning 1\nI\n3 Organic Model of Strategic Planning ,Economic Value Added (EVA) 2\n4 Shareholder value creation (SCV) 2\n5 Sustainable Growth Rate (SGR) 1\nModule Unit Content Hrs\nLease Financial strategy 10 20\n6 Leasing concept–Types 2\n7 Financial evaluation of leasing 2\n8 Lessee's point of view 1\nII\n9 leasing versus buying 1\n10 NPV method 2\n11 Equivalent loan method – Evaluation from lesser's point of view 1\n12 NPV and IRR methods 1\nFinancial strategy for capital structure 15 20\n13 Leverage effect and shareholders risk 3\n14 Capital structure planning and policy 3\nIII\n15 Financial options and the value of the firm 3\n16 Dividend policy and the value of the firm. 3\n17 factors affecting dividend policy 3\nTake over strategy 15 15\n18 Types of takeovers 2\n19 Takeover defences, Reverse takeover 3\nIV | 20 Takeover regulations of SEBI 2\n21 Take over procedures 3\n22 Distress restructuring strategy – Sell offs – Spin offs 2\n23 Leveraged buy outs 3\nOpen-ended module 12\nSuggested topics:\nContemporary issues in financial management\nV\nTechnological innovations and their impact\nSustainable finance and ESG considerations\nReferences:\n1. \"Strategic Financial Management: Theory and Practice\" by Prasanna Chandra ,McGraw\nHill Education\n2. Strategic Financial Management: Application of Corporate Finance\" by Rajesh Makkar,\nPearson Education Ind\n3. Strategic Financial Management: Exercises\" by Robert Alan Hill",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 115,
+  "pdfPageEnd": 117,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
 }

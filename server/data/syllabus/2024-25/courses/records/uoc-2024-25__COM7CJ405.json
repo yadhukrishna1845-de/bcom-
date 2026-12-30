@@ -6,110 +6,267 @@
   "officialCourseCode": "COM7CJ405",
   "normalizedCourseCode": "COM7CJ405",
   "printedCourseCode": "COM7CJ405",
-  "altMinorCode": null,
   "officialCourseTitle": "INTERNATIONAL BUSINESS",
-  "titleComparison": {
-    "syllabusHeaderTitle": "INTERNATIONAL BUSINESS",
-    "structureCatalogTitle": "International Business",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "International Business",
   "courseCategory": "MAJOR",
   "courseCategoryLabel": "Major",
-  "printedTypeOfCourse": "Major",
   "specializationOrGroup": null,
   "semester": 7,
-  "printedSemester": "VII",
   "academicLevel": "400-499",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": null,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details per week per week | 4 3 - 2 75",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": "A foundational understanding of basic business concepts, economics, and global affairs is typically required as a prerequisite for studying an international business course The course in provides an overview of the principles, theories, and practical applications necessary for navigating the complex global Course marketplace, covering topics such as globalization, cultural dynamics, Summary market entry strategies, international funding agencies, and emerging trends Cognitive Knowledge CO CO Statement Evaluation Tools used Level* Category# Understand the concept of Examinations CO globalization and U C Seminar 1 its impact on Assignment international business. Analyze the cultural, political, legal, and Examinations CO economic factors An P Debate 2 influencing Seminar international business operations. Evaluate market entry strategies and Project CO select appropriate An P Case analysis 3 modes of entry into Exam foreign markets. * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive Knowledge (M) Hrs Ma",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A foundational understanding of basic business concepts, economics,",
   "courseSummary": null,
   "courseOutcomes": [],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "International business Globalisation, Components of globalisation, Drivers, advantages and 1 disadvantages, Linkage between IB and globalization.- Meaning, Nature and Importance of International Business, Difference between domestic and international business, Motives of 2 internationalisation, Challenges of international business, ethical issues in international business. Foreign Market Entry Strategies - Modes of entering foreign markets- All 3 modes and its analysis. EPRG Framework-Stages in internationalisation-Domestic Company to 4 Transnational Confederation-MNCs in India. Meaning of international business environment Domestic environment, 5 Foreign environment, Global environment, All components viz, economic, social, technological, etc. International Trade Basis of international trade-Types of trade-Terms of trade-Various 6 concepts and importance of terms of trade. International Trade Theories – Mercantilism Classical theories-New 7 international trade theories Trade strategies-Free trade and protection-Trade barriers and its impact- 8 Salient features of foreign trade policy (latest)-Recent trends in India‘s foreign trade. Regional Economic Integration : Types of trade blocks-Preferential trade 9 area-Customs union. Common market – EU - Brexit-NAFTA-OPECASEAN-SAARC- 10 MERCOSUR-Pacific alliance RCEP. International Economic Institutions International Monetary Fund: Need for IMF Objectives-Functions- 11 Resources-International liquidity-SDR. World Bank-IBRD-IDA-IFC-MIGA-ICSID-ADBUNCTAD-New 12 Development Bank. World Trade Organisation - Multilateral trade agreements- GATT- 13 Uruguay round-WTO Organisation structure-WTO agreements –TRIPS TRIMS-GATS-AoA-AMS. Dumping-Antidumping measures-Dispute settlement mechanism in 14 WTO-Impact of WTO on India-Ministerial Conferences of WTO. Balance of payment-Format of India‘s BoP Disequilibrium-Causes and 15 corrections-Currency convertibility-Current account convertibility Capital account convertibility-Currency convertibility in India. International Monetary System Meaning of international monetary system and players-Foreign exchange 16 market-functions participants-dealings-exchange rate quotations Foreign currency accounts-Nostro-Vostro-Loro Evolution of international monetary system Exchange rate systems-Fixed 17 and floating systems. 18 Different types of foreign exchange exposures and its management Foreign Exchange Rate Theories- Mint Parity Theory, Purchasing Power 19 Parity Theory (Absolute and Relative Version)- Balance of Payment Theory – Interest Rate Theories- Fisher Effect, International Fisher effect. Practicum: It is recommended to conduct the following practical exercises Practicum in international business is designed to bridge the gap between theory and practice, equip students with practical skills and experiences, and prepare them for successful careers in the global business environment. Course Faculty can prepare suitable methods for practical exercise Research projects allow students to delve into specific topics or issues related to international business, such as emerging markets, global supply chains, trade agreements, or international marketing strategies. Students conduct literature reviews, collect data, analyze findings, and present their research findings to their peers or faculty members.",
-      "hours": null,
-      "marks": 2,
+      "title": "nternational business",
+      "hours": 15,
+      "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Globalisation, Components of globalisation, Drivers, advantages and 2 disadvantages, Linkage between IB and globalization.- Meaning, Nature and Importance of International Business, Difference 3 between domestic and international business, Motives of internationalisation, Challenges of international business, ethical issues in international business. Foreign Market Entry Strategies - Modes of entering foreign markets- All 4 modes and its analysis. EPRG Framework-Stages in internationalisation-Domestic Company to 4",
+          "hours": null,
+          "topics": [
+            "Globalisation",
+            "Components of globalisation",
+            "Drivers",
+            "advantages and 2",
+            "disadvantages",
+            "Linkage between IB and globalization.",
+            "Meaning",
+            "Nature and Importance of International Business",
+            "Difference 3",
+            "between domestic and international business",
+            "Motives of",
+            "internationalisation",
+            "Challenges of international business",
+            "ethical issues in"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Foreign environment, Global environment, All components viz, economic, social, technological, etc.",
+          "hours": null,
+          "topics": [
+            "Foreign environment",
+            "Global environment",
+            "All components viz",
+            "economic",
+            "social",
+            "technological",
+            "etc."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "nternational Trade",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Basis of international trade-Types of trade-Terms of trade-Various 6 2 concepts and importance of terms of trade. International Trade Theories – Mercantilism Classical theories-New 7 2 international trade theories Trade strategies-Free trade and protection-Trade barriers and its impact-",
+          "hours": null,
+          "topics": [
+            "Basis of international trade",
+            "Types of trade",
+            "Terms of trade",
+            "Various",
+            "6 2",
+            "concepts and importance of terms of trade.",
+            "International Trade Theories",
+            "Mercantilism Classical theories",
+            "New",
+            "7 2",
+            "international trade theories",
+            "Trade strategies",
+            "Free trade and protection",
+            "Trade barriers and its impact"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Salient features of foreign trade policy (latest)-Recent trends in India‘s foreign trade. Regional Economic Integration : Types of trade blocks-Preferential trade 9 2 area-Customs union. Common market – EU - Brexit-NAFTA-OPECASEAN-SAARC- 10 2 MERCOSUR-Pacific alliance RCEP.",
+          "hours": 2,
+          "topics": [
+            "Salient features of foreign trade policy (latest)",
+            "Recent trends in India‘s",
+            "foreign trade.",
+            "Regional Economic Integration : Types of trade blocks",
+            "Preferential trade",
+            "9 2",
+            "area",
+            "Customs union.",
+            "Common market",
+            "Brexit",
+            "NAFTA",
+            "OPECASEAN",
+            "SAARC",
+            "10 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "nternational Economic Institutions",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "International Monetary Fund: Need for IMF Objectives-Functions- 11 2 Resources-International liquidity-SDR. World Bank-IBRD-IDA-IFC-MIGA-ICSID-ADBUNCTAD-New 12 2 Development Bank. World Trade Organisation - Multilateral trade agreements- GATT-",
+          "hours": null,
+          "topics": [
+            "International Monetary Fund: Need for IMF Objectives",
+            "Functions",
+            "11 2",
+            "Resources",
+            "International liquidity",
+            "SDR.",
+            "World Bank",
+            "IBRD",
+            "IDA",
+            "IFC",
+            "MIGA",
+            "ICSID",
+            "ADBUNCTAD",
+            "New"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Uruguay round-WTO Organisation structure-WTO agreements –TRIPS TRIMS-GATS-AoA-AMS. Dumping-Antidumping measures-Dispute settlement mechanism in 14 2 WTO-Impact of WTO on India-Ministerial Conferences of WTO. Balance of payment-Format of India‘s BoP Disequilibrium-Causes and",
+          "hours": 2,
+          "topics": [
+            "Uruguay round",
+            "WTO Organisation structure",
+            "WTO agreements",
+            "TRIPS",
+            "TRIMS",
+            "GATS",
+            "AoA",
+            "AMS.",
+            "Dumping",
+            "Antidumping measures",
+            "Dispute settlement mechanism in",
+            "14 2",
+            "WTO",
+            "Impact of WTO on India"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "corrections-Currency convertibility-Current account convertibility Capital account convertibility-Currency convertibility in India.",
+          "hours": 2,
+          "topics": [
+            "corrections",
+            "Currency convertibility",
+            "Current account convertibility",
+            "Capital account convertibility",
+            "Currency convertibility in India."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "nternational Monetary System",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning of international monetary system and players-Foreign exchange",
+          "hours": null,
+          "topics": [
+            "Meaning of international monetary system and players",
+            "Foreign exchange"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "market-functions participants-dealings-exchange rate quotations Foreign currency accounts-Nostro-Vostro-Loro Evolution of international monetary system Exchange rate systems-Fixed 17 2 and floating systems.",
+          "hours": 3,
+          "topics": [
+            "market",
+            "functions participants",
+            "dealings",
+            "exchange rate quotations Foreign",
+            "currency accounts",
+            "Nostro",
+            "Vostro",
+            "Loro",
+            "Evolution of international monetary system Exchange rate systems",
+            "Fixed",
+            "17 2",
+            "and floating systems."
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Different types of foreign exchange exposures and its management 2 Foreign Exchange Rate Theories- Mint Parity Theory, Purchasing Power",
+          "hours": null,
+          "topics": [
+            "Different types of foreign exchange exposures and its management 2",
+            "Foreign Exchange Rate Theories",
+            "Mint Parity Theory",
+            "Purchasing Power"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Parity Theory (Absolute and Relative Version)- Balance of Payment Theory – Interest Rate Theories- Fisher Effect, International Fisher effect. Practicum: It is recommended to conduct the following practical exercises Practicum in international business is designed to bridge the gap between theory and practice, equip students with practical skills and experiences, and prepare them for successful careers in the global business environment. Course Faculty can prepare suitable methods for practical",
+          "hours": 3,
+          "topics": [
+            "Parity Theory (Absolute and Relative Version)",
+            "Balance of Payment",
+            "Theory",
+            "Interest Rate Theories",
+            "Fisher Effect",
+            "International Fisher effect.",
+            "Practicum: It is recommended to conduct the following",
+            "practical exercises",
+            "Practicum in international business is designed to bridge the gap between",
+            "theory and practice",
+            "equip students with practical skills and experiences",
+            "and prepare them for successful careers in the global business",
+            "environment. Course Faculty can prepare suitable methods for practical"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "International business Globalisation, Components of globalisation, Drivers, advantages and 1 disadvantages, Linkage between IB and globalization.- Meaning, Nature and Importance of International Business, Difference between domestic and international business, Motives of 2 internationalisation, Challenges of international business, ethical issues in international business. Foreign Market Entry Strategies - Modes of entering foreign markets- All 3 modes and its analysis. EPRG Framework-Stages in internationalisation-Domestic Company to 4 Transnational Confederation-MNCs in India. Meaning of international business environment Domestic environment, 5 Foreign environment, Global environment, All components viz, economic, social, technological, etc. International Trade Basis of international trade-Types of trade-Terms of trade-Various 6 concepts and importance of terms of trade. International Trade Theories – Mercantilism Classical theories-New 7 international trade theories Trade strategies-Free trade and protection-Trade barriers and its impact- 8 Salient features of foreign trade policy (latest)-Recent trends in India‘s foreign trade. Regional Economic Integration : Types of trade blocks-Preferential trade 9 area-Customs union. Common market – EU - Brexit-NAFTA-OPECASEAN-SAARC- 10 MERCOSUR-Pacific alliance RCEP. International Economic Institutions International Monetary Fund: Need for IMF Objectives-Functions- 11 Resources-International liquidity-SDR. World Bank-IBRD-IDA-IFC-MIGA-ICSID-ADBUNCTAD-New 12 Development Bank. World Trade Organisation - Multilateral trade agreements- GATT- 13 Uruguay round-WTO Organisation structure-WTO agreements –TRIPS TRIMS-GATS-AoA-AMS. Dumping-Antidumping measures-Dispute settlement mechanism in 14 WTO-Impact of WTO on India-Ministerial Conferences of WTO. Balance of payment-Format of India‘s BoP Disequilibrium-Causes and 15 corrections-Currency convertibility-Current account convertibility Capital account convertibility-Currency convertibility in India. International Monetary System Meaning of international monetary system and players-Foreign exchange 16 market-functions participants-dealings-exchange rate quotations Foreign currency accounts-Nostro-Vostro-Loro Evolution of international monetary system Exchange rate systems-Fixed 17 and floating systems. 18 Different types of foreign exchange exposures and its management Foreign Exchange Rate Theories- Mint Parity Theory, Purchasing Power 19 Parity Theory (Absolute and Relative Version)- Balance of Payment Theory – Interest Rate Theories- Fisher Effect, International Fisher effect. Practicum: It is recommended to conduct the following practical exercises Practicum in international business is designed to bridge the gap between theory and practice, equip students with practical skills and experiences, and prepare them for successful careers in the global business environment. Course Faculty can prepare suitable methods for practical exercise Research projects allow students to delve into specific topics or issues related to international business, such as emerging markets, global supply chains, trade agreements, or international marketing strategies. Students conduct literature reviews, collect data, analyze findings, and present their research findings to their peers or faculty members.",
-        "marks": 2
-      }
-    ],
-    "coEvaluationTools": [],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Francis Cherunilam, International Business: Text and Cases, PHI, New Delhi.",
-      "2. Shyam Shukla, International Business, Excel Books, New Delhi",
-      "3. Rakesh Mohan Joshi, International Business, Oxford University Press, New Delhi.",
-      "4. P. Subba Rao, International Business, Himalaya Publishing House, Mumbai.",
-      "5. ManabAdhikary, Global Business Management in an International Economic Environment, Macmillan, New Delhi.",
-      "6. Charles W L Hill, International Business, McGraw Hill, New York.",
-      "7. Michael Czinkota, International Business, Wiley, New York.",
-      "8. Justin Paul, International Business, PHI, New Delhi.",
-      "9. Anant Kumar Sundaram and J, Stewart Black, The International Business Environment: Text and Cases, PHI, New Delhi.",
-      "10. John Daniels, Lee Radebaugh, Daniel Sullivan International Business, Pearson Education, New York.",
-      "11. Friedmann &J. Kim: Political risk and international Business"
-    ],
-    "sectionHeading": "References :"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 105,
-    "pdfPageEnd": 108,
-    "printedPageStart": 103,
-    "printedPageEnd": 106
-  },
-  "extractionQuality": {
-    "status": "partial",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "courseSummary",
-      "courseOutcomes"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (2) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Francis Cherunilam, International Business: Text and Cases, PHI, New Delhi.",
+    "Shyam Shukla, International Business, Excel Books, New Delhi",
+    "Rakesh Mohan Joshi, International Business, Oxford University Press, New Delhi.",
+    "P. Subba Rao, International Business, Himalaya Publishing House, Mumbai.",
+    "ManabAdhikary, Global Business Management in an International Economic Environment, Macmillan, New Delhi.",
+    "Charles W L Hill, International Business, McGraw Hill, New York.",
+    "Michael Czinkota, International Business, Wiley, New York.",
+    "Justin Paul, International Business, PHI, New Delhi.",
+    "Anant Kumar Sundaram and J, Stewart Black, The International Business Environment: Text and Cases, PHI, New Delhi.",
+    "John Daniels, Lee Radebaugh, Daniel Sullivan International Business, Pearson Education, New York.",
+    "Friedmann &J. Kim: Political risk and international Business"
+  ],
+  "rawTextExcerpt": "Course Code COM7CJ405\nCourse Title INTERNATIONAL BUSINESS\nType of Course Major\nSemester VII\nAcademic Level 400-499\nTutorial | Practical\nLecture | Total\nCredit\nper week | Hours\nCourse Details | per week | per week\n4 3 - 2 75\nPre-requisites A foundational understanding of basic business concepts, economics,\nand global affairs is typically required as a prerequisite for studying an\ninternational business course\nThe course in provides an overview of the principles, theories, and\npractical applications necessary for navigating the complex global\nCourse\nmarketplace, covering topics such as globalization, cultural dynamics,\nSummary\nmarket entry strategies, international funding agencies, and emerging\ntrends\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nUnderstand the\nconcept of\nExaminations\nCO globalization and\nU C | Seminar\n1 its impact on\nAssignment\ninternational\nbusiness.\nAnalyze the\ncultural, political,\nlegal, and\nExaminations\nCO economic factors\nAn P | Debate\n2 influencing\nSeminar\ninternational\nbusiness\noperations.\nEvaluate market\nentry strategies and | Project\nCO\nselect appropriate | An P | Case analysis\nmodes of entry into | Exam\nforeign markets.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nHrs Ma\nModule Unit Content | rks\nInternational business 15 15\nGlobalisation, Components of globalisation, Drivers, advantages and | 2\ndisadvantages, Linkage between IB and globalization.-\nMeaning, Nature and Importance of International Business, Difference | 3\nbetween domestic and international business, Motives of\ninternationalisation, Challenges of international business, ethical issues in\ninternational business.\nI\nForeign Market Entry Strategies - Modes of entering foreign markets- All | 4\nmodes and its analysis.\nEPRG Framework-Stages in internationalisation-Domestic Company to | 4\nTransnational Confederation-MNCs in India.\nMeaning of international business environment Domestic environment, | 2\n5 | Foreign environment, Global environment, All components viz,\neconomic, social, technological, etc.\nInternational Trade 10 15\nBasis of international trade-Types of trade-Terms of trade-Various\n6 | 2\nconcepts and importance of terms of trade.\nInternational Trade Theories – Mercantilism Classical theories-New\n7 | 2\ninternational trade theories\nII\nTrade strategies-Free trade and protection-Trade barriers and its impact-\n8 | Salient features of foreign trade policy (latest)-Recent trends in India‘s | 2\nforeign trade.\nRegional Economic Integration : Types of trade blocks-Preferential trade\n9 | 2\narea-Customs union.\nCommon market – EU - Brexit-NAFTA-OPECASEAN-SAARC-\n10 | 2\nMERCOSUR-Pacific alliance RCEP.\nInternational Economic Institutions 10 20\nInternational Monetary Fund: Need for IMF Objectives-Functions-\n11 | 2\nResources-International liquidity-SDR.\nIII\nWorld Bank-IBRD-IDA-IFC-MIGA-ICSID-ADBUNCTAD-New\n12 | 2\nDevelopment Bank.\nWorld Trade Organisation - Multilateral trade agreements- GATT-\n13 | Uruguay round-WTO Organisation structure-WTO agreements –TRIPS | 2\nTRIMS-GATS-AoA-AMS.\nDumping-Antidumping measures-Dispute settlement mechanism in\n14 | 2\nWTO-Impact of WTO on India-Ministerial Conferences of WTO.\nBalance of payment-Format of India‘s BoP Disequilibrium-Causes and\n15 | corrections-Currency convertibility-Current account convertibility | 2\nCapital account convertibility-Currency convertibility in India.\nInternational Monetary System 10 20\nIV | Meaning of international monetary system and players-Foreign exchange\n16 | market-functions participants-dealings-exchange rate quotations Foreign | 3\ncurrency accounts-Nostro-Vostro-Loro\nEvolution of international monetary system Exchange rate systems-Fixed\n17 | 2\nand floating systems.\n18 Different types of foreign exchange exposures and its management 2\nForeign Exchange Rate Theories- Mint Parity Theory, Purchasing Power\n19 | Parity Theory (Absolute and Relative Version)- Balance of Payment | 3\nTheory – Interest Rate Theories- Fisher Effect, International Fisher effect.\nPracticum: It is recommended to conduct the following\npractical exercises\nPracticum in international business is designed to bridge the gap between\ntheory and practice, equip students with practical skills and experiences,\nand prepare them for successful careers in the global business\nenvironment. Course Faculty can prepare suitable methods for practical\nV\nexercise\nResearch projects allow students to delve into specific topics or issues\nrelated to international business, such as emerging markets, global supply\nchains, trade agreements, or international marketing strategies. Students\nconduct literature reviews, collect data, analyze findings, and present\ntheir research findings to their peers or faculty members.\nReferences :\n1. Francis Cherunilam, International Business: Text and Cases, PHI, New Delhi.\n2. Shyam Shukla, International Business, Excel Books, New Delhi\n3. Rakesh Mohan Joshi, International Business, Oxford University Press, New Delhi.\n4. P. Subba Rao, International Business, Himalaya Publishing House, Mumbai.\n5. ManabAdhikary, Global Business Management in an International Economic\nEnvironment, Macmillan, New Delhi.\n6. Charles W L Hill, International Business, McGraw Hill, New York.\n7. Michael Czinkota, International Business, Wiley, New York.\n8. Justin Paul, International Business, PHI, New Delhi.\n9. Anant Kumar Sundaram and J, Stewart Black, The International Business\nEnvironment: Text and Cases, PHI, New Delhi.\n10. John Daniels, Lee Radebaugh, Daniel Sullivan International Business, Pearson\nEducation, New York.\n11. Friedmann &J. Kim: Political risk and international Business",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 105,
+  "pdfPageEnd": 108,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
 }

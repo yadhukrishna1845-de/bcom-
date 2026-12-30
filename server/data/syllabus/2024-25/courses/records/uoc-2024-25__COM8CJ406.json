@@ -5,69 +5,52 @@
   "recordType": "taught_course",
   "officialCourseCode": "COM8CJ406",
   "normalizedCourseCode": "COM8CJ406",
-  "printedCourseCode": "COM8CJ406/COM8MN406",
-  "altMinorCode": "COM8MN406",
+  "printedCourseCode": "COM8CJ406",
   "officialCourseTitle": "STRATEGIC MANAGEMENT",
-  "titleComparison": {
-    "syllabusHeaderTitle": "STRATEGIC MANAGEMENT",
-    "structureCatalogTitle": "Strategic Management",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Strategic Management",
   "courseCategory": "MAJOR",
   "courseCategoryLabel": "Major",
-  "printedTypeOfCourse": "Major",
   "specializationOrGroup": null,
   "semester": 8,
-  "printedSemester": "VIII",
   "academicLevel": "400-499",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week | per week per week | 4 3 2 75",
-    "moduleHoursSum": 30,
-    "openEndedHours": null
-  },
-  "prerequisites": "An understanding of business fundamentals, including finance, marketing, operations, and organizational behavior, is helpful for studying strategic management effectively.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
-  "courseSummary": "Strategic management involves analyzing, planning, and executing initiatives to ensure an organization's long-term success and competitive advantage within its industry.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "An understanding of business fundamentals, including finance,",
+  "courseSummary": null,
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U An",
-      "knowledgeCategory": "C P",
-      "evaluationTools": "Examinations Seminar Project Examinations"
+      "statement": "Understand the concept of importance in achieving   Project organizational goals and gaining competitive advantage.",
+      "cognitiveLevel": "U C Examinations strategic management and its",
+      "knowledgeCategory": "Seminar",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Assignment Case study"
+      "statement": "Analyze the external industry dynamics, market   Assignment trends, and competitive forces, to identify opportunities and threats.",
+      "cognitiveLevel": "An P Examinations environment, including",
+      "knowledgeCategory": "Project",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "p",
-      "evaluationTools": "Project Exam Project"
+      "statement": "Develop the ability to environments to identify   Exam strategic opportunities and threats",
+      "cognitiveLevel": "An P Case study analyze internal and external",
+      "knowledgeCategory": "Project",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Case study Exam Project"
+      "statement": "Acquire skills in developing effectively executing them to   Exam achieve desired outcomes.",
+      "cognitiveLevel": "Ap p Project strategic plans and",
+      "knowledgeCategory": "Case study",
+      "evaluationTools": null
     },
     {
       "coCode": "CO5",
-      "statement": "",
-      "cognitiveLevel": null,
+      "statement": "Formulate strategic align with the organization's mission, vision, and values.",
+      "cognitiveLevel": "Ap P Project objectives and goals that",
       "knowledgeCategory": null,
       "evaluationTools": null
     }
@@ -75,81 +58,162 @@
   "modules": [
     {
       "moduleNo": "I",
-      "title": "INTRODUCTION TO STRATEGIC MANAGEMENT 1 Introduction to Strategy-overview of strategic management- meaning- characteristics -Types of strategies. 2 Strategic management process model 3 Concept of vision-meaning of mission-difference between vision & mission, , 4 Characteristics of good mission statements 5 Meaning of objectives and goals-Critical Success Factors (CSF)- Key Performance Indicators (KPI)-Key Result Areas (KRA) ANALYSING THE ENVIRONMENT 6 Meaning of external environment-External environmental analysis. 7 Macro environment and industry analysis 8 Porter’s Five Forces analysis-competitor analysis 9 Meaning of internal environment-SWOT Analysis-Resource based view of a firm. 10 Competitive advantage-core competence-characteristics of core competencies 11 Value chain analysis using Porter’s model: Primary and secondary activities. 12 Business Portfolio Analysis. IMPLEMENTATION,EVALUATION AND CONTROL OF STRATEGY 13 Strategy implementation-Resource allocation, leadership in strategic management-Strategy, structure and organization culture-strategies for managing change 14 Evaluation of strategy-use of Balanced Score Card, -Six Sigma process (concepts only), 15 Controls-premise- surveillance-implementation and strategic alert control RECENT DEVELOPMENTS IN STRATEGY 16 Blue ocean strategy-Difference between blue & red ocean strategies, - principles of blue ocean strategy-strategy canvas & value curves-four action framework 17 Business models: Meaning & components-new business models for internet economy-E-commerce business models and strategies-internet strategies for traditional business. 18 New business models for internet economy- -internet strategies for traditional business. 19 E-commerce business models and strategies 20 Sustainability and strategic management-Corporate social responsibility and sustainability-integrating social & environmental sustainability issues in strategic management. 21 Triple bottom line-people-planet-profits. Practicum: It is recommended to conduct the following practical exercises 1 Perform a SWOT analysis to evaluate the internal strengths and weaknesses, along with external opportunities and threats, of a minimum of two companies. 2 Conduct debates and discussions on strategic issues to encourage critical thinking and analysis. 3 Identify the key performance indicators (KPIs) of at least two companies 4 Conducting strategic planning exercises to develop strategic plans and assess their feasibility and effectiveness.",
-      "hours": 30,
-      "marks": 3,
+      "title": "II",
+      "hours": 10,
+      "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "IMPLEMENTATION,EVALUATION AND CONTROL OF STRATEGY 13 4 Strategy implementation-Resource allocation, leadership in strategic management-Strategy, structure and organization culture-strategies for managing change",
+          "hours": null,
+          "topics": [
+            "IMPLEMENTATION",
+            "EVALUATION AND CONTROL OF STRATEGY",
+            "13 4",
+            "Strategy implementation",
+            "Resource allocation",
+            "leadership in strategic",
+            "management",
+            "Strategy",
+            "structure and organization culture",
+            "strategies for",
+            "managing change"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Evaluation of strategy-use of Balanced Score Card, -Six Sigma process (concepts only),",
+          "hours": 4,
+          "topics": [
+            "Evaluation of strategy",
+            "use of Balanced Score Card",
+            "Six Sigma process",
+            "(concepts only)"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Controls-premise- surveillance-implementation and strategic alert control 2",
+          "hours": null,
+          "topics": [
+            "Controls",
+            "premise",
+            "surveillance",
+            "implementation and strategic alert control 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "V RECENT DEVELOPMENTS IN STRATEGY",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "16 2 Blue ocean strategy-Difference between blue & red ocean strategies, - principles of blue ocean strategy-strategy canvas & value curves-four action framework 17 2 Business models: Meaning & components-new business models for internet economy-E-commerce business models and strategies-internet strategies for traditional business. 18 2 New business models for internet economy- -internet strategies for traditional business. 19 2 E-commerce business models and strategies",
+          "hours": null,
+          "topics": [
+            "16 2",
+            "Blue ocean strategy",
+            "Difference between blue & red ocean strategies",
+            "principles of blue ocean strategy",
+            "strategy canvas & value curves",
+            "four",
+            "action framework",
+            "17 2",
+            "Business models: Meaning & components",
+            "new business models for",
+            "internet economy",
+            "commerce business models and strategies",
+            "internet",
+            "strategies for traditional business."
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Sustainability and strategic management-Corporate social responsibility and sustainability-integrating social & environmental sustainability issues in strategic management.",
+          "hours": 2,
+          "topics": [
+            "Sustainability and strategic management",
+            "Corporate social responsibility",
+            "and sustainability",
+            "integrating social & environmental sustainability issues",
+            "in strategic management."
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Triple bottom line-people-planet-profits. 1 V Practicum: It is recommended to conduct the following 30 practical exercises",
+          "hours": null,
+          "topics": [
+            "Triple bottom line",
+            "people",
+            "planet",
+            "profits. 1",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Perform a SWOT analysis to evaluate the internal strengths and weaknesses, along with external opportunities and threats, of a minimum of two companies.",
+          "hours": null,
+          "topics": [
+            "Perform a SWOT analysis to evaluate the internal strengths and",
+            "weaknesses",
+            "along with external opportunities and threats",
+            "of a minimum",
+            "of two companies."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Conduct debates and discussions on strategic issues to encourage critical thinking and analysis.",
+          "hours": null,
+          "topics": [
+            "Conduct debates and discussions on strategic issues to encourage critical",
+            "thinking and analysis."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Identify the key performance indicators (KPIs) of at least two companies",
+          "hours": null,
+          "topics": [
+            "Identify the key performance indicators (KPIs) of at least two companies"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Conducting strategic planning exercises to develop strategic plans and assess their feasibility and effectiveness.",
+          "hours": null,
+          "topics": [
+            "Conducting strategic planning exercises to develop strategic plans and",
+            "assess their feasibility and effectiveness."
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "INTRODUCTION TO STRATEGIC MANAGEMENT 1 Introduction to Strategy-overview of strategic management- meaning- characteristics -Types of strategies. 2 Strategic management process model 3 Concept of vision-meaning of mission-difference between vision & mission, , 4 Characteristics of good mission statements 5 Meaning of objectives and goals-Critical Success Factors (CSF)- Key Performance Indicators (KPI)-Key Result Areas (KRA) ANALYSING THE ENVIRONMENT 6 Meaning of external environment-External environmental analysis. 7 Macro environment and industry analysis 8 Porter’s Five Forces analysis-competitor analysis 9 Meaning of internal environment-SWOT Analysis-Resource based view of a firm. 10 Competitive advantage-core competence-characteristics of core competencies 11 Value chain analysis using Porter’s model: Primary and secondary activities. 12 Business Portfolio Analysis. IMPLEMENTATION,EVALUATION AND CONTROL OF STRATEGY 13 Strategy implementation-Resource allocation, leadership in strategic management-Strategy, structure and organization culture-strategies for managing change 14 Evaluation of strategy-use of Balanced Score Card, -Six Sigma process (concepts only), 15 Controls-premise- surveillance-implementation and strategic alert control RECENT DEVELOPMENTS IN STRATEGY 16 Blue ocean strategy-Difference between blue & red ocean strategies, - principles of blue ocean strategy-strategy canvas & value curves-four action framework 17 Business models: Meaning & components-new business models for internet economy-E-commerce business models and strategies-internet strategies for traditional business. 18 New business models for internet economy- -internet strategies for traditional business. 19 E-commerce business models and strategies 20 Sustainability and strategic management-Corporate social responsibility and sustainability-integrating social & environmental sustainability issues in strategic management. 21 Triple bottom line-people-planet-profits. Practicum: It is recommended to conduct the following practical exercises 1 Perform a SWOT analysis to evaluate the internal strengths and weaknesses, along with external opportunities and threats, of a minimum of two companies. 2 Conduct debates and discussions on strategic issues to encourage critical thinking and analysis. 3 Identify the key performance indicators (KPIs) of at least two companies 4 Conducting strategic planning exercises to develop strategic plans and assess their feasibility and effectiveness.",
-        "marks": 3
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations Seminar Project Examinations",
-      "Project Assignment Case study",
-      "Project Exam Project",
-      "Case study Exam Project"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Hill,CharlesW.L.andR.Jones,Gareth,Strategicmanagement:Anintegratedapproach, Cengage",
-      "2. Wheelen, Thomas Land Hunger,DavidJ, Concepts in Strategic Management &Business Policy, Pearson",
-      "3. AzharKazmi, Strategic Management,Tata McGraw Hill",
-      "4. SrinivasanR,StrategicManagement:TheIndianContext,PrenticeHallofIndia",
-      "5. MasonCarpenter,GerardSanders,PrashantSalwan,ConceptsandCas esStrategic Management- A dynamic Perspective, Pearson Education, India",
-      "6. Glueck,W Fand Lavch,L.R Business policy and Strategic Management,Mc Graw Hill,New Delhi.",
-      "7. Gregory G. Dessand Alex Miller, Strategic Management, Mc Graw Hill,India",
-      "8. SrivastavaRM,StrategicManagement:Concepts,SkillsandPractices,PrenticeHallof India"
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 108,
-    "pdfPageEnd": 111,
-    "printedPageStart": 106,
-    "printedPageEnd": 109
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (3) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (30) + Open-ended hrs (0) = 30 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Hill,CharlesW.L.andR.Jones,Gareth,Strategicmanagement:Anintegratedapproach, Cengage",
+    "Wheelen, Thomas Land Hunger,DavidJ, Concepts in Strategic Management &Business Policy, Pearson",
+    "AzharKazmi, Strategic Management,Tata McGraw Hill",
+    "SrinivasanR,StrategicManagement:TheIndianContext,PrenticeHallofIndia",
+    "MasonCarpenter,GerardSanders,PrashantSalwan,ConceptsandCas esStrategic Management- A dynamic Perspective, Pearson Education, India",
+    "Glueck,W Fand Lavch,L.R Business policy and Strategic Management,Mc Graw Hill,New Delhi.",
+    "Gregory G. Dessand Alex Miller, Strategic Management, Mc Graw Hill,India",
+    "SrivastavaRM,StrategicManagement:Concepts,SkillsandPractices,PrenticeHallof India"
+  ],
+  "rawTextExcerpt": "Course Code COM8CJ406/COM8MN406\nCourse Title STRATEGIC MANAGEMENT\nType of Course Major\nSemester VIII\nAcademic Level 400-499\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek\nper week | per week\n4 3 2 75\nPre-requisites An understanding of business fundamentals, including finance,\nmarketing, operations, and organizational behavior, is helpful for\nstudying strategic management effectively.\nCourse | Strategic management involves analyzing, planning, and executing\nSummary | initiatives to ensure an organization's long-term success and competitive\nadvantage within its industry.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category\nCO | Understand the concept of | U C Examinations\n1 | strategic management and its | Seminar\nimportance in achieving | Project\norganizational goals and\ngaining competitive\nadvantage.\nCO | Analyze the external | An P Examinations\n2 | environment, including | Project\nindustry dynamics, market | Assignment\ntrends, and competitive\nforces, to identify\nopportunities and threats.\nCO | Develop the ability to | An P Case study\n3 | analyze internal and external | Project\nenvironments to identify | Exam\nstrategic opportunities and\nthreats\nCO | Acquire skills in developing | Ap p Project\n4 | strategic plans and | Case study\neffectively executing them to | Exam\nachieve desired outcomes.\nCO | Formulate strategic | Ap P Project\n5 | objectives and goals that\nalign with the organization's\nmission, vision, and values.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Ma\nrks\nI | 10 15\nINTRODUCTION TO STRATEGIC MANAGEMENT\n1 | 3\nIntroduction to Strategy-overview of strategic management- meaning-\ncharacteristics -Types of strategies.\n2 | 2\nStrategic management process model\n3 Concept of vision-meaning of mission-difference between vision & | 2\nmission, ,\n4 Characteristics of good mission statements 1\n5 Meaning of objectives and goals-Critical Success Factors (CSF)- Key | 2\nPerformance Indicators (KPI)-Key Result Areas (KRA)\nII | 14 20\nANALYSING THE ENVIRONMENT\n6 | 2\nMeaning of external environment-External environmental analysis.\n7 Macro environment and industry analysis 2\n8 | 2\nPorter’s Five Forces analysis-competitor analysis\n9 | 3\nMeaning of internal environment-SWOT Analysis-Resource based view\nof a firm.\n10 | 1\nCompetitive advantage-core competence-characteristics of core\ncompetencies\n11 | 2\nValue chain analysis using Porter’s model: Primary and secondary\nactivities.\n12 | 2\nBusiness Portfolio Analysis.\nIII | 10 20\nIMPLEMENTATION,EVALUATION AND CONTROL OF STRATEGY\n13 | 4\nStrategy implementation-Resource allocation, leadership in strategic\nmanagement-Strategy, structure and organization culture-strategies for\nmanaging change\n14 Evaluation of strategy-use of Balanced Score Card, -Six Sigma process | 4\n(concepts only),\n15 Controls-premise- surveillance-implementation and strategic alert control 2\nIV RECENT DEVELOPMENTS IN STRATEGY 11 15\n16 | 2\nBlue ocean strategy-Difference between blue & red ocean strategies, -\nprinciples of blue ocean strategy-strategy canvas & value curves-four\naction framework\n17 | 2\nBusiness models: Meaning & components-new business models for\ninternet economy-E-commerce business models and strategies-internet\nstrategies for traditional business.\n18 | 2\nNew business models for internet economy- -internet strategies for\ntraditional business.\n19 | 2\nE-commerce business models and strategies\n20 Sustainability and strategic management-Corporate social responsibility | 2\nand sustainability-integrating social & environmental sustainability issues\nin strategic management.\n21 Triple bottom line-people-planet-profits. 1\nV Practicum: It is recommended to conduct the following | 30\npractical exercises\n1 Perform a SWOT analysis to evaluate the internal strengths and\nweaknesses, along with external opportunities and threats, of a minimum\nof two companies.\n2 Conduct debates and discussions on strategic issues to encourage critical\nthinking and analysis.\n3 Identify the key performance indicators (KPIs) of at least two companies\n4 Conducting strategic planning exercises to develop strategic plans and\nassess their feasibility and effectiveness.\nReferences\n1. Hill,CharlesW.L.andR.Jones,Gareth,Strategicmanagement:Anintegratedapproach,\nCengage\n2. Wheelen, Thomas Land Hunger,DavidJ, Concepts in Strategic\nManagement &Business Policy, Pearson\n3. AzharKazmi, Strategic Management,Tata McGraw Hill\n4. SrinivasanR,StrategicManagement:TheIndianContext,PrenticeHallofIndia\n5. MasonCarpenter,GerardSanders,PrashantSalwan,ConceptsandCas\nesStrategic Management- A dynamic Perspective, Pearson\nEducation, India\n6. Glueck,W Fand Lavch,L.R Business policy and Strategic Management,Mc\nGraw Hill,New Delhi.\n7. Gregory G. Dessand Alex Miller, Strategic Management, Mc Graw Hill,India\n8. SrivastavaRM,StrategicManagement:Concepts,SkillsandPractices,PrenticeHallof\nIndia",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 108,
+  "pdfPageEnd": 111,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

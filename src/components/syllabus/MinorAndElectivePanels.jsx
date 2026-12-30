@@ -54,7 +54,11 @@ export function EvaluationPatternsGrid({ evaluationPatterns }) {
   );
 }
 
-export function ElectiveSpecialisationsGrid({ specialisations = [], generalElectives = [] }) {
+export function ElectiveSpecialisationsGrid({
+  specialisations = [],
+  generalElectives = [],
+  onSelectSpecialisation
+}) {
   return (
     <section aria-label="Major Elective Specialisations" className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
@@ -68,22 +72,44 @@ export function ElectiveSpecialisationsGrid({ specialisations = [], generalElect
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {specialisations.map((spec) => (
-          <div key={spec.id} className="corp-card corp-card-hover p-4 sm:p-5">
-            <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#7957F5]/12 text-[12px] font-extrabold text-[#7957F5] dark:bg-[#7957F5]/25 dark:text-[#7BF2C0]">
-              {spec.number}
-            </span>
-            <h3 className="mt-2.5 font-display text-[15px] font-extrabold text-[#10122F] dark:text-white">
-              {spec.name}
-            </h3>
-            <p className="mt-1 font-mono text-[11.5px] font-semibold text-[#626879] dark:text-[#15D4D9]">
-              {spec.rangeLabel}
-            </p>
-            <p className="mt-2 text-[11.5px] font-semibold text-[#626879] dark:text-[#D4D7E5]">
-              Sem V–VI &bull; {spec.creditsEach} Credits each
-            </p>
-          </div>
-        ))}
+        {specialisations.map((spec) =>
+          onSelectSpecialisation ? (
+            <button
+              key={spec.id}
+              type="button"
+              onClick={() => onSelectSpecialisation(spec.name)}
+              className="corp-card corp-card-hover flex w-full cursor-pointer flex-col items-start p-4 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#15D4D9] sm:p-5"
+            >
+              <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#7957F5]/12 text-[12px] font-extrabold text-[#7957F5] dark:bg-[#7957F5]/25 dark:text-[#7BF2C0]">
+                {spec.number}
+              </span>
+              <h3 className="mt-2.5 font-display text-[15px] font-extrabold text-[#10122F] dark:text-white">
+                {spec.name}
+              </h3>
+              <p className="mt-1 font-mono text-[11.5px] font-semibold text-[#626879] dark:text-[#15D4D9]">
+                {spec.rangeLabel}
+              </p>
+              <p className="mt-2 text-[11.5px] font-semibold text-[#1A7DF0] dark:text-[#7BF2C0]">
+                Sem V–VI &bull; {spec.creditsEach} Credits &rarr; Filter
+              </p>
+            </button>
+          ) : (
+            <div key={spec.id} className="corp-card p-4 sm:p-5">
+              <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-[#7957F5]/12 text-[12px] font-extrabold text-[#7957F5] dark:bg-[#7957F5]/25 dark:text-[#7BF2C0]">
+                {spec.number}
+              </span>
+              <h3 className="mt-2.5 font-display text-[15px] font-extrabold text-[#10122F] dark:text-white">
+                {spec.name}
+              </h3>
+              <p className="mt-1 font-mono text-[11.5px] font-semibold text-[#626879] dark:text-[#15D4D9]">
+                {spec.rangeLabel}
+              </p>
+              <p className="mt-2 text-[11.5px] font-semibold text-[#626879] dark:text-[#D4D7E5]">
+                Sem V–VI &bull; {spec.creditsEach} Credits each
+              </p>
+            </div>
+          )
+        )}
       </div>
 
       {generalElectives.length > 0 && (
@@ -116,7 +142,8 @@ export function MinorGroupsGrid({
   groups = [],
   activeRevisionId,
   upcomingGroups = [],
-  onSelectRevision
+  onSelectRevision,
+  onSelectCourse
 }) {
   return (
     <section aria-label="Minor and Vocational Minor Groups" className="space-y-4">
@@ -198,15 +225,27 @@ export function MinorGroupsGrid({
                       </p>
                       {track.courses?.length > 0 && (
                         <div className="mt-2 flex flex-wrap gap-1.5">
-                          {track.courses.map((c) => (
-                            <span
-                              key={c.code}
-                              title={c.title || c.code}
-                              className="rounded-md bg-[#F7F8FC] px-2 py-0.5 font-mono text-[10.5px] font-semibold text-[#10122F] ring-1 ring-[#080B35]/10 dark:bg-[#111648] dark:text-[#15D4D9] dark:ring-white/15"
-                            >
-                              {c.code}
-                            </span>
-                          ))}
+                          {track.courses.map((c) =>
+                            onSelectCourse ? (
+                              <button
+                                key={c.code}
+                                type="button"
+                                onClick={() => onSelectCourse(c.code)}
+                                title={`Filter syllabus to ${c.title || c.code}`}
+                                className="cursor-pointer rounded-md bg-[#F7F8FC] px-2 py-0.5 font-mono text-[10.5px] font-semibold text-[#10122F] ring-1 ring-[#080B35]/10 transition hover:bg-[#1A7DF0] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#15D4D9] dark:bg-[#111648] dark:text-[#15D4D9] dark:ring-white/15 dark:hover:bg-[#15D4D9] dark:hover:text-[#080B35]"
+                              >
+                                {c.code}
+                              </button>
+                            ) : (
+                              <span
+                                key={c.code}
+                                title={c.title || c.code}
+                                className="rounded-md bg-[#F7F8FC] px-2 py-0.5 font-mono text-[10.5px] font-semibold text-[#10122F] ring-1 ring-[#080B35]/10 dark:bg-[#111648] dark:text-[#15D4D9] dark:ring-white/15"
+                              >
+                                {c.code}
+                              </span>
+                            )
+                          )}
                         </div>
                       )}
                     </div>

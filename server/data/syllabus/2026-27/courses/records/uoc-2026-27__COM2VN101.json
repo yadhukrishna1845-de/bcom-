@@ -1,0 +1,409 @@
+{
+  "id": "uoc-2026-27__COM2VN101",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2VN101",
+  "normalizedCourseCode": "COM2VN101",
+  "printedCourseCode": "COM2VN101",
+  "officialCourseTitle": "TOURISM BUSINESS",
+  "catalogTitle": "Tourism Business",
+  "courseCategory": "VOCATIONAL_MINOR",
+  "courseCategoryLabel": "Vocational Minor",
+  "specializationOrGroup": "G1: TRAVEL AND TOURISM MANAGEMENT",
+  "semester": 2,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic knowledge about various fundamental principles of tourism",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Identify and describe the various components and   Quiz/Seminar/ concepts of Tourism   Assignments/ Discussion/ Industry and Tourism   External Examination Business",
+      "cognitiveLevel": "U C Instructor-created exams /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Examine the components An P Seminar Presentation / of a tourism destination   /Assignments/ Discussions and describe the destination life cycle",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Compare the benefits and E P Instructor-created exams / impacts of tourism on   /Seminar/Debate various destinations   Project",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Tourism Industry",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction and Concepts of tourism industry",
+          "hours": 1,
+          "topics": [
+            "Introduction and Concepts of tourism industry"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Business Environment",
+          "hours": 1,
+          "topics": [
+            "Business Environment"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Components of tourism industry",
+          "hours": 1,
+          "topics": [
+            "Components of tourism industry"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Destination and Attractions",
+          "hours": 1,
+          "topics": [
+            "Destination and Attractions"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Government Organizations- National Tourism Organization (NTO)",
+          "hours": 1,
+          "topics": [
+            "Government Organizations",
+            "National Tourism Organization (NTO)"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Intermediaries and Travel distribution channels",
+          "hours": 2,
+          "topics": [
+            "Intermediaries and Travel distribution channels"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Transportation- Importance and Modes",
+          "hours": 1,
+          "topics": [
+            "Transportation",
+            "Importance and Modes"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Accommodation and Hospitality- -",
+          "hours": 1,
+          "topics": [
+            "Accommodation and Hospitality"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Food & Beverages-Entertainment & Recreation",
+          "hours": 1,
+          "topics": [
+            "Food & Beverages",
+            "Entertainment & Recreation"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Shopping-Infrastructure- general and tourist specific infrastructure 2",
+          "hours": null,
+          "topics": [
+            "Shopping",
+            "Infrastructure",
+            "general and tourist specific infrastructure 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Travel Business",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Travel Business or Industry- Meaning and Related Concept- 2",
+          "hours": null,
+          "topics": [
+            "Travel Business or Industry",
+            "Meaning and Related Concept"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Travel agency and tour operator- Definition -differences 2",
+          "hours": null,
+          "topics": [
+            "Travel agency and tour operator",
+            "Definition",
+            "differences 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Types of Travel agency and Tour operator - role, functions, and responsibilities",
+          "hours": 5,
+          "topics": [
+            "Types of Travel agency and Tour operator",
+            "role",
+            "functions",
+            "and",
+            "responsibilities"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "E-intermediaries 1",
+          "hours": null,
+          "topics": [
+            "intermediaries 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Tourism Destination",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "17",
+          "content": "Tourism Destination: Definition- Concept and Common Characteristics -",
+          "hours": 2,
+          "topics": [
+            "Tourism Destination: Definition",
+            "Concept and Common",
+            "Characteristics"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Components of destinations 2",
+          "hours": null,
+          "topics": [
+            "Components of destinations 2"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Types of destinations 2",
+          "hours": null,
+          "topics": [
+            "Types of destinations 2"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Core and Periphery Attractions 1",
+          "hours": null,
+          "topics": [
+            "Core and Periphery Attractions 1"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Seasonality 2",
+          "hours": null,
+          "topics": [
+            "Seasonality 2"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Tourism Destination Life Cycle (TALC) -Case Study 2",
+          "hours": null,
+          "topics": [
+            "Tourism Destination Life Cycle (TALC)",
+            "Case Study 2"
+          ]
+        },
+        {
+          "unitNo": "23",
+          "content": "Strategies for Destination Marketing & Promotion 1",
+          "hours": null,
+          "topics": [
+            "Strategies for Destination Marketing & Promotion 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Benefits & Impacts of Tourism on Destinations",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "24",
+          "content": "Benefits of Tourism: An overview of Economic, Social, Cultural and Environmental Benefits",
+          "hours": 1,
+          "topics": [
+            "Benefits of Tourism: An overview of Economic",
+            "Social",
+            "Cultural and",
+            "Environmental Benefits"
+          ]
+        },
+        {
+          "unitNo": "25",
+          "content": "Economic Benefits: Economic growth and diversification, Local entrepreneurship development, Redistribution of wealth, Direct, Indirect, and Induced benefits, Multiplier Effect",
+          "hours": 1,
+          "topics": [
+            "Economic Benefits: Economic growth and diversification",
+            "Local",
+            "entrepreneurship development",
+            "Redistribution of wealth",
+            "Direct",
+            "Indirect",
+            "and Induced benefits",
+            "Multiplier Effect"
+          ]
+        },
+        {
+          "unitNo": "26",
+          "content": "Social benefits of tourism and Positive cultural impacts 2",
+          "hours": null,
+          "topics": [
+            "Social benefits of tourism and Positive cultural impacts 2"
+          ]
+        },
+        {
+          "unitNo": "27",
+          "content": "Environmental benefits of tourism. 1",
+          "hours": null,
+          "topics": [
+            "Environmental benefits of tourism. 1"
+          ]
+        },
+        {
+          "unitNo": "28",
+          "content": "Negative impacts of Tourism: An overview of Economic, Social, Cultural and Environmental impacts",
+          "hours": 1,
+          "topics": [
+            "Negative impacts of Tourism: An overview of Economic",
+            "Social",
+            "Cultural and Environmental impacts"
+          ]
+        },
+        {
+          "unitNo": "29",
+          "content": "Economic impacts 2",
+          "hours": null,
+          "topics": [
+            "Economic impacts 2"
+          ]
+        },
+        {
+          "unitNo": "30",
+          "content": "Social impacts 1 31 Environmental impact 1 32 Cultural 1 V Practicum: It is recommended to conduct the following practical exercises 30",
+          "hours": null,
+          "topics": [
+            "Social impacts 1",
+            "31 Environmental impact 1",
+            "32 Cultural 1",
+            "V Practicum: It is recommended to conduct the following practical exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Recommended to implement the following: Present real-world case studies that require students to analyze and solve problems relevant to tourism businesses. After visiting the following places, prepare a report: Kappad Beach, Wayanad, Fort Kochi, Bekal, Silent Valley Park, etc.",
+          "hours": null,
+          "topics": [
+            "Recommended to implement the following:",
+            "Present real",
+            "world case studies that require students to analyze and",
+            "solve problems relevant to tourism businesses.",
+            "After visiting the following places",
+            "prepare a report:",
+            "Kappad Beach",
+            "Wayanad",
+            "Fort Kochi",
+            "Bekal",
+            "Silent Valley Park",
+            "etc."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Conduct a field visit to any of the nearby tourist destination and prepare a report about the visit.",
+          "hours": null,
+          "topics": [
+            "Conduct a field visit to any of the nearby tourist destination and",
+            "prepare a report about the visit."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Organize visits to tourism-related businesses, such as hotels, travel agencies, tour operators, or attractions.",
+          "hours": null,
+          "topics": [
+            "Organize visits to tourism",
+            "related businesses",
+            "such as hotels",
+            "travel",
+            "agencies",
+            "tour operators",
+            "or attractions."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Assign projects that require students to investigate current trends, challenges, and opportunities in the tourism business.",
+          "hours": null,
+          "topics": [
+            "Assign projects that require students to investigate current trends",
+            "challenges",
+            "and opportunities in the tourism business."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Conduct role-playing activities to simulate real-world interactions in tourism business scenarios.",
+          "hours": null,
+          "topics": [
+            "Conduct role",
+            "playing activities to simulate real",
+            "world interactions in",
+            "tourism business scenarios."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Goeldner, C., & Ritchie, J.R. (2011). Tourism, Principles, Practices, Philosophies. New Jersey: John Wiley. 2.Swain, S.K. & Mishra, J.M. (2011). Tourism Principles and Practices. New Delhi: Oxford University Press. 3.M.R. Dileep, (2018). Tourism-Concept, Theory and Practice, IK International, New Delhi. Sunetra Roday, Archana Biwal& Vandana Joshi(2009) ,TOURISM OPERATIONS AND MANAGEMENT, Oxford University 4.Venu Vasudevan, Vijayakumar B, Saroop Roy BR (2017), An Introduction to the Business of Tourism, Sage Publications"
+  ],
+  "rawTextExcerpt": "Course Code COM2VN101COM2VN101\nCourse Title TOURISM BUSINESS\nType of Course Vocational Minor\nSemester II\nAcademic 100-199\nLevel\nCourse Details CreditCredit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 | 3 - 2 | 75\nPre-requisites A basic knowledge about various fundamental principles of tourism\nCourse | TourismTourismTourism BusinessBusinessBusiness coursecoursecourse isisis designeddesigneddesigned tototo provideprovideprovide studentsstudentsstudents withwithwith aaa\nSummary | comprehensive understanding ofof thethe businessbusiness sideside ofof the tourism\nindustry\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Identify and describe the | U C Instructor-created exams /\nvarious components and | Quiz/Seminar/\nconcepts of Tourism | Assignments/ Discussion/\nIndustry and Tourism | External Examination\nBusiness\nCO2 Examine the components An P Seminar Presentation /\nof a tourism destination | /Assignments/ Discussions\nand describe the\ndestination life cycle\nCO3 Compare the benefits and E P Instructor-created exams /\nimpacts of tourism on | /Seminar/Debate\nvarious destinations | Project\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit | Content | Hrs Marks\nI Tourism Industry | 12 20\n1 Introduction and Concepts of tourism industry | 1\n2 Business Environment | 1\n3 Components of tourism industry | 1\n4 Destination and Attractions | 1\n5 Government Organizations- National Tourism Organization (NTO) | 1\n6 Intermediaries and Travel distribution channels | 2\n7 Transportation- Importance and Modes | 1\n8 Accommodation and Hospitality- - | 1\n9 Food & Beverages-Entertainment & Recreation | 1\n10 Shopping-Infrastructure- general and tourist specific infrastructure 2\nII Travel Business 10 15\n13 Travel Business or Industry- Meaning and Related Concept- 2\n14 Travel agency and tour operator- Definition -differences 2\n15 Types of Travel agency and Tour operator - role, functions, and | 5\nresponsibilities\n16 E-intermediaries 1\nIII Tourism Destination 12 20\n17 Tourism Destination: Definition- Concept and Common | 2\nCharacteristics -\n18 Components of destinations 2\n19 Types of destinations 2\n20 Core and Periphery Attractions 1\n21 Seasonality 2\n22 Tourism Destination Life Cycle (TALC) -Case Study 2\n23 Strategies for Destination Marketing & Promotion 1\nIV Benefits & Impacts of Tourism on Destinations 11 15\n24 Benefits of Tourism: An overview of Economic, Social, Cultural and | 1\nEnvironmental Benefits\n25 Economic Benefits: Economic growth and diversification, Local | 1\nentrepreneurship development, Redistribution of wealth, Direct,\nIndirect, and Induced benefits, Multiplier Effect\n26 Social benefits of tourism and Positive cultural impacts 2\n27 Environmental benefits of tourism. 1\n28 Negative impacts of Tourism: An overview of Economic, Social, | 1\nCultural and Environmental impacts\n29 Economic impacts 2\n30 Social impacts 1\n31 Environmental impact 1\n32 Cultural 1\nV Practicum: It is recommended to conduct the following practical exercises 30\n1 Recommended to implement the following:\nPresent real-world case studies that require students to analyze and\nsolve problems relevant to tourism businesses.\nAfter visiting the following places, prepare a report:\nKappad Beach, Wayanad, Fort Kochi, Bekal, Silent Valley Park, etc.\n2 Conduct a field visit to any of the nearby tourist destination and\nprepare a report about the visit.\n3 Organize visits to tourism-related businesses, such as hotels, travel\nagencies, tour operators, or attractions.\n4 Assign projects that require students to investigate current trends,\nchallenges, and opportunities in the tourism business.\n5 Conduct role-playing activities to simulate real-world interactions in\ntourism business scenarios.\nReferences:\n1.Goeldner, C., & Ritchie, J.R. (2011). Tourism, Principles, Practices, Philosophies. New\nJersey: John Wiley.\n2.Swain, S.K. & Mishra, J.M. (2011). Tourism Principles and Practices. New Delhi: Oxford\nUniversity Press.\n3.M.R. Dileep, (2018). Tourism-Concept, Theory and Practice, IK International, New Delhi.\nSunetra Roday, Archana Biwal& Vandana Joshi(2009) ,TOURISM OPERATIONS AND\nMANAGEMENT, Oxford University\n4.Venu Vasudevan, Vijayakumar B, Saroop Roy BR (2017), An Introduction to the Business\nof Tourism, Sage Publications",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 339,
+  "pdfPageEnd": 342,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

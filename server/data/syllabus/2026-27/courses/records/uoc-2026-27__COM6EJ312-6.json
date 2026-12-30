@@ -1,0 +1,204 @@
+{
+  "id": "uoc-2026-27__COM6EJ312-6",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ312(6)",
+  "normalizedCourseCode": "COM6EJ312",
+  "printedCourseCode": "COM6EJ312(6)",
+  "officialCourseTitle": "ISLAMIC INVESTMENT AND INSURANCE",
+  "catalogTitle": "Islamic Investment and Insurance",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major Elective",
+  "specializationOrGroup": "undefined: ISLAMIC FINANCE",
+  "semester": 6,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "1. Basic knowledge about Investments and Insurance",
+  "courseSummary": "This course helps the students know about the opportunities and benefits of Islamic investments and the Islamic insurance. CO CO Statement Cognitive | Knowledge | Evaluation Level* | Category# | Tools used CO1 Acquire knowledge about Islamic | U C Instructor- Capital Markets and Islamic | created exams / investment. | Quiz CO2 Explains the Islamic investment | An P Assignment / products and services in relation to | Examinations shariah contracts, purposes, Seminar operational processes and their differences with those of the conventional products. CO3 Propose and justify product of | E P Project Islamic Banking in relation to Islamic | Exam Shariah. Case study * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive Knowledge (M)",
+  "courseOutcomes": [],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Capital Markets in Islamic perspective",
+      "hours": 15,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction about Capital Market 3",
+          "hours": null,
+          "topics": [
+            "Introduction about Capital Market 3"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Islamic Capital Market and its principles 5",
+          "hours": null,
+          "topics": [
+            "Islamic Capital Market and its principles 5"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Players in Islamic capital market 4",
+          "hours": null,
+          "topics": [
+            "Players in Islamic capital market 4"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Factors influencing Islamic capital market 3",
+          "hours": null,
+          "topics": [
+            "Factors influencing Islamic capital market 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Islamic Investments",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Introduction to Islamic investments 4",
+          "hours": null,
+          "topics": [
+            "Introduction to Islamic investments 4"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Sukuk 4",
+          "hours": null,
+          "topics": [
+            "Sukuk 4"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Islamic Investment Products 4",
+          "hours": null,
+          "topics": [
+            "Islamic Investment Products 4"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Venture capital 3",
+          "hours": null,
+          "topics": [
+            "Venture capital 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Islamic insurance (Takaful)",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Insurance (Basic ideas) 3",
+          "hours": null,
+          "topics": [
+            "Insurance (Basic ideas) 3"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Islamic insurance (Takaful) 5",
+          "hours": null,
+          "topics": [
+            "Islamic insurance (Takaful) 5"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Reinsurance and Retakaful 2",
+          "hours": null,
+          "topics": [
+            "Reinsurance and Retakaful 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Islamic capital market and insurance in the modern era",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "Islamic market indices 4",
+          "hours": null,
+          "topics": [
+            "Islamic market indices 4"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Islamic insurance companies 4",
+          "hours": null,
+          "topics": [
+            "Islamic insurance companies 4"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module: Case studies, Group Discussions and Simulations 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "SWOT analysis of Islamic investment and Islamic insurance Current issues and remedies in the area of Islamic capital market and insurance.",
+          "hours": null,
+          "topics": [
+            "SWOT analysis of Islamic investment and Islamic insurance",
+            "Current issues and remedies in the area of Islamic capital market and",
+            "insurance."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Modern Islamic Investment Management Principles and Practices, MohdMa’SumBillah",
+    "Islamic investment behaviour :Imran Tahir, Mark Brimble",
+    "Investment in Islamic Perspective :TrieNadilla, MuhameedSyafrilNst",
+    "Investing in Islamic Funds: A practitioners’ perspective: NoripahKamso with TSU MAE NG",
+    "Islamic Insurance: A modern approach to Islamic Banking: AlyKhorshid",
+    "Readings in Islamic Fiscal Policy: SayedAfzalPeerzade",
+    "Kohn, Meir: Financial Institutions and Markets, Tata McGraw Hill.",
+    "Bhole L.M: Financial Institutions and Markets, Tata McGraw Hill.",
+    "Varshney, P.M., & D. K. Mittal, D.K.: Indian Financial System, Sulthan Chand & Sons",
+    "Khan M.Y: Indian Financial System, Tata McGraw Hill. MAJOR ELECTIVE: 7 TAXATION"
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ312 (6)\nCourse Title ISLAMIC INVESTMENT AND INSURANCE\nType of Course Major Elective\nSemester VI\nAcademic | 300-399\nLevel\nCourse Details Credit Lecture per Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites 1. Basic knowledge about Investments and Insurance\n2. Basic knowledge about Islamic finance\nCourse | This course helps the students know about the opportunities and benefits\nSummary | of Islamic investments and the Islamic insurance.\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO1 Acquire knowledge about Islamic | U C Instructor-\nCapital Markets and Islamic | created exams /\ninvestment. | Quiz\nCO2 Explains the Islamic investment | An P Assignment /\nproducts and services in relation to | Examinations\nshariah contracts, purposes,\nSeminar\noperational processes and their\ndifferences with those of the\nconventional products.\nCO3 Propose and justify product of | E P Project\nIslamic Banking in relation to Islamic | Exam\nShariah.\nCase study\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nModule Unit Content Hrs Marks\nI Capital Markets in Islamic perspective 15 15\n1 Introduction about Capital Market 3\n2 Islamic Capital Market and its principles 5\n3 Players in Islamic capital market 4\n4 Factors influencing Islamic capital market 3\nII Islamic Investments 15 20\n5 Introduction to Islamic investments 4\n6 Sukuk 4\n7 Islamic Investment Products 4\n8 Venture capital 3\nIII Islamic insurance (Takaful) 10 20\n9 Insurance (Basic ideas) 3\n10 Islamic insurance (Takaful) 5\n11 Reinsurance and Retakaful 2\nIV Islamic capital market and insurance in the modern era 8 15\n18 Islamic market indices 4\n19 Islamic insurance companies 4\nV Open Ended Module: Case studies, Group Discussions and Simulations 12\n1 SWOT analysis of Islamic investment and Islamic insurance\nCurrent issues and remedies in the area of Islamic capital market and\ninsurance.\nReferences:\n1. Modern Islamic Investment Management Principles and Practices, MohdMa’SumBillah\n2. Islamic investment behaviour :Imran Tahir, Mark Brimble\n3. Investment in Islamic Perspective :TrieNadilla, MuhameedSyafrilNst\n4. Investing in Islamic Funds: A practitioners’ perspective: NoripahKamso with TSU MAE NG\n5. Islamic Insurance: A modern approach to Islamic Banking: AlyKhorshid\n6. Readings in Islamic Fiscal Policy: SayedAfzalPeerzade\n7. Kohn, Meir: Financial Institutions and Markets, Tata McGraw Hill.\n8. Bhole L.M: Financial Institutions and Markets, Tata McGraw Hill.\n9. Varshney, P.M., & D. K. Mittal, D.K.: Indian Financial System, Sulthan Chand & Sons\n10. Khan M.Y: Indian Financial System, Tata McGraw Hill.\nMAJOR ELECTIVE: 7 TAXATION",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 174,
+  "pdfPageEnd": 176,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
+}

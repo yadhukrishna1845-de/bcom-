@@ -6,100 +6,312 @@
   "officialCourseCode": "COM1MN102",
   "normalizedCourseCode": "COM1MN102",
   "printedCourseCode": "COM1MN102",
-  "altMinorCode": null,
   "officialCourseTitle": "ENTREPRENEURIAL MARKETING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "ENTREPRENEURIAL MARKETING",
-    "structureCatalogTitle": "Entrepreneurial Marketing",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Entrepreneurial Marketing",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group A: ENTREPRENEURSHIP / A2: ENTREPRENEURIAL LEADERSHIP",
+  "specializationOrGroup": "A2: ENTREPRENEURIAL LEADERSHIP",
   "semester": 1,
-  "printedSemester": "I",
   "academicLevel": "100-199",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": "1. Familiarity with entrepreneurial concepts and principles. 2. Understanding the entrepreneurial mind-set, including risk-taking, innovation, and opportunity recognition. This course is designed to provide students with a comprehensive Course understanding of marketing principles tailored to the unique context of Summary entrepreneurial ventures.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "1. Familiarity with entrepreneurial concepts and principles.",
   "courseSummary": null,
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "Acquire basic knowledge about entrepreneurial marketing concepts, and strategies",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations/Quizzes/ Assignment/Seminar"
+      "statement": "U C concepts, and strategies   Assignment/Seminar Project Apply skills in selection of",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "Apply skills in selection of appropriate marketing strategy.",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Assignment Exam"
+      "statement": "Ap P appropriate marketing strategy. Exam Project Demonstrate a market plans",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "Demonstrate a market plans suitable for entrepreneurs.",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "p",
-      "evaluationTools": "Project Role play Exam"
+      "statement": "Ap p suitable for entrepreneurs. Exam",
+      "cognitiveLevel": "Role play",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
-  "modules": [],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [],
-    "coEvaluationTools": [
-      "Examinations/Quizzes/ Assignment/Seminar",
-      "Project Assignment Exam",
-      "Project Role play Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 217,
-    "pdfPageEnd": 220,
-    "printedPageStart": 215,
-    "printedPageEnd": 218
-  },
-  "extractionQuality": {
-    "status": "incomplete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "courseSummary",
-      "modules",
-      "references"
-    ],
-    "flags": [],
-    "needsManualReview": true
-  }
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "ntroduction to Entrepreneurial Marketing",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Concept of Marketing-objectives of marketing-Scope of marketing-Role 3 of Marketing in Modern Business Definition and importance of entrepreneurial marketing-Characteristics of 2 entrepreneurial marketing Identifying market opportunities-Customer segmentation and targeting– 2 marketing mix Building a unique value proposition-Differentiation strategies-Positioning 2 in the market",
+          "hours": null,
+          "topics": [
+            "Concept of Marketing",
+            "objectives of marketing",
+            "Scope of marketing",
+            "Role 3",
+            "of Marketing in Modern Business",
+            "Definition and importance of entrepreneurial marketing",
+            "Characteristics of 2",
+            "entrepreneurial marketing",
+            "Identifying market opportunities",
+            "Customer segmentation and targeting",
+            "marketing mix",
+            "Building a unique value proposition",
+            "Differentiation strategies",
+            "Positioning 2"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Challenges Faced by Entrepreneurs in the Marketing Process 1",
+          "hours": null,
+          "topics": [
+            "Challenges Faced by Entrepreneurs in the Marketing Process 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Product Development and Branding",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Concept of product-Product life cycle –stages in new product development 2",
+          "hours": null,
+          "topics": [
+            "Concept of product",
+            "Product life cycle",
+            "stages in new product development 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Branding and Positioning- Branding strategies 2",
+          "hours": null,
+          "topics": [
+            "Branding and Positioning",
+            "Branding strategies 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Sales and Distribution Channels-Developing effective sales strategies- 3 E-commerce and online sales for startups",
+          "hours": null,
+          "topics": [
+            "Sales and Distribution Channels",
+            "Developing effective sales strategies",
+            "commerce and online sales for startups"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Development of marketing plan-steps in marketing planning process 4",
+          "hours": null,
+          "topics": [
+            "Development of marketing plan",
+            "steps in marketing planning process 4"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Modern Marketing Strategies",
+      "hours": 14,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Concept of Marketing strategies-Significance of marketing strategies 2",
+          "hours": null,
+          "topics": [
+            "Concept of Marketing strategies",
+            "Significance of marketing strategies 2"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Features of Successful Marketing Strategy 2",
+          "hours": null,
+          "topics": [
+            "Features of Successful Marketing Strategy 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Pricing models and strategies 3 Content Marketing- Guerrilla Marketing- Partnerships and Collaborations- 13 4 Agile Marketing- Experiential marketing- Referral marketing, Data-driven decision-making- 14 3 Influencer marketing",
+          "hours": null,
+          "topics": [
+            "Pricing models and strategies 3",
+            "Content Marketing",
+            "Guerrilla Marketing",
+            "Partnerships and Collaborations",
+            "13 4",
+            "Agile Marketing",
+            "Experiential marketing",
+            "Referral marketing",
+            "Data",
+            "driven decision",
+            "making",
+            "14 3",
+            "Influencer marketing"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Digital marketing for entrepreneurs",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Meaning and Significance of Digital Marketing. 1",
+          "hours": null,
+          "topics": [
+            "Meaning and Significance of Digital Marketing. 1"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Social media marketing and content strategies 3 Role of Digital Marketing in advertising and promotion- search engine 17 4 marketing (SEM)",
+          "hours": null,
+          "topics": [
+            "Social media marketing and content strategies 3",
+            "Role of Digital Marketing in advertising and promotion",
+            "search engine",
+            "17 4",
+            "marketing (SEM)"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Ethical Considerations in Entrepreneurial Marketing 2 Practicum: It is recommended to conduct the following practical exercises Case Study :",
+          "hours": null,
+          "topics": [
+            "Ethical Considerations in Entrepreneurial Marketing 2",
+            "Practicum: It is recommended to conduct the following",
+            "practical exercises",
+            "Case Study :"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Analyze real-life or hypothetical case studies of successful and unsuccessful entrepreneurial marketing strategies. Marketing Game:",
+          "hours": null,
+          "topics": [
+            "Analyze real",
+            "life or hypothetical case studies of successful and",
+            "unsuccessful entrepreneurial marketing strategies.",
+            "Marketing Game:"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Organize competitions where students present their entrepreneurial marketing ideas or business plans. Role play :",
+          "hours": null,
+          "topics": [
+            "Organize competitions where students present their entrepreneurial",
+            "marketing ideas or business plans.",
+            "Role play :"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Organize role-playing exercises where students take on the roles of entrepreneurs, marketers, and customers. Institutional visit:",
+          "hours": null,
+          "topics": [
+            "Organize role",
+            "playing exercises where students take on the roles of",
+            "entrepreneurs",
+            "marketers",
+            "and customers.",
+            "Institutional visit:"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Arrange visits to start-ups, incubators, or small businesses to observe entrepreneurial marketing in action. Debate/Discussion/Seminar: 1.The Impact of Influencer Marketing on Entrepreneurial Success",
+          "hours": null,
+          "topics": [
+            "Arrange visits to start",
+            "ups",
+            "incubators",
+            "or small businesses to observe",
+            "entrepreneurial marketing in action.",
+            "Debate/Discussion/Seminar:",
+            "1.The Impact of Influencer Marketing on Entrepreneurial Success"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "2.Role of social media marketing in Kerala",
+          "hours": null,
+          "topics": [
+            "2.Role of social media marketing in Kerala"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Discuss challenges faced by entrepreneurs and the marketing decisions they made. Group project:",
+          "hours": null,
+          "topics": [
+            "Discuss challenges faced by entrepreneurs and the marketing decisions",
+            "they made.",
+            "Group project:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Organize social media challenges where students create and execute a social media marketing campaign for a hypothetical product and analyze the impact of their campaigns and discuss lessons learned.",
+          "hours": null,
+          "topics": [
+            "Organize social media challenges where students create and execute a",
+            "social media marketing campaign for a hypothetical product and analyze",
+            "the impact of their campaigns and discuss lessons learned."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Assign project on creating a promotional campaign where they apply entrepreneurial marketing concepts and prepare a report about it.",
+          "hours": null,
+          "topics": [
+            "Assign project on creating a promotional campaign where they apply",
+            "entrepreneurial marketing concepts and prepare a report about it."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Principles Of Marketing – Philip Kotler",
+    "Marketing Strategy – Santino Spencer",
+    "Digital Marketing Strategy – Simon Kingsnorth",
+    "Entrepreneurial Marketing – Philip Kotler, Hermawan Karatajaya, Hooi Den Huan, Jacy Mussry",
+    "Entrepreneurial Marketing – Ian Chaston",
+    "Entrepreneurship In Digital Era – Daniel Schallmo, Jens Patzman"
+  ],
+  "rawTextExcerpt": "Course Code COM1MN102\nCourse Title ENTREPRENEURIAL MARKETING\nType of Course Minor\nSemester I\nAcademic Level 100-199\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites 1. Familiarity with entrepreneurial concepts and principles.\n2. Understanding the entrepreneurial mind-set, including risk-taking,\ninnovation, and opportunity recognition.\nThis course is designed to provide students with a comprehensive\nCourse\nunderstanding of marketing principles tailored to the unique context of\nSummary\nentrepreneurial ventures.\nCourse Outcome (CO):\nCognitive | Knowledge | Evaluation Tools\nCO CO Statement\nLevel* | Category# | used\nAcquire basic knowledge about\nentrepreneurial marketing | Examinations/Quizzes/\nCO1 | U C\nconcepts, and strategies | Assignment/Seminar\nProject\nApply skills in selection of\nCO2 | Ap P | Assignment\nappropriate marketing strategy.\nExam\nProject\nDemonstrate a market plans\nCO3 | Ap p | Role play\nsuitable for entrepreneurs.\nExam\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nModul | Unit Content Hrs Ma\ne | rks\nIntroduction to Entrepreneurial Marketing 10 15\nConcept of Marketing-objectives of marketing-Scope of marketing-Role | 3\nof Marketing in Modern Business\nDefinition and importance of entrepreneurial marketing-Characteristics of 2\nI | entrepreneurial marketing\nIdentifying market opportunities-Customer segmentation and targeting– | 2\nmarketing mix\nBuilding a unique value proposition-Differentiation strategies-Positioning 2\nin the market\n5 Challenges Faced by Entrepreneurs in the Marketing Process 1\nII Product Development and Branding 11 20\n6 Concept of product-Product life cycle –stages in new product development 2\n7 Branding and Positioning- Branding strategies 2\n8 Sales and Distribution Channels-Developing effective sales strategies- 3\nE-commerce and online sales for startups\n9 Development of marketing plan-steps in marketing planning process 4\nModern Marketing Strategies 14 20\n10 Concept of Marketing strategies-Significance of marketing strategies 2\n11 Features of Successful Marketing Strategy 2\nIII\n12 Pricing models and strategies 3\nContent Marketing- Guerrilla Marketing- Partnerships and Collaborations-\n13 | 4\nAgile Marketing-\nExperiential marketing- Referral marketing, Data-driven decision-making-\n14 | 3\nInfluencer marketing\nDigital marketing for entrepreneurs 10 15\n15 Meaning and Significance of Digital Marketing. 1\nIV\n16 Social media marketing and content strategies 3\nRole of Digital Marketing in advertising and promotion- search engine\n17 | 4\nmarketing (SEM)\n18 Ethical Considerations in Entrepreneurial Marketing 2\nPracticum: It is recommended to conduct the following\npractical exercises\nCase Study :\n1 | Analyze real-life or hypothetical case studies of successful and\nunsuccessful entrepreneurial marketing strategies.\nMarketing Game:\nV | 2 | Organize competitions where students present their entrepreneurial\nmarketing ideas or business plans.\nRole play :\n3 | Organize role-playing exercises where students take on the roles of\nentrepreneurs, marketers, and customers.\nInstitutional visit:\n4 | Arrange visits to start-ups, incubators, or small businesses to observe\nentrepreneurial marketing in action.\nDebate/Discussion/Seminar:\n1.The Impact of Influencer Marketing on Entrepreneurial Success\n5 | 2.Role of social media marketing in Kerala\n2. Discuss challenges faced by entrepreneurs and the marketing decisions\nthey made.\nGroup project:\n1. Organize social media challenges where students create and execute a\nsocial media marketing campaign for a hypothetical product and analyze\nthe impact of their campaigns and discuss lessons learned.\n2. Assign project on creating a promotional campaign where they apply\nentrepreneurial marketing concepts and prepare a report about it.\nReferences:\n1. Principles Of Marketing – Philip Kotler\n2. Marketing Strategy – Santino Spencer\n3. Digital Marketing Strategy – Simon Kingsnorth\n4. Entrepreneurial Marketing – Philip Kotler, Hermawan Karatajaya, Hooi Den Huan,\nJacy Mussry\n5. Entrepreneurial Marketing – Ian Chaston\n6. Entrepreneurship In Digital Era – Daniel Schallmo, Jens Patzman",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 217,
+  "pdfPageEnd": 220,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

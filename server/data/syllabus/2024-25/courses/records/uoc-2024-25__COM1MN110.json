@@ -6,99 +6,213 @@
   "officialCourseCode": "COM1MN110",
   "normalizedCourseCode": "COM1MN110",
   "printedCourseCode": "COM1MN110",
-  "altMinorCode": null,
   "officialCourseTitle": "BUSINESS ANALYTICS FOR DECISION MAKING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "BUSINESS ANALYTICS FOR DECISION MAKING",
-    "structureCatalogTitle": "Business Analytics for Decision Making",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Business Analytics for Decision Making",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group E: BUSINESS ANALYTICS AND INTELLIGENCE / E2: BUSINESS INFORMATION SYSTEM",
+  "specializationOrGroup": "E2: BUSINESS INFORMATION SYSTEM",
   "semester": 1,
-  "printedSemester": "I",
-  "academicLevel": "100-199",
+  "academicLevel": null,
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": null,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details per week per week per week | 4 3 - 2 75",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
+  "hoursPerWeek": 5,
+  "totalHours": 75,
   "prerequisites": "An understanding of fundamental concepts of business analytics",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
   "courseSummary": "This course gives an overview of business analytics and its role in decision- making processes",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "Understand the importance of using data to inform decision-making processes in organizations",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations/Quizzes/ Assignment/Seminar"
+      "statement": "U C decision-making processes   Assignment/Seminar in organizations",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "Understand the significance",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations/Review"
+      "statement": "Understand the significance U P Examinations/Review of data quality and integrity Questions/Quizzes/ in producing reliable Assignment/Seminar insights for decision-making /Practicum purposes. Project Perform business data",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "of data quality and integrity in producing reliable insights for decision-making purposes. Perform business data analytical process",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Questions/Quizzes/ Assignment/Seminar /Practicum Project Exam"
+      "statement": "Ap P analytical process Exam",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
-  "modules": [],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [],
-    "coEvaluationTools": [
-      "Examinations/Quizzes/ Assignment/Seminar",
-      "Examinations/Review",
-      "Questions/Quizzes/ Assignment/Seminar /Practicum Project Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 301,
-    "pdfPageEnd": 303,
-    "printedPageStart": 299,
-    "printedPageEnd": 301
-  },
-  "extractionQuality": {
-    "status": "incomplete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "modules",
-      "references"
-    ],
-    "flags": [],
-    "needsManualReview": true
-  }
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "I Business Data Analytics Process",
+      "hours": 8,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Identify the Research Questions 2",
+          "hours": null,
+          "topics": [
+            "Identify the Research Questions 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Source Data –Analysis of Data -Interpret and Report Results 2",
+          "hours": null,
+          "topics": [
+            "Source Data",
+            "Analysis of Data",
+            "Interpret and Report Results 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Business Decision Making 2",
+          "hours": null,
+          "topics": [
+            "Business Decision Making 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "The Art of Data Science: Volume, Velocity, Variety 2",
+          "hours": null,
+          "topics": [
+            "The Art of Data Science: Volume",
+            "Velocity",
+            "Variety 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "II Decision making in Organisation",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Decision making Functions of Management 2",
+          "hours": null,
+          "topics": [
+            "Decision making Functions of Management 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Decision Making Functions of Management: Planning, Organizing, 5 Coordinating, Leading, Motivating, and Controlling Processes",
+          "hours": null,
+          "topics": [
+            "Decision Making Functions of Management: Planning",
+            "Organizing",
+            "Coordinating",
+            "Leading",
+            "Motivating",
+            "and Controlling Processes"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Informed Decision Making Within the Organization 2 Types of Decisions: Operational or Transactional Decisions 14 2 Tactical Decisions, Strategic Decisions, Programmed Decisions, 15 2 Non-programmed Decisions",
+          "hours": null,
+          "topics": [
+            "Informed Decision Making Within the Organization 2",
+            "Types of Decisions: Operational or Transactional Decisions",
+            "14 2",
+            "Tactical Decisions",
+            "Strategic Decisions",
+            "Programmed Decisions",
+            "15 2",
+            "Non",
+            "programmed Decisions"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "V Data and Information",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "16",
+          "content": "Types of data-Primary and Secondary Data 2",
+          "hours": null,
+          "topics": [
+            "Types of data",
+            "Primary and Secondary Data 2"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "The Problems of Using Secondary Data-Sources of Secondary 4 Data",
+          "hours": null,
+          "topics": [
+            "The Problems of Using Secondary Data",
+            "Sources of Secondary 4",
+            "Data"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Internal and External Sources of Data 2",
+          "hours": null,
+          "topics": [
+            "Internal and External Sources of Data 2"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Methods of Data Collection: Direct Observation, Inspection, 4 Questionnaires, Interviews, Abstraction from Records, and Published Statistics V Practicum: It is recommended to conduct the 30 following practical exercises",
+          "hours": null,
+          "topics": [
+            "Methods of Data Collection: Direct Observation",
+            "Inspection",
+            "Questionnaires",
+            "Interviews",
+            "Abstraction from Records",
+            "and",
+            "Published Statistics",
+            "V Practicum: It is recommended to conduct the 30",
+            "following practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Prepare a structured questionnaire",
+          "hours": null,
+          "topics": [
+            "Prepare a structured questionnaire"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Collect at least five secondary data from different sources.",
+          "hours": null,
+          "topics": [
+            "Collect at least five secondary data from different sources."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Joao, Mendes. Andre de, Carvalho and Thomas, Horvath (2018).A General Introduction to Data Analytics. Wiley Interscience, First Edition.",
+    "Maheswary, Anil (2014). Data analytics, McGraw Hill Education, First Edition",
+    "Prasad,R N. and Acharya,Seema.(2011), Fundamentals of Business Analytics.",
+    "John Wiley &Sons. Kumar,U, Dinesh (2017), Business Analytics"
+  ],
+  "rawTextExcerpt": "Course Code COM1MN110\nCourse Title BUSINESS ANALYTICS FOR DECISION MAKING\nType of Course Minor\nSemester I\nAcademic | 100-199\nLevel\nLecture | Tutorial | Practical\nCredit | Total Hours\nCourse Details | per week | per week | per week\n4 3 - 2 75\nPre-requisites An understanding of fundamental concepts of business analytics\nCourse | This course gives an overview of business analytics and its role in decision-\nSummary | making processes\nCourse Outcome (CO):\nCognitive Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nUnderstand the importance\nof using data to inform | Examinations/Quizzes/\nCO1 | U C\ndecision-making processes | Assignment/Seminar\nin organizations\nCO2 Understand the significance U P Examinations/Review\nof data quality and integrity\nQuestions/Quizzes/\nin producing reliable\nAssignment/Seminar\ninsights for decision-making\n/Practicum\npurposes.\nProject\nPerform business data\nCO3 | Ap P\nanalytical process\nExam\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive\nKnowledge (M)\nModul | Unit content Hours Marks\ne\nIntroduction to Business Analytics:\nI | 12 15\nDefinition of Business Analytics-Features\n1 | 2\nUnderstanding Data Analytics as a Movement, Decision-making\n2 | 2\nParadigm, and Set of Practices and Technologies\nImportance, Objectives, and Role of Business Data Analytics\n3 | 2\nBusiness Data Analytics Objectives-importance -role\n4 | 2\nTypes and Methods of Analytics: Overview of Business Analysis\n5 | 2\nand Business Data Analytics\nDescriptive Analytics -Predictive Analytics–Diagnostic Analytics-\n6 | 2\nPrescriptive Analytics\nII Business Data Analytics Process 08 20\n7 Identify the Research Questions 2\n8 Source Data –Analysis of Data -Interpret and Report Results 2\n9 Business Decision Making 2\n10 The Art of Data Science: Volume, Velocity, Variety 2\nIII Decision making in Organisation 13 20\n11 Decision making Functions of Management 2\n12 Decision Making Functions of Management: Planning, Organizing, 5\nCoordinating, Leading, Motivating, and Controlling Processes\n13 Informed Decision Making Within the Organization 2\nTypes of Decisions: Operational or Transactional Decisions\n14 | 2\nTactical Decisions, Strategic Decisions, Programmed Decisions,\n15 | 2\nNon-programmed Decisions\nIV Data and Information 12 15\n16 Types of data-Primary and Secondary Data 2\n17 The Problems of Using Secondary Data-Sources of Secondary 4\nData\n18 Internal and External Sources of Data 2\n19 Methods of Data Collection: Direct Observation, Inspection, 4\nQuestionnaires, Interviews, Abstraction from Records, and\nPublished Statistics\nV Practicum: It is recommended to conduct the 30\nfollowing practical exercises\n1 Prepare a structured questionnaire\n2 Collect at least five secondary data from different sources.\nReferences\n1. Joao, Mendes. Andre de, Carvalho and Thomas, Horvath\n(2018).A General Introduction to Data Analytics. Wiley\nInterscience, First Edition.\n2. Maheswary, Anil (2014). Data analytics, McGraw Hill\nEducation, First Edition\n3. Prasad,R N. and Acharya,Seema.(2011), Fundamentals of\nBusiness Analytics.\n4. John Wiley &Sons. Kumar,U, Dinesh (2017), Business\nAnalytics",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 301,
+  "pdfPageEnd": 303,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

@@ -1,0 +1,255 @@
+{
+  "id": "uoc-2026-27__COM1MN103",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM1MN103",
+  "normalizedCourseCode": "COM1MN103",
+  "printedCourseCode": "COM1MN103",
+  "officialCourseTitle": "FUNDAMENTALS OF FINANCIAL ACCOUNTING",
+  "catalogTitle": "Fundamentals of Financial Accounting",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "B1: FINANCIAL REPORTING",
+  "semester": 1,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "It is beneficial to have a basic understanding of certain concepts related",
+  "courseSummary": "This course demonstrates a solid understanding of the fundamental accounting principles and concepts. It helps to apply the principles of accounting to record financial transactions accurately.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Demonstrate a solid understanding of the fundamentalfundamental   created exams / accounting principles and   Quiz concepts.   Case studyCase study",
+      "cognitiveLevel": "U C Instructor-Instructor",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Prepare basic financial statements, including the income   AssignmentAssignment statement, balance sheet, and cash flow statement",
+      "cognitiveLevel": "Ap P ExaminationExamination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Describe the accounting system and demonstrate how it is used to   Presentation / record and report, common   Group Tutorial business transactions   Work Examination",
+      "cognitiveLevel": "E P Seminar",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Apply critical thinking to evaluate accounting scenarios   Exam and make informed decisions",
+      "cognitiveLevel": "An P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Accounting Fundamentals",
+      "hours": 11,
+      "marks": 10,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning-Scope- Accounting Principles 3",
+          "hours": null,
+          "topics": [
+            "Meaning",
+            "Scope",
+            "Accounting Principles 3"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Concepts and Conventions 4",
+          "hours": null,
+          "topics": [
+            "Concepts and Conventions 4"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Accounting Policies and Standards- Objectives 4",
+          "hours": null,
+          "topics": [
+            "Accounting Policies and Standards",
+            "Objectives 4"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Capital & Revenue",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Capital Receipts & Revenue Receipts 4",
+          "hours": null,
+          "topics": [
+            "Capital Receipts & Revenue Receipts 4"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Capital Expenditure & Revenue Expenditure, Deferred Revenue Expenditure- Contingent Assets & Liabilities",
+          "hours": 4,
+          "topics": [
+            "Capital Expenditure & Revenue Expenditure",
+            "Deferred Revenue",
+            "Expenditure",
+            "Contingent Assets & Liabilities"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Accounting Cycle 2 25 III Recording Transactions 12",
+          "hours": null,
+          "topics": [
+            "Accounting Cycle 2 25",
+            "III Recording Transactions 12"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Rules for debit and credit 2",
+          "hours": null,
+          "topics": [
+            "Rules for debit and credit 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Traditional and modern approach- Double Entry Book Keeping 4",
+          "hours": null,
+          "topics": [
+            "Traditional and modern approach",
+            "Double Entry Book Keeping 4"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Primary Books, Subsidiary books 3",
+          "hours": null,
+          "topics": [
+            "Primary Books",
+            "Subsidiary books 3"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Bank reconciliation statement 3",
+          "hours": null,
+          "topics": [
+            "Bank reconciliation statement 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "V Preparation of Final Accounts",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Preparation of Trial balance 4",
+          "hours": null,
+          "topics": [
+            "Preparation of Trial balance 4"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Final Accounts of Sole Trader (with simple Adjustments related to closing stock, Outstanding/prepaid expenses, accrued income/ income received in advance) V Practicum: It is recommended to conduct the following practical exercises 30",
+          "hours": 8,
+          "topics": [
+            "Final Accounts of Sole Trader (with simple Adjustments related to closing",
+            "stock",
+            "Outstanding/prepaid expenses",
+            "accrued income/ income received in",
+            "advance)",
+            "V Practicum: It is recommended to conduct the following practical exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Group project: Assign group projects where students collaborate to solve accounting problems and prepare the financial statements.",
+          "hours": null,
+          "topics": [
+            "Group project:",
+            "Assign group projects where students collaborate to solve accounting",
+            "problems and prepare the financial statements."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Case study: Present case studies or scenarios that involve issues in accounting.",
+          "hours": null,
+          "topics": [
+            "Case study:",
+            "Present case studies or scenarios that involve issues in accounting."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Field visit: Organize visits to businesses firms to give students a firsthand look at how financial accounting is applied in different industries.",
+          "hours": null,
+          "topics": [
+            "Field visit:",
+            "Organize visits to businesses firms to give students a firsthand look at how",
+            "financial accounting is applied in different industries."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Workshops: Conduct interactive workshops where students actively participate in discussions, problem-solving, and hands-on activities related to financial accounting. Note: Teacher can select any methods of practical training suitable for this course. By incorporating practical teaching methods, teacher can create an engaging learning experience ensuring that students are well-prepared for real-world challenges in the field.",
+          "hours": null,
+          "topics": [
+            "Workshops:",
+            "Conduct interactive workshops where students actively participate in",
+            "discussions",
+            "problem",
+            "solving",
+            "and hands",
+            "on activities related to financial",
+            "accounting.",
+            "Note: Teacher can select any methods of practical training suitable for this",
+            "course. By incorporating practical teaching methods",
+            "teacher can create an",
+            "engaging learning experience ensuring that students are well",
+            "prepared for",
+            "real"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "M.C. Shukla, T.S.Grewal& S.C .Gupta, Advanced Accounting, Sulthan Chand & Sons, New Delhi.",
+    "Jain S.P Narang K.L, Financial Accounting, Kalyani Publishers",
+    "Gupta,R.L&Gupta,V.K, Advanced Accounting, Sulthan Chand & Sons, New Delhi",
+    "Arulanandam & Raman, Advanced Accounting, Himalaya Publishing House ,Mumbai",
+    "Reddy,T.S&Murthy ,Financial Accounting, Margham Publications.",
+    "Parthasarathy,S.&Jaffarulla, A Financial Accounting, Kalyani Publishers, New Delhi"
+  ],
+  "rawTextExcerpt": "Course Code COM1MN103COM1MN103\nCourse Title FUNDAMENTALS OF FINANCIAL ACCOUNTING\nType of Course Minor\nSemester 1\nAcademic | 100-199\nLevel\nCourse Details CreditCredit Lecture | Tutorial | PracticalPractical | Total\nper week | per week | per weekper week | Hours\n44 3 - 2 | 75\nPre-requisites It is beneficial to have a basic understanding of certain concepts related\nto business and also have certain basic mathematical and analytical\nskills\nCourse | This course demonstrates a solid understanding of the fundamental\nSummary | accounting principles and concepts. It helps to apply the principles of\naccounting to record financial transactions accurately.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | usedused\nCO1 Demonstrate a solid | U C Instructor-Instructor\nunderstanding of the fundamentalfundamental | created exams /\naccounting principles and | Quiz\nconcepts. | Case studyCase study\nCO2 Prepare basic financial | Ap P ExaminationExamination\nstatements, including the income | AssignmentAssignment\nstatement, balance sheet, and\ncash flow statement\nCO3 Describe the accounting system | E P Seminar\nand demonstrate how it is used to | Presentation /\nrecord and report, common | Group Tutorial\nbusiness transactions | Work\nExamination\nCO4 Apply critical thinking to | An P Project\nevaluate accounting scenarios | Exam\nand make informed decisions\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Accounting Fundamentals 11 10\n1 Meaning-Scope- Accounting Principles 3\n2 Concepts and Conventions 4\n3 Accounting Policies and Standards- Objectives 4\nII Capital & Revenue 10 15\n4 Capital Receipts & Revenue Receipts 4\n5 Capital Expenditure & Revenue Expenditure, Deferred Revenue | 4\nExpenditure- Contingent Assets & Liabilities\n6 Accounting Cycle 2 25\nIII Recording Transactions 12\n7 Rules for debit and credit 2\n8 Traditional and modern approach- Double Entry Book Keeping 4\n9 Primary Books, Subsidiary books 3\n10 Bank reconciliation statement 3\nIV Preparation of Final Accounts 12 20\n14 Preparation of Trial balance 4\n15 Final Accounts of Sole Trader (with simple Adjustments related to closing | 8\nstock, Outstanding/prepaid expenses, accrued income/ income received in\nadvance)\nV Practicum: It is recommended to conduct the following practical exercises 30\n1 Group project:\nAssign group projects where students collaborate to solve accounting\nproblems and prepare the financial statements.\n2 Case study:\nPresent case studies or scenarios that involve issues in accounting.\n3 Field visit:\nOrganize visits to businesses firms to give students a firsthand look at how\nfinancial accounting is applied in different industries.\n4 Workshops:\nConduct interactive workshops where students actively participate in\ndiscussions, problem-solving, and hands-on activities related to financial\naccounting.\nNote: Teacher can select any methods of practical training suitable for this\ncourse. By incorporating practical teaching methods, teacher can create an\nengaging learning experience ensuring that students are well-prepared for\nreal-world challenges in the field.\nReferences\n1. M.C. Shukla, T.S.Grewal& S.C .Gupta, Advanced Accounting, Sulthan Chand & Sons, New Delhi.\n2. Jain S.P Narang K.L, Financial Accounting, Kalyani Publishers\n3. Gupta,R.L&Gupta,V.K, Advanced Accounting, Sulthan Chand & Sons, New Delhi\n4. Arulanandam & Raman, Advanced Accounting, Himalaya Publishing House ,Mumbai\n5. Reddy,T.S&Murthy ,Financial Accounting, Margham Publications.\n6. Parthasarathy,S.&Jaffarulla, A Financial Accounting, Kalyani Publishers, New Delhi",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 230,
+  "pdfPageEnd": 232,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

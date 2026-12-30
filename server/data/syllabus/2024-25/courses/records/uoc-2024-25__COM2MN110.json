@@ -6,186 +6,269 @@
   "officialCourseCode": "COM2MN110",
   "normalizedCourseCode": "COM2MN110",
   "printedCourseCode": "COM2MN110",
-  "altMinorCode": null,
   "officialCourseTitle": "E-BUSINESS STRATEGIES",
-  "titleComparison": {
-    "syllabusHeaderTitle": "E-BUSINESS STRATEGIES",
-    "structureCatalogTitle": "E-Business Strategies",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "E-Business Strategies",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group E: BUSINESS ANALYTICS AND INTELLIGENCE / E2: BUSINESS INFORMATION SYSTEM",
+  "specializationOrGroup": "E2: BUSINESS INFORMATION SYSTEM",
   "semester": 2,
-  "printedSemester": "II",
-  "academicLevel": "100-199",
+  "academicLevel": null,
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total Hours | per week | per week per week | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": null,
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "",
   "courseSummary": "This course provides a comprehensive overview of e-business, covering its origins, need, features, development, and economic impact, alongside an exploration of various e-commerce business models, electronic payment systems, and legal, privacy, and security considerations, equipping learners with essential knowledge and understanding to navigate the digital marketplace effectively.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations/ Quizzes/ Assignment/Seminar"
+      "statement": "Understand the historical origins and fundamental concepts of e-business, including its necessity, key features, and its impact on   Examinations/ economic development,   Quizzes/ enabling students to   Assignment/Seminar appreciate the evolution and significance of digital commerce in contemporary society.",
+      "cognitiveLevel": "U C",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examination Assignment"
+      "statement": "Understand different ways businesses sell online and how they work, like selling to consumers (B2C), other businesses (B2B), or   Examination directly to each other   Assignment (C2C), as well as mobile commerce (M-commerce) and new trends like the sharing economy.",
+      "cognitiveLevel": "An P",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Exam"
+      "statement": "Develop skills for using online payment systems, knowing how they work,   Ap P how to keep them safe, and how companies called   Project Application Service   Exam Providers (ASPs) help handle payments online, so you can use digital money safely and legally.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": null,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "INTRODUCTION TO E BUSINESS 1 Origin, Overview of E-Business 2 Need and factors affecting Electronic Business 3 Features of Electronic Business 4 Information Services; Shopping Services; Virtual Enterprises 5 Development and the economic influence of the e-business.",
+      "title": "INTRODUCTION TO E BUSINESS",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Origin, Overview of E-Business",
+          "hours": null,
+          "topics": [
+            "Origin",
+            "Overview of E",
+            "Business"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Need and factors affecting Electronic Business",
+          "hours": null,
+          "topics": [
+            "Need and factors affecting Electronic Business"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Features of Electronic Business",
+          "hours": null,
+          "topics": [
+            "Features of Electronic Business"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Information Services; Shopping Services; Virtual Enterprises",
+          "hours": null,
+          "topics": [
+            "Information Services",
+            "Shopping Services",
+            "Virtual Enterprises"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Development and the economic influence of the e-business.",
+          "hours": null,
+          "topics": [
+            "Development and the economic influence of the e",
+            "business."
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "ECOMMERCE BUSINESS MODELS 6. Retailing in E-Commerce - Introduction 7. Business to Consumer (B2C), Business to Business (B2B), Consumer to Consumer (C2C), Peer to Peer Business Models, M- Commerce Business Models 8. Sharing economy, Value Proposition, Revenue Model, Market Opportunity 9. Competitive Advantage, Market Strategy, Organizational Development",
+      "title": "I ECOMMERCE BUSINESS MODELS",
       "hours": 11,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Retailing in E-Commerce - Introduction",
+          "hours": null,
+          "topics": [
+            "Retailing in E",
+            "Commerce",
+            "Introduction"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Business to Consumer (B2C), Business to Business (B2B), Consumer to Consumer (C2C), Peer to Peer Business Models, M- Commerce Business Models",
+          "hours": null,
+          "topics": [
+            "Business to Consumer (B2C)",
+            "Business to Business (B2B)",
+            "Consumer to Consumer (C2C)",
+            "Peer to Peer Business Models",
+            "Commerce Business Models"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Sharing economy, Value Proposition, Revenue Model, Market Opportunity",
+          "hours": null,
+          "topics": [
+            "Sharing economy",
+            "Value Proposition",
+            "Revenue Model",
+            "Market",
+            "Opportunity"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Competitive Advantage, Market Strategy, Organizational Development",
+          "hours": null,
+          "topics": [
+            "Competitive Advantage",
+            "Market Strategy",
+            "Organizational",
+            "Development"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "ELECTRONIC PAYMENT SYSTEMS 10.Electronic Data Interchange 11. Paying via the Net, Payment Protocols, Payment Gateways, Payment and Content Management 12. Role of Application Service Providers (ASPs) in Payment via the Internet 13.Electronic Payment Systems (Cash, Check, Credit Card, Stored Value, Accumulating Balance) 14.Working of Online Credit Card",
+      "title": "II ELECTRONIC PAYMENT SYSTEMS",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "10.Electronic Data Interchange",
+          "hours": null,
+          "topics": [
+            "10.Electronic Data Interchange"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Paying via the Net, Payment Protocols, Payment Gateways, Payment and Content Management",
+          "hours": null,
+          "topics": [
+            "Paying via the Net",
+            "Payment Protocols",
+            "Payment Gateways",
+            "Payment and Content Management"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Role of Application Service Providers (ASPs) in Payment via the Internet 13.Electronic Payment Systems (Cash, Check, Credit Card, Stored Value, Accumulating Balance) 14.Working of Online Credit Card",
+          "hours": null,
+          "topics": [
+            "Role of Application Service Providers (ASPs) in Payment via the",
+            "Internet",
+            "13.Electronic Payment Systems (Cash",
+            "Check",
+            "Credit Card",
+            "Stored",
+            "Value",
+            "Accumulating Balance)",
+            "14.Working of Online Credit Card"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "LEGAL, PRIVACY ISSUES, SECURITY AND FUTURE 15. Web security: Introduction; Firewalls and transaction security 16. Indian e-Commerce Scenario; IT Act, Legal issues in E commerce Practicum: It is recommended to conduct the following practical exercises 1. Provide students with real-life case studies of successful e- commerce businesses across different sectors and guide them in analyzing the business models, revenue streams, market strategies, and competitive advantages of these companies. 2. Conduct a workshop on legal and privacy issues in e- commerce, focusing on relevant laws, regulations, and compliance requirements",
+      "title": "V LEGAL, PRIVACY ISSUES, SECURITY AND FUTURE",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Web security: Introduction; Firewalls and transaction security",
+          "hours": null,
+          "topics": [
+            "Web security: Introduction",
+            "Firewalls and transaction security"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Indian e-Commerce Scenario; IT Act, Legal issues in E commerce V Practicum: It is recommended to conduct the following 30 practical exercises",
+          "hours": null,
+          "topics": [
+            "Indian e",
+            "Commerce Scenario",
+            "IT Act",
+            "Legal issues in E",
+            "commerce",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Provide students with real-life case studies of successful e- commerce businesses across different sectors and guide them in analyzing the business models, revenue streams, market strategies, and competitive advantages of these companies.",
+          "hours": null,
+          "topics": [
+            "Provide students with real",
+            "life case studies of successful e",
+            "commerce businesses across different sectors and guide them",
+            "in analyzing the business models",
+            "revenue streams",
+            "market",
+            "strategies",
+            "and competitive advantages of these companies."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Conduct a workshop on legal and privacy issues in e- commerce, focusing on relevant laws, regulations, and compliance requirements",
+          "hours": null,
+          "topics": [
+            "Conduct a workshop on legal and privacy issues in e",
+            "commerce",
+            "focusing on relevant laws",
+            "regulations",
+            "and",
+            "compliance requirements"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": null
-      },
-      {
-        "moduleNo": "I",
-        "title": "INTRODUCTION TO E BUSINESS 1 Origin, Overview of E-Business 2 Need and factors affecting Electronic Business 3 Features of Electronic Business 4 Information Services; Shopping Services; Virtual Enterprises 5 Development and the economic influence of the e-business.",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "ECOMMERCE BUSINESS MODELS 6. Retailing in E-Commerce - Introduction 7. Business to Consumer (B2C), Business to Business (B2B), Consumer to Consumer (C2C), Peer to Peer Business Models, M- Commerce Business Models 8. Sharing economy, Value Proposition, Revenue Model, Market Opportunity 9. Competitive Advantage, Market Strategy, Organizational Development",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "ELECTRONIC PAYMENT SYSTEMS 10.Electronic Data Interchange 11. Paying via the Net, Payment Protocols, Payment Gateways, Payment and Content Management 12. Role of Application Service Providers (ASPs) in Payment via the Internet 13.Electronic Payment Systems (Cash, Check, Credit Card, Stored Value, Accumulating Balance) 14.Working of Online Credit Card",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "LEGAL, PRIVACY ISSUES, SECURITY AND FUTURE 15. Web security: Introduction; Firewalls and transaction security 16. Indian e-Commerce Scenario; IT Act, Legal issues in E commerce Practicum: It is recommended to conduct the following practical exercises 1. Provide students with real-life case studies of successful e- commerce businesses across different sectors and guide them in analyzing the business models, revenue streams, market strategies, and competitive advantages of these companies. 2. Conduct a workshop on legal and privacy issues in e- commerce, focusing on relevant laws, regulations, and compliance requirements",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations/ Quizzes/ Assignment/Seminar",
-      "Examination Assignment",
-      "Project Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Laudon & Traver - Electronic Commerce Business, Technology, Society, Pearson Education, 3rd Ed.",
-      "2. Kalakota R- Electronic Commerce - Frontiers of E-Commerce, Pearson Education, 2007, 3rd Ed.",
-      "3. Jae K Shim et al., The Handbook of e-commerce.",
-      "4. Bharat Bhaskar, Electronic – commerce- Framework, Technologies and applications.",
-      "5. Krishnamurthy- E-Commerce Management: Text and Cases– Vikas Publishing House",
-      "6. Vince, C., & Cripe, B. (2008). Reshaping your business with web 2.0. New Delhi: McGraw Hill Computing",
-      "7. Rayudu - E-Business - Himalaya Publications"
-    ],
-    "sectionHeading": "Reference book:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 303,
-    "pdfPageEnd": 306,
-    "printedPageStart": 301,
-    "printedPageEnd": 304
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Laudon & Traver - Electronic Commerce Business, Technology, Society, Pearson Education, 3rd Ed.",
+    "Kalakota R- Electronic Commerce - Frontiers of E-Commerce, Pearson Education, 2007, 3rd Ed.",
+    "Jae K Shim et al., The Handbook of e-commerce.",
+    "Bharat Bhaskar, Electronic – commerce- Framework, Technologies and applications.",
+    "Krishnamurthy- E-Commerce Management: Text and Cases– Vikas Publishing House",
+    "Vince, C., & Cripe, B. (2008). Reshaping your business with web 2.0. New Delhi: McGraw Hill Computing",
+    "Rayudu - E-Business - Himalaya Publications"
+  ],
+  "rawTextExcerpt": "Course Code COM2MN110\nCourse Title E-BUSINESS STRATEGIES\nType of Course Minor\nSemester II\nAcademic | 100-199\nLevel\nCourse Details Credit Lecture | Tutorial | Practical | Total Hours\nper week\nper week | per week\n4 3 - 2 75\nPre-requisites\nCourse This course provides a comprehensive overview of e-business, covering\nSummary its origins, need, features, development, and economic impact, alongside\nan exploration of various e-commerce business models, electronic\npayment systems, and legal, privacy, and security considerations,\nequipping learners with essential knowledge and understanding to\nnavigate the digital marketplace effectively.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Understand the historical\n1 | origins and fundamental | U C\nconcepts of e-business,\nincluding its necessity, key\nfeatures, and its impact on | Examinations/\neconomic development, | Quizzes/\nenabling students to | Assignment/Seminar\nappreciate the evolution and\nsignificance of digital\ncommerce in contemporary\nsociety.\nCO | Understand different ways\n2 | businesses sell online and | An P\nhow they work, like selling\nto consumers (B2C), other\nbusinesses (B2B), or | Examination\ndirectly to each other | Assignment\n(C2C), as well as mobile\ncommerce (M-commerce)\nand new trends like the\nsharing economy.\nCO | Develop skills for using\n3 | online payment systems,\nknowing how they work, | Ap P\nhow to keep them safe, and\nhow companies called | Project\nApplication Service | Exam\nProviders (ASPs) help\nhandle payments online, so\nyou can use digital money\nsafely and legally.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni | Content Hr | Marks\ne | t | s\nI INTRODUCTION TO E BUSINESS 10 15\n1 Origin, Overview of E-Business\n2 Need and factors affecting Electronic Business\n3 Features of Electronic Business\n4 Information Services; Shopping Services; Virtual Enterprises\n5 Development and the economic influence of the e-business.\nII ECOMMERCE BUSINESS MODELS 11 20\n6. Retailing in E-Commerce - Introduction\n7. Business to Consumer (B2C), Business to Business (B2B),\nConsumer to Consumer (C2C), Peer to Peer Business Models, M-\nCommerce Business Models\n8. Sharing economy, Value Proposition, Revenue Model, Market\nOpportunity\n9. Competitive Advantage, Market Strategy, Organizational\nDevelopment\nIII ELECTRONIC PAYMENT SYSTEMS 12 20\n10.Electronic Data Interchange\n11. Paying via the Net, Payment Protocols, Payment Gateways,\nPayment and Content Management\n12. Role of Application Service Providers (ASPs) in Payment via the\nInternet\n13.Electronic Payment Systems (Cash, Check, Credit Card, Stored\nValue, Accumulating Balance)\n14.Working of Online Credit Card\nIV LEGAL, PRIVACY ISSUES, SECURITY AND FUTURE 12 15\n15. Web security: Introduction; Firewalls and transaction security\n16. Indian e-Commerce Scenario; IT Act, Legal issues in E\ncommerce\nV Practicum: It is recommended to conduct the following 30\npractical exercises\n1. Provide students with real-life case studies of successful e-\ncommerce businesses across different sectors and guide them\nin analyzing the business models, revenue streams, market\nstrategies, and competitive advantages of these companies.\n2. Conduct a workshop on legal and privacy issues in e-\ncommerce, focusing on relevant laws, regulations, and\ncompliance requirements\nReference book:\n1. Laudon & Traver - Electronic Commerce Business, Technology, Society, Pearson\nEducation, 3rd Ed.\n2. Kalakota R- Electronic Commerce - Frontiers of E-Commerce, Pearson Education, 2007,\n3rd Ed.\n3. Jae K Shim et al., The Handbook of e-commerce.\n4. Bharat Bhaskar, Electronic – commerce- Framework, Technologies and applications.\n5. Krishnamurthy- E-Commerce Management: Text and Cases– Vikas Publishing House\n6. Vince, C., & Cripe, B. (2008). Reshaping your business with web 2.0. New Delhi:\nMcGraw Hill Computing\n7. Rayudu - E-Business - Himalaya Publications",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 303,
+  "pdfPageEnd": 306,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

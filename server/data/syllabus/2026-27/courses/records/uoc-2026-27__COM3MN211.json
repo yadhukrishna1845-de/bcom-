@@ -1,0 +1,163 @@
+{
+  "id": "uoc-2026-27__COM3MN211",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3MN211",
+  "normalizedCourseCode": "COM3MN211",
+  "printedCourseCode": "COM3MN211",
+  "officialCourseTitle": "Essentials of Entrepreneurship",
+  "catalogTitle": "Essentials of Entrepreneurship",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "F1: BUSINESS STUDIES",
+  "semester": 3,
+  "academicLevel": "200-299",
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "There are no specific prerequisites for this course; however, a basic",
+  "courseSummary": "This course provides a comprehensive foundation in entrepreneurship, covering concepts of entrepreneurs and entrepreneurial ecosystem, project formulation, startup management, and emerging trends such as digital, social, and green entrepreneurship. It combines theoretical knowledge with practical exposure through project work, case studies, role plays, field visits, and interaction with entrepreneurs to develop entrepreneurial competencies among students. CO CO Statement Cognitive | Knowledge | Evaluation Tools Level* | Category# | used CO1 Explain the fundamental principles | U C Instructor-created and concepts of entrepreneurship | exams / Quiz such as identifying market needs, creating business plans and understanding different forms of ownership CO2 Ability to apply entrepreneurial | Ap P Project, case concepts and frameworks to real | analysis, world scenarios by developing | Instructor-created feasible business, conducting market | exams research and creating viable business models CO3 Assess the effectiveness of | Ap P Project, case entrepreneurial strategies and | analysis, Instructor- practices by critically analysing case | created exams studies, evaluating business opportunities and risks CO4 Developing the skills of appreciation | Ap P Interaction with through success stories of | successful entrepreneurs | entrepreneurs, Instructor-created exams * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive Knowledge (M)",
+  "courseOutcomes": [],
+  "modules": [
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module for Practical Exercises",
+      "hours": 30,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning1 Prepare a Project Report for a Business idea 30 Contents O Organise Interactive Session with Entrepreneurs2",
+          "hours": null,
+          "topics": [
+            "Meaning1 Prepare a Project Report for a Business idea 30",
+            "Contents O Organise Interactive Session with Entrepreneurs2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Arrange field trips or invite successful entrepreneurs to the campus to bridge theory and real-world experiences.",
+          "hours": null,
+          "topics": [
+            "Arrange field trips or invite successful entrepreneurs to",
+            "the campus to bridge theory and real",
+            "world experiences."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Conduct a seminar/ workshop on new forms of entrepreneurship and Entrepreneurial Opportunities in Kerala",
+          "hours": null,
+          "topics": [
+            "Conduct a seminar/ workshop on new forms of",
+            "entrepreneurship and Entrepreneurial Opportunities in",
+            "Kerala"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Organise talk shows/ exhibitions - Role of Entrepreneurship in Economic Development",
+          "hours": null,
+          "topics": [
+            "Organise talk shows/ exhibitions",
+            "Role of",
+            "Entrepreneurship in Economic Development"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Role play /Simulations techniques: 1.Design role-playing exercises that simulate various entrepreneurial scenarios, allowing students to act as founders, investors, or customers.",
+          "hours": null,
+          "topics": [
+            "Role play /Simulations techniques:",
+            "1.Design role",
+            "playing exercises that simulate various",
+            "entrepreneurial scenarios",
+            "allowing students to act as",
+            "founders",
+            "investors",
+            "or customers."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Conduct brainstorming sessions to help students generate creative and viable business ideas.",
+          "hours": null,
+          "topics": [
+            "Conduct brainstorming sessions to help students",
+            "generate creative and viable business ideas."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Introduce unexpected challenges or scenarios, requiring students to adapt and solve problems on the spot.",
+          "hours": null,
+          "topics": [
+            "Introduce unexpected challenges or scenarios",
+            "requiring students to adapt and solve problems on the",
+            "spot."
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Case study:",
+          "hours": null,
+          "topics": [
+            "Case study:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Conduct Case Studies from Various Industries, Encouraging Students to Propose Solutions and Strategies.",
+          "hours": null,
+          "topics": [
+            "Conduct Case Studies from Various Industries",
+            "Encouraging Students to Propose Solutions and",
+            "Strategies."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Analyzing Successful and Failed Entrepreneurial Ventures in Nearby Locality",
+          "hours": null,
+          "topics": [
+            "Analyzing Successful and Failed Entrepreneurial",
+            "Ventures in Nearby Locality"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Project work:",
+          "hours": null,
+          "topics": [
+            "Project work:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Visit Kerala Institute for Entrepreneurship Development (KIED)and Prepare a Report on Their Initiatives 2.Prepare a Report on the Functions of Kerala Start Up Mission",
+          "hours": null,
+          "topics": [
+            "Visit Kerala Institute for Entrepreneurship",
+            "Development (KIED)and Prepare a Report on Their",
+            "Initiatives",
+            "2.Prepare a Report on the Functions of Kerala Start Up",
+            "Mission"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [],
+  "rawTextExcerpt": "Course Code COM3MN211\nCourse Title Essentials of Entrepreneurship\nType of Course Minor\nSemester III\nAcademic Level 200-299\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 2 75\nPre-requisites There are no specific prerequisites for this course; however, a basic\nunderstanding of business concepts and an interest in innovation,\ncreativity, and self-employment will be beneficial.\nCourse Summary This course provides a comprehensive foundation in entrepreneurship,\ncovering concepts of entrepreneurs and entrepreneurial ecosystem,\nproject formulation, startup management, and emerging trends such as\ndigital, social, and green entrepreneurship. It combines theoretical\nknowledge with practical exposure through project work, case studies,\nrole plays, field visits, and interaction with entrepreneurs to develop\nentrepreneurial competencies among students.\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO1 Explain the fundamental principles | U C Instructor-created\nand concepts of entrepreneurship | exams / Quiz\nsuch as identifying market needs,\ncreating business plans and\nunderstanding different forms of\nownership\nCO2 Ability to apply entrepreneurial | Ap P Project, case\nconcepts and frameworks to real | analysis,\nworld scenarios by developing | Instructor-created\nfeasible business, conducting market | exams\nresearch and creating viable business\nmodels\nCO3 Assess the effectiveness of | Ap P Project, case\nentrepreneurial strategies and | analysis, Instructor-\npractices by critically analysing case | created exams\nstudies, evaluating business\nopportunities and risks\nCO4 Developing the skills of appreciation | Ap P Interaction with\nthrough success stories of | successful\nentrepreneurs | entrepreneurs,\nInstructor-created\nexams\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive\nKnowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Total\nmarks\nI Introduction to Entrepreneurship 15\n1 Entrepreneurship-Definition-Characteristics- | 2\nClassification-Qualities of Successful Entrepreneurs\n2 Functions of Entrepreneur- Role of Entrepreneur in | 3\nEconomic Development- Factors affecting\nEntrepreneurial Growth\n3 Overcoming Common Entrepreneurial Challenges 2\n4 Women Entrepreneurship- Challenges of Women | 2\nEntrepreneurship\n5 Emerging Concepts of Entrepreneurship-Rural | 2\nEntrepreneurship- Social Entrepreneurship- Green and\nSustainable Entrepreneurship-Gig Economy- (Basic\nConcepts Only)\n6 Ethical Consideration in Entrepreneurship 1\nII Entrepreneurial Ecosystem 20\n7 Government & Policy Support-Regulatory Framework- | 3\nIncentives, Subsidies, and Tax Benefits-\nEntrepreneurship Development Programmes\n8 Financial System / Funding Sources- Banks &Financial | 3\nInstitutions- Angel Investors- Venture Capital Funds-\nGovernment Grants- Microfinance Institutions- Crowd\nfunding Platforms\n9 Support Organisations- Business incubators - Industry | 2\nassociations & chambers of commerce- Educational &\nResearch Institutions- Entrepreneurship cells (E-Cells,\nIEDCs)- Skill development centres\n10 Human Capital- Markets & Customers-Culture & Social | 2\nNorms-Physical & Digital Infrastructure-Coworking\nSpaces-Technology Parks-Innovation Hubs\n11 Characteristics of a Strong Entrepreneurial Ecosystem- | 2\nBenefits of a Robust Entrepreneurial Ecosystem-\nKerala's Entrepreneurial Ecosystem\n12 Role of Industries / Entrepreneur’s Association and Self- 2\nHelp Groups\nIII Setting Up of Industries 20\n13 Generation of Project Ideas- Screening and Selection of | 2\nProject\n14 Market and Demand Analysis- Technical Analysis- | 3\nFinancial Analysis- Social cost Benefit Analysis\n(Concepts Only)\n15 Business Planning- Resource Mobilisation- Execution | 2\nand Implementation\n16 Registration Process of Industrial Units 2\n17 An overview of Entrepreneurial Competencies-Risk- | 2\ntaking and Decision-making, Vision and Goal Setting-\nAdaptability and Change Management\n18 Startups- Definition-Characteristics-Managing Starup | 3\nFinance-Marketing for Startups\nIV Project Report 15\n19 Meaning and Definition of Project Report-Purpose and | 2\nImportance\n20 General Principles of a Good Reporting System 1\n21 Contents of a Project Report 2\nV Open Ended Module for Practical Exercises\nMeaning1 Prepare a Project Report for a Business idea 30\nContents O Organise Interactive Session with Entrepreneurs2\n3 Arrange field trips or invite successful entrepreneurs to\nthe campus to bridge theory and real-world experiences.\n4 Conduct a seminar/ workshop on new forms of\nentrepreneurship and Entrepreneurial Opportunities in\nKerala\n5 Organise talk shows/ exhibitions - Role of\nEntrepreneurship in Economic Development\n6 Role play /Simulations techniques:\n1.Design role-playing exercises that simulate various\nentrepreneurial scenarios, allowing students to act as\nfounders, investors, or customers.\n2. Conduct brainstorming sessions to help students\ngenerate creative and viable business ideas.\n3. Introduce unexpected challenges or scenarios,\nrequiring students to adapt and solve problems on the\nspot.\n7 Case study:\n1. Conduct Case Studies from Various Industries,\nEncouraging Students to Propose Solutions and\nStrategies.\n3. Analyzing Successful and Failed Entrepreneurial\nVentures in Nearby Locality\n8 Project work:\n1. Visit Kerala Institute for Entrepreneurship\nDevelopment (KIED)and Prepare a Report on Their\nInitiatives\n2.Prepare a Report on the Functions of Kerala Start Up\nMission",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 319,
+  "pdfPageEnd": 322,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "id": "uoc-2026-27__COM7CJ404",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM7CJ404",
+  "normalizedCourseCode": "COM7CJ404",
+  "printedCourseCode": "COM7CJ404",
+  "officialCourseTitle": "ORGANISATIONAL BEHAVIOUR",
+  "catalogTitle": "Organizational Behaviour",
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": null,
+  "semester": 7,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A foundational understanding of psychology, sociology, and business",
+  "courseSummary": "This course delves into advanced topics in Organizational Behavior, fundamental Psychological Processes, theories of leadership, as well as individual and group behavior, with a supplementary focus on Stress Management.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C Examinations Understanding the dynamics of individual   Assignment behavior within organizations, including motivation, perception, attitudes, and learning.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "An P Examinations Analyzing the impact of group dynamics,   Project team processes, and interpersonal   Case analysis relationships on organizational effectiveness.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Exploring leadership theories and styles to develop effective leadership skills for   Project various organizational contexts.",
+      "cognitiveLevel": "An P Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Developing problem-solving and decision-making skills through case   Case study studies and real-world organizational   Exam scenarios.",
+      "cognitiveLevel": "Ap P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "ntroduction to Organisational Behaviour (OB)",
+      "hours": 9,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Definition and scope of organizational behaviour-Importance 3 and relevance of studying organizational behaviour- Historical development of organizational behavior as a field of study",
+          "hours": null,
+          "topics": [
+            "Definition and scope of organizational behaviour",
+            "Importance 3",
+            "and relevance of studying organizational behaviour",
+            "Historical development of organizational behavior as a field",
+            "of study"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Organizational Behavior in Global Context-Cross-cultural differences in organizational behaviour-Managing diversity and inclusion in multinational organizations-Global leadership challenges and competencies",
+          "hours": 3,
+          "topics": [
+            "Organizational Behavior in Global Context",
+            "Cross",
+            "cultural",
+            "differences in organizational behaviour",
+            "Managing diversity",
+            "and inclusion in multinational organizations",
+            "Global",
+            "leadership challenges and competencies"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Emerging Topics in Organizational Behavior-Technology and its impact on organizational behaviour-Remote work and virtual teams -Work-life balance and well-being initiatives",
+          "hours": 3,
+          "topics": [
+            "Emerging Topics in Organizational Behavior",
+            "Technology",
+            "and its impact on organizational behaviour",
+            "Remote work and",
+            "virtual teams",
+            "Work",
+            "life balance and well",
+            "being initiatives"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "ndividual Behaviour",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Factors Affecting Individual Behaviour, Basic Psychological 3 Process",
+          "hours": null,
+          "topics": [
+            "Factors Affecting Individual Behaviour",
+            "Basic Psychological 3",
+            "Process"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Personality- Determinants of Personality- Personality Traits 5",
+          "hours": null,
+          "topics": [
+            "Personality",
+            "Determinants of Personality",
+            "Personality Traits 5"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Perception- Process- Factors affecting Perception- Learning 5 Process",
+          "hours": null,
+          "topics": [
+            "Perception",
+            "Process",
+            "Factors affecting Perception",
+            "Learning 5"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Team Dynamics and Group Behaviour",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Team Dynamics-Definition and importance of teams-Types 3 of teams (e.g., cross-functional, virtual)-Stages of team development (e.g., forming, storming, norming, performing)",
+          "hours": null,
+          "topics": [
+            "Team Dynamics",
+            "Definition and importance of teams",
+            "Types 3",
+            "of teams (e.g.",
+            "cross",
+            "functional",
+            "virtual)",
+            "Stages of team",
+            "development (e.g.",
+            "forming",
+            "storming",
+            "norming",
+            "performing)"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Team Building-Team composition and roles-Building trust 3 and cohesion-Managing team diversity",
+          "hours": null,
+          "topics": [
+            "Team Building",
+            "Team composition and roles",
+            "Building trust 3",
+            "and cohesion",
+            "Managing team diversity"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Team Leadership-Leadership styles in team settings-Team 2 Performance Management",
+          "hours": null,
+          "topics": [
+            "Team Leadership",
+            "Leadership styles in team settings",
+            "Team 2",
+            "Performance Management"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Group Behavior-Group formation, dynamics, and cohesion- Organizational culture: definition, levels, and change-Power and politics in organizations.",
+          "hours": 3,
+          "topics": [
+            "Group Behavior",
+            "Group formation",
+            "dynamics",
+            "and cohesion",
+            "Organizational culture: definition",
+            "levels",
+            "and change",
+            "Power",
+            "and politics in organizations."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Stress Management and Managing Transformation",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Stress Management- Meaning – Types of Stress- Causes of Stress- Conflicts-Remedial Measures",
+          "hours": null,
+          "topics": [
+            "Stress Management",
+            "Meaning",
+            "Types of Stress",
+            "Causes of",
+            "Stress",
+            "Conflicts",
+            "Remedial Measures"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Understanding Organizational Change-Drivers of changeUnderstanding Organizational Change Types of change (e.g., incremental, transformational)-Types of change (e.g., incremental, transformational) Resistance to change-Resistance to change",
+          "hours": null,
+          "topics": [
+            "Understanding Organizational Change",
+            "Drivers of changeUnderstanding Organizational Change",
+            "Types of change (e.g.",
+            "incremental",
+            "transformational)",
+            "Resistance to change"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Change Management Models-Lewin's Change Management Models Model-Kotter's 8Kotter's 8-Step Change Model-Role of leadership in change management-Communicating change effectively-change management Implementing Change-Planning and executing changeImplementing Change initiatives Practicum: It is recommended to conduct the following practical exercises",
+          "hours": null,
+          "topics": [
+            "Change Management Models",
+            "Lewin's Change Management Models",
+            "Model",
+            "Kotter's 8Kotter's 8",
+            "Step Change Model",
+            "Role of leadership in",
+            "change management",
+            "Communicating change effectively",
+            "Implementing Change",
+            "Planning and executing changeImplementing Change",
+            "initiatives",
+            "Practicum: It is recommended to conduct the following practical",
+            "exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Seminar/Group Discussions/Debate-Contemporary issues inSeminar/Group OB",
+          "hours": null,
+          "topics": [
+            "Seminar/Group Discussions/Debate",
+            "Contemporary issues inSeminar/Group"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Engaging in role play, simulations, management games, or other interactive group activities provides hands-on trainingother interactive group activities provides hands experiences for participants.",
+          "hours": null,
+          "topics": [
+            "Engaging in role play",
+            "simulations",
+            "management games",
+            "other interactive group activities provides hands",
+            "on trainingother interactive group activities provides hands",
+            "experiences for participants."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Conduct Case Studies relating to the course",
+          "hours": null,
+          "topics": [
+            "Conduct Case Studies relating to the course"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "The course project involves assigning students internships to gain insight into the stress management process and organizational development, as well as arranging industrial visits to provide an understanding of corporate culture",
+          "hours": null,
+          "topics": [
+            "The course project involves assigning students internships to",
+            "gain insight into the stress management process and",
+            "organizational development",
+            "as well as arranging industrial",
+            "visits to provide an understanding of corporate culture"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1 .Stoner, James. A.F. and Freeman.E.R., 1989. Management, Prentice Hall of India, New Delhi. 2 . John B. Miner, 1978. The Management Process, Macmillan, New York.",
+    "George R.Terry and Stephen G. Franklin, Principles of Management, AITBS, Delhi, 1988.",
+    "Kast. F.E., and J.E. Rsenzweig, 1973. Organisation and Management: A Systems Approach, Mc Graw – Hill, New York.",
+    "Umasekaran, 1989. Organisational Behaviour, Tata Mc Graw – Hill, New Delhi.",
+    "Laurie mullins, 2007. management and organisational behaviour, pearson, new delhi.",
+    "Organisation behaviour (2002) “ Shashi.K.Gupta, Rosy joshi",
+    "Organisation behaviour” K. Aswathappa, Himalaya Publishing House",
+    "Organization behavior“ Steven L Mcshane, Mary ann von glinow,Radha R Sharma, Tata mcgraw hill education private limited, New Delhi"
+  ],
+  "rawTextExcerpt": "Course Code COM7CJ404\nCourse Title ORGANISATIONAL BEHAVIOUR\nType of Course Major\nSemester VII\nAcademic | 400-499\nLevel\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | Hours\nper week | per week\n4 3 - 2 75\nPre-requisites A foundational understanding of psychology, sociology, and business\nprinciples is helpful for studying organizational behaviour.\nCourse | This course delves into advanced topics in Organizational Behavior,\nSummary | fundamental Psychological Processes, theories of leadership, as well as\nindividual and group behavior, with a supplementary focus on Stress\nManagement.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO1 | U C Examinations\nUnderstanding the dynamics of individual | Assignment\nbehavior within organizations, including\nmotivation, perception, attitudes, and\nlearning.\nCO2 | An P Examinations\nAnalyzing the impact of group dynamics, | Project\nteam processes, and interpersonal | Case analysis\nrelationships on organizational\neffectiveness.\nCO3 Exploring leadership theories and styles | An P Examination\nto develop effective leadership skills for | Project\nvarious organizational contexts.\nCO4 Developing problem-solving and | Ap P Project\ndecision-making skills through case | Case study\nstudies and real-world organizational | Exam\nscenarios.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive\nKnowledge (M)\nDetailed Syllabus:\nModule Content Hrs Marks\nIntroduction to Organisational Behaviour (OB) 9 15\n1 Definition and scope of organizational behaviour-Importance 3\nand relevance of studying organizational behaviour-\nHistorical development of organizational behavior as a field\nof study\n2 Organizational Behavior in Global Context-Cross-cultural | 3\nI\ndifferences in organizational behaviour-Managing diversity\nand inclusion in multinational organizations-Global\nleadership challenges and competencies\n3 Emerging Topics in Organizational Behavior-Technology | 3\nand its impact on organizational behaviour-Remote work and\nvirtual teams\n-Work-life balance and well-being initiatives\nIndividual Behaviour 13 20\n4 Factors Affecting Individual Behaviour, Basic Psychological 3\nProcess\nII\n5 Personality- Determinants of Personality- Personality Traits 5\n6 Perception- Process- Factors affecting Perception- Learning 5\nProcess\nTeam Dynamics and Group Behaviour 11 15\n7 Team Dynamics-Definition and importance of teams-Types 3\nof teams (e.g., cross-functional, virtual)-Stages of team\ndevelopment (e.g., forming, storming, norming, performing)\n8 Team Building-Team composition and roles-Building trust 3\nIII | and cohesion-Managing team diversity\n9 Team Leadership-Leadership styles in team settings-Team 2\nPerformance Management\n10 Group Behavior-Group formation, dynamics, and cohesion- | 3\nOrganizational culture: definition, levels, and change-Power\nand politics in organizations.\nStress Management and Managing Transformation 12 20\nIV\n11 Stress Management- Meaning – Types of Stress- Causes of\nStress- Conflicts-Remedial Measures\n12 Understanding Organizational Change-Drivers of changeUnderstanding Organizational Change\nTypes of change (e.g., incremental, transformational)-Types of change (e.g., incremental, transformational)\nResistance to change-Resistance to change\n13 Change Management Models-Lewin's Change Management Models\nModel-Kotter's 8Kotter's 8-Step Change Model-Role of leadership in\nchange management-Communicating change effectively-change management\nImplementing Change-Planning and executing changeImplementing Change\ninitiatives\nPracticum: It is recommended to conduct the following practical\nexercises\n1 Seminar/Group Discussions/Debate-Contemporary issues inSeminar/Group\nOB\n2 Engaging in role play, simulations, management games, or\nV | other interactive group activities provides hands-on trainingother interactive group activities provides hands\nexperiences for participants.\n3 Conduct Case Studies relating to the course\n4 The course project involves assigning students internships to\ngain insight into the stress management process and\norganizational development, as well as arranging industrial\nvisits to provide an understanding of corporate culture\nReferences\n1 .Stoner, James. A.F. and Freeman.E.R., 1989. Management, Prentice Hall of India, New\nDelhi.\n2 . John B. Miner, 1978. The Management Process, Macmillan, New York.\n3. George R.Terry and Stephen G. Franklin, Principles of Management, AITBS, Delhi, 1988.\n4. Kast. F.E., and J.E. Rsenzweig, 1973. Organisation and Management: A Systems\nApproach, Mc Graw – Hill, New York.\n5. Umasekaran, 1989. Organisational Behaviour, Tata Mc Graw – Hill, New Delhi.\n6. Laurie mullins, 2007. management and organisational behaviour, pearson, new delhi.\n7. Organisation behaviour (2002) “ Shashi.K.Gupta, Rosy joshi\n8. Organisation behaviour” K. Aswathappa, Himalaya Publishing House\n9. Organization behavior“ Steven L Mcshane, Mary ann von glinow,Radha R Sharma, Tata\nmcgraw hill education private limited, New Delhi",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 102,
+  "pdfPageEnd": 104,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

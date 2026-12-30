@@ -1,0 +1,305 @@
+{
+  "id": "uoc-2026-27__COM6EJ305-3",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ305(3)",
+  "normalizedCourseCode": "COM6EJ305",
+  "printedCourseCode": "COM6EJ305(3)",
+  "officialCourseTitle": "ACCOUNTING AND TAXATION OF CO-OPERATIVES",
+  "catalogTitle": "Accounting and Taxation of Co-operatives",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major (Electives)",
+  "specializationOrGroup": "undefined: CO OPERATION",
+  "semester": 6,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "The students should have a basic understanding of the fundamental",
+  "courseSummary": "This course covers a range of topics relating to cooperative accounting and taxation, providing students with the knowledge and skills necessary for effective financial management and compliance in cooperative enterprises.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gain a comprehensive understanding of   Assignment accounting principles specific to cooperative organizations, including cooperative accounting standards, reporting requirements, and financial statement preparation.",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Become familiar with the legal and regulatory   Assignment frameworks governing cooperative businesses, including relevant laws, tax regulations, and reporting requirements",
+      "cognitiveLevel": "U C Instructor-created exams",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Prepare financial statements specifically   Project tailored to the needs of cooperative businesses, including balance sheets, income statements",
+      "cognitiveLevel": "Ap C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Analyse the tax implications of   Assignment cooperative businesses and how to ensure compliance with tax laws and regulations",
+      "cognitiveLevel": "An C Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO5",
+      "statement": "Develop skill in tax planning strategies for cooperatives to minimize tax liabilities while maximizing tax benefits",
+      "cognitiveLevel": "Ap P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Cooperative Accounting",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Co-operative accounting-Importance of accounting in cooperative operations-Important concepts and principles of co-operative accounting",
+          "hours": 3,
+          "topics": [
+            "operative accounting",
+            "Importance of accounting in",
+            "cooperative operations",
+            "Important concepts and",
+            "principles of co"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Sources of funds – State aid to Co-operatives- share capital contribution – principal state partnership fund – subsidiary state partnership fund – grants – subsidies – owned funds – borrowed fund.",
+          "hours": 3,
+          "topics": [
+            "Sources of funds",
+            "State aid to Co",
+            "operatives",
+            "share",
+            "capital contribution",
+            "principal state partnership fund",
+            "subsidiary state partnership fund",
+            "grants",
+            "subsidies",
+            "owned funds",
+            "borrowed fund."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Cooperative accounting standards and regulatory requirements-",
+          "hours": 2,
+          "topics": [
+            "Cooperative accounting standards and regulatory",
+            "requirements"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Books and Registers kept by cooperatives as per Kerala Cooperative Societies Act and Rules",
+          "hours": 3,
+          "topics": [
+            "Books and Registers kept by cooperatives as per Kerala",
+            "Cooperative Societies Act and Rules"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Financial Statements of Cooperatives",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Recognition and measurement of cooperative revenues 2",
+          "hours": null,
+          "topics": [
+            "Recognition and measurement of cooperative revenues 2"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Legal provisions of preparation and presentation of cooperative financial statements",
+          "hours": 4,
+          "topics": [
+            "Legal provisions of preparation and presentation of cooperative",
+            "financial statements"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Statutory forms - preparation of Trading, Profit and Loss Account and Balance Sheet (simple problems)",
+          "hours": 6,
+          "topics": [
+            "Statutory forms",
+            "preparation of Trading",
+            "Profit and Loss Account",
+            "and Balance Sheet (simple problems)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II NPA and Treatment of Provisions",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "8",
+          "content": "Concept of NPA, Determination of NPAs in Cooperative banks, measures taken by banks to reduce NPAs",
+          "hours": 2,
+          "topics": [
+            "Concept of NPA",
+            "Determination of NPAs in Cooperative banks",
+            "measures taken by banks to reduce NPAs"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Classification of assets of the bank - Creation of provisions by cooperative banks-",
+          "hours": 5,
+          "topics": [
+            "Classification of assets of the bank",
+            "Creation of provisions by",
+            "cooperative banks"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Accounting treatment of provisions in final accounts of Cooperative banks- Cooperative equity and member capital accounts- Allocation and distribution of surplus or profits among members",
+          "hours": 5,
+          "topics": [
+            "Accounting treatment of provisions in final accounts of",
+            "Cooperative banks",
+            "Cooperative equity and member capital",
+            "accounts",
+            "Allocation and distribution of surplus or profits among",
+            "members"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Co-operative Taxation",
+      "hours": 13,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Computation of total income of cooperative societies- Tax deductions, credits, and incentives available to cooperative enterprises- Deductions under section 80P",
+          "hours": 2,
+          "topics": [
+            "Computation of total income of cooperative societies",
+            "Tax",
+            "deductions",
+            "credits",
+            "and incentives available to cooperative",
+            "enterprises",
+            "Deductions under section 80P"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Rates of Income tax applicable to cooperatives, simple problems for assessing tax liability of cooperative societies",
+          "hours": 5,
+          "topics": [
+            "Rates of Income tax applicable to cooperatives",
+            "simple problems",
+            "for assessing tax liability of cooperative societies"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Surcharge, AMT and adjusted total income Sec 115JC-1",
+          "hours": 2,
+          "topics": [
+            "Surcharge",
+            "AMT and adjusted total income Sec",
+            "115JC"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Filing requirements and deadlines for cooperative tax returns",
+          "hours": 2,
+          "topics": [
+            "Filing requirements and deadlines for cooperative tax",
+            "returns"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Tax planning strategies for minimizing tax liabilities while maximizing member benefits",
+          "hours": 2,
+          "topics": [
+            "Tax planning strategies for minimizing tax liabilities",
+            "while maximizing member benefits"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "OPEN ENDED MODULE 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Prepare the final accounts of any of the local cooperatives",
+          "hours": null,
+          "topics": [
+            "Prepare the final accounts of any of the local cooperatives"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Interpret the balance sheet of cooperative banks",
+          "hours": null,
+          "topics": [
+            "Interpret the balance sheet of cooperative banks"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Assist in tax planning for established cooperative societies",
+          "hours": null,
+          "topics": [
+            "Assist in tax planning for established cooperative societies"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Krishnaswami o.R. Co-operative Account Keeping, oxford &IBH Publishing Co., New Delhi.",
+    "Krishnaswami o.R. Co-operative Audit, oxf-ord& IBH Publishing Co. New Delhi.",
+    "Saminddin, Mahfoozur Rahman and Hifzur-Rehman . Co-operative Accounting andAuditing, Himalaya Publishing House, Mumbai.",
+    "Khandelwal M.C. Co-operative Audit X-Rayed, Pitaliya, Pustak Bhandar,Jaipur.",
+    "Department of Co-operation, Government of Kerala : Co-operative Audit Manual.",
+    "Income tax law and Practice – mehrothra and Goyal"
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ305 (3)\nCourse Title ACCOUNTING AND TAXATION OF CO-OPERATIVES\nType of Course Major (Electives)\nSemester VI\nAcademic | 300-399\nLevel\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites The students should have a basic understanding of the fundamental\nconcepts and principles of cooperation\nCourse | This course covers a range of topics relating to cooperative accounting\nSummary | and taxation, providing students with the knowledge and skills necessary\nfor effective financial management and compliance in cooperative\nenterprises.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Gain a comprehensive | U C Examinations\nunderstanding of | Assignment\naccounting principles\nspecific to cooperative\norganizations, including\ncooperative accounting\nstandards, reporting\nrequirements, and\nfinancial statement\npreparation.\nCO2 Become familiar with the | U C Instructor-created exams\nlegal and regulatory | Assignment\nframeworks governing\ncooperative businesses,\nincluding relevant laws,\ntax regulations, and\nreporting requirements\nCO3 Prepare financial | Ap C Examinations\nstatements specifically | Project\ntailored to the needs of\ncooperative businesses,\nincluding balance sheets,\nincome statements\nCO4 Analyse the tax | An C Examination\nimplications of | Assignment\ncooperative businesses\nand how to ensure\ncompliance with tax laws\nand regulations\nCO5 Develop skill in tax | Ap P Project\nplanning strategies for\ncooperatives to minimize\ntax liabilities while\nmaximizing tax benefits\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Introduction to Cooperative Accounting 11 15\n1 Co-operative accounting-Importance of accounting in | 3\ncooperative operations-Important concepts and\nprinciples of co-operative accounting\n2 Sources of funds – State aid to Co-operatives- share | 3\ncapital contribution – principal state partnership fund\n– subsidiary state partnership fund – grants – subsidies\n– owned funds – borrowed fund.\n3 Cooperative accounting standards and regulatory | 2\nrequirements-\n4 Books and Registers kept by cooperatives as per Kerala | 3\nCooperative Societies Act and Rules\nII Financial Statements of Cooperatives 12 20\n5 Recognition and measurement of cooperative revenues 2\n6 Legal provisions of preparation and presentation of cooperative | 4\nfinancial statements\n7 Statutory forms - preparation of Trading, Profit and Loss Account | 6\nand Balance Sheet (simple problems)\nIII NPA and Treatment of Provisions 12 20\n8 Concept of NPA, Determination of NPAs in Cooperative banks, | 2\nmeasures taken by banks to reduce NPAs\n9 Classification of assets of the bank - Creation of provisions by | 5\ncooperative banks-\n10 Accounting treatment of provisions in final accounts of | 5\nCooperative banks- Cooperative equity and member capital\naccounts- Allocation and distribution of surplus or profits among\nmembers\nIV Co-operative Taxation 13 15\n11 Computation of total income of cooperative societies- Tax | 2\ndeductions, credits, and incentives available to cooperative\nenterprises- Deductions under section 80P\n12 Rates of Income tax applicable to cooperatives, simple problems | 5\nfor assessing tax liability of cooperative societies\n13 Surcharge, AMT and adjusted total income Sec | 2\n115JC-1\n14 Filing requirements and deadlines for cooperative tax | 2\nreturns\n15 Tax planning strategies for minimizing tax liabilities | 2\nwhile maximizing member benefits\nV OPEN ENDED MODULE 12\nPrepare the final accounts of any of the local cooperatives\n2 Interpret the balance sheet of cooperative banks\n3 Assist in tax planning for established cooperative societies\nReferences\n1.Krishnaswami o.R. Co-operative Account Keeping, oxford &IBH Publishing Co., New\nDelhi.\n2. Krishnaswami o.R. Co-operative Audit, oxf-ord& IBH Publishing Co. New Delhi.\n3. Saminddin, Mahfoozur Rahman and Hifzur-Rehman . Co-operative Accounting\nandAuditing, Himalaya Publishing House, Mumbai.\n4. Khandelwal M.C. Co-operative Audit X-Rayed, Pitaliya, Pustak Bhandar,Jaipur.\n5. Department of Co-operation, Government of Kerala : Co-operative Audit Manual.\n6. Income tax law and Practice – mehrothra and Goyal",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 147,
+  "pdfPageEnd": 149,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

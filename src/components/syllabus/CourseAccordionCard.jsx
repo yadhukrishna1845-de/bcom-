@@ -54,9 +54,9 @@ export default function CourseAccordionCard({
         <div className="min-w-0 flex-1 space-y-2">
           <div className="flex flex-wrap items-center gap-1.5">
             <span className="font-mono text-[12px] font-bold tracking-tight text-[#080B35] dark:text-[#15D4D9]">
-              {course.code}
+              {course.displayCode || course.code}
             </span>
-            {showAltCode && (
+            {showAltCode && course.displayCode !== course.altCode && (
               <span className="rounded-md bg-[#F7F8FC] px-2 py-0.5 font-mono text-[11px] font-semibold text-[#626879] ring-1 ring-[#080B35]/10 dark:bg-[#080B35] dark:text-[#D4D7E5] dark:ring-white/15">
                 / {course.altCode}
               </span>
@@ -71,6 +71,17 @@ export default function CourseAccordionCard({
             {course.foundationType && (
               <span className="rounded-full bg-[#080B35]/8 px-2 py-0.5 text-[10.5px] font-bold text-[#080B35] dark:bg-white/15 dark:text-white">
                 {course.foundationType}
+              </span>
+            )}
+            {course.pathwayBadge && (
+              <span
+                className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10.5px] font-bold ${
+                  course.isResearchCore
+                    ? "bg-[#7957F5]/15 text-[#5B3BE0] ring-1 ring-[#7957F5]/30 dark:bg-[#7957F5]/30 dark:text-[#F4EC00] dark:ring-[#7957F5]/50"
+                    : "bg-[#15D4D9]/18 text-[#080B35] ring-1 ring-[#15D4D9]/30 dark:bg-[#15D4D9]/20 dark:text-[#7BF2C0] dark:ring-[#15D4D9]/40"
+                }`}
+              >
+                {course.pathwayBadge}
               </span>
             )}
             {course.activeRevisionNote && (

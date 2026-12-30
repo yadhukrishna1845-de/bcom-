@@ -1,0 +1,400 @@
+{
+  "id": "uoc-2026-27__COM6CJ304",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6CJ304",
+  "normalizedCourseCode": "COM6CJ304",
+  "printedCourseCode": "COM6CJ304",
+  "officialCourseTitle": "AUDITING AND ASSURANCE",
+  "catalogTitle": "Auditing and Assurance",
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": null,
+  "semester": 6,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "An understanding of basic accounting principles is essential. Knowledge of",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "the role of auditors in U C Assignment/Seminar providing independent assurance on financial statements. Analyze the regulatory framework governing auditing practices,   Examinations/Quizzes/",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "An P including relevant   Assignment/assignment/project laws, regulations, and professional standards. Apply auditing techniques and Project /Discussions procedures to assess",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Ap P the reliability and Exam integrity of financial information. Analyze and interpret Project",
+      "cognitiveLevel": "Case study",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "audit findings and An P Case study communicate them effectively to   Exam stakeholders through audit reports..",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "ntroduction to Audit",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Auditing Concepts: Definition, Origin of Auditing, Meaning of Audit, Need for Audit (Benefits of Audit), Objective of the Audit 3",
+          "hours": null,
+          "topics": [
+            "Auditing Concepts: Definition",
+            "Origin of Auditing",
+            "Meaning of",
+            "Audit",
+            "Need for Audit (Benefits of Audit)",
+            "Objective of the Audit 3"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Scope of Audit, External Audit engagements, Qualities of Auditor 2",
+          "hours": null,
+          "topics": [
+            "Scope of Audit",
+            "External Audit engagements",
+            "Qualities of Auditor 2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Classification of audit 3",
+          "hours": null,
+          "topics": [
+            "Classification of audit 3"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Inherent Limitations of Auditing 1",
+          "hours": null,
+          "topics": [
+            "Inherent Limitations of Auditing 1"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Overview, Standard-setting process, Role of International Auditing and Assurance Standards Board (IAASB) & Auditing and Assurance Standards Board (AASB)",
+          "hours": 2,
+          "topics": [
+            "Overview",
+            "Standard",
+            "setting process",
+            "Role of International",
+            "Auditing and Assurance Standards Board (IAASB) & Auditing",
+            "and Assurance Standards Board (AASB)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Audit Plan and Process",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Development of Audit Plan and Program-Preparation before Audit – Audit planning (SA 300 Planning an Audit of Financial statements)-Audit Program-Benefits of Audit Planning.",
+          "hours": 2,
+          "topics": [
+            "Development of Audit Plan and Program",
+            "Preparation before Audit",
+            "Audit planning (SA 300 Planning an Audit of Financial",
+            "statements)",
+            "Audit Program",
+            "Benefits of Audit Planning."
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Concept of Audit Documentation; Nature & Purpose of Audit Documentation-Audit working papers, Audit files: Permanent and current audit files, Ownership, and custody of working papers (SA 230 Audit Documentation)",
+          "hours": 2,
+          "topics": [
+            "Concept of Audit Documentation",
+            "Nature & Purpose of Audit",
+            "Documentation",
+            "Audit working papers",
+            "Audit files: Permanent and",
+            "current audit files",
+            "Ownership",
+            "and custody of working papers (SA",
+            "230 Audit Documentation)"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Concept of Internal Control, Internal check & Internal Audit, objectives, Features of a good Internal Control System",
+          "hours": 2,
+          "topics": [
+            "Concept of Internal Control",
+            "Internal check & Internal Audit",
+            "objectives",
+            "Features of a good Internal Control System"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Concept of Audit Documentation- Nature & Purpose of Audit Documentation; Form, Content & Extent of Audit Documentation, Audit Trial",
+          "hours": 2,
+          "topics": [
+            "Concept of Audit Documentation",
+            "Nature & Purpose of Audit",
+            "Documentation",
+            "Form",
+            "Content & Extent of Audit Documentation",
+            "Audit Trial"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Materiality (Standard on Auditing - 320), 2",
+          "hours": null,
+          "topics": [
+            "Materiality (Standard on Auditing",
+            "320)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "ouching and Verification",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Vouching – Meaning – Importance ,Vouchers – Requirements of a Voucher",
+          "hours": 1,
+          "topics": [
+            "Vouching",
+            "Meaning",
+            "Importance",
+            "Vouchers",
+            "Requirements of a",
+            "Voucher"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Verification – Difference between Vouching and Verification 2",
+          "hours": null,
+          "topics": [
+            "Verification",
+            "Difference between Vouching and Verification 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Verification of assets and liabilities , Valuation of Assets & liabilities,",
+          "hours": 2,
+          "topics": [
+            "Verification of assets and liabilities",
+            "Valuation of Assets &",
+            "liabilities"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Difference between Verification and Valuation 1",
+          "hours": null,
+          "topics": [
+            "Difference between Verification and Valuation 1"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Audit of opening balance, sundry debtors ,sundry creditors, audit of cash in hand and cash at bank",
+          "hours": 3,
+          "topics": [
+            "Audit of opening balance",
+            "sundry debtors",
+            "sundry creditors",
+            "audit",
+            "of cash in hand and cash at bank"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Audit of Land & Buildings, Plant & Equipment 2",
+          "hours": null,
+          "topics": [
+            "Audit of Land & Buildings",
+            "Plant & Equipment 2"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Audit of sale of Goods and Services; Audit of Interest Income 2",
+          "hours": null,
+          "topics": [
+            "Audit of sale of Goods and Services",
+            "Audit of Interest Income 2"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Audit of Purchases, Employee benefits expenses 2",
+          "hours": null,
+          "topics": [
+            "Audit of Purchases",
+            "Employee benefits expenses 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Company Auditor and Audit Report",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "19",
+          "content": "Company Auditor- Qualification & Disqualification, Appointment 3 of Auditor",
+          "hours": null,
+          "topics": [
+            "Company Auditor",
+            "Qualification & Disqualification",
+            "Appointment 3",
+            "of Auditor"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Duties, Rights & Liabilities of an Auditor as per Companies Act 2013",
+          "hours": null,
+          "topics": [
+            "Duties",
+            "Rights & Liabilities of an Auditor as per Companies Act",
+            "2013"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Removal of auditors; Remuneration of Auditor 2",
+          "hours": null,
+          "topics": [
+            "Removal of auditors",
+            "Remuneration of Auditor 2"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Audit Report- Characteristics, Importance and Significance of Audit Report-",
+          "hours": null,
+          "topics": [
+            "Audit Report",
+            "Characteristics",
+            "Importance and Significance of"
+          ]
+        },
+        {
+          "unitNo": "23",
+          "content": "Types of Audit Report - basic elements of audit report (SA 700 Forming an Opinion and Reporting on Financial Statements)",
+          "hours": null,
+          "topics": [
+            "Types of Audit Report",
+            "basic elements of audit report (SA 700",
+            "Forming an Opinion and Reporting on Financial Statements)"
+          ]
+        },
+        {
+          "unitNo": "24",
+          "content": "Comparative Financial Statements (SA 710) 1",
+          "hours": null,
+          "topics": [
+            "Comparative Financial Statements (SA 710) 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open-Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Recommended topics 1.Advanced topics in auditing 2.Audting and Ethics or Practical exercises",
+          "hours": null,
+          "topics": [
+            "Recommended topics",
+            "1.Advanced topics in auditing",
+            "2.Audting and Ethics",
+            "Practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Assign a project where students assess the risk of fraud in a company and ask them to design procedures to detect and respond to the risk of fraud.",
+          "hours": null,
+          "topics": [
+            "Assign a project where students assess the risk of fraud in a",
+            "company and ask them to design procedures to detect and",
+            "respond to the risk of fraud."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Plan a visit to any Audit firms/ Financial consultancy organisations and ask students to prepare a detailed report.",
+          "hours": null,
+          "topics": [
+            "Plan a visit to any Audit firms/ Financial consultancy",
+            "organisations and ask students to prepare a detailed report."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Review any published audit report of any companies of the current year and prepare an assignment about it. Note: The subject teacher has to prepare the detailed syllabus of the module",
+          "hours": null,
+          "topics": [
+            "Review any published audit report of any companies of the",
+            "current year and prepare an assignment about it.",
+            "Note: The subject teacher has to prepare the detailed syllabus of the",
+            "module"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "B. N. Tandon, S. SudharsanamandS. Sundharabahu- A Handbook of Practical Auditing -S. Chand & Co. Delhi. 2.B. N. Tandon-Auditing - S. Chandra & Co. Ltd., Delhi. 3.D. P. Jain-Auditing - Konark Publishers Pvt. Ltd, Delhi 4.DinakarPagare-Practice of Auditing 5.Dr. T. R. Sharma Auditing – Sahitya Bhavan, Agra. 6.Jagadeesh Prakash-Auditing 7.Kamal Gupta & Ashok Arora-Fundamentals of Auditing - Tata McGraw Hills C. A. Institute study material for Inter and Final examinations"
+  ],
+  "rawTextExcerpt": "Course Code COM6CJ304/COM8MN320\nCourse Title AUDITING AND ASSURANCE\nType of Course Major\nSemester VI\nAcademic | 300-399\nLevel\nLecture | Tutorial | Practical\nCredit | Total Hours\nCourse Details | per week | per week | per week\n4 4 - - 60\nPre-requisites An understanding of basic accounting principles is essential. Knowledge of\nfinancial statements, double-entry bookkeeping, and accounting terminology\nare important.\nThis course provides students with a comprehensive understanding of\nCourse\nauditing principles, practices, and the role of auditors in providing assurance\nSummary\non financial information.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nUnderstand the\nobjectives, scope,\nand principles of\nauditing, including\nExaminations/Quizzes/\nCO1 the role of auditors in U C\nAssignment/Seminar\nproviding\nindependent\nassurance on\nfinancial statements.\nAnalyze the\nregulatory\nframework governing\nauditing practices, | Examinations/Quizzes/\nCO2 | An P\nincluding relevant | Assignment/assignment/project\nlaws, regulations,\nand professional\nstandards.\nApply auditing\ntechniques and\nProject /Discussions\nprocedures to assess\nCO3 | Ap P | Case study\nthe reliability and\nExam\nintegrity of financial\ninformation.\nAnalyze and interpret\nProject\nCO4 audit findings and An P\nCase study\ncommunicate them\neffectively to | Exam\nstakeholders through\naudit reports..\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModule Unit Content Hrs Marks\nIntroduction to Audit 11 15\n1 Auditing Concepts: Definition, Origin of Auditing, Meaning of\nAudit, Need for Audit (Benefits of Audit), Objective of the Audit 3\n2 Scope of Audit, External Audit engagements, Qualities of Auditor 2\nI | 3 Classification of audit 3\n4 Inherent Limitations of Auditing 1\n5 Overview, Standard-setting process, Role of International | 2\nAuditing and Assurance Standards Board (IAASB) & Auditing\nand Assurance Standards Board (AASB)\nAudit Plan and Process 10 15\n6 Development of Audit Plan and Program-Preparation before Audit | 2\n– Audit planning (SA 300 Planning an Audit of Financial\nstatements)-Audit Program-Benefits of Audit Planning.\n7 Concept of Audit Documentation; Nature & Purpose of Audit | 2\nDocumentation-Audit working papers, Audit files: Permanent and\ncurrent audit files, Ownership, and custody of working papers (SA\nII\n230 Audit Documentation)\n8 Concept of Internal Control, Internal check & Internal Audit, | 2\nobjectives, Features of a good Internal Control System\n9 Concept of Audit Documentation- Nature & Purpose of Audit | 2\nDocumentation; Form, Content & Extent of Audit Documentation,\nAudit Trial\n10 Materiality (Standard on Auditing - 320), 2\nVouching and Verification 15 20\n11 Vouching – Meaning – Importance ,Vouchers – Requirements of a | 1\nVoucher\n12 Verification – Difference between Vouching and Verification 2\n13 Verification of assets and liabilities , Valuation of Assets & | 2\nliabilities,\nIII | 14 Difference between Verification and Valuation 1\n15 Audit of opening balance, sundry debtors ,sundry creditors, audit | 3\nof cash in hand and cash at bank\n16 Audit of Land & Buildings, Plant & Equipment 2\n17 Audit of sale of Goods and Services; Audit of Interest Income 2\n18 Audit of Purchases, Employee benefits expenses 2\nCompany Auditor and Audit Report 12 20\nIV\n19 Company Auditor- Qualification & Disqualification, Appointment 3\nof Auditor\n20 Duties, Rights & Liabilities of an Auditor as per Companies Act\n2013\n21 Removal of auditors; Remuneration of Auditor 2\n22 Audit Report- Characteristics, Importance and Significance of\nAudit Report-\n23 Types of Audit Report - basic elements of audit report (SA 700\nForming an Opinion and Reporting on Financial Statements)\n24 Comparative Financial Statements (SA 710) 1\nOpen-Ended Module 12\nRecommended topics\n1.Advanced topics in auditing\n2.Audting and Ethics\nor\nPractical exercises\nV | 1. Assign a project where students assess the risk of fraud in a\ncompany and ask them to design procedures to detect and\nrespond to the risk of fraud.\n2. Plan a visit to any Audit firms/ Financial consultancy\norganisations and ask students to prepare a detailed report.\n3. Review any published audit report of any companies of the\ncurrent year and prepare an assignment about it.\nNote: The subject teacher has to prepare the detailed syllabus of the\nmodule\nReferences:\n1. B. N. Tandon, S. SudharsanamandS. Sundharabahu- A Handbook of Practical Auditing\n-S. Chand & Co. Delhi.\n2.B. N. Tandon-Auditing - S. Chandra & Co. Ltd., Delhi.\n3.D. P. Jain-Auditing - Konark Publishers Pvt. Ltd, Delhi\n4.DinakarPagare-Practice of Auditing\n5.Dr. T. R. Sharma Auditing – Sahitya Bhavan, Agra.\n6.Jagadeesh Prakash-Auditing\n7.Kamal Gupta & Ashok Arora-Fundamentals of Auditing - Tata McGraw Hills C. A.\nInstitute study material for Inter and Final examinations",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 84,
+  "pdfPageEnd": 87,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

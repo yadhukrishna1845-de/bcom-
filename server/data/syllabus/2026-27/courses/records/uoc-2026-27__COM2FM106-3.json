@@ -1,0 +1,225 @@
+{
+  "id": "uoc-2026-27__COM2FM106-3",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2FM106(3)",
+  "normalizedCourseCode": "COM2FM106",
+  "printedCourseCode": "COM2FM106(3)",
+  "officialCourseTitle": "FOUNDATIONS OF ACCOUNTING",
+  "catalogTitle": "Foundations of Accounting",
+  "courseCategory": "MDC",
+  "courseCategoryLabel": "MDC",
+  "specializationOrGroup": null,
+  "semester": 2,
+  "academicLevel": null,
+  "credits": 3,
+  "hoursPerWeek": 3,
+  "totalHours": 45,
+  "prerequisites": "",
+  "courseSummary": "This course provides a comprehensive understanding of accounting fundamentals, including principles, recording transactions, preparing financialfinancial statements,statements, andand implementing depreciation accountingaccounting techniques.",
+  "courseOutcomes": [],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Accounting",
+      "hours": 9,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "1.Meaning, Importance, Need, Objectives, Advantages, and Limitations 2.Accounting as an Information System, Users of Accounting Information, Sources of Accounting Information",
+          "hours": null,
+          "topics": [
+            "1.Meaning",
+            "Importance",
+            "Need",
+            "Objectives",
+            "Advantages",
+            "and",
+            "Limitations",
+            "2.Accounting as an Information System",
+            "Users of Accounting",
+            "Information",
+            "Sources of Accounting Information"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Basic Accounting Terms:Transactions, Accounts, Assets, Liabilities, Capital, Drawings, Expenditure, and Expense, Income, Revenue, Gain, Profit, Surplus, Loss, Deficit 4.Basis of Accounting Principles:Cash, Accrual, and Hybrid 5.Difference between Double Entry system and Single entry system (accounting for incomplete records)",
+          "hours": null,
+          "topics": [
+            "Basic Accounting Terms:Transactions",
+            "Accounts",
+            "Assets",
+            "Liabilities",
+            "Capital",
+            "Drawings",
+            "Expenditure",
+            "and Expense",
+            "Income",
+            "Revenue",
+            "Gain",
+            "Profit",
+            "Surplus",
+            "Loss"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Recording of Transactions",
+      "hours": 9,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Identification of Transactions and Events for Recording 7Classifications of Accounts (Traditional):Personal Account, Real Account, and Nominal Account 8.Classifications of Accounts (Modern):Assets, Liabilities, Capital, Income, and Expenses",
+          "hours": null,
+          "topics": [
+            "Identification of Transactions and Events for Recording",
+            "7Classifications of Accounts (Traditional):Personal Account",
+            "Real",
+            "Account",
+            "and Nominal Account",
+            "8.Classifications of Accounts (Modern):Assets",
+            "Liabilities",
+            "Capital",
+            "Income",
+            "and Expenses"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Accounting Equation and Rules of Debit and Credit",
+          "hours": null,
+          "topics": [
+            "Accounting Equation and Rules of Debit and Credit"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Basis of Recording: Vouchers, Journalizing the Transactions",
+          "hours": null,
+          "topics": [
+            "Basis of Recording: Vouchers",
+            "Journalizing the Transactions"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Preparation of Accounts and Depreciation Accounting",
+      "hours": 9,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Preparation of Ledger",
+          "hours": null,
+          "topics": [
+            "Preparation of Ledger"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": ".Cash Book Including Bank Transactions",
+          "hours": null,
+          "topics": [
+            ".Cash Book Including Bank Transactions"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Depreciation Accounting: Concept, Features, Causes, Methods (SLM and WDV)",
+          "hours": null,
+          "topics": [
+            "Depreciation Accounting: Concept",
+            "Features",
+            "Causes",
+            "Methods",
+            "(SLM and WDV)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Preparation of Trial Balance",
+      "hours": 9,
+      "marks": 14,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Preparation of Financial Statements",
+          "hours": null,
+          "topics": [
+            "Preparation of Financial Statements"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Trial Balance",
+          "hours": null,
+          "topics": [
+            "Trial Balance"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Concept of Revenue and Capital Expenditure",
+          "hours": null,
+          "topics": [
+            "Concept of Revenue and Capital Expenditure"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Preparation of Trading and Profit & Loss Account",
+          "hours": null,
+          "topics": [
+            "Preparation of Trading and Profit & Loss Account"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 9",
+      "hours": 9,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Preparation of Balance Sheet for a Sole Proprietor without Adjustments",
+          "hours": null,
+          "topics": [
+            "Preparation of Balance Sheet for a Sole Proprietor without",
+            "Adjustments"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Financial Accounting\" by Dr. S.N. Maheshwari and S.K. Maheshwari",
+    "Financial Accounting for Management\" by Dr. Ambrish Gupta",
+    "Financial Accounting: An Introduction\" by Prof. R.N. Mukherjee and Prof. M. Hanif"
+  ],
+  "rawTextExcerpt": "Course Code COM2FM106 (3)\nCourse Title FOUNDATIONS OF ACCOUNTING\nType of Course MDC\nSemester II\nAcademic | 100-199\nLevel\nCourse Details Credit | Lecture | Tutorial | Practical | Total HoursTotal Hours\nper week\nper week | per week\n3 | 3 - | 45\nPre-requisites\nCourse | This course provides a comprehensive understanding of accounting\nSummary | fundamentals, including principles, recording transactions, preparing\nfinancialfinancial statements,statements, andand implementing depreciation accountingaccounting\ntechniques.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive Knowledge Evaluation Tools used\nLevel* Category#\nCO1\nDevelop a comprehensive | U C\nunderstanding of the | Examinations/Review\nfundamental concepts of | Questions/ Assignment\naccounting\nCO2\nAcquire the skills necessary | An P\nAssignment\nto accurately record\nExaminations\nfinancial transactions\nCO3\nDemonstrate proficiency in\nProject\npreparing essential financial | An P\nAssignment\nstatements\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Introduction to Accounting 9 12\n1.Meaning, Importance, Need, Objectives, Advantages, and\nLimitations\n2.Accounting as an Information System, Users of Accounting\nInformation, Sources of Accounting Information\n3. Basic Accounting Terms:Transactions, Accounts, Assets,\nLiabilities, Capital, Drawings, Expenditure, and Expense,\nIncome, Revenue, Gain, Profit, Surplus, Loss, Deficit\n4.Basis of Accounting Principles:Cash, Accrual, and Hybrid\n5.Difference between Double Entry system and Single entry\nsystem (accounting for incomplete records)\nII Recording of Transactions 9 12\n6. Identification of Transactions and Events for Recording\n7Classifications of Accounts (Traditional):Personal Account, Real\nAccount, and Nominal Account\n8.Classifications of Accounts (Modern):Assets, Liabilities, Capital,\nIncome, and Expenses\n9 Accounting Equation and Rules of Debit and Credit\n10 Basis of Recording: Vouchers, Journalizing the Transactions\nIII Preparation of Accounts and Depreciation Accounting 9 12\n11 Preparation of Ledger\n12 .Cash Book Including Bank Transactions\n13. Depreciation Accounting: Concept, Features, Causes, Methods\n(SLM and WDV)\nIV Preparation of Trial Balance 9 14\n14 Preparation of Financial Statements\n15 Trial Balance\n16 Concept of Revenue and Capital Expenditure\n17 Preparation of Trading and Profit & Loss Account\nV Open Ended Module 9\nPreparation of Balance Sheet for a Sole Proprietor without\nAdjustments\nReferences:\n1. Financial Accounting\" by Dr. S.N. Maheshwari and S.K. Maheshwari\n2. Financial Accounting for Management\" by Dr. Ambrish Gupta\n3. Financial Accounting: An Introduction\" by Prof. R.N. Mukherjee and Prof. M. Hanif",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 390,
+  "pdfPageEnd": 392,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
+}

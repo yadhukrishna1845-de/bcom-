@@ -6,100 +6,252 @@
   "officialCourseCode": "COM8MN307",
   "normalizedCourseCode": "COM8MN307",
   "printedCourseCode": "COM8MN307",
-  "altMinorCode": null,
   "officialCourseTitle": "DIGITAL MARKETING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "DIGITAL MARKETING",
-    "structureCatalogTitle": "Digital Marketing",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Digital Marketing",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group D: MARKETING / D1: DIGITAL MARKETING",
+  "specializationOrGroup": "D1: DIGITAL MARKETING",
   "semester": 3,
-  "printedSemester": "III",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": null,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details per week per week per week Hours | 4 4 - - 60",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": "A basic understanding of various concepts and principles of marketing. This course gives an overview of digital marketing including social media marketing and its challenges. This course aims to prepare Course individuals for various roles within the digital marketing field, Summary empowering them with the practical skills needed to navigate the ever- evolving digital landscape.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "A basic understanding of various concepts and principles of marketing.",
   "courseSummary": null,
-  "courseOutcomes": [
+  "courseOutcomes": [],
+  "modules": [
     {
-      "coCode": "CO1",
-      "statement": "Understand the fundamental concepts of Digital marketing",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations/Quizzes/ Assignment/Seminar"
+      "moduleNo": "I",
+      "title": "Overview of Digital Marketing",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Definition and scope of digital marketing 2 Fundamentals of Digital Marketing: Core concepts and principles of 3",
+          "hours": null,
+          "topics": [
+            "Definition and scope of digital marketing 2",
+            "Fundamentals of Digital Marketing: Core concepts and principles of 3"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "digital marketing-Overview of digital marketing channels and strategies",
+          "hours": null,
+          "topics": [
+            "digital marketing",
+            "Overview of digital marketing channels and",
+            "strategies"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Comparison of traditional marketing approaches with digital marketing methods  Digital Marketing Landscape: digital marketing ecosystem- 3",
+          "hours": 2,
+          "topics": [
+            "Comparison of traditional marketing approaches with digital",
+            "marketing methods",
+            " Digital Marketing Landscape: digital marketing ecosystem"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Importance of a website as a central element in digital marketing strategies Modul Uni Hrs e t",
+          "hours": null,
+          "topics": [
+            "Importance of a website as a central element in digital marketing",
+            "strategies",
+            "Modul Uni Hrs",
+            "e t"
+          ]
+        }
+      ]
     },
     {
-      "coCode": "CO2",
-      "statement": "Analyse digital marketing strategies, for business objectives.",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations/Quizzes/ Assignment/Seminar Debates"
+      "moduleNo": "II",
+      "title": "Social Media Marketing (SMM)",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Concept of Social Media Marketing (SMM):Definition and significance of 2",
+          "hours": null,
+          "topics": [
+            "Concept of Social Media Marketing (SMM):Definition and significance of 2"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "SMM-Overview of popular social media platforms and their roles in marketing",
+          "hours": null,
+          "topics": [
+            "SMM",
+            "Overview of popular social media platforms and their roles in",
+            "marketing"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Significance of SMM 3 Content Creation Strategies for Social Media: Techniques for creating 3 engaging and shareable content for social media platforms Key Drivers of SMM: Factors driving success in social media marketing 2 campaigns Common challenges faced in social media marketing and strategies for 2 overcoming them",
+          "hours": null,
+          "topics": [
+            "Significance of SMM 3",
+            "Content Creation Strategies for Social Media: Techniques for creating 3",
+            "engaging and shareable content for social media platforms",
+            "Key Drivers of SMM: Factors driving success in social media marketing 2",
+            "campaigns",
+            "Common challenges faced in social media marketing and strategies for 2",
+            "overcoming them"
+          ]
+        }
+      ]
     },
     {
-      "coCode": "CO3",
-      "statement": "Conduct a critical analysis and recognize the significance of digital marketing practices.",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Exam Project Case study"
+      "moduleNo": "III",
+      "title": "E-Commerce and E-marketing",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "E-Commerce Models and E-Commerce Marketing: Overview of e- 10 2 commerce business models-E-commerce marketing strategies and tactics",
+          "hours": null,
+          "topics": [
+            "Commerce Models and E",
+            "Commerce Marketing: Overview of e",
+            "10 2",
+            "commerce business models",
+            "commerce marketing strategies and tactics"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Reasons for the growth of E-marketing 2 E-commerce Marketing Practices: Best practices and strategies for 12 2 effective e-commerce marketing",
+          "hours": null,
+          "topics": [
+            "Reasons for the growth of E",
+            "marketing 2",
+            "commerce Marketing Practices: Best practices and strategies for",
+            "12 2",
+            "effective e",
+            "commerce marketing"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Tactics for achieving success in e-commerce ventures 2",
+          "hours": null,
+          "topics": [
+            "Tactics for achieving success in e",
+            "commerce ventures 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "AI in digital marketing-Email Marketing-Mobile app marketing 2",
+          "hours": null,
+          "topics": [
+            "AI in digital marketing",
+            "Email Marketing",
+            "Mobile app marketing 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Legal and Ethical Considerations",
+      "hours": 16,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Legal considerations and regulations relevant to digital marketing practices 3",
+          "hours": null,
+          "topics": [
+            "Legal considerations and regulations relevant to digital marketing practices 3"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Ethical Considerations in Digital Marketing Practices 3",
+          "hours": null,
+          "topics": [
+            "Ethical Considerations in Digital Marketing Practices 3"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Content marketing tools and platforms 2",
+          "hours": null,
+          "topics": [
+            "Content marketing tools and platforms 2"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Concept of Influencer Marketing 3",
+          "hours": null,
+          "topics": [
+            "Concept of Influencer Marketing 3"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "An overview of digital payment system 2 Legal and Ethical Issues in Digital Payments: Addressing legal and ethical",
+          "hours": null,
+          "topics": [
+            "An overview of digital payment system 2",
+            "Legal and Ethical Issues in Digital Payments: Addressing legal and ethical"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "concerns related to digital payment systems 3",
+          "hours": null,
+          "topics": [
+            "concerns related to digital payment systems 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open-Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Emerging developments in the field of digital marketing",
+          "hours": null,
+          "topics": [
+            "Emerging developments in the field of digital marketing"
+          ]
+        }
+      ]
     }
   ],
-  "modules": [],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [],
-    "coEvaluationTools": [
-      "Examinations/Quizzes/ Assignment/Seminar",
-      "Examinations/Quizzes/ Assignment/Seminar Debates",
-      "Exam Project Case study"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 279,
-    "pdfPageEnd": 282,
-    "printedPageStart": 277,
-    "printedPageEnd": 280
-  },
-  "extractionQuality": {
-    "status": "incomplete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "courseSummary",
-      "modules",
-      "references"
-    ],
-    "flags": [],
-    "needsManualReview": true
-  }
+  "references": [
+    "Seema Gupta: Digital Marketing 3 Edition, McGraw Hill; Standard Edition 2.Kailash Chandra upadhyay: Digital Marketing, Notion Press; 1st edition",
+    "Dr Thanvi Gupta and Dr.Smitha Mishra: A text book on digital marketing, Puffins Publishers Pvt Ltd (2021)",
+    "Philip Kotler : Marketing 4.0: Moving from traditional to digital, Wiley; First Edition (21 April 2017)",
+    "Puneet Bhatia : Fundamentals of Digital marketing, Pearson Education; second edition (30 June 2019) 6.Rayport, JeffreyFand Jaworksi.BernardJ,“IntroductiontoE- Commerce”,TataMcGrawHill,NewDelhi 7.William NJ Stanton, “Fundamentals of Marketing”,Mc Graw Hill Publishing Co,NewYork GROUP 8: LOGISTICS"
+  ],
+  "rawTextExcerpt": "Course Code COM8MN307\nCourse Title DIGITAL MARKETING\nType of Course Minor\nSemester III\nAcademic Level 300-399\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 4 - - 60\nPre-requisites A basic understanding of various concepts and principles of marketing.\nThis course gives an overview of digital marketing including social\nmedia marketing and its challenges. This course aims to prepare\nCourse\nindividuals for various roles within the digital marketing field,\nSummary\nempowering them with the practical skills needed to navigate the ever-\nevolving digital landscape.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nUnderstand the\nCO | Examinations/Quizzes/\nfundamental concepts of | U C\n1 | Assignment/Seminar\nDigital marketing\nAnalyse digital\nCO | Examinations/Quizzes/\nmarketing strategies, for | An P\n2 | Assignment/Seminar\nbusiness objectives.\nDebates\nConduct a critical\nCO | analysis and recognize | Exam\nAn P\n3 | the significance of digital | Project\nmarketing practices.\nCase study\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nModul | Uni | Content Hr | Marks\ne | t | s | 70\nI Overview of Digital Marketing 10 15\n1 Definition and scope of digital marketing 2\nFundamentals of Digital Marketing: Core concepts and principles of | 3\n2 | digital marketing-Overview of digital marketing channels and\nstrategies\n3 Comparison of traditional marketing approaches with digital | 2\nmarketing methods\n Digital Marketing Landscape: digital marketing ecosystem- | 3\n4 | Importance of a website as a central element in digital marketing\nstrategies\nModul | Uni | Hrs\nContent\ne | t\nSocial Media Marketing (SMM) 12 20\nConcept of Social Media Marketing (SMM):Definition and significance of | 2\n5 | SMM-Overview of popular social media platforms and their roles in\nmarketing\n6 Significance of SMM 3\nII | Content Creation Strategies for Social Media: Techniques for creating | 3\nengaging and shareable content for social media platforms\nKey Drivers of SMM: Factors driving success in social media marketing | 2\ncampaigns\nCommon challenges faced in social media marketing and strategies for | 2\novercoming them\nE-Commerce and E-marketing 10 20\nE-Commerce Models and E-Commerce Marketing: Overview of e-\n10 | 2\ncommerce business models-E-commerce marketing strategies and tactics\n11 Reasons for the growth of E-marketing 2\nIII\nE-commerce Marketing Practices: Best practices and strategies for\n12 | 2\neffective e-commerce marketing\n13 Tactics for achieving success in e-commerce ventures 2\n14 AI in digital marketing-Email Marketing-Mobile app marketing 2\nLegal and Ethical Considerations 16 15\n15 Legal considerations and regulations relevant to digital marketing practices 3\n16 Ethical Considerations in Digital Marketing Practices 3\n17 Content marketing tools and platforms 2\nIV\n18 Concept of Influencer Marketing 3\n19 An overview of digital payment system 2\nLegal and Ethical Issues in Digital Payments: Addressing legal and ethical\n20 | concerns related to digital payment systems 3\nV Open-Ended Module 12\nEmerging developments in the field of digital marketing\nReferences:\nrd\n1. Seema Gupta: Digital Marketing 3 Edition, McGraw Hill; Standard Edition\n2.Kailash Chandra upadhyay: Digital Marketing, Notion Press; 1st edition\n3. Dr Thanvi Gupta and Dr.Smitha Mishra: A text book on digital marketing, Puffins\nPublishers Pvt Ltd (2021)\n4. Philip Kotler : Marketing 4.0: Moving from traditional to digital, Wiley; First Edition (21\nApril 2017)\n5. Puneet Bhatia : Fundamentals of Digital marketing, Pearson Education; second edition (30\nJune 2019)\n6.Rayport, JeffreyFand Jaworksi.BernardJ,“IntroductiontoE-\nCommerce”,TataMcGrawHill,NewDelhi\n7.William NJ Stanton, “Fundamentals of Marketing”,Mc Graw Hill Publishing Co,NewYork\nGROUP 8: LOGISTICS",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 279,
+  "pdfPageEnd": 282,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
 }

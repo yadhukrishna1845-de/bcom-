@@ -1,0 +1,258 @@
+{
+  "id": "uoc-2026-27__COM8EJ402",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8EJ402",
+  "normalizedCourseCode": "COM8EJ402",
+  "printedCourseCode": "COM8EJ402",
+  "officialCourseTitle": "BEHAVIORAL FINANCE",
+  "catalogTitle": "Behavioural Finance",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "No Specialization",
+  "semester": 8,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": "This course provides an in-depth examination of the cognitive biases, emotional influences, and market anomalies that deviate from traditional economic theories",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Comprehend various cognitive and emotional biases that   Seminar influence financial decision- making, such as overconfidence, loss aversion, and herd behavior.",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Able to identify and analyze market anomalies and   Assignment inefficiencies that arise due to human behavioral biases",
+      "cognitiveLevel": "An C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Explore the psychological factors that influence investor behavior,   Project including risk tolerance, framing effects, and the role of emotions in financial decision-making.",
+      "cognitiveLevel": "An C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Develop skills in making financial decisions under   Case studies uncertainty, considering the Capstone Project limitations of rational decision- making models and incorporating insights from behavioral finance into decision-making processes",
+      "cognitiveLevel": "Ap P Exam",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "INTRODUCTION TO BEHAVIORAL FINANCE",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "History of Behavioral Finance,",
+          "hours": null,
+          "topics": [
+            "History of Behavioral Finance"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "EMH and Prospect theory",
+          "hours": null,
+          "topics": [
+            "EMH and Prospect theory"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Behavioral Finance Micro versus Behavioral Finance Macro",
+          "hours": null,
+          "topics": [
+            "Behavioral Finance Micro versus Behavioral Finance Macro"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Fundamental anomalies",
+          "hours": null,
+          "topics": [
+            "Fundamental anomalies"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Rational Economic Man versus Behaviorally Biased Man Standard finance theory Vs Behavioral finance",
+          "hours": null,
+          "topics": [
+            "Rational Economic Man versus Behaviorally Biased Man",
+            "Standard finance theory Vs Behavioral finance"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I INVESTOR BEHAVIOR AND ASSET ALLOCATION",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "PROCESS",
+          "hours": null,
+          "topics": [
+            "PROCESS"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Risk tolerance of individual investor.",
+          "hours": null,
+          "topics": [
+            "Risk tolerance of individual investor."
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Identification behavioral biases of individual Investors,",
+          "hours": null,
+          "topics": [
+            "Identification behavioral biases of individual Investors"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "How to apply bias diagnoses when structuring asset allocations",
+          "hours": null,
+          "topics": [
+            "How to apply bias diagnoses when structuring asset allocations"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Quantitative guidelines for incorporating behavioral finance in asset allocation",
+          "hours": null,
+          "topics": [
+            "Quantitative guidelines for incorporating behavioral finance in",
+            "asset allocation"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II INVESTOR BIASES –OVERCONFIDENCE",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Overconfidence and individual investors.",
+          "hours": null,
+          "topics": [
+            "Overconfidence and individual investors."
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Factors affecting investors’ overconfidence. Impact of overconfidence bias",
+          "hours": null,
+          "topics": [
+            "Factors affecting investors’ overconfidence. Impact of",
+            "overconfidence bias"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Methods to identify overconfidence bias 13Overconfidence and professional investors",
+          "hours": null,
+          "topics": [
+            "Methods to identify overconfidence bias",
+            "13Overconfidence and professional investors"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Emotions and investment decisions",
+          "hours": null,
+          "topics": [
+            "Emotions and investment decisions"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V INVESTOR BIASES",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Representativeness, Anchoring and adjustments",
+          "hours": null,
+          "topics": [
+            "Representativeness",
+            "Anchoring and adjustments"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Cognitive Dissonance Bias, Self attribution bias , illusion of control bias ,Mental accounting bias , Confirmation bias Familiarity and representativeness",
+          "hours": null,
+          "topics": [
+            "Cognitive Dissonance Bias",
+            "Self attribution bias",
+            "illusion of",
+            "control bias",
+            "Mental accounting bias",
+            "Confirmation bias Familiarity",
+            "and representativeness"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "OPEN ENDED MODULE 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Practical exercises",
+          "hours": null,
+          "topics": [
+            "Practical exercises"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Forbes, W. (2009), Behavioural Finance, 1st edition, John Wiley, ISBN: 9780470028049",
+    "Ackert, L. and Deaves, R. (2010), Behavioral Finance: Psychology, Decision-Making, and Markets, 1st edition, South-Western, ISBN: 0538752866.",
+    "Baker, K. and Nofsinger, J. (2010), Behavioral Finance: Investors, Corporations, and Markets, John Wiley, ISBN: 9780470499115.",
+    "Montier, J. (2010), Behavioural Finance, John Wiley, ISBN: 9780470844876."
+  ],
+  "rawTextExcerpt": "Course Code COM8EJ402COM8EJ402\nCourse Title BEHAVIORAL FINANCE\nType of Course Major (Elective)\nSemester VIII\nAcademic | 400-499\nLevel\nCourse Details CreditCredit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 | 4 - - | 60\nPre-requisites\nCourse | This course provides an in-depth examination of the cognitive biases,\nSummary | emotional influences, and market anomalies that deviate from traditional\neconomic theories\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | usedused\nCO1 Comprehend various cognitive | U C Examinations\nand emotional biases that | Seminar\ninfluence financial decision-\nmaking, such as overconfidence,\nloss aversion, and herd behavior.\nCO2 Able to identify and analyze | An C Examinations\nmarket anomalies and | Assignment\ninefficiencies that arise due to\nhuman behavioral biases\nCO3 Explore the psychological factors | An C Examinations\nthat influence investor behavior, | Project\nincluding risk tolerance, framing\neffects, and the role of emotions\nin financial decision-making.\nCO4 Develop skills in making | Ap P Exam\nfinancial decisions under | Case studies\nuncertainty, considering the\nCapstone Project\nlimitations of rational decision-\nmaking models and incorporating\ninsights from behavioral finance\ninto decision-making processes\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Content Hours Marks\nI INTRODUCTION TO BEHAVIORAL FINANCE 12 15\n1 History of Behavioral Finance,\n2 EMH and Prospect theory\n3 Behavioral Finance Micro versus Behavioral Finance Macro\n4 Fundamental anomalies\n5 Rational Economic Man versus Behaviorally Biased Man\nStandard finance theory Vs Behavioral finance\nII INVESTOR BEHAVIOR AND ASSET ALLOCATION | 12 20\nPROCESS\n6 Risk tolerance of individual investor.\n7 Identification behavioral biases of individual Investors,\n8 How to apply bias diagnoses when structuring asset allocations\n9 Quantitative guidelines for incorporating behavioral finance in\nasset allocation\nIII INVESTOR BIASES –OVERCONFIDENCE 12 20\n10 Overconfidence and individual investors.\n11 Factors affecting investors’ overconfidence. Impact of\noverconfidence bias\n12 Methods to identify overconfidence bias\n13Overconfidence and professional investors\n14 Emotions and investment decisions\nIV INVESTOR BIASES 12 15\n15 Representativeness, Anchoring and adjustments\n16 Cognitive Dissonance Bias, Self attribution bias , illusion of\ncontrol bias ,Mental accounting bias , Confirmation bias Familiarity\nand representativeness\nV OPEN ENDED MODULE 12\nPractical exercises\nReferences\n1. Forbes, W. (2009), Behavioural Finance, 1st edition, John Wiley, ISBN: 9780470028049\n2. Ackert, L. and Deaves, R. (2010), Behavioral Finance: Psychology, Decision-Making, and\nMarkets, 1st edition, South-Western, ISBN: 0538752866.\n3. Baker, K. and Nofsinger, J. (2010), Behavioral Finance: Investors, Corporations, and\nMarkets, John Wiley, ISBN: 9780470499115.\n4. Montier, J. (2010), Behavioural Finance, John Wiley, ISBN: 9780470844876.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 205,
+  "pdfPageEnd": 207,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

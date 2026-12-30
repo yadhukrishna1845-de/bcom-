@@ -185,7 +185,7 @@ export default function CareerFinder() {
           certifications={certifications}
           industries={browseOptions.industries}
           skills={browseOptions.skills}
-          interests={browseOptions.interests}
+          interests={[]}
           appliedFilters={browseFilters}
           onApply={setBrowseFilters}
           onClear={() => setBrowseFilters(DEFAULT_CAREER_FILTERS)}

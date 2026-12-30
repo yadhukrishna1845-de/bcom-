@@ -7,7 +7,7 @@
   "functions": {
     "api/index.js": {
       "maxDuration": 30,
-      "includeFiles": "{server/data/knowledge/**,src/data/*.json}"
+      "includeFiles": "{server/data/knowledge/**,server/data/syllabus/2024-25/**,server/data/syllabus/2026-27/**,server/data/syllabus/version_diff_report.json,src/data/*.json}"
     }
   },
   "headers": [

@@ -6,198 +6,404 @@
   "officialCourseCode": "COM1MN104",
   "normalizedCourseCode": "COM1MN104",
   "printedCourseCode": "COM1MN104",
-  "altMinorCode": null,
   "officialCourseTitle": "ESSENTIALS OF COST ACCOUNTING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "ESSENTIALS OF COST ACCOUNTING",
-    "structureCatalogTitle": "Essentials of Cost Accounting",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Essentials of Cost Accounting",
   "courseCategory": "MINOR",
-  "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "MINOR",
-  "specializationOrGroup": "Group B: PROFESSIONAL ACCOUNTING / B2: COST AND MANAGEMENT ACCOUNTING",
+  "courseCategoryLabel": "MINOR",
+  "specializationOrGroup": "B2: COST AND MANAGEMENT ACCOUNTING",
   "semester": 1,
-  "printedSemester": "I",
   "academicLevel": "100-199",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": "A basic understanding about various fundamental accounting principles, accounting equation, double-entry accounting etc.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding about various fundamental accounting principles,",
   "courseSummary": "This course intends students to engage in practical exercises, case studies, and discussions to apply cost accounting concepts to real-world scenarios. The goal is to equip students with the knowledge and skills needed to analyze, manage, and make informed decisions related to costs within an organizational context",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U An",
-      "knowledgeCategory": "C P",
-      "evaluationTools": "Instructor- created exams / Quiz Assignments Assignment"
+      "statement": "Gain comprehensive understanding techniques employed in cost   Quiz accounting.   Assignments",
+      "cognitiveLevel": "U C Instructor- of fundamental concepts and",
+      "knowledgeCategory": "created exams /",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Examination Assignment"
+      "statement": "Learner shows skill to evaluate, product or service efficiently. Examination",
+      "cognitiveLevel": "An P Assignment control and manage cost of a",
+      "knowledgeCategory": "Project",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examination Project"
+      "statement": "Build a strong foundation on cost accounting",
+      "cognitiveLevel": "An P Assignment theories and principles relating to",
+      "knowledgeCategory": "Examination",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Case study Examination"
+      "statement": "Creating an ability to communicate Examination",
+      "cognitiveLevel": "Ap P Project and present cost statement.",
+      "knowledgeCategory": "Case study",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content Hrs Marks e t",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Introduction to Cost Accounting 1 Definition, Objectives, and Scope of Cost Accounting 2 Differentiate between cost accounting and financial accounting 3 Classification of Costs-Explore the various types of costs, such as fixed costs, variable costs, direct costs, and indirect costs. 4 Methods and Techniques of Costing-job costing, process costing, and activity-based costing, along with relevant techniques. 5 Cost Centre and Cost Unit-Define cost centers and cost units and their significance in cost determination. 6 Installation of Costing System and Cost Accounting Standards-steps involved in setting up a costing system-an overview of cost accounting standards.",
+      "title": "Introduction to Cost Accounting",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Definition, Objectives, and Scope of Cost Accounting 2",
+          "hours": null,
+          "topics": [
+            "Definition",
+            "Objectives",
+            "and Scope of Cost Accounting 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Differentiate between cost accounting and financial accounting 1",
+          "hours": null,
+          "topics": [
+            "Differentiate between cost accounting and financial accounting 1"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Classification of Costs-Explore the various types of costs, such as fixed 2 costs, variable costs, direct costs, and indirect costs.",
+          "hours": null,
+          "topics": [
+            "Classification of Costs",
+            "Explore the various types of costs",
+            "such as fixed 2",
+            "costs",
+            "variable costs",
+            "direct costs",
+            "and indirect costs."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Methods and Techniques of Costing-job costing, process costing, and activity-based costing, along with relevant techniques.",
+          "hours": 2,
+          "topics": [
+            "Methods and Techniques of Costing",
+            "job costing",
+            "process costing",
+            "and",
+            "activity",
+            "based costing",
+            "along with relevant techniques."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Cost Centre and Cost Unit-Define cost centers and cost units and their significance in cost determination.",
+          "hours": 1,
+          "topics": [
+            "Cost Centre and Cost Unit",
+            "Define cost centers and cost units and their",
+            "significance in cost determination."
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Installation of Costing System and Cost Accounting Standards-steps involved in setting up a costing system-an overview of cost accounting standards.",
+          "hours": 2,
+          "topics": [
+            "Installation of Costing System and Cost Accounting Standards",
+            "steps",
+            "involved in setting up a costing system",
+            "an overview of cost accounting",
+            "standards."
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Accounting and control of material cost 7 Material Cost: Various Concepts to material costs, including procurement, storage, and usage. 8 Methods of Pricing Issue of Materials-FIFO,LIFO,Average Method, ABC analysis, VED analysis, FSN analysis, JIT system, and inventory control systems. 9 Material purchase procedure 10 Stores Management-principles of effective stores management, including layout, handling, and security. 11 Stock Level Determinations and Economic Order Quantity (EOQ)- techniques for determining optimal stock levels and EOQ model. 12 Materials Losses and Accounting Treatment-causes of material losses and learn how to account for them appropriately.",
+      "title": "I Accounting and control of material cost",
       "hours": 11,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Material Cost: Various Concepts to material costs, including procurement, 2 storage, and usage.",
+          "hours": null,
+          "topics": [
+            "Material Cost: Various Concepts to material costs",
+            "including procurement",
+            "storage",
+            "and usage."
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Methods of Pricing Issue of Materials-FIFO,LIFO,Average Method, ABC 2 analysis, VED analysis, FSN analysis, JIT system, and inventory control systems.",
+          "hours": null,
+          "topics": [
+            "Methods of Pricing Issue of Materials",
+            "FIFO",
+            "LIFO",
+            "Average Method",
+            "ABC 2",
+            "analysis",
+            "VED analysis",
+            "FSN analysis",
+            "JIT system",
+            "and inventory control",
+            "systems."
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Material purchase procedure 1",
+          "hours": null,
+          "topics": [
+            "Material purchase procedure 1"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Stores Management-principles of effective stores management, including layout, handling, and security.",
+          "hours": 2,
+          "topics": [
+            "Stores Management",
+            "principles of effective stores management",
+            "including",
+            "layout",
+            "handling",
+            "and security."
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Stock Level Determinations and Economic Order Quantity (EOQ)- techniques for determining optimal stock levels and EOQ model.",
+          "hours": 2,
+          "topics": [
+            "Stock Level Determinations and Economic Order Quantity (EOQ)",
+            "techniques for determining optimal stock levels and EOQ model."
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Materials Losses and Accounting Treatment-causes of material losses and 2 learn how to account for them appropriately.",
+          "hours": null,
+          "topics": [
+            "Materials Losses and Accounting Treatment",
+            "causes of material losses and 2",
+            "learn how to account for them appropriately."
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Accounting and Control of Labour Cost 13 Labour Cost: Timekeeping and Time Booking 14 Systems of Wage Paymen- different wage payment systems, including time-based, piece-rate, and incentive-based. 15 Incentive Plans and Idle Time- incentive schemes and strategies to minimize idle time and enhance productivity. 16 Overtime and its Accounting Treatment 17 Labour Turnover and Learning Curve",
+      "title": "II Accounting and Control of Labour Cost",
       "hours": 11,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Labour Cost: Timekeeping and Time Booking 2",
+          "hours": null,
+          "topics": [
+            "Labour Cost: Timekeeping and Time Booking 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Systems of Wage Paymen- different wage payment systems, including time-based, piece-rate, and incentive-based.",
+          "hours": 2,
+          "topics": [
+            "Systems of Wage Paymen",
+            "different wage payment systems",
+            "including",
+            "time",
+            "based",
+            "piece",
+            "rate",
+            "and incentive",
+            "based."
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Incentive Plans and Idle Time- incentive schemes and strategies to minimize idle time and enhance productivity.",
+          "hours": 2,
+          "topics": [
+            "Incentive Plans and Idle Time",
+            "incentive schemes and strategies to",
+            "minimize idle time and enhance productivity."
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Overtime and its Accounting Treatment 3",
+          "hours": null,
+          "topics": [
+            "Overtime and its Accounting Treatment 3"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Labour Turnover and Learning Curve 2",
+          "hours": null,
+          "topics": [
+            "Labour Turnover and Learning Curve 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Accounting for overheads and cost sheet 18 Overheads: Classification-Classify overhead costs based on their nature, behavior, and allocation. 19 Departmentalization, Allocation, and Apportionment 20 Absorption and Determination of Overhead Rates 21 Under/Over Absorption and Accounting Treatment 22 Cost Sheet and Unit Costing-Prepare cost sheets using unit costing methodology and understand various concepts related to cost sheets Practicum: It is recommended to conduct the following practical exercises 1 Case Studies: Present case studies based on real-world scenarios where students need to apply cost accounting principles to solve problems. 2 Group Projects: Assign group projects that involve analyzing the cost structure of a real company. 3 Industry Visits: Organize field trips to companies that have strong cost accounting practices and allow students to observe how cost accounting principles are implemented in a real-world business setting. 4 Industry-Specific Costing Projects: Assign projects that focus on cost accounting practices in specific industries 5 Excel-based Cost Analysis: Conduct spread sheet-based workshops where students use spreadsheets to perform cost analyses. 6 Role-Playing Exercises: Create role-playing scenarios where students take on the roles of cost accountants",
+      "title": "V Accounting for overheads and cost sheet",
       "hours": 13,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "Overheads: Classification-Classify overhead costs based on their nature, behavior, and allocation.",
+          "hours": 2,
+          "topics": [
+            "Overheads: Classification",
+            "Classify overhead costs based on their nature",
+            "behavior",
+            "and allocation."
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Departmentalization, Allocation, and Apportionment 2",
+          "hours": null,
+          "topics": [
+            "Departmentalization",
+            "Allocation",
+            "and Apportionment 2"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Absorption and Determination of Overhead Rates 2",
+          "hours": null,
+          "topics": [
+            "Absorption and Determination of Overhead Rates 2"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Under/Over Absorption and Accounting Treatment 2",
+          "hours": null,
+          "topics": [
+            "Under/Over Absorption and Accounting Treatment 2"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Cost Sheet and Unit Costing-Prepare cost sheets using unit costing methodology and understand various concepts related to cost sheets V Practicum: It is recommended to conduct the following 30 practical exercises",
+          "hours": 5,
+          "topics": [
+            "Cost Sheet and Unit Costing",
+            "Prepare cost sheets using unit costing",
+            "methodology and understand various concepts related to cost sheets",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Case Studies: Present case studies based on real-world scenarios where students need to apply cost accounting principles to solve problems.",
+          "hours": null,
+          "topics": [
+            "Case Studies:",
+            "Present case studies based on real",
+            "world scenarios where students need to",
+            "apply cost accounting principles to solve problems."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Group Projects: Assign group projects that involve analyzing the cost structure of a real company.",
+          "hours": null,
+          "topics": [
+            "Group Projects:",
+            "Assign group projects that involve analyzing the cost structure of a real",
+            "company."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Industry Visits: Organize field trips to companies that have strong cost accounting practices and allow students to observe how cost accounting principles are implemented in a real-world business setting.",
+          "hours": null,
+          "topics": [
+            "Industry Visits:",
+            "Organize field trips to companies that have strong cost accounting",
+            "practices and allow students to observe how cost accounting principles",
+            "are implemented in a real",
+            "world business setting."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Industry-Specific Costing Projects: Assign projects that focus on cost accounting practices in specific industries",
+          "hours": null,
+          "topics": [
+            "Industry",
+            "Specific Costing Projects:",
+            "Assign projects that focus on cost accounting practices in specific",
+            "industries"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Excel-based Cost Analysis: Conduct spread sheet-based workshops where students use spreadsheets to perform cost analyses.",
+          "hours": null,
+          "topics": [
+            "Excel",
+            "based Cost Analysis:",
+            "Conduct spread sheet",
+            "based workshops where students use spreadsheets",
+            "to perform cost analyses."
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Role-Playing Exercises: Create role-playing scenarios where students take on the roles of cost accountants",
+          "hours": null,
+          "topics": [
+            "Role",
+            "Playing Exercises:",
+            "Create role",
+            "playing scenarios where students take on the roles of cost",
+            "accountants"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content Hrs Marks e t",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Introduction to Cost Accounting 1 Definition, Objectives, and Scope of Cost Accounting 2 Differentiate between cost accounting and financial accounting 3 Classification of Costs-Explore the various types of costs, such as fixed costs, variable costs, direct costs, and indirect costs. 4 Methods and Techniques of Costing-job costing, process costing, and activity-based costing, along with relevant techniques. 5 Cost Centre and Cost Unit-Define cost centers and cost units and their significance in cost determination. 6 Installation of Costing System and Cost Accounting Standards-steps involved in setting up a costing system-an overview of cost accounting standards.",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Accounting and control of material cost 7 Material Cost: Various Concepts to material costs, including procurement, storage, and usage. 8 Methods of Pricing Issue of Materials-FIFO,LIFO,Average Method, ABC analysis, VED analysis, FSN analysis, JIT system, and inventory control systems. 9 Material purchase procedure 10 Stores Management-principles of effective stores management, including layout, handling, and security. 11 Stock Level Determinations and Economic Order Quantity (EOQ)- techniques for determining optimal stock levels and EOQ model. 12 Materials Losses and Accounting Treatment-causes of material losses and learn how to account for them appropriately.",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "Accounting and Control of Labour Cost 13 Labour Cost: Timekeeping and Time Booking 14 Systems of Wage Paymen- different wage payment systems, including time-based, piece-rate, and incentive-based. 15 Incentive Plans and Idle Time- incentive schemes and strategies to minimize idle time and enhance productivity. 16 Overtime and its Accounting Treatment 17 Labour Turnover and Learning Curve",
-        "marks": 15
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Accounting for overheads and cost sheet 18 Overheads: Classification-Classify overhead costs based on their nature, behavior, and allocation. 19 Departmentalization, Allocation, and Apportionment 20 Absorption and Determination of Overhead Rates 21 Under/Over Absorption and Accounting Treatment 22 Cost Sheet and Unit Costing-Prepare cost sheets using unit costing methodology and understand various concepts related to cost sheets Practicum: It is recommended to conduct the following practical exercises 1 Case Studies: Present case studies based on real-world scenarios where students need to apply cost accounting principles to solve problems. 2 Group Projects: Assign group projects that involve analyzing the cost structure of a real company. 3 Industry Visits: Organize field trips to companies that have strong cost accounting practices and allow students to observe how cost accounting principles are implemented in a real-world business setting. 4 Industry-Specific Costing Projects: Assign projects that focus on cost accounting practices in specific industries 5 Excel-based Cost Analysis: Conduct spread sheet-based workshops where students use spreadsheets to perform cost analyses. 6 Role-Playing Exercises: Create role-playing scenarios where students take on the roles of cost accountants",
-        "marks": 20
-      }
-    ],
-    "coEvaluationTools": [
-      "Instructor- created exams / Quiz Assignments Assignment",
-      "Project Examination Assignment",
-      "Examination Project",
-      "Case study Examination"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Jain & Narang : Cost Accounting",
-      "2. Nigam & Sharma : Cost Accounting",
-      "3. Khanna Pandey & Ahuja : Cost Accounting",
-      "4. M.L Agarwal : Cost Accounting",
-      "5. N.K. Prasad : Cost Accounting",
-      "6. S.P. lyengar: Cost Accounting",
-      "7. S.N. Maheswari : Cost Accounting"
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 238,
-    "pdfPageEnd": 241,
-    "printedPageStart": 236,
-    "printedPageEnd": 239
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Jain & Narang : Cost Accounting",
+    "Nigam & Sharma : Cost Accounting",
+    "Khanna Pandey & Ahuja : Cost Accounting",
+    "M.L Agarwal : Cost Accounting",
+    "N.K. Prasad : Cost Accounting",
+    "S.P. lyengar: Cost Accounting",
+    "S.N. Maheswari : Cost Accounting"
+  ],
+  "rawTextExcerpt": "Course Code COM1MN104\nCourse Title ESSENTIALS OF COST ACCOUNTING\nType of Course MINOR\nSemester I\nAcademic Level 100-199\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 2 75\nPre-requisites A basic understanding about various fundamental accounting principles,\naccounting equation, double-entry accounting etc.\nCourse | This course intends students to engage in practical exercises, case\nSummary | studies, and discussions to apply cost accounting concepts to real-world\nscenarios. The goal is to equip students with the knowledge and skills\nneeded to analyze, manage, and make informed decisions related to\ncosts within an organizational context\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO | Gain comprehensive understanding | U C Instructor-\n1 | of fundamental concepts and | created exams /\ntechniques employed in cost | Quiz\naccounting. | Assignments\nCO | Learner shows skill to evaluate, | An P Assignment\n2 | control and manage cost of a | Project\nproduct or service efficiently.\nExamination\nCO | Build a strong foundation on | An P Assignment\n3 | theories and principles relating to | Examination\ncost accounting\nCO | Creating an ability to communicate | Ap P Project\n4 | and present cost statement. | Case study\nExamination\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni | Content Hrs Marks\ne | t | 70\nI Introduction to Cost Accounting 10 15\n1 Definition, Objectives, and Scope of Cost Accounting 2\n2 Differentiate between cost accounting and financial accounting 1\n3 Classification of Costs-Explore the various types of costs, such as fixed 2\ncosts, variable costs, direct costs, and indirect costs.\n4 Methods and Techniques of Costing-job costing, process costing, and | 2\nactivity-based costing, along with relevant techniques.\n5 Cost Centre and Cost Unit-Define cost centers and cost units and their | 1\nsignificance in cost determination.\n6 Installation of Costing System and Cost Accounting Standards-steps | 2\ninvolved in setting up a costing system-an overview of cost accounting\nstandards.\nII Accounting and control of material cost 11 20\n7 Material Cost: Various Concepts to material costs, including procurement, 2\nstorage, and usage.\n8 Methods of Pricing Issue of Materials-FIFO,LIFO,Average Method, ABC 2\nanalysis, VED analysis, FSN analysis, JIT system, and inventory control\nsystems.\n9 Material purchase procedure 1\n10 Stores Management-principles of effective stores management, including | 2\nlayout, handling, and security.\n11 Stock Level Determinations and Economic Order Quantity (EOQ)- | 2\ntechniques for determining optimal stock levels and EOQ model.\n12 Materials Losses and Accounting Treatment-causes of material losses and 2\nlearn how to account for them appropriately.\nIII Accounting and Control of Labour Cost 11 15\n13 Labour Cost: Timekeeping and Time Booking 2\n14 Systems of Wage Paymen- different wage payment systems, including | 2\ntime-based, piece-rate, and incentive-based.\n15 Incentive Plans and Idle Time- incentive schemes and strategies to | 2\nminimize idle time and enhance productivity.\n16 Overtime and its Accounting Treatment 3\n17 Labour Turnover and Learning Curve 2\nIV Accounting for overheads and cost sheet 13 20\n18 Overheads: Classification-Classify overhead costs based on their nature, | 2\nbehavior, and allocation.\n19 Departmentalization, Allocation, and Apportionment 2\n20 Absorption and Determination of Overhead Rates 2\n21 Under/Over Absorption and Accounting Treatment 2\n22 Cost Sheet and Unit Costing-Prepare cost sheets using unit costing | 5\nmethodology and understand various concepts related to cost sheets\nV Practicum: It is recommended to conduct the following | 30\npractical exercises\n1 Case Studies:\nPresent case studies based on real-world scenarios where students need to\napply cost accounting principles to solve problems.\n2 Group Projects:\nAssign group projects that involve analyzing the cost structure of a real\ncompany.\n3 Industry Visits:\nOrganize field trips to companies that have strong cost accounting\npractices and allow students to observe how cost accounting principles\nare implemented in a real-world business setting.\n4 Industry-Specific Costing Projects:\nAssign projects that focus on cost accounting practices in specific\nindustries\n5 Excel-based Cost Analysis:\nConduct spread sheet-based workshops where students use spreadsheets\nto perform cost analyses.\n6 Role-Playing Exercises:\nCreate role-playing scenarios where students take on the roles of cost\naccountants\nReferences\n1. Jain & Narang : Cost Accounting\n2. Nigam & Sharma : Cost Accounting\n3. Khanna Pandey & Ahuja : Cost Accounting\n4. M.L Agarwal : Cost Accounting\n5. N.K. Prasad : Cost Accounting\n6. S.P. lyengar: Cost Accounting\n7. S.N. Maheswari : Cost Accounting",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 238,
+  "pdfPageEnd": 241,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

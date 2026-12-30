@@ -1,0 +1,293 @@
+{
+  "generatedAt": "2026-12-29",
+  "versionsCompared": [
+    "uoc-bcom-hons-2024-25",
+    "uoc-bcom-hons-2026-27"
+  ],
+  "counts": {
+    "2024-25": {
+      "totalRecordsExtracted": 123,
+      "taughtCourses": 120,
+      "guidelineComponents": 3,
+      "complete": 77,
+      "partial": 46,
+      "incomplete": 0,
+      "missingFromCatalogCount": 0,
+      "duplicateCourseCodesCount": 0,
+      "countsByCategory": {
+        "major": 22,
+        "major_elective": 35,
+        "minor": 40,
+        "vocational_minor": 8,
+        "sec": 7,
+        "vac": 2,
+        "mdc": 6,
+        "internship_project": 3
+      },
+      "countsBySemester": {
+        "1": 16,
+        "2": 16,
+        "3": 16,
+        "4": 4,
+        "5": 22,
+        "6": 24,
+        "7": 5,
+        "8": 20
+      },
+      "poCount": 7,
+      "psoCount": 6,
+      "onlineCoursesCount": 13,
+      "modelQuestionPapersCount": 31,
+      "appendicesCount": 9
+    },
+    "2026-27": {
+      "totalRecordsExtracted": 131,
+      "taughtCourses": 128,
+      "guidelineComponents": 3,
+      "complete": 104,
+      "partial": 27,
+      "incomplete": 0,
+      "missingFromCatalogCount": 0,
+      "duplicateCourseCodesCount": 0,
+      "countsByCategory": {
+        "major": 22,
+        "major_elective": 35,
+        "minor": 48,
+        "vocational_minor": 8,
+        "sec": 7,
+        "vac": 2,
+        "mdc": 6,
+        "internship_project": 3
+      },
+      "countsBySemester": {
+        "1": 18,
+        "2": 17,
+        "3": 19,
+        "4": 4,
+        "5": 22,
+        "6": 24,
+        "7": 5,
+        "8": 22
+      },
+      "poCount": 7,
+      "psoCount": 6,
+      "onlineCoursesCount": 13,
+      "modelQuestionPapersCount": 30,
+      "appendicesCount": 8
+    }
+  },
+  "addedIn2026": [
+    {
+      "code": "COM1MN111",
+      "title": "Foundations of Business and Management",
+      "category": "MINOR",
+      "semester": 1
+    },
+    {
+      "code": "COM2MN111",
+      "title": "Basics of Marketing",
+      "category": "MINOR",
+      "semester": 3
+    },
+    {
+      "code": "COM3MN211",
+      "title": "Essentials of Entrepreneurship",
+      "category": "MINOR",
+      "semester": 3
+    },
+    {
+      "code": "COM8MN311",
+      "title": "ORGANISATIONAL BEHAVIOUR",
+      "category": "MINOR",
+      "semester": 8
+    },
+    {
+      "code": "COM1MN112",
+      "title": "BASICS OF FINANCE",
+      "category": "MINOR",
+      "semester": 1
+    },
+    {
+      "code": "COM2MN112",
+      "title": "Fundamentals of Accounting",
+      "category": "MINOR",
+      "semester": 2
+    },
+    {
+      "code": "COM3MN212",
+      "title": "Personal Finance",
+      "category": "MINOR",
+      "semester": 3
+    },
+    {
+      "code": "COM8MN312",
+      "title": "Financial Management for Business",
+      "category": "MINOR",
+      "semester": 8
+    }
+  ],
+  "removedIn2026": [],
+  "modifiedBetweenVersionsCount": 16,
+  "modifiedBetweenVersions": [
+    {
+      "code": "COM4CJ205",
+      "title2024": "BUSINESS STATISTICS",
+      "title2026": "BUSINESS STATISTICS",
+      "modules2024": 4,
+      "modules2026": 3,
+      "titleChanged": false,
+      "modCountChanged": true,
+      "summaryChanged": true
+    },
+    {
+      "code": "COM5CJ302",
+      "title2024": "MANAGEMENT ACCOUNTING",
+      "title2026": "MANAGEMENT ACCOUNTING",
+      "modules2024": 4,
+      "modules2026": 4,
+      "titleChanged": false,
+      "modCountChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "code": "COM7CJ403",
+      "title2024": "FORENSIC ACCOUNTING",
+      "title2026": "FORENSIC ACCOUNTING",
+      "modules2024": 4,
+      "modules2026": 4,
+      "titleChanged": false,
+      "modCountChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "code": "COM8CJ408",
+      "title2024": "STRATEGIC FINANCIAL MANAGEMENT",
+      "title2026": "STRATEGICSTRATEGIC FINANCIAL MANAGEMENT",
+      "modules2024": 5,
+      "modules2026": 5,
+      "titleChanged": true,
+      "modCountChanged": false,
+      "summaryChanged": false
+    },
+    {
+      "code": "COM5EJ302",
+      "title2024": "SECURITY ANALYSIS AND PORTFOLIO MANAGEMENT",
+      "title2026": "SECURITY ANALYSIS AND PORTFOLIO",
+      "modules2024": 5,
+      "modules2026": 5,
+      "titleChanged": true,
+      "modCountChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "code": "COM6EJ301",
+      "title2024": "FINANCIAL DERIVATIVES",
+      "title2026": "FINANCIAL DERIVATIVES",
+      "modules2024": 5,
+      "modules2026": 5,
+      "titleChanged": false,
+      "modCountChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "code": "COM5EJ304",
+      "title2024": "SERVICES MARKETING IN BANKING AND INSURANCE",
+      "title2026": "SERVICES MARKETING IN BANKING AND INSURANCEINSURANCE",
+      "modules2024": 5,
+      "modules2026": 5,
+      "titleChanged": true,
+      "modCountChanged": false,
+      "summaryChanged": false
+    },
+    {
+      "code": "COM6EJ310",
+      "title2024": "Itinerary Planning and Packaging",
+      "title2026": "Itinerary Planning and Packaging",
+      "modules2024": 5,
+      "modules2026": 5,
+      "titleChanged": false,
+      "modCountChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "code": "COM8EJ401",
+      "title2024": "CONTEMPORARY HR LEADERSHIP",
+      "title2026": "CONTEMPORARY HR LEADERSHIP",
+      "modules2024": 5,
+      "modules2026": 5,
+      "titleChanged": false,
+      "modCountChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "code": "COM3MN202",
+      "title2024": "SOCIAL ENTREPRENEURSHIP",
+      "title2026": "SOCIAL ENTREPRENEURSHIP",
+      "modules2024": 2,
+      "modules2026": 2,
+      "titleChanged": false,
+      "modCountChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "code": "COM8MN303",
+      "title2024": "ADVANCED FINANCIAL MANAGEMENT",
+      "title2026": "ADVANCED FINANCIAL MANAGEMENT",
+      "modules2024": 5,
+      "modules2026": 5,
+      "titleChanged": false,
+      "modCountChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "code": "COM1MN107",
+      "title2024": "ESSENTIALS OF MARKETING",
+      "title2026": "ESSENTIALS OF MARKETING",
+      "modules2024": 1,
+      "modules2026": 4,
+      "titleChanged": false,
+      "modCountChanged": true,
+      "summaryChanged": true
+    },
+    {
+      "code": "COM3MN207",
+      "title2024": "SALES MANAGEMENT",
+      "title2026": "SALES MANAGEMENT",
+      "modules2024": 2,
+      "modules2026": 2,
+      "titleChanged": false,
+      "modCountChanged": false,
+      "summaryChanged": true
+    },
+    {
+      "code": "COM8MN308",
+      "title2024": "LOGISTICS",
+      "title2026": "LOGISTICSLOGISTICS",
+      "modules2024": 5,
+      "modules2026": 5,
+      "titleChanged": true,
+      "modCountChanged": false,
+      "summaryChanged": false
+    },
+    {
+      "code": "COM8VN301",
+      "title2024": "Emerging Trends in Tourism Business",
+      "title2026": "Emerging Trends in Tourism Business",
+      "modules2024": 5,
+      "modules2026": 3,
+      "titleChanged": false,
+      "modCountChanged": true,
+      "summaryChanged": false
+    },
+    {
+      "code": "COM8VN302",
+      "title2024": "Tourism Marketing",
+      "title2026": "Tourism Marketing",
+      "modules2024": 4,
+      "modules2026": 4,
+      "titleChanged": false,
+      "modCountChanged": false,
+      "summaryChanged": true
+    }
+  ]
+}

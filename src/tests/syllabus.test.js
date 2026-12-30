@@ -7,6 +7,7 @@ import {
   filterSyllabusEntries,
   getEvaluationPattern,
   getMinorGroupsForRevision,
+  getPathwayById,
   getRevisionById,
   getTotalCourseHours,
   getUpcomingMinorGroups,
@@ -185,4 +186,54 @@ test("Defensive guards handle missing optional modules, null arrays, and invalid
   assert.deepEqual(groupEntriesBySemester(null), []);
   assert.equal(matchesSyllabusQuery(null, "abc"), false);
   assert.equal(matchesSyllabusQuery({ code: "COM1CJ101" }, ""), true);
+});
+
+test("Programme pathway selection isolates 3-Year (6 sem), 4-Year Honours (8 sem), and Research tracks", () => {
+  const degree = getPathwayById(syllabus, "degree-3yr");
+  assert.equal(degree.credits, 133);
+  assert.deepEqual(degree.semesters, [1, 2, 3, 4, 5, 6]);
+
+  const degreeEntries = buildUnifiedSemesterEntries(syllabus, "2026-27", "degree-3yr");
+  assert.ok(degreeEntries.length > 0);
+  assert.ok(degreeEntries.every((e) => e.semester >= 1 && e.semester <= 6));
+  const exitInternship = degreeEntries.find((e) => e.code === "COM6CJ349");
+  assert.ok(exitInternship?.pathwayBadge.includes("Internship"));
+
+  const honoursEntries = buildUnifiedSemesterEntries(syllabus, "2026-27", "honours-4yr");
+  assert.ok(honoursEntries.some((e) => e.semester === 7));
+  assert.ok(honoursEntries.some((e) => e.semester === 8));
+  assert.ok(honoursEntries.some((e) => e.code === "COM8EJ401"));
+  assert.ok(
+    honoursEntries.find((e) => e.code === "COM8CJ449")?.pathwayBadge.includes("Optional")
+  );
+
+  const researchEntries = buildUnifiedSemesterEntries(syllabus, "2026-27", "honours-research-4yr");
+  assert.ok(researchEntries.some((e) => e.semester === 8));
+  assert.equal(researchEntries.some((e) => e.code === "COM8EJ401"), false);
+  const dissertation = researchEntries.find((e) => e.code === "COM8CJ449");
+  assert.equal(dissertation.displayCode, "COM8CJ499");
+  assert.equal(dissertation.isResearchCore, true);
+  assert.ok(dissertation.pathwayBadge.includes("Mandatory"));
+
+  const researchOnly = filterSyllabusEntries(researchEntries, { category: "Research" });
+  assert.ok(researchOnly.some((e) => e.code === "COM6CJ306"));
+  assert.ok(researchOnly.some((e) => e.code === "COM8CJ489"));
+  assert.ok(researchOnly.some((e) => e.displayCode === "COM8CJ499"));
+
+  // MDC / SEC / VAC category filters
+  assert.equal(filterSyllabusEntries(degreeEntries, { category: "MDC" }).length, 2);
+  assert.equal(filterSyllabusEntries(degreeEntries, { category: "SEC" }).length, 2);
+  assert.equal(filterSyllabusEntries(degreeEntries, { category: "VAC" }).length, 2);
+
+  // Tourism Management re-lettered to Group G in 2026-27 while staying Group F in 2024-25
+  const m2024 = getMinorGroupsForRevision(syllabus, "2024-25");
+  const m2026 = getMinorGroupsForRevision(syllabus, "2026-27");
+  assert.equal(
+    m2024.find((g) => g.id === "group-f-tourism-vocational").code,
+    "Group F (Vocational)"
+  );
+  assert.equal(
+    m2026.find((g) => g.id === "group-f-tourism-vocational").code,
+    "Group G (Vocational)"
+  );
 });

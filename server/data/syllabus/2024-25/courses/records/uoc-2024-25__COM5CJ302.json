@@ -6,183 +6,286 @@
   "officialCourseCode": "COM5CJ302",
   "normalizedCourseCode": "COM5CJ302",
   "printedCourseCode": "COM5CJ302",
-  "altMinorCode": null,
   "officialCourseTitle": "MANAGEMENT ACCOUNTING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "MANAGEMENT ACCOUNTING",
-    "structureCatalogTitle": "Management Accounting",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Management Accounting",
   "courseCategory": "MAJOR",
   "courseCategoryLabel": "Major",
-  "printedTypeOfCourse": "Major",
   "specializationOrGroup": null,
   "semester": 5,
-  "printedSemester": "V",
   "academicLevel": "300 – 399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": "A basic understanding about various aspects of the financial statements and the role of financial statement analysis.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding about various aspects of the financial statements",
   "courseSummary": "This course aims to equip students with the necessary skills and knowledge to apply management accounting principles in various organizational contexts. This course explores various dimensions of Management Accounting tools such as ratio analysis, funds flow statement, cash flow statement and CVP analysis.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "Develop a comprehensive understanding of the principles, concepts, and techniques of management accounting",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations / Quiz Assignment"
+      "statement": "Develop a comprehensive concepts, and techniques of   Assignment management accounting",
+      "cognitiveLevel": "U C Examinations / understanding of the principles,",
+      "knowledgeCategory": "Quiz",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "Evaluate alternatives and make recommendations based on relevant financial information.",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations/ Presentation / project"
+      "statement": "Evaluate alternatives and make relevant financial information.   project",
+      "cognitiveLevel": "E P Examinations/ recommendations based on",
+      "knowledgeCategory": "Presentation /",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "Use management accounting information to monitor and control strategic initiatives.",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project / Case study"
+      "statement": "Use management accounting control strategic initiatives.",
+      "cognitiveLevel": "Ap P Project / information to monitor and",
+      "knowledgeCategory": "Case study",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "Explore the role of management accountants in maintaining integrity and transparency",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Debate Assignment / case study"
+      "statement": "Explore the role of management An P Debate accountants in maintaining integrity and transparency   study",
+      "cognitiveLevel": "Assignment / case",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Introduction to Management Accounting 1 Concept of Management Accounting: Nature, Scope, and Functions 2 Financial Statement Analysis: Comparative Statements 3 Common Size Statements 4 Trend Analysis and its interpretation",
+      "title": "Introduction to Management Accounting",
       "hours": 8,
       "marks": 10,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Concept of Management Accounting: Nature, Scope, and Functions",
+          "hours": 2,
+          "topics": [
+            "Concept of Management Accounting: Nature",
+            "Scope",
+            "and",
+            "Functions"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Financial Statement Analysis: Comparative Statements 2",
+          "hours": null,
+          "topics": [
+            "Financial Statement Analysis: Comparative Statements 2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Common Size Statements 2",
+          "hours": null,
+          "topics": [
+            "Common Size Statements 2"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Trend Analysis and its interpretation 2",
+          "hours": null,
+          "topics": [
+            "Trend Analysis and its interpretation 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Ratio Analysis 5 Ratio Analysis: Meaning, Nature, Uses, and Limitations of Ratios 6 Detailed study of liquidity, profitability, and turnover ratios, including industry benchmarks, peer comparisons, and implications for operational efficiency 7 Analysis of solvency, leverage, and market test ratios, exploring their significance in assessing long-term financial stability, and debt management 8 Construction of Financial Statements from Ratios, Judgment of Financial Stability through Ratios",
+      "title": "I Ratio Analysis",
       "hours": 13,
       "marks": 25,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Ratio Analysis: Meaning, Nature, Uses, and Limitations of Ratios 2",
+          "hours": null,
+          "topics": [
+            "Ratio Analysis: Meaning",
+            "Nature",
+            "Uses",
+            "and Limitations of Ratios 2"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Detailed study of liquidity, profitability, and turnover ratios, including industry benchmarks, peer comparisons, and implications for operational efficiency",
+          "hours": 4,
+          "topics": [
+            "Detailed study of liquidity",
+            "profitability",
+            "and turnover ratios",
+            "including industry benchmarks",
+            "peer comparisons",
+            "and",
+            "implications for operational efficiency"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Analysis of solvency, leverage, and market test ratios, exploring their significance in assessing long-term financial stability, and debt management",
+          "hours": 3,
+          "topics": [
+            "Analysis of solvency",
+            "leverage",
+            "and market test ratios",
+            "exploring",
+            "their significance in assessing long",
+            "term financial stability",
+            "and",
+            "debt management"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Construction of Financial Statements from Ratios, Judgment of Financial Stability through Ratios",
+          "hours": 4,
+          "topics": [
+            "Construction of Financial Statements from Ratios",
+            "Judgment of",
+            "Financial Stability through Ratios"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Fund Flow and Cash Flow Analysis 9 Concept of Fund Flow Statement: Concept of Fund, Need, and Managerial Uses 10 Schedule of Changes in Working Capital, Fund from Operations 11 Preparation of Fund Flow Statements 12 Concept of Cash Flow Statement, Uses, Difference between Fund Flow and Cash Flow Statements, Preparation of CFS",
+      "title": "II Fund Flow and Cash Flow Analysis",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Concept of Fund Flow Statement: Concept of Fund, Need, and Managerial Uses",
+          "hours": 2,
+          "topics": [
+            "Concept of Fund Flow Statement: Concept of Fund",
+            "Need",
+            "and",
+            "Managerial Uses"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Schedule of Changes in Working Capital, Fund from Operations 3",
+          "hours": null,
+          "topics": [
+            "Schedule of Changes in Working Capital",
+            "Fund from Operations 3"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Preparation of Fund Flow Statements 3",
+          "hours": null,
+          "topics": [
+            "Preparation of Fund Flow Statements 3"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Concept of Cash Flow Statement, Uses, Difference between Fund Flow and Cash Flow Statements, Preparation of CFS",
+          "hours": 4,
+          "topics": [
+            "Concept of Cash Flow Statement",
+            "Uses",
+            "Difference between",
+            "Fund Flow and Cash Flow Statements",
+            "Preparation of CFS"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "CVP Analysis 13 Concept of Marginal Costing, Fixed and Variable Costs, CVP Analysis 14 Contribution, P/V Ratio 15 Break Even Analysis- Margin of Safety 16 Construction of Break Even chart 17 Decision Making: Fixation of Selling Price, Exploring New Markets, Make or Buy, Key Factor, Product Mix, Operate or Shutdown Practicum: It is recommended to conduct the following practical exercises Recommended to conduct the following: 1.Seminar / Group discussions / Assignments on practical problems Relating to the first four modules of the course. 2.Course Project 2.1 Assign a project involving the analysis of cost-volume-profit relationships 2.2 Assign projects where students compare the financial ratios of companies within the same industry and prepare report about it. 3.Conduct ratio analysis using excel software 4.Present students with business cases that require them to apply management accounting techniques to solve specific challenges and encourage students to work collaboratively to analyze the problems, develop solutions, communicate their findings effectively. Example: Assign a case where students need to estimate costs and use CVP analysis to make strategic decisions and explore scenarios like pricing, Product mix, or discontinuing a product line",
+      "title": "V CVP Analysis",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Concept of Marginal Costing, Fixed and Variable Costs, CVP Analysis",
+          "hours": 2,
+          "topics": [
+            "Concept of Marginal Costing",
+            "Fixed and Variable Costs",
+            "CVP",
+            "Analysis"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Contribution, P/V Ratio 2",
+          "hours": null,
+          "topics": [
+            "Contribution",
+            "P/V Ratio 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Break Even Analysis- Margin of Safety 2",
+          "hours": null,
+          "topics": [
+            "Break Even Analysis",
+            "Margin of Safety 2"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Construction of Break Even chart 2",
+          "hours": null,
+          "topics": [
+            "Construction of Break Even chart 2"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Decision Making: Fixation of Selling Price, Exploring New Markets, Make or Buy, Key Factor, Product Mix, Operate or Shutdown Practicum: It is recommended to conduct the following practical exercises V Recommended to conduct the following: 30 1.Seminar / Group discussions / Assignments on practical problems Relating to the first four modules of the course. 2.Course Project 2.1 Assign a project involving the analysis of cost-volume-profit relationships 2.2 Assign projects where students compare the financial ratios of companies",
+          "hours": 4,
+          "topics": [
+            "Decision Making: Fixation of Selling Price",
+            "Exploring New",
+            "Markets",
+            "Make or Buy",
+            "Key Factor",
+            "Product Mix",
+            "Operate or",
+            "Shutdown",
+            "Practicum: It is recommended to conduct the following practical exercises",
+            "V Recommended to conduct the following: 30",
+            "1.Seminar / Group discussions / Assignments on practical problems",
+            "Relating to the first four modules of the course.",
+            "2.Course Project",
+            "2.1 Assign a project involving the analysis of cost"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Introduction to Management Accounting 1 Concept of Management Accounting: Nature, Scope, and Functions 2 Financial Statement Analysis: Comparative Statements 3 Common Size Statements 4 Trend Analysis and its interpretation",
-        "marks": 10
-      },
-      {
-        "moduleNo": "II",
-        "title": "Ratio Analysis 5 Ratio Analysis: Meaning, Nature, Uses, and Limitations of Ratios 6 Detailed study of liquidity, profitability, and turnover ratios, including industry benchmarks, peer comparisons, and implications for operational efficiency 7 Analysis of solvency, leverage, and market test ratios, exploring their significance in assessing long-term financial stability, and debt management 8 Construction of Financial Statements from Ratios, Judgment of Financial Stability through Ratios",
-        "marks": 25
-      },
-      {
-        "moduleNo": "III",
-        "title": "Fund Flow and Cash Flow Analysis 9 Concept of Fund Flow Statement: Concept of Fund, Need, and Managerial Uses 10 Schedule of Changes in Working Capital, Fund from Operations 11 Preparation of Fund Flow Statements 12 Concept of Cash Flow Statement, Uses, Difference between Fund Flow and Cash Flow Statements, Preparation of CFS",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "CVP Analysis 13 Concept of Marginal Costing, Fixed and Variable Costs, CVP Analysis 14 Contribution, P/V Ratio 15 Break Even Analysis- Margin of Safety 16 Construction of Break Even chart 17 Decision Making: Fixation of Selling Price, Exploring New Markets, Make or Buy, Key Factor, Product Mix, Operate or Shutdown Practicum: It is recommended to conduct the following practical exercises Recommended to conduct the following: 1.Seminar / Group discussions / Assignments on practical problems Relating to the first four modules of the course. 2.Course Project 2.1 Assign a project involving the analysis of cost-volume-profit relationships 2.2 Assign projects where students compare the financial ratios of companies within the same industry and prepare report about it. 3.Conduct ratio analysis using excel software 4.Present students with business cases that require them to apply management accounting techniques to solve specific challenges and encourage students to work collaboratively to analyze the problems, develop solutions, communicate their findings effectively. Example: Assign a case where students need to estimate costs and use CVP analysis to make strategic decisions and explore scenarios like pricing, Product mix, or discontinuing a product line",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations / Quiz Assignment",
-      "Examinations/ Presentation / project",
-      "Project / Case study",
-      "Debate Assignment / case study"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Dr. S.N. Maheswari: Management Accounting.",
-      "2. Saxena: Management Accounting.",
-      "3. Made Gowda: Management Accounting.",
-      "4. Dr. S. N. Goyal and Manmohan: Management Accounting.",
-      "5. B.S.Raman: Management Accounting.",
-      "6. R.S.N. Pillai and Bagavathi: Management Accounting.",
-      "7. Sharma and Gupta: Management Accounting.",
-      "8. J. Batty: Management Accounting.",
-      "9. Foster: Financial Statement Analysis, Pearson Education.",
-      "10. P.N. Reddy &Appanaiah: Essentials of Management Accounting."
-    ],
-    "sectionHeading": "References :"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 78,
-    "pdfPageEnd": 81,
-    "printedPageStart": 76,
-    "printedPageEnd": 79
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Dr. S.N. Maheswari: Management Accounting.",
+    "Saxena: Management Accounting.",
+    "Made Gowda: Management Accounting.",
+    "Dr. S. N. Goyal and Manmohan: Management Accounting.",
+    "B.S.Raman: Management Accounting.",
+    "R.S.N. Pillai and Bagavathi: Management Accounting.",
+    "Sharma and Gupta: Management Accounting.",
+    "J. Batty: Management Accounting.",
+    "Foster: Financial Statement Analysis, Pearson Education.",
+    "P.N. Reddy &Appanaiah: Essentials of Management Accounting."
+  ],
+  "rawTextExcerpt": "Course Code COM5CJ302\nCourse Title MANAGEMENT ACCOUNTING\nType of Course Major\nSemester V\nAcademic Level 300 – 399\nCourse Details Credit Lecture per Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites A basic understanding about various aspects of the financial statements\nand the role of financial statement analysis.\nCourse | This course aims to equip students with the necessary skills and\nSummary | knowledge to apply management accounting principles in various\norganizational contexts. This course explores various dimensions of\nManagement Accounting tools such as ratio analysis, funds flow\nstatement, cash flow statement and CVP analysis.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO | Develop a comprehensive | U C Examinations /\n1 | understanding of the principles, | Quiz\nconcepts, and techniques of | Assignment\nmanagement accounting\nCO | Evaluate alternatives and make | E P Examinations/\n2 | recommendations based on | Presentation /\nrelevant financial information. | project\nCO | Use management accounting | Ap P Project /\n3 | information to monitor and | Case study\ncontrol strategic initiatives.\nCO | Explore the role of management An P Debate\n4 | accountants in maintaining | Assignment / case\nintegrity and transparency | study\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hours Marks\nI Introduction to Management Accounting 8 10\n1 Concept of Management Accounting: Nature, Scope, and | 2\nFunctions\n2 Financial Statement Analysis: Comparative Statements 2\n3 Common Size Statements 2\n4 Trend Analysis and its interpretation 2\nII Ratio Analysis 13 25\n5 Ratio Analysis: Meaning, Nature, Uses, and Limitations of Ratios 2\n6 Detailed study of liquidity, profitability, and turnover ratios, | 4\nincluding industry benchmarks, peer comparisons, and\nimplications for operational efficiency\n7 Analysis of solvency, leverage, and market test ratios, exploring | 3\ntheir significance in assessing long-term financial stability, and\ndebt management\n8 Construction of Financial Statements from Ratios, Judgment of | 4\nFinancial Stability through Ratios\nIII Fund Flow and Cash Flow Analysis 12 20\n9 Concept of Fund Flow Statement: Concept of Fund, Need, and | 2\nManagerial Uses\n10 Schedule of Changes in Working Capital, Fund from Operations 3\n11 Preparation of Fund Flow Statements 3\n12 Concept of Cash Flow Statement, Uses, Difference between | 4\nFund Flow and Cash Flow Statements, Preparation of CFS\nIV CVP Analysis 12 15\n13 Concept of Marginal Costing, Fixed and Variable Costs, CVP | 2\nAnalysis\n14 Contribution, P/V Ratio 2\n15 Break Even Analysis- Margin of Safety 2\n16 Construction of Break Even chart 2\n17 Decision Making: Fixation of Selling Price, Exploring New | 4\nMarkets, Make or Buy, Key Factor, Product Mix, Operate or\nShutdown\nPracticum: It is recommended to conduct the following practical exercises\nV Recommended to conduct the following: | 30\n1.Seminar / Group discussions / Assignments on practical problems\nRelating to the first four modules of the course.\n2.Course Project\n2.1 Assign a project involving the analysis of cost-volume-profit relationships\n2.2 Assign projects where students compare the financial ratios of companies\nwithin the same industry and prepare report about it.\n3.Conduct ratio analysis using excel software\n4.Present students with business cases that require them to apply management\naccounting techniques to solve specific challenges and encourage students to\nwork collaboratively to analyze the problems, develop solutions, and\ncommunicate their findings effectively.\nExample:\nAssign a case where students need to estimate costs and use CVP analysis to\nmake strategic decisions and explore scenarios like pricing,\nProduct mix, or discontinuing a product line\nReferences :\n1. Dr. S.N. Maheswari: Management Accounting.\n2. Saxena: Management Accounting.\n3. Made Gowda: Management Accounting.\n4. Dr. S. N. Goyal and Manmohan: Management Accounting.\n5. B.S.Raman: Management Accounting.\n6. R.S.N. Pillai and Bagavathi: Management Accounting.\n7. Sharma and Gupta: Management Accounting.\n8. J. Batty: Management Accounting.\n9. Foster: Financial Statement Analysis, Pearson Education.\n10. P.N. Reddy &Appanaiah: Essentials of Management Accounting.",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 78,
+  "pdfPageEnd": 81,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

@@ -1,0 +1,223 @@
+{
+  "id": "uoc-2026-27__COM8MN310",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8MN310",
+  "normalizedCourseCode": "COM8MN310",
+  "printedCourseCode": "COM8MN310",
+  "officialCourseTitle": "BUSINESS INTELLIGENCE AND DATA VISUALIZATION",
+  "catalogTitle": "Business Intelligence and Data Visualization",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "E2: BUSINESS INFORMATION SYSTEM",
+  "semester": 8,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Basic understanding of various concepts of business analytics",
+  "courseSummary": "This course provides a basic understanding of business intelligence concepts and techniques, and platforms for data visualization and analysis",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "principles, processes, and U Assignment/Seminar/External technologies involved in Examinations business intelligence Develop skills for effective",
+      "cognitiveLevel": "C",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "data visualizations using ApAp P Examinations/Project various techniques and tools",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "I Trends in data Visualization",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Trends in Data Visualization—Storytelling",
+          "hours": null,
+          "topics": [
+            "Trends in Data Visualization",
+            "Storytelling"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Trends in Data Visualization—Interactive Graphics - Visualization Designers",
+          "hours": null,
+          "topics": [
+            "Trends in Data Visualization",
+            "Interactive Graphics",
+            "Visualization Designers"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Uses of Data Visualization",
+          "hours": null,
+          "topics": [
+            "Uses of Data Visualization"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Visualization Process",
+          "hours": null,
+          "topics": [
+            "Visualization Process"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "II Types of Data",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Different types of data - Quantitative (numeric) -Discrete – Continuous – Qualitative (categoric)",
+          "hours": null,
+          "topics": [
+            "Different types of data",
+            "Quantitative (numeric)",
+            "Discrete",
+            "Continuous",
+            "Qualitative (categoric)"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Ordinal -Categorical-scale",
+          "hours": null,
+          "topics": [
+            "Ordinal",
+            "Categorical",
+            "scale"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Data relationships -Ranking -Deviation- Correlation- Partial and total relationships",
+          "hours": null,
+          "topics": [
+            "Data relationships",
+            "Ranking",
+            "Deviation",
+            "Correlation",
+            "Partial and total",
+            "relationships"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Nominal comparisons -Series over time",
+          "hours": null,
+          "topics": [
+            "Nominal comparisons",
+            "Series over time"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "V Storytelling for social and market communication",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "17",
+          "content": "Stories that use data to communicate insights",
+          "hours": null,
+          "topics": [
+            "Stories that use data to communicate insights"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Simple sequences for telling a story",
+          "hours": null,
+          "topics": [
+            "Simple sequences for telling a story"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Influencing people’s emotions by telling a story (drawing in their attention)",
+          "hours": null,
+          "topics": [
+            "Influencing people’s emotions by telling a story (drawing in their attention)"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Persuading them through benefits that cover specific needs (benefits/engagement)",
+          "hours": null,
+          "topics": [
+            "Persuading them through benefits that cover specific needs",
+            "(benefits/engagement)"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Moving on to concrete steps (call to action)",
+          "hours": null,
+          "topics": [
+            "Moving on to concrete steps (call to action)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module (Practical Exercises) 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Assignment on the practical implications of data visualization.",
+          "hours": null,
+          "topics": [
+            "Assignment on the practical implications of data visualization."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Prepare a script for story telling including the various sequences of a story telling process",
+          "hours": null,
+          "topics": [
+            "Prepare a script for story telling including the various sequences of a story",
+            "telling process"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1 Excel Dashboards & Reports for Dummies, 2nd Edition by Michael Alexander - ISBN: 978-1118842423",
+    "Microsoft Data Analytics for Dummies by Jared Decker, Brian Henry, Rob Sickorez - ISBN: 978-1119696360 3.Tableau for Dummies by Molly Monsey, Paul Sochan - ISBN: 978- 1119134831 4.Data Visualization For Dummies by Mico Yuk, Stephanie Diamond - ISBN: 978-1118502921 5.Excel Data Analysis: Your visual blueprint for creating and analyzing data, charts, and PivotTables, 3rd Edition by Denise Etheridge - ISBN: 978- 1118036235 6.Storytelling with Data: A Data Visualization Guide for Business Professionals by Cole Nussbaumer Knaflic - ISBN: 978-1119002253 F1: BUSINESS STUDIES"
+  ],
+  "rawTextExcerpt": "Course Code COM8MN310\nCourse Title BUSINESS INTELLIGENCE AND DATA VISUALIZATION\nType of Course Minor\nSemester VIII\nAcademic | 300-399\nLevel\nLectureLecture | Tutorial | Practical\nCredit Total HoursTotal Hours\nCourse Details per weekper week per week per week\n4 44 - - 6060\nPre-requisites Basic understanding of various concepts of business analytics\nCourse | This course provides a basic understanding of business intelligence concepts\nSummary | and techniques, and platforms for data visualization and analysis\nCourse Outcome (CO):\nCognitiveCognitive Knowledge\nCO CO Statement Evaluation Tools usedTools used\nLevel*Level* | Category#\nGain a comprehensive\nInternal Examinations/Review\nunderstanding of the\nQuestions/Quizzes/\nCO1 principles, processes, and U | C\nAssignment/Seminar/External\ntechnologies involved in\nExaminations\nbusiness intelligence\nDevelop skills for effective\nCO2 data visualizations using ApAp P Examinations/Project\nvarious techniques and tools\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive\nKnowledge (M)\nModuleUnit content | Hours marks\nIntroduction\nI 12 15\nMeaning of data visualization- The data visualization processMeaning of data visualization\nFiltering & processing-\nTranslation & visual representation\nPerception & interpretation\nImportance of data visualization in reports and statements\nkey aspects of reports and statements\nMeaning of business intelligence-concepts and features\nImportance of BI\nII Trends in data Visualization 11 20\n9 Trends in Data Visualization—Storytelling\n10 Trends in Data Visualization—Interactive Graphics - Visualization Designers\n11 Uses of Data Visualization\n12 Visualization Process\nIII Types of Data 13 20\n13 Different types of data - Quantitative (numeric) -Discrete – Continuous –\nQualitative (categoric)\n14 Ordinal -Categorical-scale\n15 Data relationships -Ranking -Deviation- Correlation- Partial and total\nrelationships\n16 Nominal comparisons -Series over time\nIV Storytelling for social and market communication 12 15\n17 Stories that use data to communicate insights\n18 Simple sequences for telling a story\n19 Influencing people’s emotions by telling a story (drawing in their attention)\n21 Persuading them through benefits that cover specific needs\n(benefits/engagement)\n21 Moving on to concrete steps (call to action)\nV Open Ended Module (Practical Exercises) 12\n1 Assignment on the practical implications of data visualization.\n2 Prepare a script for story telling including the various sequences of a story\ntelling process\nReferences\n1 Excel Dashboards & Reports for Dummies, 2nd Edition by Michael\nAlexander - ISBN: 978-1118842423\n2. Microsoft Data Analytics for Dummies by Jared Decker, Brian Henry, Rob\nSickorez - ISBN: 978-1119696360\n3.Tableau for Dummies by Molly Monsey, Paul Sochan - ISBN: 978-\n1119134831\n4.Data Visualization For Dummies by Mico Yuk, Stephanie Diamond - ISBN:\n978-1118502921\n5.Excel Data Analysis: Your visual blueprint for creating and analyzing data,\ncharts, and PivotTables, 3rd Edition by Denise Etheridge - ISBN: 978-\n1118036235\n6.Storytelling with Data: A Data Visualization Guide for Business Professionals\nby Cole Nussbaumer Knaflic - ISBN: 978-1119002253\nF1: BUSINESS STUDIES",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 311,
+  "pdfPageEnd": 314,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

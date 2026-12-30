@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "uoc-2026-27__COM5FS112-1",
+    "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+    "versionLabel": "2026-27",
+    "recordType": "taught_course",
+    "officialCourseCode": "COM5FS112(1)",
+    "normalizedCourseCode": "COM5FS112",
+    "printedCourseCode": "COM5FS112(1)",
+    "officialCourseTitle": "ADVANCED SPREADSHEET APPLICATIONS IN",
+    "catalogTitle": "Advanced Spreadsheet Applications in Business",
+    "courseCategory": "SEC",
+    "courseCategoryLabel": "SEC",
+    "specializationOrGroup": null,
+    "semester": 5,
+    "academicLevel": "100-199",
+    "credits": 3,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "prerequisites": "Basic knowledge of business concepts and elementary",
+    "courseSummary": "is theory-oriented and enables students to understand, apply, and interpret spreadsheet concepts and basic business decision- making.",
+    "courseOutcomes": [
+      {
+        "coCode": "CO1",
+        "statement": "U C spreadsheet applications used in assignments business. Apply simple spreadsheet formulas Examinations",
+        "cognitiveLevel": "exams/practical",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO2",
+        "statement": "and basic functions for performing Ap P Assignment business calculations. Prepare and analyse basic business statements such as sales reports,   Practical Assignment /",
+        "cognitiveLevel": null,
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO3",
+        "statement": "budgets, and simple financial Ap P calculations using spreadsheet   Skills concepts. Interpret spreadsheet outputs,   Projects",
+        "cognitiveLevel": "Observation of Practical",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO4",
+        "statement": "Ap P charts, and business data to support simple decision-making.",
+        "cognitiveLevel": null,
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      }
+    ],
+    "modules": [
+      {
+        "moduleNo": "I",
+        "title": "ntroduction to Spreadsheet",
+        "hours": 8,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Meaning and Importance of Spreadsheets- Meaning and features- 2 Applications in business and commerce- Advantages and limitations Structure of Spreadsheet- Workbook and worksheet- Rows, columns and 2 cells- Cell address Types of Data and Data Entry- Text, numbers and dates- Entering and 2 editing data- Importance of accuracy Basic Formula Concept- Meaning of formula- Arithmetic operations- 2 Writing simple formulas",
+            "hours": null,
+            "topics": [
+              "Meaning and Importance of Spreadsheets",
+              "Meaning and features",
+              "Applications in business and commerce",
+              "Advantages and limitations",
+              "Structure of Spreadsheet",
+              "Workbook and worksheet",
+              "Rows",
+              "columns and 2",
+              "cells",
+              "Cell address",
+              "Types of Data and Data Entry",
+              "Text",
+              "numbers and dates",
+              "Entering and 2"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "II",
+        "title": "Functions and Formatting",
+        "hours": 10,
+        "marks": 13,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "5",
+            "content": "Basic Functions- SUM – AVERAGE – COUNT - MAX and MIN 3 Cell Referencing- Relative reference (basic idea) - Absolute reference 2 (basic idea only) - Difference between them.",
+            "hours": null,
+            "topics": [
+              "Basic Functions",
+              "SUM",
+              "AVERAGE",
+              "COUNT",
+              "MAX and MIN 3",
+              "Cell Referencing",
+              "Relative reference (basic idea)",
+              "Absolute reference 2",
+              "(basic idea only)",
+              "Difference between them."
+            ]
+          },
+          {
+            "unitNo": "7",
+            "content": "Logical Function- Meaning of IF function- Simple IF applications 3 Formatting and Presentation- Number format- Currency format- 2 Percentage format- Importance of presentation in business reports",
+            "hours": null,
+            "topics": [
+              "Logical Function",
+              "Meaning of IF function",
+              "Simple IF applications 3",
+              "Formatting and Presentation",
+              "Number format",
+              "Currency format",
+              "Percentage format",
+              "Importance of presentation in business reports"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "III",
+        "title": "Spreadsheet Applications in Business",
+        "hours": 10,
+        "marks": 13,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Preparation of Sales Statement- Total sales calculation- Profit calculation- 2 Profit percentage",
+            "hours": null,
+            "topics": [
+              "Preparation of Sales Statement",
+              "Total sales calculation",
+              "Profit calculation",
+              "Profit percentage"
+            ]
+          },
+          {
+            "unitNo": "10",
+            "content": "Expense Statement and Balance- Total expenses- Net balance 2 Budget Preparation- Meaning of budget- Simple monthly budget- 3 Comparison of budget and actual Basic Ratio and Percentage Calculation- Profit ratio- Current ratio- 3 Interpretation of results",
+            "hours": null,
+            "topics": [
+              "Expense Statement and Balance",
+              "Total expenses",
+              "Net balance 2",
+              "Budget Preparation",
+              "Meaning of budget",
+              "Simple monthly budget",
+              "Comparison of budget and actual",
+              "Basic Ratio and Percentage Calculation",
+              "Profit ratio",
+              "Current ratio",
+              "Interpretation of results"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Data Analysis and Interpretation",
+        "hours": 8,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Sorting and Filtering (Conceptual Understanding)- Meaning and purpose- 13 2 Business applications- Introduction to Charts- Meaning and importance- Types: Bar, Line, Pie- 14 2 Interpretation of charts- Common Spreadsheet Errors- Formula errors- Data entry errors- 15 2 Importance of verification Role of Spreadsheets in Business Decision-Making -Use in Accounting- 16 2 Use in Marketing- Use in HR- Limitations of spreadsheets",
+            "hours": null,
+            "topics": [
+              "Sorting and Filtering (Conceptual Understanding)",
+              "Meaning and purpose",
+              "13 2",
+              "Business applications",
+              "Introduction to Charts",
+              "Meaning and importance",
+              "Types: Bar",
+              "Line",
+              "Pie",
+              "14 2",
+              "Interpretation of charts",
+              "Common Spreadsheet Errors",
+              "Formula errors",
+              "Data entry errors"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "V",
+        "title": "Open Ended Module 9",
+        "hours": 9,
+        "marks": null,
+        "isOpenEnded": true,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Spreadsheet for Small Business Management -Maintaining daily sales records - Stock tracking concept",
+            "hours": null,
+            "topics": [
+              "Spreadsheet for Small Business Management",
+              "Maintaining daily sales records",
+              "Stock tracking concept"
+            ]
+          },
+          {
+            "unitNo": "2",
+            "content": "Spreadsheet in Personal Finance - Household budget - Savings planning",
+            "hours": null,
+            "topics": [
+              "Spreadsheet in Personal Finance",
+              "Household budget",
+              "Savings planning"
+            ]
+          },
+          {
+            "unitNo": "3",
+            "content": "Spreadsheet and Digital Literacy- Importance in modern workplaces - Career relevance",
+            "hours": null,
+            "topics": [
+              "Spreadsheet and Digital Literacy",
+              "Importance in modern workplaces",
+              "Career",
+              "relevance"
+            ]
+          },
+          {
+            "unitNo": "4",
+            "content": "Case-Based Discussion - Simple business scenarios - Interpretation and decision-making",
+            "hours": null,
+            "topics": [
+              "Case",
+              "Based Discussion",
+              "Simple business scenarios",
+              "Interpretation and",
+              "decision",
+              "making"
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      "Alexander, M., &Kusleika, R. (2019). Excel 2019 Bible. Wiley.",
+      "Frye, C. (2018). Microsoft Excel 2019 step by step. Microsoft Press.",
+      "Walkenbach, J. (2015). Excel 2016 Bible. Wiley.",
+      "Winston, W. L. (2016). Microsoft Excel 2016 data analysis and business modeling. Microsoft Press.",
+      "Poole, L., & Frye, C. (2016). Microsoft Excel 2016 for dummies. Wiley."
+    ],
+    "rawTextExcerpt": "Course Code COM5FS112 (1)\nADVANCED SPREADSHEET APPLICATIONS IN\nCourse Title\nBUSINESS\nType of Course SEC\nSemester V\nAcademic Level 100-199\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n3 3 45\nPre-requisites Basic knowledge of business concepts and elementary\ncomputer skills such as using a keyboard and mouse are\nsufficient; no prior knowledge of spreadsheets is required.\nThis course introduces the fundamentals of spreadsheet\napplications for business, focusing on basic data entry, formula\nwriting, simple functions, budgeting, and report preparation. It\nCourse Summary\nis theory-oriented and enables students to understand, apply,\nand interpret spreadsheet concepts and basic business decision-\nmaking.\nCourse Outcome (CO):\nCognitive Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category\nExplain the basic concepts,\nInstructor created\nstructure, and components of\nCO1 | U C | exams/practical\nspreadsheet applications used in\nassignments\nbusiness.\nApply simple spreadsheet formulas\nExaminations\nCO2 | and basic functions for performing Ap P\nAssignment\nbusiness calculations.\nPrepare and analyse basic business\nstatements such as sales reports, | Practical Assignment /\nCO3 | budgets, and simple financial Ap P | Observation of Practical\ncalculations using spreadsheet | Skills\nconcepts.\nInterpret spreadsheet outputs, | Projects\nCO4 | Ap P\ncharts, and business data to support\nsimple decision-making.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive\nKnowledge (M)\nMod Unit Content Hrs Marks\nule | 50\nIntroduction to Spreadsheet 8 12\nMeaning and Importance of Spreadsheets- Meaning and features- | 2\nApplications in business and commerce- Advantages and limitations\nStructure of Spreadsheet- Workbook and worksheet- Rows, columns and | 2\nI | cells- Cell address\nTypes of Data and Data Entry- Text, numbers and dates- Entering and | 2\nediting data- Importance of accuracy\nBasic Formula Concept- Meaning of formula- Arithmetic operations- | 2\nWriting simple formulas\nFunctions and Formatting 10 13\n5 Basic Functions- SUM – AVERAGE – COUNT - MAX and MIN 3\nCell Referencing- Relative reference (basic idea) - Absolute reference | 2\nII | (basic idea only) - Difference between them.\n7 Logical Function- Meaning of IF function- Simple IF applications 3\nFormatting and Presentation- Number format- Currency format- | 2\nPercentage format- Importance of presentation in business reports\nSpreadsheet Applications in Business 10 13\nPreparation of Sales Statement- Total sales calculation- Profit calculation- | 2\nProfit percentage\n10 Expense Statement and Balance- Total expenses- Net balance 2\nIII\nBudget Preparation- Meaning of budget- Simple monthly budget- | 3\nComparison of budget and actual\nBasic Ratio and Percentage Calculation- Profit ratio- Current ratio- | 3\nInterpretation of results\nData Analysis and Interpretation 8 12\nSorting and Filtering (Conceptual Understanding)- Meaning and purpose-\n13 | 2\nBusiness applications-\nIntroduction to Charts- Meaning and importance- Types: Bar, Line, Pie-\n14 | 2\nIV | Interpretation of charts-\nCommon Spreadsheet Errors- Formula errors- Data entry errors-\n15 | 2\nImportance of verification\nRole of Spreadsheets in Business Decision-Making -Use in Accounting-\n16 | 2\nUse in Marketing- Use in HR- Limitations of spreadsheets\nOpen Ended Module 9\n1. Spreadsheet for Small Business Management -Maintaining daily sales records -\nStock tracking concept\n2. Spreadsheet in Personal Finance - Household budget - Savings planning\n3. Spreadsheet and Digital Literacy- Importance in modern workplaces - Career\nV\nrelevance\n4. Case-Based Discussion - Simple business scenarios - Interpretation and\ndecision-making\nReferences\n1. Alexander, M., &Kusleika, R. (2019). Excel 2019 Bible. Wiley.\n2. Frye, C. (2018). Microsoft Excel 2019 step by step. Microsoft Press.\n3. Walkenbach, J. (2015). Excel 2016 Bible. Wiley.\n4. Winston, W. L. (2016). Microsoft Excel 2016 data analysis and business modeling.\nMicrosoft Press.\n5. Poole, L., & Frye, C. (2016). Microsoft Excel 2016 for dummies. Wiley.",
+    "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+    "pdfPageStart": 357,
+    "pdfPageEnd": 359,
+    "status": "complete",
+    "needsManualReview": false,
+    "reviewFlags": []
+  },
+  {
+    "id": "uoc-2026-27__COM5FS112-2",
+    "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+    "versionLabel": "2026-27",
+    "recordType": "taught_course",
+    "officialCourseCode": "COM5FS112(2)",
+    "normalizedCourseCode": "COM5FS112",
+    "printedCourseCode": "COM5FS112(2)",
+    "officialCourseTitle": "ACCOUNTING SOFTWARE APPLICATIONS",
+    "catalogTitle": "Accounting Software Applications",
+    "courseCategory": "SEC",
+    "courseCategoryLabel": "SEC",
+    "specializationOrGroup": null,
+    "semester": 5,
+    "academicLevel": null,
+    "credits": 3,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "prerequisites": "A fundamental understanding of accounting principles, concepts, and",
+    "courseSummary": null,
+    "courseOutcomes": [
+      {
+        "coCode": "CO1",
+        "statement": "Develop a thorough comprehension of the principles, concepts, and   created exams / practices of computerized   Quiz accounting systems.   Assignment",
+        "cognitiveLevel": "Ap P Instructor-",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO2",
+        "statement": "Acquire skills in accurately entering financial data into the accounting   Practical software.   assignment",
+        "cognitiveLevel": "Ap P Examinations",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO3",
+        "statement": "Acquire the skills to generate various financial reports, including   An P   assignment balance sheets, income statements,",
+        "cognitiveLevel": "examinations /",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO4",
+        "statement": "Develop the ability to analyze financial data and extract   An P   Assignment meaningful insights using advanced   Project features and tools available in accounting software.",
+        "cognitiveLevel": "Practical",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      }
+    ],
+    "modules": [
+      {
+        "moduleNo": "I",
+        "title": "Introduction to Accounting Software",
+        "hours": 9,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Basics of accounting software applications -difference between manual and computerised accounting system",
+            "hours": 3,
+            "topics": [
+              "Basics of accounting software applications",
+              "difference between",
+              "manual and computerised accounting system"
+            ]
+          },
+          {
+            "unitNo": "2",
+            "content": "Overview of various software packages for accounting- factors affecting selection of suitable accounting software",
+            "hours": 3,
+            "topics": [
+              "Overview of various software packages for accounting",
+              "factors",
+              "affecting selection of suitable accounting software"
+            ]
+          },
+          {
+            "unitNo": "3",
+            "content": "Procurement and installation of computerised accounting software 3",
+            "hours": null,
+            "topics": [
+              "Procurement and installation of computerised accounting software 3"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "II",
+        "title": "I Company Creation and Accounting Masters",
+        "hours": 12,
+        "marks": 14,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "4",
+            "content": "Creation of Company- steps-selecting a company-closing a company- 3 alter -delete a company –Accounts Groups-Predefined Groups– Ledgers",
+            "hours": null,
+            "topics": [
+              "Creation of Company",
+              "steps",
+              "selecting a company",
+              "closing a company",
+              "alter",
+              "delete a company",
+              "Accounts Groups",
+              "Predefined Groups",
+              "Ledgers"
+            ]
+          },
+          {
+            "unitNo": "5",
+            "content": "Create-alter- delete, voucher types – short cut keys- Voucher Entry- display - alter – delete – Features",
+            "hours": 3,
+            "topics": [
+              "Create",
+              "alter",
+              "delete",
+              "voucher types",
+              "short cut keys",
+              "Voucher Entry",
+              "display",
+              "Features"
+            ]
+          },
+          {
+            "unitNo": "6",
+            "content": "Accounting Features- Inventory Features-Configuration menu-- 2",
+            "hours": null,
+            "topics": [
+              "Accounting Features",
+              "Inventory Features",
+              "Configuration menu"
+            ]
+          },
+          {
+            "unitNo": "7",
+            "content": "Day Book – Cash and Bank Books-Rectification of Errors- altering the transactions- Bank Reconciliation Statement",
+            "hours": 2,
+            "topics": [
+              "Day Book",
+              "Cash and Bank Books",
+              "Rectification of Errors",
+              "altering the transactions",
+              "Bank Reconciliation Statement"
+            ]
+          },
+          {
+            "unitNo": "8",
+            "content": "Pay roll Processing 2",
+            "hours": null,
+            "topics": [
+              "Pay roll Processing 2"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "III",
+        "title": "II Accounts with Inventory",
+        "hours": 7,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "9",
+            "content": "Creation of Stock Groups – display-alter-delete-Stock categories – 4 creation - Stock items- create-display-alter-delete",
+            "hours": null,
+            "topics": [
+              "Creation of Stock Groups",
+              "display",
+              "alter",
+              "delete",
+              "Stock categories",
+              "creation",
+              "Stock items",
+              "create"
+            ]
+          },
+          {
+            "unitNo": "10",
+            "content": "Godowns - Units of Measure - Inventory Vouchers-Display of inventory reports & statements.",
+            "hours": 3,
+            "topics": [
+              "Godowns",
+              "Units of Measure",
+              "Inventory Vouchers",
+              "Display of",
+              "inventory reports & statements."
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "IV",
+        "title": "V Report Generation",
+        "hours": 8,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "11",
+            "content": "Cash Book, ledger accounts, Trial Balance, Profit and Loss Account, Balance Sheet",
+            "hours": 2,
+            "topics": [
+              "Cash Book",
+              "ledger accounts",
+              "Trial Balance",
+              "Profit and Loss Account",
+              "Balance Sheet"
+            ]
+          },
+          {
+            "unitNo": "12",
+            "content": "Ratio analysis and Cash Flow Statement; exporting reports in pdf and 2 excel formats.",
+            "hours": null,
+            "topics": [
+              "Ratio analysis and Cash Flow Statement",
+              "exporting reports in pdf and 2",
+              "excel formats."
+            ]
+          },
+          {
+            "unitNo": "13",
+            "content": "Accounting for Goods and Service Tax 2",
+            "hours": null,
+            "topics": [
+              "Accounting for Goods and Service Tax 2"
+            ]
+          },
+          {
+            "unitNo": "14",
+            "content": "Budgeting and forecasting using accounting software 2 V OPEN ENDED 9 Recommendations",
+            "hours": null,
+            "topics": [
+              "Budgeting and forecasting using accounting software 2",
+              "V OPEN ENDED 9",
+              "Recommendations"
+            ]
+          },
+          {
+            "unitNo": "1",
+            "content": "Assign accounting tasks and projects that require students to use accounting software. Examples include setting up company accounts, entering transactions, reconciling accounts, preparing financial statements, and analyzing financial data.",
+            "hours": null,
+            "topics": [
+              "Assign accounting tasks and projects that require students to use",
+              "accounting software. Examples include setting up company accounts",
+              "entering transactions",
+              "reconciling accounts",
+              "preparing financial",
+              "statements",
+              "and analyzing financial data."
+            ]
+          },
+          {
+            "unitNo": "2",
+            "content": "Design practical exercises that focus on specific features or functions of the accounting software",
+            "hours": null,
+            "topics": [
+              "Design practical exercises that focus on specific features or functions",
+              "of the accounting software"
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      "1.Robert, L. Hurt, Accounting Information Systems: Basic Concepts and Current Issues, McGraw Hill. 2.Sah, R. K. Concept Building Approach to Financial Accounting (2019th ed.). Cengage Learning India Pvt. Ltd. 3.Sehgal, Ashok & Deepak Sehgal. Fundamentals of Financial Accounting, Taxmann. 4.Tally ERP 9 Training Guide – 4 th Edition. Ashok K Nadhani. Publisher: BPB Publications.",
+      "Mastering Tally: Dinesh Maidasani, Firewal Media",
+      "Implementing Tally ERP 9: A.K Nadhani and K.K Nadhani, BPB publications",
+      "Manuals of Respective Accounting packages"
+    ],
+    "rawTextExcerpt": "Course Code COM5FS112 (2)\nCourse Title ACCOUNTING SOFTWARE APPLICATIONS\nType of Course SEC\nSemester V\nAcademic\nLevel\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n3 3 - 45\nPre-requisites A fundamental understanding of accounting principles, concepts, and\nterminology is crucial. Familiarity with concepts like debits, credits,\nassets, liabilities, and equity provides a strong foundation.\nCourse | This covers a range of topics aimed at providing students with the\nSummary | knowledge and skills needed to effectively use accounting software for\nfinancial management.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO1 Develop a thorough comprehension | Ap P Instructor-\nof the principles, concepts, and | created exams /\npractices of computerized | Quiz\naccounting systems. | Assignment\nC02 Acquire skills in accurately entering | Ap P Examinations\nfinancial data into the accounting | Practical\nsoftware. | assignment\nCO3 Acquire the skills to generate | examinations /\nvarious financial reports, including | An P | assignment\nbalance sheets, income statements,\nCO4 Develop the ability to analyze | Practical\nfinancial data and extract | An P | Assignment\nmeaningful insights using advanced | Project\nfeatures and tools available in\naccounting software.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Introduction to Accounting Software 9 12\n1 Basics of accounting software applications -difference between | 3\nmanual and computerised accounting system\n2 Overview of various software packages for accounting- factors | 3\naffecting selection of suitable accounting software\n3 Procurement and installation of computerised accounting software 3\nII Company Creation and Accounting Masters 12 14\n4 Creation of Company- steps-selecting a company-closing a company- 3\nalter -delete a company –Accounts Groups-Predefined Groups–\nLedgers\n5 Create-alter- delete, voucher types – short cut keys- Voucher Entry- | 3\ndisplay - alter – delete – Features\n6 Accounting Features- Inventory Features-Configuration menu-- 2\n7 Day Book – Cash and Bank Books-Rectification of Errors- | 2\naltering the transactions- Bank Reconciliation Statement\n8 Pay roll Processing 2\nIII Accounts with Inventory 7 12\n9 Creation of Stock Groups – display-alter-delete-Stock categories – 4\ncreation - Stock items-\ncreate-display-alter-delete\n10 Godowns - Units of Measure - Inventory Vouchers-Display of | 3\ninventory reports & statements.\nIV Report Generation 8 12\n11 Cash Book, ledger accounts, Trial Balance, Profit and Loss Account, | 2\nBalance Sheet\n12 Ratio analysis and Cash Flow Statement; exporting reports in pdf and 2\nexcel formats.\n13 Accounting for Goods and Service Tax 2\n14 Budgeting and forecasting using accounting software 2\nV OPEN ENDED | 9\nRecommendations\n1. Assign accounting tasks and projects that require students to use\naccounting software. Examples include setting up company accounts,\nentering transactions, reconciling accounts, preparing financial\nstatements, and analyzing financial data.\n2. Design practical exercises that focus on specific features or functions\nof the accounting software\nReference books:\n1.Robert, L. Hurt, Accounting Information Systems: Basic Concepts\nand Current Issues, McGraw Hill.\n2.Sah, R. K. Concept Building Approach to Financial Accounting\n(2019th ed.). Cengage Learning India Pvt. Ltd.\n3.Sehgal, Ashok & Deepak Sehgal. Fundamentals of Financial\nAccounting, Taxmann.\n4.Tally ERP 9 Training Guide – 4 th Edition. Ashok K Nadhani.\nPublisher: BPB Publications.\n5. Mastering Tally: Dinesh Maidasani, Firewal Media\n6. Implementing Tally ERP 9: A.K Nadhani and K.K Nadhani, BPB\npublications\n7. Manuals of Respective Accounting packages",
+    "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+    "pdfPageStart": 359,
+    "pdfPageEnd": 361,
+    "status": "complete",
+    "needsManualReview": false,
+    "reviewFlags": []
+  },
+  {
+    "id": "uoc-2026-27__COM5FS112-3",
+    "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+    "versionLabel": "2026-27",
+    "recordType": "taught_course",
+    "officialCourseCode": "COM5FS112(3)",
+    "normalizedCourseCode": "COM5FS112",
+    "printedCourseCode": "COM5FS112(3)",
+    "officialCourseTitle": "BASICS OF PYTHON FOR FINANCE",
+    "catalogTitle": "Basics of Phython for Finance",
+    "courseCategory": "SEC",
+    "courseCategoryLabel": "SEC",
+    "specializationOrGroup": null,
+    "semester": 5,
+    "academicLevel": null,
+    "credits": 3,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "prerequisites": "Understanding of basic spreadsheet functions and familiarity with data",
+    "courseSummary": "This course explores application of spreadsheet functions, formulas, Pivot Tables and Pivot Charts, Macros and Automation, Data visualization techniques and Efficient data entry techniques.",
+    "courseOutcomes": [
+      {
+        "coCode": "CO1",
+        "statement": "Understand the basics of Python programming   exams/practical assignments language",
+        "cognitiveLevel": "U C Instructor created",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO2",
+        "statement": "Apply suitable programming constructs   Quiz and built in data   Project structures to solve a problem",
+        "cognitiveLevel": "Ap P Instructor-created exams /",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO3",
+        "statement": "Understand the principles and   Observation of Practical techniques of Python   Skills programming for   Examinations finance applications",
+        "cognitiveLevel": "C P Practical Assignment /",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO4",
+        "statement": "Apply financial models and formulae using   assignment/Examinations python",
+        "cognitiveLevel": "Ap P Practical",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      }
+    ],
+    "modules": [
+      {
+        "moduleNo": "I",
+        "title": "ntroduction to Python Programming",
+        "hours": 16,
+        "marks": 14,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Introduction to computer programing language, low level and high levellanguages,algorithm, flowchart,syntax rules, exceptions and debugging, Assembler, Compilers-Interpreters.",
+            "hours": 1,
+            "topics": [
+              "Introduction to computer programing language",
+              "low level and high",
+              "levellanguages",
+              "algorithm",
+              "flowchart",
+              "syntax rules",
+              "exceptions and",
+              "debugging",
+              "Assembler",
+              "Compilers",
+              "Interpreters."
+            ]
+          },
+          {
+            "unitNo": "2",
+            "content": "History and salient features of python, Python IDEs and Code Editors installation of python, Python virtual machine(PVM), Byte code, working of a python code, code portability and platform independence",
+            "hours": 1,
+            "topics": [
+              "History and salient features of python",
+              "Python IDEs and Code Editors",
+              "installation of python",
+              "Python virtual machine(PVM)",
+              "Byte code",
+              "working of a python code",
+              "code portability and platform independence"
+            ]
+          },
+          {
+            "unitNo": "3",
+            "content": "Interactive mode and calculator mode, variables, flag variable, statically typed vs dynamically typed variables Python keywords, indentation and block of code, writing and execution of simple python programs. Input and output statements, type conversions(implicit and explicit type conversion), data type checking, Python comments",
+            "hours": 2,
+            "topics": [
+              "Interactive mode and calculator mode",
+              "variables",
+              "flag variable",
+              "statically typed vs dynamically typed variables Python keywords",
+              "indentation and block of code",
+              "writing and execution of simple python",
+              "programs. Input and output statements",
+              "type conversions(implicit and",
+              "explicit type conversion)",
+              "data type checking",
+              "Python comments"
+            ]
+          },
+          {
+            "unitNo": "4",
+            "content": "Operators and Precedence: Arithmetic operators, Relational operators, Logical operators, Assignment operator, Membership operator, Expressions and Statements , formatted output",
+            "hours": 2,
+            "topics": [
+              "Operators and Precedence: Arithmetic operators",
+              "Relational operators",
+              "Logical operators",
+              "Assignment operator",
+              "Membership operator",
+              "Expressions and Statements",
+              "formatted output"
+            ]
+          },
+          {
+            "unitNo": "5",
+            "content": "Function definition, built-in functions and user defined functions, Function argument, range function, print vs return statement",
+            "hours": 3,
+            "topics": [
+              "Function definition",
+              "built",
+              "in functions and user defined functions",
+              "Function argument",
+              "range function",
+              "print vs return statement"
+            ]
+          },
+          {
+            "unitNo": "6",
+            "content": "Data types in Python: Numeric (Integer, complex number, float),Sequence (Strings, list, tuple), Set, Dictionary Boolean, Binary Types.",
+            "hours": 1,
+            "topics": [
+              "Data types in Python: Numeric (Integer",
+              "complex number",
+              "float)",
+              "Sequence (Strings",
+              "list",
+              "tuple)",
+              "Set",
+              "Dictionary Boolean",
+              "Binary",
+              "Types."
+            ]
+          },
+          {
+            "unitNo": "7",
+            "content": "Functions/operations associated with data structures, String(slicing, indexing, concatenation), List(append, remove, insert, count, sort, index, reverse, pop, slice, min& max, clear concatenate, copy), Set (add, remove, intersection, union, in, not in, difference, symmetric difference)",
+            "hours": 1,
+            "topics": [
+              "Functions/operations associated with data structures",
+              "String(slicing",
+              "indexing",
+              "concatenation)",
+              "List(append",
+              "remove",
+              "insert",
+              "count",
+              "sort",
+              "index",
+              "reverse",
+              "pop",
+              "slice",
+              "min& max"
+            ]
+          },
+          {
+            "unitNo": "8",
+            "content": "Python modules and packages, file handling/instructions in python, reading and writing to a file, pickle module",
+            "hours": 2,
+            "topics": [
+              "Python modules and packages",
+              "file handling/instructions in python",
+              "reading and writing to a file",
+              "pickle module"
+            ]
+          },
+          {
+            "unitNo": "9",
+            "content": "Object-oriented Programming (OOPs) approach in Python: Basic concepts",
+            "hours": 3,
+            "topics": [
+              "Object",
+              "oriented Programming (OOPs) approach in Python: Basic",
+              "concepts"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "II",
+        "title": "I Flow Control in Python",
+        "hours": 5,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Concept of flow control statements in python, sequential construct 1",
+            "hours": null,
+            "topics": [
+              "Concept of flow control statements in python",
+              "sequential construct 1"
+            ]
+          },
+          {
+            "unitNo": "2",
+            "content": "Selective construct (simple if..else, nested if, ladder if,) 1",
+            "hours": null,
+            "topics": [
+              "Selective construct (simple if..else",
+              "nested if",
+              "ladder if",
+              ") 1"
+            ]
+          },
+          {
+            "unitNo": "3",
+            "content": "Iteration construct (for loop and while loop) 2",
+            "hours": null,
+            "topics": [
+              "Iteration construct (for loop and while loop) 2"
+            ]
+          },
+          {
+            "unitNo": "4",
+            "content": "Loop control statements (break, continue and pass) 1",
+            "hours": null,
+            "topics": [
+              "Loop control statements (break",
+              "continue and pass) 1"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "III",
+        "title": "II Data visualization in Python",
+        "hours": 7,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Numpy library, arrays, array creation functions, Numpy array attributes, indexing and slicing of array, printing ofarray, array modification instructions",
+            "hours": 2,
+            "topics": [
+              "Numpy library",
+              "arrays",
+              "array creation functions",
+              "Numpy array",
+              "attributes",
+              "indexing and slicing of array",
+              "printing ofarray",
+              "array",
+              "modification instructions"
+            ]
+          },
+          {
+            "unitNo": "2",
+            "content": "Installation of plotting libraries, Data visualization using matplotlib module, graph plotting functions, bar chart, pie chart, histogram",
+            "hours": 1,
+            "topics": [
+              "Installation of plotting libraries",
+              "Data visualization using matplotlib",
+              "module",
+              "graph plotting functions",
+              "bar chart",
+              "pie chart",
+              "histogram"
+            ]
+          },
+          {
+            "unitNo": "3",
+            "content": "Analyzing Data Using Pandas, Pandas Data Frame 2",
+            "hours": null,
+            "topics": [
+              "Analyzing Data Using Pandas",
+              "Pandas Data Frame 2"
+            ]
+          },
+          {
+            "unitNo": "4",
+            "content": "Statistical graphics using seaborn 2",
+            "hours": null,
+            "topics": [
+              "Statistical graphics using seaborn 2"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "IV",
+        "title": "V Python for financial data analysis",
+        "hours": 8,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Calculating and Comparing Rates of Return in Python: Calculating a Security’s Rate of Return in Python, Simple Returns and Logarithmic Returns, Calculating a Portfolio of Securities' Rate of Return in Python",
+            "hours": 2,
+            "topics": [
+              "Calculating and Comparing Rates of Return in Python: Calculating a",
+              "Security’s Rate of Return in Python",
+              "Simple Returns and Logarithmic",
+              "Returns",
+              "Calculating a Portfolio of Securities' Rate of Return in Python"
+            ]
+          },
+          {
+            "unitNo": "2",
+            "content": "Measuring Investment Risk in Python: Calculating Covariance and Correlation, , Calculating Portfolio Risk, Understanding Systematic vs. Idiosyncratic risk, Calculating Diversifiable and Non-Diversifiable Risk of a Portfolio",
+            "hours": 2,
+            "topics": [
+              "Measuring Investment Risk in Python: Calculating Covariance and",
+              "Correlation",
+              "Calculating Portfolio Risk",
+              "Understanding Systematic",
+              "vs. Idiosyncratic risk",
+              "Calculating Diversifiable and Non",
+              "Diversifiable",
+              "Risk of a Portfolio"
+            ]
+          },
+          {
+            "unitNo": "3",
+            "content": "Using regressions for Financial Analysis in Python: The fundamentals of simple Regression Analysis, running a Regression in Python, Computing Alpha, Beta, and R Squared in Python",
+            "hours": 2,
+            "topics": [
+              "Using regressions for Financial Analysis in Python: The fundamentals",
+              "of simple Regression Analysis",
+              "running a Regression in Python",
+              "Computing Alpha",
+              "Beta",
+              "and R Squared in Python"
+            ]
+          },
+          {
+            "unitNo": "4",
+            "content": "Capital Asset Pricing Model (CAPM) in Python: Understanding and Calculating a Security's Beta, The CAPM formula, Calculating the Expected Return of a Stock (CAPM) in Python, Introduction to Sharpe ratio, Obtaining the Sharpe Ratio in Python, Measuring Alpha",
+            "hours": 2,
+            "topics": [
+              "Capital Asset Pricing Model (CAPM) in Python: Understanding and",
+              "Calculating a Security's Beta",
+              "The CAPM formula",
+              "Calculating the",
+              "Expected Return of a Stock (CAPM) in Python",
+              "Introduction to Sharpe",
+              "ratio",
+              "Obtaining the Sharpe Ratio in Python",
+              "Measuring Alpha"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "V",
+        "title": "Open Ended Module 09",
+        "hours": 9,
+        "marks": null,
+        "isOpenEnded": true,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": " Create a Python calculator capable of performing arithmetic operations like addition, subtraction, multiplication, and division. Achieve this by integrating functions and employing flow control statements. Start the development process by establishing functions for fundamental operations  Create a Hangman Game using Python in which participants attempt to guess a secret word by proposing letters. The game persists until the player accurately uncovers the entire word or exhausts their allotted attempts",
+            "hours": null,
+            "topics": [
+              " Create a Python calculator capable of performing arithmetic",
+              "operations like addition",
+              "subtraction",
+              "multiplication",
+              "and",
+              "division. Achieve this by integrating functions and employing",
+              "flow control statements. Start the development process by",
+              "establishing functions for fundamental operations",
+              " Create a Hangman Game using Python in which participants",
+              "attempt to guess a secret word by proposing letters. The game",
+              "persists until the player accurately uncovers the entire word or",
+              "exhausts their allotted attempts"
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [],
+    "rawTextExcerpt": "Course Code COM5FS112 (3)\nCourse Title BASICS OF PYTHON FOR FINANCE\nType of Course SEC\nSemester V\nAcademic\nLevel\nCourse Details Credit Lecture per Tutorial | Practical | Total Hours\nweek | per week | per week\n3 3 45\nPre-requisites Understanding of basic spreadsheet functions and familiarity with data\nentry, basic formulas, and common features in spreadsheet software.\nBasic knowledge of business concepts is recommended but not\nmandatory.\nCourse | This course explores application of spreadsheet functions, formulas,\nSummary | Pivot Tables and Pivot Charts, Macros and Automation, Data\nvisualization techniques and Efficient data entry techniques.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Understand the basics of | U C Instructor created\nPython programming | exams/practical assignments\nlanguage\nCO2 Apply suitable | Ap P Instructor-created exams /\nprogramming constructs | Quiz\nand built in data | Project\nstructures to solve a\nproblem\nCO3 Understand the | C P Practical Assignment /\nprinciples and | Observation of Practical\ntechniques of Python | Skills\nprogramming for | Examinations\nfinance applications\nCO4 Apply financial models | Ap P Practical\nand formulae using | assignment/Examinations\npython\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nIntroduction to Python Programming 16 14\n1 Introduction to computer programing language, low level and high | 1\nlevellanguages,algorithm, flowchart,syntax rules, exceptions and\ndebugging, Assembler, Compilers-Interpreters.\n2 History and salient features of python, Python IDEs and Code Editors | 1\ninstallation of python, Python virtual machine(PVM), Byte code,\nworking of a python code, code portability and platform independence\n3 Interactive mode and calculator mode, variables, flag variable, | 2\nstatically typed vs dynamically typed variables Python keywords,\nindentation and block of code, writing and execution of simple python\nprograms. Input and output statements, type conversions(implicit and\nexplicit type conversion), data type checking, Python comments\n4 Operators and Precedence: Arithmetic operators, Relational operators, | 2\nLogical operators, Assignment operator, Membership operator,\nExpressions and Statements , formatted output\nI\n5 Function definition, built-in functions and user defined functions, | 3\nFunction argument, range function, print vs return statement\n6 Data types in Python: Numeric (Integer, complex number, | 1\nfloat),Sequence (Strings, list, tuple), Set, Dictionary Boolean, Binary\nTypes.\n7 Functions/operations associated with data structures, String(slicing, | 1\nindexing, concatenation), List(append, remove, insert, count, sort,\nindex, reverse, pop, slice, min& max, clear concatenate, copy), Set\n(add, remove, intersection, union, in, not in, difference, symmetric\ndifference)\n8 Python modules and packages, file handling/instructions in python, | 2\nreading and writing to a file, pickle module\n9 Object-oriented Programming (OOPs) approach in Python: Basic | 3\nconcepts\nII Flow Control in Python 05 12\n1 Concept of flow control statements in python, sequential construct 1\n2 Selective construct (simple if..else, nested if, ladder if,) 1\n3 Iteration construct (for loop and while loop) 2\n4 Loop control statements (break, continue and pass) 1\nIII Data visualization in Python 07 12\n1 Numpy library, arrays, array creation functions, Numpy array | 2\nattributes, indexing and slicing of array, printing ofarray, array\nmodification instructions\n2 Installation of plotting libraries, Data visualization using matplotlib | 1\nmodule, graph plotting functions, bar chart, pie chart, histogram\n3 Analyzing Data Using Pandas, Pandas Data Frame 2\n4 Statistical graphics using seaborn 2\nIV Python for financial data analysis 08 12\n1 Calculating and Comparing Rates of Return in Python: Calculating a | 2\nSecurity’s Rate of Return in Python, Simple Returns and Logarithmic\nReturns, Calculating a Portfolio of Securities' Rate of Return in Python\n2 Measuring Investment Risk in Python: Calculating Covariance and | 2\nCorrelation, , Calculating Portfolio Risk, Understanding Systematic\nvs. Idiosyncratic risk, Calculating Diversifiable and Non-Diversifiable\nRisk of a Portfolio\n3 Using regressions for Financial Analysis in Python: The fundamentals | 2\nof simple Regression Analysis, running a Regression in Python,\nComputing Alpha, Beta, and R Squared in Python\n4 Capital Asset Pricing Model (CAPM) in Python: Understanding and | 2\nCalculating a Security's Beta, The CAPM formula, Calculating the\nExpected Return of a Stock (CAPM) in Python, Introduction to Sharpe\nratio, Obtaining the Sharpe Ratio in Python, Measuring Alpha\nV Open Ended Module 09\n Create a Python calculator capable of performing arithmetic\noperations like addition, subtraction, multiplication, and\ndivision. Achieve this by integrating functions and employing\nflow control statements. Start the development process by\nestablishing functions for fundamental operations\n Create a Hangman Game using Python in which participants\nattempt to guess a secret word by proposing letters. The game\npersists until the player accurately uncovers the entire word or\nexhausts their allotted attempts\n Generate a graphical representation of item sales in a shop\nusing Python, employing the matplotlib library.\n Create a Python code for managing bank account details in\nPython, applying object-oriented programming principles. The\ncode should include methods for depositing money,\nwithdrawing funds, and checking the account balance\n Obtain stock data for top companies per industry/sector/\n(NIFTY 50/BSE SESNSEX Companies) for multiple years in\nPython\n Calculate stock returns for top companies per industry/sector/\n(NIFTY 50/BSE SESNSEX Companies) for multiple years in\nPython\n Calculate the",
+    "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+    "pdfPageStart": 361,
+    "pdfPageEnd": 364,
+    "status": "partial",
+    "needsManualReview": false,
+    "reviewFlags": []
+  },
+  {
+    "id": "uoc-2026-27__COM6FS113-1",
+    "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+    "versionLabel": "2026-27",
+    "recordType": "taught_course",
+    "officialCourseCode": "COM6FS113(1)",
+    "normalizedCourseCode": "COM6FS113",
+    "printedCourseCode": "COM6FS113(1)",
+    "officialCourseTitle": "STOCK MARKET INVESTMENT AND TRADING",
+    "catalogTitle": "Stock Market Investment and Trading",
+    "courseCategory": "SEC",
+    "courseCategoryLabel": "SEC",
+    "specializationOrGroup": null,
+    "semester": 6,
+    "academicLevel": "100-199",
+    "credits": 3,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "prerequisites": "Basic knowledge of commerce and elementary awareness of",
+    "courseSummary": "management. It is designed for beginners and enables students to understand, analyse, and evaluate simple investment decisions.",
+    "courseOutcomes": [
+      {
+        "coCode": "CO1",
+        "statement": "structure, and functioning of the securities market in India.   assignments Describe the process of investing Examinations",
+        "cognitiveLevel": "U C",
+        "knowledgeCategory": "exams/practical",
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO2",
+        "statement": "and trading in the primary and U P Assignment secondary markets. Analyse basic stock market Practical Assignment / information using simple",
+        "cognitiveLevel": null,
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO3",
+        "statement": "Ap P fundamental and technical Skills concepts. Evaluate investment decisions by Projects",
+        "cognitiveLevel": "Observation of Practical",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO4",
+        "statement": "considering risk, diversification, and regulatory aspects.",
+        "cognitiveLevel": "Ap P",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      }
+    ],
+    "modules": [
+      {
+        "moduleNo": "I",
+        "title": "Basics of Investment and Securities Market",
+        "hours": 9,
+        "marks": 13,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Investment Concepts - Meaning of investment, speculation and gambling- 2 Investment vs trading - Objectives of investment Introduction to Securities Market - Meaning and importance - Role in 2 economic development Structure of Indian Securities Market - Primary market and secondary 2 market - Role of stock exchanges - Role of SEBI and investor protection Participants in the Market - Investors and traders - Brokers and 3 depositories - Overview of Demat system",
+            "hours": null,
+            "topics": [
+              "Investment Concepts",
+              "Meaning of investment",
+              "speculation and gambling",
+              "Investment vs trading",
+              "Objectives of investment",
+              "Introduction to Securities Market",
+              "Meaning and importance",
+              "Role in 2",
+              "economic development",
+              "Structure of Indian Securities Market",
+              "Primary market and secondary 2",
+              "market",
+              "Role of stock exchanges",
+              "Role of SEBI and investor protection"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "II",
+        "title": "I Participation in Stock Market",
+        "hours": 8,
+        "marks": 11,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Pre-requisites for Investing - Bank account - Demat account - Trading 2 account - KYC and Nomination Primary Market Operations - IPO – meaning and types - Pricing of IPO - 2 Allotment and listing Secondary Market Trading - Buying and selling shares - Market order and 2 limit order - Settlement process (basic idea) Charges and Taxation- Brokerage - Transaction charges - Introduction to 2 taxation on equity",
+            "hours": null,
+            "topics": [
+              "Pre",
+              "requisites for Investing",
+              "Bank account",
+              "Demat account",
+              "Trading 2",
+              "account",
+              "KYC and Nomination",
+              "Primary Market Operations",
+              "IPO",
+              "meaning and types",
+              "Pricing of IPO",
+              "Allotment and listing",
+              "Secondary Market Trading",
+              "Buying and selling shares"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "III",
+        "title": "Basics of Stock Analysis",
+        "hours": 10,
+        "marks": 13,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Introduction to Fundamental Analysis - Meaning and purpose - EIC 2 approach (conceptual) Company-Level Analysis - Business model - Sales and profit growth - 3 Basic financial indicators (EPS, P/E – conceptual) Introduction to Technical Analysis - Meaning and purpose - Basic charts 3 (Line and Candlestick) - Trend and support/resistance Dividend and Investment - Dividend concept - Long-term vs short-term 2 investment",
+            "hours": null,
+            "topics": [
+              "Introduction to Fundamental Analysis",
+              "Meaning and purpose",
+              "EIC 2",
+              "approach (conceptual)",
+              "Company",
+              "Level Analysis",
+              "Business model",
+              "Sales and profit growth",
+              "Basic financial indicators (EPS",
+              "P/E",
+              "conceptual)",
+              "Introduction to Technical Analysis",
+              "Basic charts 3",
+              "(Line and Candlestick)"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "IV",
+        "title": "Risk, Portfolio and Derivative Awareness",
+        "hours": 9,
+        "marks": 13,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Risk in Stock Market - Market risk and company risk - Importance of 13 2 informed decisions Portfolio and Diversification - Meaning of portfolio - Benefits of 14 2 diversification - Portfolio revision Introduction to Derivatives - Meaning of futures and options - Difference 15 3 between cash and derivative market - Margin and leverage (basic idea) Ethical and Regulatory Aspects - Insider trading - Role of SEBI and 16 2 SCORES",
+            "hours": null,
+            "topics": [
+              "Risk in Stock Market",
+              "Market risk and company risk",
+              "Importance of",
+              "13 2",
+              "informed decisions",
+              "Portfolio and Diversification",
+              "Meaning of portfolio",
+              "Benefits of",
+              "14 2",
+              "diversification",
+              "Portfolio revision",
+              "Introduction to Derivatives",
+              "Meaning of futures and options",
+              "Difference"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "V",
+        "title": "Open Ended Module 9",
+        "hours": 9,
+        "marks": null,
+        "isOpenEnded": true,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Reading and Interpreting Market News - Economic indicators - Company announcements",
+            "hours": null,
+            "topics": [
+              "Reading and Interpreting Market News",
+              "Economic indicators",
+              "Company",
+              "announcements"
+            ]
+          },
+          {
+            "unitNo": "2",
+            "content": "Case-Based Discussion in Share Selection - Simple company evaluation - Decision-making exercise",
+            "hours": null,
+            "topics": [
+              "Case",
+              "Based Discussion in Share Selection",
+              "Simple company evaluation",
+              "Decision",
+              "making exercise"
+            ]
+          },
+          {
+            "unitNo": "3",
+            "content": "Overview of Online Trading Platforms - Features and precautions",
+            "hours": null,
+            "topics": [
+              "Overview of Online Trading Platforms",
+              "Features and precautions"
+            ]
+          },
+          {
+            "unitNo": "4",
+            "content": "Trends in Indian Stock Market - Growth of retail investors -Increasing participation in derivatives",
+            "hours": null,
+            "topics": [
+              "Trends in Indian Stock Market",
+              "Growth of retail investors",
+              "Increasing",
+              "participation in derivatives"
+            ]
+          },
+          {
+            "unitNo": "5",
+            "content": "Demonstration of fundamental analysis by using screener applications",
+            "hours": null,
+            "topics": [
+              "Demonstration of fundamental analysis by using screener",
+              "applications"
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      "Agrawal, O. P. (2021). Stock market operations. Himalaya Publishing House.",
+      "Chandra, P. (2017). Investment analysis and portfolio management (5th ed.). McGraw Hill Education.",
+      "Graham, B., & Dodd, D. L. (2008). Security analysis (6th ed.). McGraw Hill.",
+      "Mishra, S., & Puri, V. K. (2020). Indian financial system. Himalaya Publishing House.",
+      "NSE Academy. (2019). Stock market basics. National Stock Exchange of India."
+    ],
+    "rawTextExcerpt": "Course Code COM6FS113 (1)\nCourse Title STOCK MARKET INVESTMENT AND TRADING\nType of Course SEC\nVI\nSemester\nAcademic Level 100-199\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n3 3 45\nPre-requisites Basic knowledge of commerce and elementary awareness of\nfinancial terms is desirable. No prior knowledge of stock\nmarket investment or trading is required.\nThis course introduces students to the fundamentals of stock\nmarket investment and trading, covering market structure,\ninvestment processes, basic stock analysis, and risk\nCourse Summary\nmanagement. It is designed for beginners and enables students\nto understand, analyse, and evaluate simple investment\ndecisions.\nCourse Outcome (CO):\nCognitive Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category\nExplain the basic concepts, | Instructor created\nCO1 | structure, and functioning of the | U C | exams/practical\nsecurities market in India. | assignments\nDescribe the process of investing\nExaminations\nCO2 | and trading in the primary and U P\nAssignment\nsecondary markets.\nAnalyse basic stock market\nPractical Assignment /\ninformation using simple\nCO3 | Ap P | Observation of Practical\nfundamental and technical\nSkills\nconcepts.\nEvaluate investment decisions by\nProjects\nCO4 | considering risk, diversification, | Ap P\nand regulatory aspects.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive\nKnowledge (M)\nMod Unit Content Hrs Marks\nule | 50\nBasics of Investment and Securities Market 9 13\nInvestment Concepts - Meaning of investment, speculation and gambling- | 2\nInvestment vs trading - Objectives of investment\nIntroduction to Securities Market - Meaning and importance - Role in | 2\nI | economic development\nStructure of Indian Securities Market - Primary market and secondary | 2\nmarket - Role of stock exchanges - Role of SEBI and investor protection\nParticipants in the Market - Investors and traders - Brokers and | 3\ndepositories - Overview of Demat system\nII Participation in Stock Market 8 11\nPre-requisites for Investing - Bank account - Demat account - Trading | 2\naccount - KYC and Nomination\nPrimary Market Operations - IPO – meaning and types - Pricing of IPO - | 2\nAllotment and listing\nSecondary Market Trading - Buying and selling shares - Market order and | 2\nlimit order - Settlement process (basic idea)\nCharges and Taxation- Brokerage - Transaction charges - Introduction to | 2\ntaxation on equity\nBasics of Stock Analysis 10 13\nIntroduction to Fundamental Analysis - Meaning and purpose - EIC | 2\napproach (conceptual)\nCompany-Level Analysis - Business model - Sales and profit growth - | 3\nIII | Basic financial indicators (EPS, P/E – conceptual)\nIntroduction to Technical Analysis - Meaning and purpose - Basic charts | 3\n(Line and Candlestick) - Trend and support/resistance\nDividend and Investment - Dividend concept - Long-term vs short-term | 2\ninvestment\nRisk, Portfolio and Derivative Awareness 9 13\nRisk in Stock Market - Market risk and company risk - Importance of\n13 | 2\ninformed decisions\nPortfolio and Diversification - Meaning of portfolio - Benefits of\n14 | 2\nIV | diversification - Portfolio revision\nIntroduction to Derivatives - Meaning of futures and options - Difference\n15 | 3\nbetween cash and derivative market - Margin and leverage (basic idea)\nEthical and Regulatory Aspects - Insider trading - Role of SEBI and\n16 | 2\nSCORES\nOpen Ended Module 9\n1. Reading and Interpreting Market News - Economic indicators - Company\nannouncements\n2. Case-Based Discussion in Share Selection - Simple company evaluation -\nDecision-making exercise\n3. Overview of Online Trading Platforms - Features and precautions\nV\n4. Trends in Indian Stock Market - Growth of retail investors -Increasing\nparticipation in derivatives\n5. Demonstration of fundamental analysis by using screener\napplications\nReferences\n1. Agrawal, O. P. (2021). Stock market operations. Himalaya Publishing House.\n2. Chandra, P. (2017). Investment analysis and portfolio management (5th ed.). McGraw\nHill Education.\n3. Graham, B., & Dodd, D. L. (2008). Security analysis (6th ed.). McGraw Hill.\n4. Mishra, S., & Puri, V. K. (2020). Indian financial system. Himalaya Publishing\nHouse.\n5. NSE Academy. (2019). Stock market basics. National Stock Exchange of India.",
+    "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+    "pdfPageStart": 364,
+    "pdfPageEnd": 367,
+    "status": "complete",
+    "needsManualReview": false,
+    "reviewFlags": []
+  },
+  {
+    "id": "uoc-2026-27__COM6FS113-2",
+    "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+    "versionLabel": "2026-27",
+    "recordType": "taught_course",
+    "officialCourseCode": "COM6FS113(2)",
+    "normalizedCourseCode": "COM6FS113",
+    "printedCourseCode": "COM6FS113(2)",
+    "officialCourseTitle": "E-FILING OF TAX RETURNS",
+    "catalogTitle": "E-filing of Tax Returns",
+    "courseCategory": "SEC",
+    "courseCategoryLabel": "SEC",
+    "specializationOrGroup": null,
+    "semester": 6,
+    "academicLevel": null,
+    "credits": 3,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "prerequisites": "A basic understanding of the direct and indirect taxes, tax rates,",
+    "courseSummary": "This course helps students to engage in practical exercises to reinforce their understanding of e-filing concepts and procedures. Familiarizing learners with e-filing, including their features, interface, and functionalities. CO CO Statement | Cognitive | Knowledge | Evaluation Level* | Category# | Tools used CO1 Demonstrates aa thoroughthorough | Ap P Instructor-Instructor understanding ofof thethe e-filinge | created exams / process,process, includingincluding thethe stepssteps | QuizQuiz involved,involved, thethe requiredrequired | AssignmentAssignment documentation, and the submission methods CO2 Demonstrates the ability to | Ap P Instructor- accurately enter financial | created exams / information into tax preparation | assignment software and report income, | Project deductions, and credits in compliance with tax regulations CO3 Acquire skills to ensure the | Ap P Practical accuracy and integrity of data | Assignment / entered into electronic tax forms, | discussion minimizing errors and discrepancies in tax filings. CO4 Gain proficiency in using | Ap P Project electronic filing systems provided | Assignment by tax authorities, including navigating interfaces, entering data, and submitting tax returns securely online. * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive Knowledge (M)",
+    "courseOutcomes": [],
+    "modules": [
+      {
+        "moduleNo": "I",
+        "title": "Taxation Mechanism",
+        "hours": 8,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Direct and Indirect Tax 1",
+            "hours": null,
+            "topics": [
+              "Direct and Indirect Tax 1"
+            ]
+          },
+          {
+            "unitNo": "2",
+            "content": "Basic concepts of direct taxation 1",
+            "hours": null,
+            "topics": [
+              "Basic concepts of direct taxation 1"
+            ]
+          },
+          {
+            "unitNo": "3",
+            "content": "Types of Assessee 1",
+            "hours": null,
+            "topics": [
+              "Types of Assessee 1"
+            ]
+          },
+          {
+            "unitNo": "4",
+            "content": "Income Tax under different heads, Deductions available from Gross",
+            "hours": 1,
+            "topics": [
+              "Income Tax under different heads",
+              "Deductions available from Gross"
+            ]
+          },
+          {
+            "unitNo": "5",
+            "content": "Basics of Computation of total income and tax liability 1",
+            "hours": null,
+            "topics": [
+              "Basics of Computation of total income and tax liability 1"
+            ]
+          },
+          {
+            "unitNo": "6",
+            "content": "Types of Assessments 1",
+            "hours": null,
+            "topics": [
+              "Types of Assessments 1"
+            ]
+          },
+          {
+            "unitNo": "7",
+            "content": "Application for PAN Card -Due date of filing return 2",
+            "hours": null,
+            "topics": [
+              "Application for PAN Card",
+              "Due date of filing return 2"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "II",
+        "title": "I Income Tax E-Filing",
+        "hours": 8,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "6",
+            "content": "Meaning of E-Filing- Difference between E-Filing and manual filing of returns – Benefits and limitations of E- filing",
+            "hours": 2,
+            "topics": [
+              "Meaning of E",
+              "Filing",
+              "Difference between E",
+              "Filing and manual filing",
+              "of returns",
+              "Benefits and limitations of E",
+              "filing"
+            ]
+          },
+          {
+            "unitNo": "7",
+            "content": "Income Tax Registration- PAN- Types of E- Filing –Faceless",
+            "hours": 1,
+            "topics": [
+              "Income Tax Registration",
+              "PAN",
+              "Types of E",
+              "Filing",
+              "Faceless"
+            ]
+          },
+          {
+            "unitNo": "8",
+            "content": "Types of returns – DS ( Digital Signature)-AIS ,TIS- Introduction to TDS – 26AS",
+            "hours": 1,
+            "topics": [
+              "Types of returns",
+              "DS ( Digital Signature)",
+              "AIS",
+              "TIS",
+              "Introduction to",
+              "TDS",
+              "26AS"
+            ]
+          },
+          {
+            "unitNo": "9",
+            "content": "Provisions relating to Advance Payment of Tax 1",
+            "hours": null,
+            "topics": [
+              "Provisions relating to Advance Payment of Tax 1"
+            ]
+          },
+          {
+            "unitNo": "10",
+            "content": "Schedule of deposit of TDS – Schedule for submission of TDS returns 1",
+            "hours": null,
+            "topics": [
+              "Schedule of deposit of TDS",
+              "Schedule for submission of TDS returns 1"
+            ]
+          },
+          {
+            "unitNo": "11",
+            "content": "Prescribed forms for filing TDS returns-ITR Filing 1",
+            "hours": null,
+            "topics": [
+              "Prescribed forms for filing TDS returns",
+              "ITR Filing 1"
+            ]
+          },
+          {
+            "unitNo": "12",
+            "content": "Online Tax Payment- E-Verification. 1",
+            "hours": null,
+            "topics": [
+              "Online Tax Payment",
+              "Verification. 1"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "III",
+        "title": "GST Law and Return",
+        "hours": 10,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "13",
+            "content": "GST Registration 1",
+            "hours": null,
+            "topics": [
+              "GST Registration 1"
+            ]
+          },
+          {
+            "unitNo": "14",
+            "content": "Output tax liability of CGST, SGST, UTGST, IGST- GSTR 1,GSTR 3B, Filing",
+            "hours": 1,
+            "topics": [
+              "Output tax liability of CGST",
+              "SGST",
+              "UTGST",
+              "IGST",
+              "GSTR 1",
+              "GSTR",
+              "Filing"
+            ]
+          },
+          {
+            "unitNo": "15",
+            "content": "HSN summary preparation 1",
+            "hours": null,
+            "topics": [
+              "HSN summary preparation 1"
+            ]
+          },
+          {
+            "unitNo": "16",
+            "content": "Different rates of GST-HSN Code 2",
+            "hours": null,
+            "topics": [
+              "Different rates of GST",
+              "HSN Code 2"
+            ]
+          },
+          {
+            "unitNo": "17",
+            "content": "GSTR 2A,GSTR2B- 2",
+            "hours": null,
+            "topics": [
+              "GSTR 2A",
+              "GSTR2B"
+            ]
+          },
+          {
+            "unitNo": "18",
+            "content": "GST Online Tax Payment 1",
+            "hours": null,
+            "topics": [
+              "GST Online Tax Payment 1"
+            ]
+          },
+          {
+            "unitNo": "19",
+            "content": "Cash Ledger 1",
+            "hours": null,
+            "topics": [
+              "Cash Ledger 1"
+            ]
+          },
+          {
+            "unitNo": "20",
+            "content": "Credit Ledger. 1",
+            "hours": null,
+            "topics": [
+              "Credit Ledger. 1"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "IV",
+        "title": "V GST Composition and E Way Bill",
+        "hours": 10,
+        "marks": 14,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "20",
+            "content": "Composition Scheme 2",
+            "hours": null,
+            "topics": [
+              "Composition Scheme 2"
+            ]
+          },
+          {
+            "unitNo": "21",
+            "content": "CMP08 Filing- GSTR-4 Filing- GSTR 9, GSTR 9C Filing 2",
+            "hours": null,
+            "topics": [
+              "CMP08 Filing",
+              "GSTR",
+              "4 Filing",
+              "GSTR 9",
+              "GSTR 9C Filing 2"
+            ]
+          },
+          {
+            "unitNo": "22",
+            "content": "GST Cancellation 2",
+            "hours": null,
+            "topics": [
+              "GST Cancellation 2"
+            ]
+          },
+          {
+            "unitNo": "23",
+            "content": "GSTR 10 Filing 2",
+            "hours": null,
+            "topics": [
+              "GSTR 10 Filing 2"
+            ]
+          },
+          {
+            "unitNo": "24",
+            "content": "Clarification on filing notices-Amendments 1",
+            "hours": null,
+            "topics": [
+              "Clarification on filing notices",
+              "Amendments 1"
+            ]
+          },
+          {
+            "unitNo": "25",
+            "content": "E way Bill Registration- E way bill generation cancellation 1",
+            "hours": null,
+            "topics": [
+              "E way Bill Registration",
+              "E way bill generation cancellation 1"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "V",
+        "title": "Open Ended Module 9",
+        "hours": 9,
+        "marks": null,
+        "isOpenEnded": true,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Recommendations",
+            "hours": null,
+            "topics": [
+              "Recommendations"
+            ]
+          },
+          {
+            "unitNo": "1",
+            "content": "Assign group projects where students collaborate to prepare and file tax returns electronically.",
+            "hours": null,
+            "topics": [
+              "Assign group projects where students collaborate to prepare and file",
+              "tax returns electronically."
+            ]
+          },
+          {
+            "unitNo": "2",
+            "content": "Provide access to tax preparation software and allow students to practice e-filing tax returns in a simulated environment.",
+            "hours": null,
+            "topics": [
+              "Provide access to tax preparation software and allow students to",
+              "practice e",
+              "filing tax returns in a simulated environment."
+            ]
+          },
+          {
+            "unitNo": "3",
+            "content": "Use online platforms that replicate the e-filing process, allowing students to practice completing tax forms, entering data, and submitting returns in a virtual environment.",
+            "hours": null,
+            "topics": [
+              "Use online platforms that replicate the e",
+              "filing process",
+              "allowing",
+              "students to practice completing tax forms",
+              "entering data",
+              "and",
+              "submitting returns in a virtual environment."
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      "1.Students’ Guide to Income Tax by Dr. Vinod Singhania",
+      "Students’ handbook on Income Tax by CA T Manoharan",
+      "Income Tax Ready Reckoner by Dr. V.G.Mehta",
+      "https://www.incometaxindia.gov.in for relevant provisions of Act and Rules applicable to concerned assessment year.",
+      "https:/www/incometaxindiaefiling.gov.in for registration on portal, viewing 26AS (tax credits), e-filing and other relevant procedures",
+      "How to File Salary Income Tax, AY 2019-2020 by CA Rahul Gupta",
+      "Tax Saving & Investment guide : Income Tax of India by CA Shammi Prabhakar Singh"
+    ],
+    "rawTextExcerpt": "Course Code E-FILING OF TAX RETURNS\nCourse Title COM6FS113 (2)\nType of Course SEC\nSemester VI\nAcademic\nLevel\nCourse Details Credit | Lecture per Tutorial | Practical | Total HoursTotal Hours\nweek | per week | per week\n3 | 3 - - 4545\nPre-requisites A basic understanding of the direct and indirect taxes, tax rates,\ndeductions, exemptions, and credits applicable to individuals or entities.\nCourse | This course helps students to engage in practical exercises to reinforce\nSummary | their understanding of e-filing concepts and procedures. Familiarizing\nlearners with e-filing, including their features, interface, and\nfunctionalities.\nCO CO Statement | Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO1 Demonstrates aa thoroughthorough | Ap P Instructor-Instructor\nunderstanding ofof thethe e-filinge | created exams /\nprocess,process, includingincluding thethe stepssteps | QuizQuiz\ninvolved,involved, thethe requiredrequired | AssignmentAssignment\ndocumentation, and the submission\nmethods\nCO2 Demonstrates the ability to | Ap P Instructor-\naccurately enter financial | created exams /\ninformation into tax preparation | assignment\nsoftware and report income, | Project\ndeductions, and credits in\ncompliance with tax regulations\nCO3 Acquire skills to ensure the | Ap P Practical\naccuracy and integrity of data | Assignment /\nentered into electronic tax forms, | discussion\nminimizing errors and\ndiscrepancies in tax filings.\nCO4 Gain proficiency in using | Ap P Project\nelectronic filing systems provided | Assignment\nby tax authorities, including\nnavigating interfaces, entering\ndata, and submitting tax returns\nsecurely online.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Taxation Mechanism 8 12\n1 Direct and Indirect Tax 1\n2 Basic concepts of direct taxation 1\n3 Types of Assessee 1\n4 Income Tax under different heads, Deductions available from Gross | 1\nTotal Income\n5 Basics of Computation of total income and tax liability 1\n6 Types of Assessments 1\n7 Application for PAN Card -Due date of filing return 2\nII Income Tax E-Filing 8 12\n6 Meaning of E-Filing- Difference between E-Filing and manual filing | 2\nof returns – Benefits and limitations of E- filing\n7 Income Tax Registration- PAN- Types of E- Filing –Faceless | 1\nAssessment Scheme\n8 Types of returns – DS ( Digital Signature)-AIS ,TIS- Introduction to | 1\nTDS – 26AS\n9 Provisions relating to Advance Payment of Tax 1\n10 Schedule of deposit of TDS – Schedule for submission of TDS returns 1\n11 Prescribed forms for filing TDS returns-ITR Filing 1\n12 Online Tax Payment- E-Verification. 1\nGST Law and Return 10 12\n13 GST Registration 1\n14 Output tax liability of CGST, SGST, UTGST, IGST- GSTR 1,GSTR | 1\n3B, Filing\nIII | 15 HSN summary preparation 1\n16 Different rates of GST-HSN Code 2\n17 GSTR 2A,GSTR2B- 2\n18 GST Online Tax Payment 1\n19 Cash Ledger 1\n20 Credit Ledger. 1\nIV GST Composition and E Way Bill 10 14\n20 Composition Scheme 2\n21 CMP08 Filing- GSTR-4 Filing- GSTR 9, GSTR 9C Filing 2\n22 GST Cancellation 2\n23 GSTR 10 Filing 2\n24 Clarification on filing notices-Amendments 1\n25 E way Bill Registration- E way bill generation cancellation 1\nV Open Ended Module | 9\nRecommendations\n1. Assign group projects where students collaborate to prepare and file\ntax returns electronically.\n2. Provide access to tax preparation software and allow students to\npractice e-filing tax returns in a simulated environment.\n3. Use online platforms that replicate the e-filing process, allowing\nstudents to practice completing tax forms, entering data, and\nsubmitting returns in a virtual environment.\nReference Books\n1.Students’ Guide to Income Tax by Dr. Vinod Singhania\n2. Students’ handbook on Income Tax by CA T Manoharan\n3. Income Tax Ready Reckoner by Dr. V.G.Mehta\n4. https://www.incometaxindia.gov.in for relevant provisions of Act\nand Rules applicable to concerned assessment year.\n5. https:/www/incometaxindiaefiling.gov.in for registration on portal,\nviewing 26AS (tax credits), e-filing and other relevant procedures\n6. How to File Salary Income Tax, AY 2019-2020 by CA Rahul Gupta\n7. Tax Saving & Investment guide : Income Tax of India by CA\nShammi Prabhakar Singh",
+    "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+    "pdfPageStart": 367,
+    "pdfPageEnd": 369,
+    "status": "partial",
+    "needsManualReview": true,
+    "reviewFlags": [
+      "SWAPPED_HEADER_IN_PDF: Official PDF swapped 'Course Code' and 'Course Title' labels for COM6FS113(2).",
+      "NO_CO_PARSED"
+    ]
+  },
+  {
+    "id": "uoc-2026-27__COM6FS113-3",
+    "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+    "versionLabel": "2026-27",
+    "recordType": "taught_course",
+    "officialCourseCode": "COM6FS113(3)",
+    "normalizedCourseCode": "COM6FS113",
+    "printedCourseCode": "COM6FS113(3)",
+    "officialCourseTitle": "DATA ANALYSIS USING STATISTICAL SOFTWARE",
+    "catalogTitle": "Data Analysis using Statistical Software",
+    "courseCategory": "SEC",
+    "courseCategoryLabel": "SEC",
+    "specializationOrGroup": null,
+    "semester": 6,
+    "academicLevel": null,
+    "credits": 3,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "prerequisites": "Familiarity with fundamental statistical concepts, such as descriptive",
+    "courseSummary": "This course provides students with the knowledge and skills necessary to conduct data analysis using Statistical Package for the Social Sciences.",
+    "courseOutcomes": [
+      {
+        "coCode": "CO1",
+        "statement": "Gain a thorough understanding of fundamental statistical concepts   created exams / such as probability distributions,   QuizQuiz hypothesis testing, regression   AssignmentAssignment analysis",
+        "cognitiveLevel": "Ap P Instructor-Instructor",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO2",
+        "statement": "AcquireAcquire skillsskills toto performperform descriptivedescriptive analysisanalysis ofof data,data,   created exams / includingincluding calculatingcalculating measuresmeasures ofof   practicalpractical centralcentral tendency,tendency, dispersion,dispersion, andand   assignmentassignment graphicalgraphical representation ofof datadata distributions.",
+        "cognitiveLevel": "Ap P Instructor-Instructor",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO3",
+        "statement": "Interpret the results of statistical analyses performed using SPSS in   An C   ProjectProject the context of research questions or hypotheses.",
+        "cognitiveLevel": "Examinations",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO3",
+        "statement": "Apply data analysis techniques to real-world datasets   Ap P",
+        "cognitiveLevel": "ProjectProject",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      }
+    ],
+    "modules": [
+      {
+        "moduleNo": "I",
+        "title": "Introduction to statistical software",
+        "hours": 9,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Planning the study, Choosing appropriate scales and measures, Reliability, Validity, Preparing a questionnaire- Question types, Response format, Wording the questions.",
+            "hours": 3,
+            "topics": [
+              "Planning the study",
+              "Choosing appropriate scales and measures",
+              "Reliability",
+              "Validity",
+              "Preparing a questionnaire",
+              "Question types",
+              "Response format",
+              "Wording the questions."
+            ]
+          },
+          {
+            "unitNo": "2",
+            "content": "Preparing a codebook: Variable names, Coding Responses, Coding Open-ended question.",
+            "hours": 3,
+            "topics": [
+              "Preparing a codebook: Variable names",
+              "Coding Responses",
+              "Coding",
+              "Open",
+              "ended question."
+            ]
+          },
+          {
+            "unitNo": "3",
+            "content": "Starting SPSS statistics, Opening an existing data file, Working with data files, Windows, Menus, Dialogue Boxes, Closing IBM SPSS Statistics, Getting Help",
+            "hours": 3,
+            "topics": [
+              "Starting SPSS statistics",
+              "Opening an existing data file",
+              "Working with",
+              "data files",
+              "Windows",
+              "Menus",
+              "Dialogue Boxes",
+              "Closing IBM SPSS",
+              "Statistics",
+              "Getting Help"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "II",
+        "title": "I Preparing the Data File",
+        "hours": 12,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "4",
+            "content": "Creating a data file and entering data: Changing the SPSS statistics options.",
+            "hours": 3,
+            "topics": [
+              "Creating a data file and entering data: Changing the SPSS statistics",
+              "options."
+            ]
+          },
+          {
+            "unitNo": "5",
+            "content": "Defining the variables: Procedure – Name, Type, Width, Decimals, Label, Missing, Columns, Align, Measure, and Role. Optional shortcuts.",
+            "hours": 3,
+            "topics": [
+              "Defining the variables: Procedure",
+              "Name",
+              "Type",
+              "Width",
+              "Decimals",
+              "Label",
+              "Missing",
+              "Columns",
+              "Align",
+              "Measure",
+              "and Role. Optional",
+              "shortcuts."
+            ]
+          },
+          {
+            "unitNo": "6",
+            "content": "Entering Data, Modifying the data file, 2",
+            "hours": null,
+            "topics": [
+              "Entering Data",
+              "Modifying the data file"
+            ]
+          },
+          {
+            "unitNo": "7",
+            "content": "Data entry using excel, Useful SPSS statistics features, Merging files, Using Sets.",
+            "hours": 2,
+            "topics": [
+              "Data entry using excel",
+              "Useful SPSS statistics features",
+              "Merging files",
+              "Using Sets."
+            ]
+          },
+          {
+            "unitNo": "8",
+            "content": "Screening and Cleaning the data: Check for errors, Find and correct the error in the data file",
+            "hours": 2,
+            "topics": [
+              "Screening and Cleaning the data: Check for errors",
+              "Find and correct",
+              "the error in the data file"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "III",
+        "title": "II Preliminary analysis",
+        "hours": 7,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "9",
+            "content": "Descriptive statistics, Categorical variables, Continuous variable, Missing data",
+            "hours": 2,
+            "topics": [
+              "Descriptive statistics",
+              "Categorical variables",
+              "Continuous variable",
+              "Missing data"
+            ]
+          },
+          {
+            "unitNo": "10",
+            "content": "Assessing normality, Checking for outliers 2",
+            "hours": null,
+            "topics": [
+              "Assessing normality",
+              "Checking for outliers 2"
+            ]
+          },
+          {
+            "unitNo": "11",
+            "content": "Histograms, Bar graphs, Line graphs, Scatter plots, Box plots – Interpretation of output from all the graphs.",
+            "hours": 1,
+            "topics": [
+              "Histograms",
+              "Bar graphs",
+              "Line graphs",
+              "Scatter plots",
+              "Box plots",
+              "Interpretation of output from all the graphs."
+            ]
+          },
+          {
+            "unitNo": "12",
+            "content": "Editing a graph, Importing graphs into word documents 1",
+            "hours": null,
+            "topics": [
+              "Editing a graph",
+              "Importing graphs into word documents 1"
+            ]
+          },
+          {
+            "unitNo": "13",
+            "content": "Interpretation of output from reliability, Presenting the result from reliability",
+            "hours": 1,
+            "topics": [
+              "Interpretation of output from reliability",
+              "Presenting the result from",
+              "reliability"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "IV",
+        "title": "V Overview of the different statistical",
+        "hours": 8,
+        "marks": 14,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "techniques",
+            "hours": null,
+            "topics": [
+              "techniques"
+            ]
+          },
+          {
+            "unitNo": "14",
+            "content": "Exploring the relationships: Correlation, Partial correlation, Multiple Regressions",
+            "hours": 2,
+            "topics": [
+              "Exploring the relationships: Correlation",
+              "Partial correlation",
+              "Multiple",
+              "Regressions"
+            ]
+          },
+          {
+            "unitNo": "15",
+            "content": "Factor analysis",
+            "hours": 2,
+            "topics": [
+              "Factor analysis"
+            ]
+          },
+          {
+            "unitNo": "16",
+            "content": "Exploring difference between groups: T-tests, One-way analysis of variance,",
+            "hours": 2,
+            "topics": [
+              "Exploring difference between groups: T",
+              "tests",
+              "One",
+              "way",
+              "analysis of variance"
+            ]
+          },
+          {
+            "unitNo": "17",
+            "content": "Two-way analysis of variance, Multiple analyses of variance, Analysis of covariance",
+            "hours": 2,
+            "topics": [
+              "Two",
+              "way analysis of variance",
+              "Multiple",
+              "analyses of variance",
+              "Analysis of covariance"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "V",
+        "title": "Open Ended Module 9",
+        "hours": 9,
+        "marks": null,
+        "isOpenEnded": true,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Provide students with datasets relevant to their field of study and guide them through the process of importing, cleaning, analyzing, and interpreting data using SPSS",
+            "hours": null,
+            "topics": [
+              "Provide students with datasets relevant to their field of study and guide them",
+              "through the process of importing",
+              "cleaning",
+              "analyzing",
+              "and interpreting data",
+              "using SPSS"
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      "1.IBM 2016, IBM Knowledge Center: SPSS Statistics, IBM, viewed 18 May 2016, https://www.ibm.com/support/knowledgecenter/SSLVMB/welcome/",
+      "HOW TO USE SPSS A Step-By-Step Guide to Analysis and2. HOW TO USE SPSS A Step Interpretation, Brian C. Cronk, Tenth edition published in 2018 by Routledge.",
+      "SPSS for Intermediate Statistics: Use and Interpretation, Nancy L. Leech et. al., Second edition published in 2005 by Lawrence Erlbaum Associates, Inc.",
+      "Using IBM SPSS statistics for research methods and social science statistics, William E. Wagner, Fifth edition published in 2015 by SAGE Publications, Inc"
+    ],
+    "rawTextExcerpt": "Course Code COM6FS113 (3)\nCourse Title DATA ANALYSIS USING STATISTICAL SOFTWARE\nType of Course SEC\nSemester VI\nAcademic\nLevel\nCourse Details CreditCredit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n3 | 3 - | 45\nPre-requisites Familiarity with fundamental statistical concepts, such as descriptive\nstatistics such as mean, median, mode, standard deviation, probability\ndistributions, hypothesis testing, and regression analysis, is necessary\nfor interpreting data analysis results and selecting appropriate statistical\ntechniques.\nCourse | This course provides students with the knowledge and skills necessary\nSummary | to conduct data analysis using Statistical Package for the Social\nSciences.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO1 Gain a thorough understanding of | Ap P Instructor-Instructor\nfundamental statistical concepts | created exams /\nsuch as probability distributions, | QuizQuiz\nhypothesis testing, regression | AssignmentAssignment\nanalysis\nC02 AcquireAcquire skillsskills toto performperform | Ap P Instructor-Instructor\ndescriptivedescriptive analysisanalysis ofof data,data, | created exams /\nincludingincluding calculatingcalculating measuresmeasures ofof | practicalpractical\ncentralcentral tendency,tendency, dispersion,dispersion, andand | assignmentassignment\ngraphicalgraphical representation ofof datadata\ndistributions.\nCO3 Interpret the results of statistical | Examinations\nanalyses performed using SPSS in | An C | ProjectProject\nthe context of research questions or\nhypotheses.\nCO3 Apply data analysis techniques to | ProjectProject\nreal-world datasets | Ap P\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Introduction to statistical software 9 12\n1 Planning the study, Choosing appropriate scales and measures, | 3\nReliability, Validity, Preparing a questionnaire- Question types,\nResponse format, Wording the questions.\n2 Preparing a codebook: Variable names, Coding Responses, Coding | 3\nOpen-ended question.\n3 Starting SPSS statistics, Opening an existing data file, Working with | 3\ndata files, Windows, Menus, Dialogue Boxes, Closing IBM SPSS\nStatistics, Getting Help\nII Preparing the Data File 12 12\n4 Creating a data file and entering data: Changing the SPSS statistics | 3\noptions.\n5 Defining the variables: Procedure – Name, Type, Width, Decimals, | 3\nLabel, Missing, Columns, Align, Measure, and Role. Optional\nshortcuts.\n6 Entering Data, Modifying the data file, 2\n7 Data entry using excel, Useful SPSS statistics features, Merging files, | 2\nUsing Sets.\n8 Screening and Cleaning the data: Check for errors, Find and correct | 2\nthe error in the data file\nIII Preliminary analysis 7 12\n9 Descriptive statistics, Categorical variables, Continuous variable, | 2\nMissing data\n10 Assessing normality, Checking for outliers 2\n11 Histograms, Bar graphs, Line graphs, Scatter plots, Box plots – | 1\nInterpretation of output from all the graphs.\n12 Editing a graph, Importing graphs into word documents 1\n13 Interpretation of output from reliability, Presenting the result from | 1\nreliability\nIV Overview of the different statistical | 8 14\ntechniques\n14 Exploring the relationships: Correlation, Partial correlation, Multiple | 2\nRegressions\n15 Factor analysis | 2\n16 Exploring difference between groups: T-tests, One-way | 2\nanalysis of variance,\n17 Two-way analysis of variance, Multiple | 2\nanalyses of variance, Analysis of covariance\nV Open Ended Module | 9\nProvide students with datasets relevant to their field of study and guide them\nthrough the process of importing, cleaning, analyzing, and interpreting data\nusing SPSS\nReferences:\n1.IBM 2016, IBM Knowledge Center: SPSS Statistics, IBM,\nviewed 18 May 2016,\nhttps://www.ibm.com/support/knowledgecenter/SSLVMB/welcome/\n2. HOW TO USE SPSS A Step-By-Step Guide to Analysis and2. HOW TO USE SPSS A Step\nInterpretation, Brian C. Cronk, Tenth edition published in 2018 by\nRoutledge.\n3. SPSS for Intermediate Statistics: Use and Interpretation, Nancy L.\nLeech et. al., Second edition published in 2005 by Lawrence Erlbaum\nAssociates, Inc.\n4. Using IBM SPSS statistics for research methods and social science\nstatistics, William E. Wagner, Fifth edition published in 2015 by\nSAGE\nPublications, Inc",
+    "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+    "pdfPageStart": 370,
+    "pdfPageEnd": 372,
+    "status": "complete",
+    "needsManualReview": false,
+    "reviewFlags": []
+  },
+  {
+    "id": "uoc-2026-27__COM6FS113-4",
+    "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+    "versionLabel": "2026-27",
+    "recordType": "taught_course",
+    "officialCourseCode": "COM6FS113(4)",
+    "normalizedCourseCode": "COM6FS113",
+    "printedCourseCode": "COM6FS113(4)",
+    "officialCourseTitle": "BASICS OF FINANCIAL ECONOMETRICS",
+    "catalogTitle": "Basics of Financial Econometrics",
+    "courseCategory": "SEC",
+    "courseCategoryLabel": "SEC",
+    "specializationOrGroup": null,
+    "semester": 6,
+    "academicLevel": null,
+    "credits": 3,
+    "hoursPerWeek": 3,
+    "totalHours": 45,
+    "prerequisites": "Basic knowledge about finance and economics.",
+    "courseSummary": "This course covers all fundamentals of financial econometrics. After the completion of the course, the student will be able to analyse time series data.",
+    "courseOutcomes": [
+      {
+        "coCode": "CO1",
+        "statement": "Understand the pre-requisites of U C Instructor-Instructor financial econometrics   created exams / QuizQuiz",
+        "cognitiveLevel": null,
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO2",
+        "statement": "Develop skills to identify and analyse different types of data.   assignments to evaluateevaluate companiescompanies",
+        "cognitiveLevel": "A P PracticalPractical",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      },
+      {
+        "coCode": "CO3",
+        "statement": "Apply the knowledge in using various models in analysing   practicalpractical time series data   assignmentassignment",
+        "cognitiveLevel": "A P Exam andExam and",
+        "knowledgeCategory": null,
+        "evaluationTools": null
+      }
+    ],
+    "modules": [
+      {
+        "moduleNo": "I",
+        "title": "INTRODUCTION TO FINANCIAL ECONOMETRICS",
+        "hours": 10,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "1",
+            "content": "Overview of Financial Econometrics",
+            "hours": 1,
+            "topics": [
+              "Overview of Financial Econometrics"
+            ]
+          },
+          {
+            "unitNo": "2",
+            "content": "Basic Concepts in Econometrics",
+            "hours": 2,
+            "topics": [
+              "Basic Concepts in Econometrics"
+            ]
+          },
+          {
+            "unitNo": "3",
+            "content": "Data Types -Time series, cross sectional, panel data",
+            "hours": 2,
+            "topics": [
+              "Data Types",
+              "Time series",
+              "cross sectional",
+              "panel data"
+            ]
+          },
+          {
+            "unitNo": "4",
+            "content": "Time Series Analysis in Finance",
+            "hours": 3,
+            "topics": [
+              "Time Series Analysis in Finance"
+            ]
+          },
+          {
+            "unitNo": "6",
+            "content": "Overview of Financial Econometrics",
+            "hours": 2,
+            "topics": [
+              "Overview of Financial Econometrics"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "II",
+        "title": "I STATISTICAL FOUNDATION OF FINANCIAL ECONOMETRICS",
+        "hours": 10,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "7",
+            "content": "Probability Distributions in Finance",
+            "hours": 2,
+            "topics": [
+              "Probability Distributions in Finance"
+            ]
+          },
+          {
+            "unitNo": "8",
+            "content": "Statistical Inference and Hypothesis Testing",
+            "hours": 2,
+            "topics": [
+              "Statistical Inference and Hypothesis Testing"
+            ]
+          },
+          {
+            "unitNo": "9",
+            "content": "Regression Analysis and its Applications",
+            "hours": 2,
+            "topics": [
+              "Regression Analysis and its Applications"
+            ]
+          },
+          {
+            "unitNo": "10",
+            "content": "Multivariate Regression Analysis",
+            "hours": 2,
+            "topics": [
+              "Multivariate Regression Analysis"
+            ]
+          },
+          {
+            "unitNo": "11",
+            "content": "Model Selection and Evaluation",
+            "hours": 2,
+            "topics": [
+              "Model Selection and Evaluation"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "III",
+        "title": "II TIME SERIES ANALYSIS IN FINANCE",
+        "hours": 10,
+        "marks": 14,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "13",
+            "content": "Stationarity and Non-stationarity in Time Series",
+            "hours": 2,
+            "topics": [
+              "Stationarity and Non",
+              "stationarity in Time Series"
+            ]
+          },
+          {
+            "unitNo": "14",
+            "content": "Autoregressive (AR) Models",
+            "hours": 2,
+            "topics": [
+              "Autoregressive (AR) Models"
+            ]
+          },
+          {
+            "unitNo": "15",
+            "content": "Moving Average (MA) Models",
+            "hours": 2,
+            "topics": [
+              "Moving Average (MA) Models"
+            ]
+          },
+          {
+            "unitNo": "16",
+            "content": "Autoregressive Moving Average (ARMA) Models",
+            "hours": 2,
+            "topics": [
+              "Autoregressive Moving Average (ARMA) Models"
+            ]
+          },
+          {
+            "unitNo": "17",
+            "content": "Autoregressive Integrated Moving Average (ARIMA) Models",
+            "hours": 2,
+            "topics": [
+              "Autoregressive Integrated Moving Average (ARIMA) Models"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "IV",
+        "title": "V FINANCIAL VOLATILITY MODELING",
+        "hours": 6,
+        "marks": 12,
+        "isOpenEnded": false,
+        "units": [
+          {
+            "unitNo": "18",
+            "content": "Volatility Concepts and Measurement",
+            "hours": 2,
+            "topics": [
+              "Volatility Concepts and Measurement"
+            ]
+          },
+          {
+            "unitNo": "19",
+            "content": "ARCH and GARCH Models",
+            "hours": 2,
+            "topics": [
+              "ARCH and GARCH Models"
+            ]
+          },
+          {
+            "unitNo": "21",
+            "content": "Volatility Forecasting Techniques",
+            "hours": 2,
+            "topics": [
+              "Volatility Forecasting Techniques"
+            ]
+          }
+        ]
+      },
+      {
+        "moduleNo": "V",
+        "title": "Open Ended Module 9",
+        "hours": 9,
+        "marks": null,
+        "isOpenEnded": true,
+        "units": []
+      }
+    ],
+    "references": [
+      "\"Introductory Econometrics for Finance\" by Chris Brooks",
+      "\"Financial Econometrics: Methods and Models\" by Ruey S. Tsay",
+      "\"Financial Econometrics\" by Peijie Wang",
+      "\"Basic Econometrics\" by Damodar N. Gujarati and Dawn C. Porter",
+      "\"Econometric Analysis of Cross Section and Panel Data\" by Jeffrey M. Wooldridge",
+      "\"Applied Econometrics with R\" by Christian Kleiber and Achim Zeileis",
+      "\"Financial Econometrics: Problems, Models, and Methods\" by Christian Gourieroux and Joann Jasiak VALUE ADDED COURSES (VAC) (ONLY FOR(ONLY FOR DOUBLE MAJOR PROGRAMMES)"
+    ],
+    "rawTextExcerpt": "Course Code COM6FS113 (4)\nCourse Title BASICS OF FINANCIAL ECONOMETRICS\nType of Course SEC\nSemester VI\nAcademic\nLevel\nCourse Details Credit | Lecture per | Tutorial | Practical | Total HoursTotal Hours\nweek | per week | per week\n3 | 3 | 45\nPre-requisites Basic knowledge about finance and economics.\nCourse | This course covers all fundamentals of financial econometrics. After the\nSummary | completion of the course, the student will be able to analyse time series\ndata.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO1 Understand the pre-requisites of U C Instructor-Instructor\nfinancial econometrics | created exams /\nQuizQuiz\nCO2 Develop skills to identify and | A P PracticalPractical\nanalyse different types of data. | assignments to\nevaluateevaluate\ncompaniescompanies\nCO3 Apply the knowledge in using | A P Exam andExam and\nvarious models in analysing | practicalpractical\ntime series data | assignmentassignment\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit | Content | Hrs Marks\nI INTRODUCTION TO FINANCIAL ECONOMETRICS | 10 12\n1 Overview of Financial Econometrics | 1\n2 Basic Concepts in Econometrics | 2\n3 Data Types -Time series, cross sectional, panel data | 2\n4 Time Series Analysis in Finance | 3\n6 Overview of Financial Econometrics | 2\nII STATISTICAL FOUNDATION OF FINANCIAL ECONOMETRICS | 10 12\n7 Probability Distributions in Finance | 2\n8 Statistical Inference and Hypothesis Testing | 2\n9 Regression Analysis and its Applications | 2\n10 Multivariate Regression Analysis | 2\n11 Model Selection and Evaluation | 2\nIII TIME SERIES ANALYSIS IN FINANCE | 10 14\n13 Stationarity and Non-stationarity in Time Series | 2\n14 Autoregressive (AR) Models | 2\n15 Moving Average (MA) Models | 2\n16 Autoregressive Moving Average (ARMA) Models | 2\n17 Autoregressive Integrated Moving Average (ARIMA) Models | 2\nIV FINANCIAL VOLATILITY MODELING | 6 12\n18 Volatility Concepts and Measurement | 2\n19 ARCH and GARCH Models | 2\n21 Volatility Forecasting Techniques | 2\nV Open Ended Module | 9\nReferences\n1. \"Introductory Econometrics for Finance\" by Chris Brooks\n2. \"Financial Econometrics: Methods and Models\" by Ruey S. Tsay\n3. \"Financial Econometrics\" by Peijie Wang\n4. \"Basic Econometrics\" by Damodar N. Gujarati and Dawn C. Porter\n5. \"Econometric Analysis of Cross Section and Panel Data\" by Jeffrey M. Wooldridge\n6. \"Applied Econometrics with R\" by Christian Kleiber and Achim Zeileis\n7. \"Financial Econometrics: Problems, Models, and Methods\" by Christian Gourieroux\nand Joann Jasiak\nVALUE ADDED COURSES (VAC)\n(ONLY FOR(ONLY FOR DOUBLE MAJOR PROGRAMMES)",
+    "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+    "pdfPageStart": 372,
+    "pdfPageEnd": 374,
+    "status": "complete",
+    "needsManualReview": false,
+    "reviewFlags": []
+  }
+]

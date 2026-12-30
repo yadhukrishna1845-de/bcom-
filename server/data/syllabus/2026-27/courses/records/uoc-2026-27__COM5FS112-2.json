@@ -1,0 +1,281 @@
+{
+  "id": "uoc-2026-27__COM5FS112-2",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5FS112(2)",
+  "normalizedCourseCode": "COM5FS112",
+  "printedCourseCode": "COM5FS112(2)",
+  "officialCourseTitle": "ACCOUNTING SOFTWARE APPLICATIONS",
+  "catalogTitle": "Accounting Software Applications",
+  "courseCategory": "SEC",
+  "courseCategoryLabel": "SEC",
+  "specializationOrGroup": null,
+  "semester": 5,
+  "academicLevel": null,
+  "credits": 3,
+  "hoursPerWeek": 3,
+  "totalHours": 45,
+  "prerequisites": "A fundamental understanding of accounting principles, concepts, and",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop a thorough comprehension of the principles, concepts, and   created exams / practices of computerized   Quiz accounting systems.   Assignment",
+      "cognitiveLevel": "Ap P Instructor-",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Acquire skills in accurately entering financial data into the accounting   Practical software.   assignment",
+      "cognitiveLevel": "Ap P Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Acquire the skills to generate various financial reports, including   An P   assignment balance sheets, income statements,",
+      "cognitiveLevel": "examinations /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Develop the ability to analyze financial data and extract   An P   Assignment meaningful insights using advanced   Project features and tools available in accounting software.",
+      "cognitiveLevel": "Practical",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Accounting Software",
+      "hours": 9,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Basics of accounting software applications -difference between manual and computerised accounting system",
+          "hours": 3,
+          "topics": [
+            "Basics of accounting software applications",
+            "difference between",
+            "manual and computerised accounting system"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Overview of various software packages for accounting- factors affecting selection of suitable accounting software",
+          "hours": 3,
+          "topics": [
+            "Overview of various software packages for accounting",
+            "factors",
+            "affecting selection of suitable accounting software"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Procurement and installation of computerised accounting software 3",
+          "hours": null,
+          "topics": [
+            "Procurement and installation of computerised accounting software 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Company Creation and Accounting Masters",
+      "hours": 12,
+      "marks": 14,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Creation of Company- steps-selecting a company-closing a company- 3 alter -delete a company –Accounts Groups-Predefined Groups– Ledgers",
+          "hours": null,
+          "topics": [
+            "Creation of Company",
+            "steps",
+            "selecting a company",
+            "closing a company",
+            "alter",
+            "delete a company",
+            "Accounts Groups",
+            "Predefined Groups",
+            "Ledgers"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Create-alter- delete, voucher types – short cut keys- Voucher Entry- display - alter – delete – Features",
+          "hours": 3,
+          "topics": [
+            "Create",
+            "alter",
+            "delete",
+            "voucher types",
+            "short cut keys",
+            "Voucher Entry",
+            "display",
+            "Features"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Accounting Features- Inventory Features-Configuration menu-- 2",
+          "hours": null,
+          "topics": [
+            "Accounting Features",
+            "Inventory Features",
+            "Configuration menu"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Day Book – Cash and Bank Books-Rectification of Errors- altering the transactions- Bank Reconciliation Statement",
+          "hours": 2,
+          "topics": [
+            "Day Book",
+            "Cash and Bank Books",
+            "Rectification of Errors",
+            "altering the transactions",
+            "Bank Reconciliation Statement"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Pay roll Processing 2",
+          "hours": null,
+          "topics": [
+            "Pay roll Processing 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Accounts with Inventory",
+      "hours": 7,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Creation of Stock Groups – display-alter-delete-Stock categories – 4 creation - Stock items- create-display-alter-delete",
+          "hours": null,
+          "topics": [
+            "Creation of Stock Groups",
+            "display",
+            "alter",
+            "delete",
+            "Stock categories",
+            "creation",
+            "Stock items",
+            "create"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Godowns - Units of Measure - Inventory Vouchers-Display of inventory reports & statements.",
+          "hours": 3,
+          "topics": [
+            "Godowns",
+            "Units of Measure",
+            "Inventory Vouchers",
+            "Display of",
+            "inventory reports & statements."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Report Generation",
+      "hours": 8,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Cash Book, ledger accounts, Trial Balance, Profit and Loss Account, Balance Sheet",
+          "hours": 2,
+          "topics": [
+            "Cash Book",
+            "ledger accounts",
+            "Trial Balance",
+            "Profit and Loss Account",
+            "Balance Sheet"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Ratio analysis and Cash Flow Statement; exporting reports in pdf and 2 excel formats.",
+          "hours": null,
+          "topics": [
+            "Ratio analysis and Cash Flow Statement",
+            "exporting reports in pdf and 2",
+            "excel formats."
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Accounting for Goods and Service Tax 2",
+          "hours": null,
+          "topics": [
+            "Accounting for Goods and Service Tax 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Budgeting and forecasting using accounting software 2 V OPEN ENDED 9 Recommendations",
+          "hours": null,
+          "topics": [
+            "Budgeting and forecasting using accounting software 2",
+            "V OPEN ENDED 9",
+            "Recommendations"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Assign accounting tasks and projects that require students to use accounting software. Examples include setting up company accounts, entering transactions, reconciling accounts, preparing financial statements, and analyzing financial data.",
+          "hours": null,
+          "topics": [
+            "Assign accounting tasks and projects that require students to use",
+            "accounting software. Examples include setting up company accounts",
+            "entering transactions",
+            "reconciling accounts",
+            "preparing financial",
+            "statements",
+            "and analyzing financial data."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Design practical exercises that focus on specific features or functions of the accounting software",
+          "hours": null,
+          "topics": [
+            "Design practical exercises that focus on specific features or functions",
+            "of the accounting software"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Robert, L. Hurt, Accounting Information Systems: Basic Concepts and Current Issues, McGraw Hill. 2.Sah, R. K. Concept Building Approach to Financial Accounting (2019th ed.). Cengage Learning India Pvt. Ltd. 3.Sehgal, Ashok & Deepak Sehgal. Fundamentals of Financial Accounting, Taxmann. 4.Tally ERP 9 Training Guide – 4 th Edition. Ashok K Nadhani. Publisher: BPB Publications.",
+    "Mastering Tally: Dinesh Maidasani, Firewal Media",
+    "Implementing Tally ERP 9: A.K Nadhani and K.K Nadhani, BPB publications",
+    "Manuals of Respective Accounting packages"
+  ],
+  "rawTextExcerpt": "Course Code COM5FS112 (2)\nCourse Title ACCOUNTING SOFTWARE APPLICATIONS\nType of Course SEC\nSemester V\nAcademic\nLevel\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n3 3 - 45\nPre-requisites A fundamental understanding of accounting principles, concepts, and\nterminology is crucial. Familiarity with concepts like debits, credits,\nassets, liabilities, and equity provides a strong foundation.\nCourse | This covers a range of topics aimed at providing students with the\nSummary | knowledge and skills needed to effectively use accounting software for\nfinancial management.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO1 Develop a thorough comprehension | Ap P Instructor-\nof the principles, concepts, and | created exams /\npractices of computerized | Quiz\naccounting systems. | Assignment\nC02 Acquire skills in accurately entering | Ap P Examinations\nfinancial data into the accounting | Practical\nsoftware. | assignment\nCO3 Acquire the skills to generate | examinations /\nvarious financial reports, including | An P | assignment\nbalance sheets, income statements,\nCO4 Develop the ability to analyze | Practical\nfinancial data and extract | An P | Assignment\nmeaningful insights using advanced | Project\nfeatures and tools available in\naccounting software.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Introduction to Accounting Software 9 12\n1 Basics of accounting software applications -difference between | 3\nmanual and computerised accounting system\n2 Overview of various software packages for accounting- factors | 3\naffecting selection of suitable accounting software\n3 Procurement and installation of computerised accounting software 3\nII Company Creation and Accounting Masters 12 14\n4 Creation of Company- steps-selecting a company-closing a company- 3\nalter -delete a company –Accounts Groups-Predefined Groups–\nLedgers\n5 Create-alter- delete, voucher types – short cut keys- Voucher Entry- | 3\ndisplay - alter – delete – Features\n6 Accounting Features- Inventory Features-Configuration menu-- 2\n7 Day Book – Cash and Bank Books-Rectification of Errors- | 2\naltering the transactions- Bank Reconciliation Statement\n8 Pay roll Processing 2\nIII Accounts with Inventory 7 12\n9 Creation of Stock Groups – display-alter-delete-Stock categories – 4\ncreation - Stock items-\ncreate-display-alter-delete\n10 Godowns - Units of Measure - Inventory Vouchers-Display of | 3\ninventory reports & statements.\nIV Report Generation 8 12\n11 Cash Book, ledger accounts, Trial Balance, Profit and Loss Account, | 2\nBalance Sheet\n12 Ratio analysis and Cash Flow Statement; exporting reports in pdf and 2\nexcel formats.\n13 Accounting for Goods and Service Tax 2\n14 Budgeting and forecasting using accounting software 2\nV OPEN ENDED | 9\nRecommendations\n1. Assign accounting tasks and projects that require students to use\naccounting software. Examples include setting up company accounts,\nentering transactions, reconciling accounts, preparing financial\nstatements, and analyzing financial data.\n2. Design practical exercises that focus on specific features or functions\nof the accounting software\nReference books:\n1.Robert, L. Hurt, Accounting Information Systems: Basic Concepts\nand Current Issues, McGraw Hill.\n2.Sah, R. K. Concept Building Approach to Financial Accounting\n(2019th ed.). Cengage Learning India Pvt. Ltd.\n3.Sehgal, Ashok & Deepak Sehgal. Fundamentals of Financial\nAccounting, Taxmann.\n4.Tally ERP 9 Training Guide – 4 th Edition. Ashok K Nadhani.\nPublisher: BPB Publications.\n5. Mastering Tally: Dinesh Maidasani, Firewal Media\n6. Implementing Tally ERP 9: A.K Nadhani and K.K Nadhani, BPB\npublications\n7. Manuals of Respective Accounting packages",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 359,
+  "pdfPageEnd": 361,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

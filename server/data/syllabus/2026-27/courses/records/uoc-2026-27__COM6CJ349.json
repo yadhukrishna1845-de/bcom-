@@ -1,0 +1,52 @@
+{
+  "id": "uoc-2026-27__COM6CJ349",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "guideline_component",
+  "officialCourseCode": "COM6CJ349",
+  "normalizedCourseCode": "COM6CJ349",
+  "printedCourseCode": "COM6CJ349",
+  "officialCourseTitle": "Internship in Commerce",
+  "catalogTitle": "Internship in Commerce",
+  "courseCategory": "INTERNSHIP_PROJECT",
+  "courseCategoryLabel": "Internship / Project",
+  "specializationOrGroup": null,
+  "semester": 6,
+  "academicLevel": "300-399",
+  "credits": 2,
+  "hoursPerWeek": null,
+  "totalHours": 60,
+  "prerequisites": null,
+  "courseSummary": "Official University of Calicut guideline-based component.",
+  "courseOutcomes": [],
+  "modules": [],
+  "evaluationRubric": [
+    {
+      "component": "Continuous evaluation via interim presentations & reports",
+      "weightagePct": 40,
+      "marks": 20
+    },
+    {
+      "component": "Institutional Visit",
+      "weightagePct": 10,
+      "marks": 5
+    },
+    {
+      "component": "End-semester viva-voce (internal committee)",
+      "weightagePct": 35,
+      "marks": 17
+    },
+    {
+      "component": "Day-to-day records and final report",
+      "weightagePct": 15,
+      "marks": 8
+    }
+  ],
+  "references": [],
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 36,
+  "pdfPageEnd": 39,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

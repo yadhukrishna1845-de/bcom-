@@ -155,7 +155,7 @@ export default function FinancialTrendCharts({ company, financials, basis = "con
           "Balance Sheet: Total Assets vs Total Liabilities (₹ Cr)",
           [
             { key: "totalAssets", label: "Total Assets", color: "#15D4D9" },
-            { key: "totalLiabilities", label: isBank ? "Deposits + Borrowings + Liab" : "Total Liabilities", color: "#080B35" }
+            { key: "totalLiabilities", label: isBank ? "Deposits + Borrowings + Liab" : "Total Liabilities", color: "#7957F5" }
           ]
         )}
         {renderChart(

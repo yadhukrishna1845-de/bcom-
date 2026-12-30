@@ -57,9 +57,11 @@ export default function ChatWidget() {
     };
     window.addEventListener("keydown", onKey);
     window.addEventListener("santa:ask-topic", onAskTopic);
+    window.addEventListener("commercia:open-santa", onAskTopic);
     return () => {
       window.removeEventListener("keydown", onKey);
       window.removeEventListener("santa:ask-topic", onAskTopic);
+      window.removeEventListener("commercia:open-santa", onAskTopic);
     };
   }, [isOpen, sendMessage]);
 

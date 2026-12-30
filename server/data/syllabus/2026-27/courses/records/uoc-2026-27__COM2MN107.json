@@ -1,0 +1,143 @@
+{
+  "id": "uoc-2026-27__COM2MN107",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2MN107",
+  "normalizedCourseCode": "COM2MN107",
+  "printedCourseCode": "COM2MN107",
+  "officialCourseTitle": "CONSUMER BEHAVIOUR",
+  "catalogTitle": "Consumer Behaviour",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "D1: DIGITAL MARKETING",
+  "semester": 2,
+  "academicLevel": "100-199",
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Understanding fundamental marketing concepts and principles will",
+  "courseSummary": "the complexities involved in consumer decision-making, equipping them with the knowledge to formulate effective marketing strategies.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C concepts of consumer behaviour Assignment/Seminar Examinations/Review Aanlyse consumer behavior concepts",
+      "cognitiveLevel": "Questions/Quizzes/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "An P to marketing strategies. Assignment/Seminar Project Critically analyses and appreciates the",
+      "cognitiveLevel": "Questions/Quizzes/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "E P importance of consumer behaviour Assignment",
+      "cognitiveLevel": "Exam",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "An overview of Consumer Behaviour",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Definition- objectives and scope of consumer behavior. 2",
+          "hours": null,
+          "topics": [
+            "Definition",
+            "objectives and scope of consumer behavior. 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "The importance of studying consumer behavior in marketing 2",
+          "hours": null,
+          "topics": [
+            "The importance of studying consumer behavior in marketing 2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Consumer Decision-Making Process 2",
+          "hours": null,
+          "topics": [
+            "Consumer Decision",
+            "Making Process 2"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Purchase decision and post-purchase behavior. 2",
+          "hours": null,
+          "topics": [
+            "Purchase decision and post",
+            "purchase behavior. 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Elements of Consumer Behaviour",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Factors affecting consumer behavior 2",
+          "hours": null,
+          "topics": [
+            "Factors affecting consumer behavior 2"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Psychological Influences on Consumer Behavior 2 Motivation, perception, learning, and memory-Attitudes and attitude 2 change-Personality and lifestyle.",
+          "hours": null,
+          "topics": [
+            "Psychological Influences on Consumer Behavior 2",
+            "Motivation",
+            "perception",
+            "learning",
+            "and memory",
+            "Attitudes and attitude 2",
+            "change",
+            "Personality and lifestyle."
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Family and household influences. 1",
+          "hours": null,
+          "topics": [
+            "Family and household influences. 1"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Cultural and sub cultural factors. 10 Socialization and the role of family in shaping consumer behavior. 2 11 Value and Lifestyles 1 Models of consumer Behaviour 10 20 12 Approaches of Consumer behavior 2 13 Challenges in predicting consumer behavior 2 III 14 Models of Consumer behavior 2 15 Sheth Family Decision making model- Nicosia Model 2 16 Engel-Kollat- Back well model- Black Box model 2 Consumer Protection 15 15 17 Consumer Rights and Responsibilities. 2 18 Consumer Protection Act 1986 3 IV | 19 Unfair and Restrictive Trade Practices 2 20 Three tier mechanism of consumer grievances 3 21 Consumer Protection Council 3 22 Plaintiff and Complainant 2 V Practicum: It is recommended to conduct the following practical exercises 30 Recommended to implement the following: Facilitate group discussions on controversial topics related to consumer behavior. Use online survey tools to collect real-time feedback of customers and 2 | discuss the results to highlight the diversity of opinions and behaviors among students. Analyze online consumer reviews, social media discussions, and influencers' impact on consumer behavior. 4 Encourage students mock advertising campaigns for a product or service. Use real-world case studies to illustrate theoretical concepts on consumer behaviour",
+    "Philip Kotler,Kevin Lane Keller,“ Marketing Management”(15e),Pearson India Education Services Pvt Ltd",
+    "VS Ramaswamy &S Namakumari,“ Marketing Management” (Latest Edition)-Mc Graw Hill Education (India)Private Limited, New Delhi",
+    "S.A.Sherlekar,“ Marketing Management-Concepts and Cases”, Himalaya Publishing House Pvt Ltd"
+  ],
+  "rawTextExcerpt": "Course Code COM2MN107\nCourse Title CONSUMER BEHAVIOUR\nType of Course Minor\nSemester II\nAcademic Level 100-199\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites Understanding fundamental marketing concepts and principles will\nprovide a solid foundation for studying consumer behaviour\nThis course provides students with a comprehensive understanding of\nCourse Summary | the complexities involved in consumer decision-making, equipping them\nwith the knowledge to formulate effective marketing strategies.\nCourse Outcome (CO):\nCognitive Knowledge | Evaluation Tools\nCO CO Statement\nLevel* | Category# | used\nExaminations/Review\nStudents understand the fundamental\nCO1 | U C | Questions/Quizzes/\nconcepts of consumer behaviour\nAssignment/Seminar\nExaminations/Review\nAanlyse consumer behavior concepts\nCO2 | An P | Questions/Quizzes/\nto marketing strategies.\nAssignment/Seminar\nProject\nCritically analyses and appreciates the\nCO3 | E P | Exam\nimportance of consumer behaviour\nAssignment\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive\nKnowledge (M)\nModule Unit Content Hrs Marks\nAn overview of Consumer Behaviour 8 15\n1 Definition- objectives and scope of consumer behavior. 2\nI | 2 The importance of studying consumer behavior in marketing 2\n3 Consumer Decision-Making Process 2\n4 Purchase decision and post-purchase behavior. 2\nModule Unit Content Hrs\nElements of Consumer Behaviour 12 20\n5 Factors affecting consumer behavior 2\n6 Psychological Influences on Consumer Behavior 2\nMotivation, perception, learning, and memory-Attitudes and attitude | 2\nchange-Personality and lifestyle.\nII\n8 Family and household influences. 1\nReference groups and social class. | 2\nCultural and sub cultural factors.\n10 Socialization and the role of family in shaping consumer behavior. 2\n11 Value and Lifestyles 1\nModels of consumer Behaviour 10 20\n12 Approaches of Consumer behavior 2\n13 Challenges in predicting consumer behavior 2\nIII\n14 Models of Consumer behavior 2\n15 Sheth Family Decision making model- Nicosia Model 2\n16 Engel-Kollat- Back well model- Black Box model 2\nConsumer Protection 15 15\n17 Consumer Rights and Responsibilities. 2\n18 Consumer Protection Act 1986 3\nIV | 19 Unfair and Restrictive Trade Practices 2\n20 Three tier mechanism of consumer grievances 3\n21 Consumer Protection Council 3\n22 Plaintiff and Complainant 2\nV Practicum: It is recommended to conduct the following practical exercises 30\nRecommended to implement the following:\nFacilitate group discussions on controversial topics related to consumer\nbehavior.\nUse online survey tools to collect real-time feedback of customers and\n2 | discuss the results to highlight the diversity of opinions and behaviors\namong students.\nAnalyze online consumer reviews, social media discussions, and\ninfluencers' impact on consumer behavior.\n4 Encourage students mock advertising campaigns for a product or service.\nUse real-world case studies to illustrate theoretical concepts on consumer\nbehaviour\nReferences:\n1. Philip Kotler,Kevin Lane Keller,“ Marketing Management”(15e),Pearson India Education\nServices Pvt Ltd\n2. VS Ramaswamy &S Namakumari,“ Marketing Management” (Latest Edition)-Mc Graw\nHill Education (India)Private Limited, New Delhi\n3. S.A.Sherlekar,“ Marketing Management-Concepts and Cases”, Himalaya Publishing\nHouse Pvt Ltd",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 275,
+  "pdfPageEnd": 277,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

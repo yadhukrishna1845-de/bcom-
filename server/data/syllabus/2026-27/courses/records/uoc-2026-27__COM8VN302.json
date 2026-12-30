@@ -1,0 +1,284 @@
+{
+  "id": "uoc-2026-27__COM8VN302",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8VN302",
+  "normalizedCourseCode": "COM8VN302",
+  "printedCourseCode": "COM8VN302",
+  "officialCourseTitle": "Tourism Marketing",
+  "catalogTitle": "Tourism Marketing",
+  "courseCategory": "VOCATIONAL_MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "G2: HOSPITALITY MANAGEMENT",
+  "semester": 8,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Understand and articulate the core   exams/seminar/assignment concepts, scope, and evolution of tourism marketing, including the role of digital and social media.",
+      "cognitiveLevel": "U C Instructor-createdcreated",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Identify and analyze the factors influencing   examination tourist behavior, including their needs, decision-making processes, and travel journey.",
+      "cognitiveLevel": "An P Seminar/Presentation/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Utilize various market segmentation   Case analysis techniques to identify and target specific tourist segments, and develop effective positioning strategies.",
+      "cognitiveLevel": "Ap p Course project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "I Tourist Consumer Behaviour",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Introduction to Tourist Consumer Behaviour- Definition and Importance- Factors Influencing Tourist Behaviour",
+          "hours": null,
+          "topics": [
+            "Introduction to Tourist Consumer Behaviour",
+            "Definition and",
+            "Importance",
+            "Factors Influencing Tourist Behaviour"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Needs of a Tourist- Maslow’s Hierarchy of Needs Applied to Tourism-Psychological and Social Needs",
+          "hours": null,
+          "topics": [
+            "Needs of a Tourist",
+            "Maslow’s Hierarchy of Needs Applied to",
+            "Tourism",
+            "Psychological and Social Needs"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Risks Involved in Travel Purchase-Types of Risks (Financial, Physical, Performance, Social)-Risk Mitigation Strategies",
+          "hours": null,
+          "topics": [
+            "Risks Involved in Travel Purchase",
+            "Types of Risks (Financial",
+            "Physical",
+            "Performance",
+            "Social)",
+            "Risk Mitigation Strategies"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Travel Consumer Journey- Stages of the Consumer Journey- Pre-Travel, Travel, and Post-Travel Stages",
+          "hours": null,
+          "topics": [
+            "Travel Consumer Journey",
+            "Stages of the Consumer Journey",
+            "Pre",
+            "Travel",
+            "and Post",
+            "Travel Stages"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Tourist Decision Making Process",
+          "hours": null,
+          "topics": [
+            "Tourist Decision Making Process"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Motivators and Deterrents for Tourists- Motivational Factors (Push and Pull Factors)-Deterrents (Barriers to Travel)",
+          "hours": null,
+          "topics": [
+            "Motivators and Deterrents for Tourists",
+            "Motivational Factors",
+            "(Push and Pull Factors)",
+            "Deterrents (Barriers to Travel)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "II Market Segmentation and Target Marketing",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "12",
+          "content": "Introduction to Market Segmentation and Target Marketing- Definition and Importance-Market Segmentation Process",
+          "hours": null,
+          "topics": [
+            "Introduction to Market Segmentation and Target Marketing",
+            "Definition and Importance",
+            "Market Segmentation Process"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Segmentation in Tourism-Types of Market Segmentation (Geographic, Demographic, Psychographic, Behavioral)- Importance of Segmentation in Tourism",
+          "hours": null,
+          "topics": [
+            "Segmentation in Tourism",
+            "Types of Market Segmentation",
+            "(Geographic",
+            "Demographic",
+            "Psychographic",
+            "Behavioral)",
+            "Importance of Segmentation in Tourism"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Segmentation and Targeting Approaches in Tourism-Criteria for Effective Segmentation-Target Market Selection- Positioning Strategies in Tourism",
+          "hours": null,
+          "topics": [
+            "Segmentation and Targeting Approaches in Tourism",
+            "Criteria",
+            "for Effective Segmentation",
+            "Target Market Selection",
+            "Positioning",
+            "Strategies in Tourism"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Segmentation Factors",
+          "hours": null,
+          "topics": [
+            "Segmentation Factors"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "V Tourism Pricing and Distribution Channels",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "16",
+          "content": "Pricing in Tourism: Meaning and Definition- Definition of Pricing-Pricing in the Context of Tourism",
+          "hours": null,
+          "topics": [
+            "Pricing in Tourism: Meaning and Definition",
+            "Definition of",
+            "Pricing",
+            "Pricing in the Context of Tourism"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Objectives of Pricing-Revenue Maximization-Market Penetration-Market Skimming-Competitive Pricing",
+          "hours": null,
+          "topics": [
+            "Objectives of Pricing",
+            "Revenue Maximization",
+            "Market",
+            "Penetration",
+            "Market Skimming",
+            "Competitive Pricing"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Factors Influencing Pricing",
+          "hours": null,
+          "topics": [
+            "Factors Influencing Pricing"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Methods of Pricing-Cost-Based Pricing-Value-Based Pricing- Competition-Based Pricing",
+          "hours": null,
+          "topics": [
+            "Methods of Pricing",
+            "Cost",
+            "Based Pricing",
+            "Value",
+            "Competition"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Pricing Strategies-Differential Pricing-Dynamic Pricing- Psychological Pricing-Discount and Allowance Pricing",
+          "hours": null,
+          "topics": [
+            "Pricing Strategies",
+            "Differential Pricing",
+            "Dynamic Pricing",
+            "Psychological Pricing",
+            "Discount and Allowance Pricing"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Distribution Channels: Definition, Nature, and Importance- Definition of Distribution Channels- Nature of Tourism Distribution Channels- Importance of Distribution Channels in Tourism",
+          "hours": null,
+          "topics": [
+            "Distribution Channels: Definition",
+            "Nature",
+            "and Importance",
+            "Definition of Distribution Channels",
+            "Nature of Tourism",
+            "Distribution Channels",
+            "Importance of Distribution Channels in",
+            "Tourism"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Emerging trends in tourism marketing",
+          "hours": null,
+          "topics": [
+            "Emerging trends in tourism marketing"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Marketing for Hospitality and Tourism\" by Philip Kotler, John T. Bowen, and James C. Makens",
+    "Tourism: Principles and Practices\" by Sampad Kumar Swain and Jitendra Mohan Mishra -by Oxford University Press SKILL ENHANCEMENT COURSES (SEC)"
+  ],
+  "rawTextExcerpt": "Course Code COM8VN302COM8VN302\nCourse Title Tourism Marketing\nType of Course Minor\nSemester VIII\nAcademic | 300-399\nLevel\nCourse Details Credit | Lecture per | Tutorial | Practical | Total HoursTotal Hours\nweek | per week | per week\n4 | 4 - | 60\nPre-requisites\nCourse | ThisThisThis coursecoursecourse providesprovidesprovides aaa comprehensive understanding ofofof tourismtourismtourism\nSummary | marketing, including the concepts and definitions, characteristics of\ntourismtourismtourism products,products,products, consumer behavior, market segmentation, pricing marketmarket segmentation, pricingpricing\nstrategies,strategies,strategies, andandand distribution channelschannelschannels essentialessentialessential forforfor effectiveeffectiveeffective tourismtourismtourism\nmanagement.management.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category\nCO1 Understand and | U C Instructor-createdcreated\narticulate the core | exams/seminar/assignment\nconcepts, scope, and\nevolution of tourism\nmarketing, including\nthe role of digital and\nsocial media.\nCO2 Identify and analyze | An P Seminar/Presentation/\nthe factors influencing | examination\ntourist behavior,\nincluding their needs,\ndecision-making\nprocesses, and travel\njourney.\nCO3 Utilize various market | Ap p Course project\nsegmentation | Case analysis\ntechniques to identify\nand target specific\ntourist segments, and\ndevelop effective\npositioning strategies.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Ma\nrks\nI | 12 20\nIntroduction to Tourism Marketing\n1. Tourism Marketing: Concept and Definition- Definition of\nTourism Marketing-Scope and Importance of Tourism Marketing-\nEvolution of Tourism Marketing\n2. Tourism Product: Concept and Definition- Definition of\nTourism Product- Components of Tourism Products-\nDifferentiating Tourism Products from Other Products\n3. Characteristics of Tourism Products\n4. Tourism as a Service-Understanding Tourism as a Service\nIndustry-Service Quality in Tourism\n5. Role of Marketing in Tourism-Marketing Strategies in Tourism-\nDigital Marketing in Tourism-Role of Social Media in Tourism\nMarketing\nII Tourist Consumer Behaviour 12 20\n6. Introduction to Tourist Consumer Behaviour- Definition and\nImportance- Factors Influencing Tourist Behaviour\n7. Needs of a Tourist- Maslow’s Hierarchy of Needs Applied to\nTourism-Psychological and Social Needs\n8. Risks Involved in Travel Purchase-Types of Risks (Financial,\nPhysical, Performance, Social)-Risk Mitigation Strategies\n9. Travel Consumer Journey- Stages of the Consumer Journey-\nPre-Travel, Travel, and Post-Travel Stages\n10. Tourist Decision Making Process\n11. Motivators and Deterrents for Tourists- Motivational Factors\n(Push and Pull Factors)-Deterrents (Barriers to Travel)\nIII Market Segmentation and Target Marketing 12 15\n12. Introduction to Market Segmentation and Target Marketing-\nDefinition and Importance-Market Segmentation Process\n13. Segmentation in Tourism-Types of Market Segmentation\n(Geographic, Demographic, Psychographic, Behavioral)-\nImportance of Segmentation in Tourism\n14. Segmentation and Targeting Approaches in Tourism-Criteria\nfor Effective Segmentation-Target Market Selection- Positioning\nStrategies in Tourism\n15. Segmentation Factors\nIV Tourism Pricing and Distribution Channels 12 15\n16. Pricing in Tourism: Meaning and Definition- Definition of\nPricing-Pricing in the Context of Tourism\n17. Objectives of Pricing-Revenue Maximization-Market\nPenetration-Market Skimming-Competitive Pricing\n18. Factors Influencing Pricing\n19. Methods of Pricing-Cost-Based Pricing-Value-Based Pricing-\nCompetition-Based Pricing\n20. Pricing Strategies-Differential Pricing-Dynamic Pricing-\nPsychological Pricing-Discount and Allowance Pricing\n21. Distribution Channels: Definition, Nature, and Importance-\nDefinition of Distribution Channels- Nature of Tourism\nDistribution Channels- Importance of Distribution Channels in\nTourism\nV Open Ended Module 12\nEmerging trends in tourism marketing\nReferences\n1. Marketing for Hospitality and Tourism\" by Philip Kotler, John T. Bowen, and James\nC. Makens\n2. Tourism: Principles and Practices\" by Sampad Kumar Swain and Jitendra Mohan\nMishra -by Oxford University Press\nSKILL ENHANCEMENT COURSES (SEC)",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 354,
+  "pdfPageEnd": 357,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

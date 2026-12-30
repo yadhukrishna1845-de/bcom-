@@ -1,0 +1,271 @@
+{
+  "id": "uoc-2026-27__COM5EJ309-5",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ309(5)",
+  "normalizedCourseCode": "COM5EJ309",
+  "printedCourseCode": "COM5EJ309(5)",
+  "officialCourseTitle": "TOUR ESCORT MANAGEMENT",
+  "catalogTitle": "Tour Escort Management",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major ElectiveElective",
+  "specializationOrGroup": "undefined: TRAVEL AND TOURISM",
+  "semester": 5,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": "This course will familiarize the students about the Tour guiding process and techniques.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Understand and explain the basics of   Quiz Tour Escort Assignment",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Demonstrate essentials skills   Assignment required for a tour Exam manager",
+      "cognitiveLevel": "Ap P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Shows the skills to handle guest   Project grievances in the tour Exam",
+      "cognitiveLevel": "Ap P Role play",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Demonstrate the skills for handling   Exam the emergency",
+      "cognitiveLevel": "Ap P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Job of a Tour Manager/Escort",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Tour Manager- Introduction- Difference between tour guide& tour escort",
+          "hours": 3,
+          "topics": [
+            "Tour Manager",
+            "Introduction",
+            "Difference between tour guide& tour",
+            "escort"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Roles of a tour manager 4",
+          "hours": null,
+          "topics": [
+            "Roles of a tour manager 4"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Job profile of a tour manager- skill sets, knowledge& abilities required.",
+          "hours": 3,
+          "topics": [
+            "Job profile of a tour manager",
+            "skill sets",
+            "knowledge& abilities",
+            "required."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Pre- Tour preparations",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Pre- tour preparation for a group- Group profile - Familiarization with a destination - Liaison with local suppliers",
+          "hours": 5,
+          "topics": [
+            "Pre",
+            "tour preparation for a group",
+            "Group profile",
+            "Familiarization with",
+            "a destination",
+            "Liaison with local suppliers"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Pre- Tour documentation- Importance- Tour Manager’s profile- Literature about destination",
+          "hours": 5,
+          "topics": [
+            "Pre",
+            "Tour documentation",
+            "Importance",
+            "Tour Manager’s profile",
+            "Literature about destination"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II On Tour Responsibilities of a Tour Manager",
+      "hours": 18,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Introduction - Receiving guests at airport- Responsibilities at airport- Inbound travel- Outbound travel",
+          "hours": 6,
+          "topics": [
+            "Introduction",
+            "Receiving guests at airport",
+            "Responsibilities at airport",
+            "Inbound travel",
+            "Outbound travel"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Responsibilities at the Hotel- Introduction - Responsibilities before the tour- Responsibilities during the tour",
+          "hours": 4,
+          "topics": [
+            "Responsibilities at the Hotel",
+            "Introduction",
+            "Responsibilities before the",
+            "tour",
+            "Responsibilities during the tour"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Responsibilities at an Attraction - Before visiting an attraction - At an attraction",
+          "hours": 4,
+          "topics": [
+            "Responsibilities at an Attraction",
+            "Before visiting an attraction",
+            "At an",
+            "attraction"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Responsibilities on the Coach- other responsibilities- Formalities during closing the tour",
+          "hours": 4,
+          "topics": [
+            "Responsibilities on the Coach",
+            "other responsibilities",
+            "Formalities",
+            "during closing the tour"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Group Management and Situation Handling",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Dealing with the group- Managing different expectations- Managing the Group- keeping the group together",
+          "hours": 2,
+          "topics": [
+            "Dealing with the group",
+            "Managing different expectations",
+            "Managing",
+            "the Group",
+            "keeping the group together"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Managing No- cooperative Guests- Ensuring Punctuality- Managing Conflicts & providing equal attention to all-",
+          "hours": 2,
+          "topics": [
+            "Managing No",
+            "cooperative Guests",
+            "Ensuring Punctuality",
+            "Managing",
+            "Conflicts & providing equal attention to all"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Handling Language Issue- Handling various types of awkward tourists-",
+          "hours": 2,
+          "topics": [
+            "Handling Language Issue",
+            "Handling various types of awkward",
+            "tourists"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Kinds of Grievances- Dealing with Grievances 2",
+          "hours": null,
+          "topics": [
+            "Kinds of Grievances",
+            "Dealing with Grievances 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Handling emergency situations- Types of emergency Situations- Dealing with Emergency situations",
+          "hours": 2,
+          "topics": [
+            "Handling emergency situations",
+            "Types of emergency Situations",
+            "Dealing with Emergency situations"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Suggested Topics: First Aid & Safety",
+          "hours": 12,
+          "topics": [
+            "Suggested Topics:",
+            "First Aid & Safety"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Chowdhary, Nimit (2013). Handbook for Tour Guides. New Delhi: Matrix Publishers. 2.Mitchell, G.E. (2005). How to Start a Tour Guiding Business. Charleston: The GEM Group Ltd. 3.Pond, K.L. (1993). The Professional Guide. New York: Van Nostrand Reinhold."
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ309 (5)\nCourse Title TOUR ESCORT MANAGEMENT\nType of Course Major ElectiveElective\nSemester V\nAcademic | 300 - 399\nLevel\nCourse Details CreditCredit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 | 4 - - | 60\nPre-requisites\nCourse | This course will familiarize the students about the Tour guiding process\nSummary | and techniques.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Understand and | U C Examinations\nexplain the basics of | Quiz\nTour Escort\nAssignment\nCO2 Demonstrate | Ap P Project\nessentials skills | Assignment\nrequired for a tour\nExam\nmanager\nCO3 Shows the skills to | Ap P Role play\nhandle guest | Project\ngrievances in the tour\nExam\nCO4 Demonstrate the | Ap P Project\nskills for handling | Exam\nthe emergency\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Job of a Tour Manager/Escort 10 15\n1 Tour Manager- Introduction- Difference between tour guide& tour | 3\nescort\n2 Roles of a tour manager 4\n3 Job profile of a tour manager- skill sets, knowledge& abilities | 3\nrequired.\nII Pre- Tour preparations 10 15\n4 Pre- tour preparation for a group- Group profile - Familiarization with | 5\na destination - Liaison with local suppliers\n5 Pre- Tour documentation- Importance- Tour Manager’s profile- | 5\nLiterature about destination\nIII On Tour Responsibilities of a Tour Manager 18 20\n6 Introduction - Receiving guests at airport- Responsibilities at airport- | 6\nInbound travel- Outbound travel\n7 Responsibilities at the Hotel- Introduction - Responsibilities before the | 4\ntour- Responsibilities during the tour\n8 Responsibilities at an Attraction - Before visiting an attraction - At an | 4\nattraction\n9 Responsibilities on the Coach- other responsibilities- Formalities | 4\nduring closing the tour\nIV Group Management and Situation Handling 10 20\n10 Dealing with the group- Managing different expectations- Managing | 2\nthe Group- keeping the group together\n11 Managing No- cooperative Guests- Ensuring Punctuality- Managing | 2\nConflicts & providing equal attention to all-\n12 Handling Language Issue- Handling various types of awkward | 2\ntourists-\n13 Kinds of Grievances- Dealing with Grievances 2\n14 Handling emergency situations- Types of emergency Situations- | 2\nDealing with Emergency situations\nV Open Ended Module 12\n15 Suggested Topics: | 12\nFirst Aid & Safety\nReferences:\n1.Chowdhary, Nimit (2013). Handbook for Tour Guides. New Delhi: Matrix Publishers.\n2.Mitchell, G.E. (2005). How to Start a Tour Guiding Business. Charleston: The GEM Group Ltd.\n3.Pond, K.L. (1993). The Professional Guide. New York: Van Nostrand Reinhold.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 160,
+  "pdfPageEnd": 162,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

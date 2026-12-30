@@ -1,0 +1,266 @@
+{
+  "id": "uoc-2026-27__COM5EJ312-6",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ312(6)",
+  "normalizedCourseCode": "COM5EJ312",
+  "printedCourseCode": "COM5EJ312(6)",
+  "officialCourseTitle": "FUNDAMENTALS OF ISLAMIC COMMERCIAL LAW",
+  "catalogTitle": "Fundamentals of Islamic Commercial Law",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major-Elective",
+  "specializationOrGroup": "undefined: ISLAMIC FINANCE",
+  "semester": 5,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Basic knowledge about Commercial Law & Islamic Commerce",
+  "courseSummary": "This course covers foundational principles, including the sources and objectives of Islamic Shariah, wealth and ownership concepts, and the goals of economic activities. CO CO Statement Cognitive | Knowledge | Evaluation Tools Level* | Category# | used CO1 Gain a thorough understanding of | U C Examinations the fundamental principles of | Quiz Islamic law as they apply to Assignment commercial transactions, including contracts, property rights, and economic activities. CO2 Learn to apply Islamic legal | An P Examination principles and rules to various | Assignment aspects of commercial law CO3 Explore the ethical dimensions of | E P Project commercial transactions in Islamic | Exam law * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive Knowledge (M)",
+  "courseOutcomes": [],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Fundamentals of Islamic finance",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Fundamentals of Islamic finance, sources and Objectives of Islamic shariah",
+          "hours": 2,
+          "topics": [
+            "Fundamentals of Islamic finance",
+            "sources and Objectives of Islamic",
+            "shariah"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "wealth and ownership in Islamic perspective 2",
+          "hours": null,
+          "topics": [
+            "wealth and ownership in Islamic perspective 2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Goals of economic activities in Islamic perspective 3",
+          "hours": null,
+          "topics": [
+            "Goals of economic activities in Islamic perspective 3"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "The broad purposes of Shariah, The distinction between Islamic Laws - Ibadath and Muamalath and its applicability in real life",
+          "hours": 3,
+          "topics": [
+            "The broad purposes of Shariah",
+            "The distinction between Islamic Laws",
+            "Ibadath and Muamalath and its applicability in real life"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Islamic law of contract",
+      "hours": 16,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Islamic law of contract 2",
+          "hours": null,
+          "topics": [
+            "Islamic law of contract 2"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "elements of contracts 3",
+          "hours": null,
+          "topics": [
+            "elements of contracts 3"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "offer and acceptance 2",
+          "hours": null,
+          "topics": [
+            "offer and acceptance 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "elements of subject matter-mutual consent 3",
+          "hours": null,
+          "topics": [
+            "elements of subject matter",
+            "mutual consent 3"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Prohibition of Two Mutually Contingent Contracts 2",
+          "hours": null,
+          "topics": [
+            "Prohibition of Two Mutually Contingent Contracts 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Types of Contracts -Valid Contracts -Voidable (Fasid) Contracts and Void (Batil) Contracts",
+          "hours": 3,
+          "topics": [
+            "Types of Contracts",
+            "Valid Contracts",
+            "Voidable (Fasid) Contracts and",
+            "Void (Batil) Contracts"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "commutative and non-commutative contracts 1",
+          "hours": null,
+          "topics": [
+            "commutative and non",
+            "commutative contracts 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Trading in Islamic commercial law",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "12",
+          "content": "Introduction toTrading in Islam 3",
+          "hours": null,
+          "topics": [
+            "Introduction toTrading in Islam 3"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Requirements of a valid sale contract 2",
+          "hours": null,
+          "topics": [
+            "Requirements of a valid sale contract 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "conditional sales and two bargain in one sales 2",
+          "hours": null,
+          "topics": [
+            "conditional sales and two bargain in one sales 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "ethics of sale contract",
+          "hours": 2,
+          "topics": [
+            "ethics of sale contract"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Zakath",
+          "hours": 3,
+          "topics": [
+            "Zakath"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Loan and debt in Islamic commercial law",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "17",
+          "content": "Introduction to Loan and debt in Islamic commercial law",
+          "hours": 2,
+          "topics": [
+            "Introduction to Loan and debt in Islamic commercial law"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Rules of debt contract",
+          "hours": 3,
+          "topics": [
+            "Rules of debt contract"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "time value of money in loans and debts",
+          "hours": 3,
+          "topics": [
+            "time value of money in loans and debts"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Termination of a loan contract",
+          "hours": 2,
+          "topics": [
+            "Termination of a loan contract"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module: Suggested Topics 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Academic Visit to any Islamic Financial Institutions Calculation of zakath Any two case studies relating to the course",
+          "hours": null,
+          "topics": [
+            "Academic Visit to any Islamic Financial Institutions",
+            "Calculation of zakath",
+            "Any two case studies relating to the course"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Hubbard, R. G. (2005). Money, the Financial System and the Economy (5th ed.). Boston: Pearson Addison-1) Hubbard, R. G. (2005). Money, the Financial System and the Economy (5th ed.). Boston: Pearson Addison Wesley.",
+    "Ibn ‘Ashur, M. A.-T. (2001-1421AH). Maqasid al-Shariah al-Islamiyyah. Jordan: Dar-al- Nafa_is. 3) Ibn Hajar, al-A. (1928). Bulugh al-Maram min Adillah al-Ahkam. Matba‘ah al-Salafiyyah.Salafiyyah.",
+    "IbnQayyim, a.-J. (n.d.). I„l_m al-Muwaqq_„in Vol. 3. Cairo: Id_rahalTib_‘ah al- Mun_riyyah.Mun_riyyah.",
+    "Iqbal, Z. (June 1997). Islamic Financial Systems. Finance & Development, Vol. 34, 42-45.5) Iqbal, Z. (June 1997). Islamic Financial Systems. Finance & Development, Vol. 34, 42",
+    "Iqbal, Z. &Mirakhor, A. (2007). An Introduction to Islamic Finance: Theory and Practice. Singapore: John Wiley & Sons (Asia).",
+    "Kahf, M. (Ed.) (1998). Lessons in Islamic Economics Vol. 1. Jeddah: Islamic Research and Training Institute (IRTI). Seminar Proceedings No. 41.ngs No. 41.",
+    "Kamali, M. H. (1998). Al-Maqasid alMaqasid al-Shari‘ah: The Objectives of Islamic Law. The Muslim Lawyer, Vol.3(1), 1-7."
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ312 (6)\nCourse Title FUNDAMENTALS OF ISLAMIC COMMERCIAL LAW\nType of Course Major-Elective\nSemester V\nAcademic | 300-399\nLevel\nCourse Details Credit Lecture perLecture per | Tutorial | Practical | Total HoursTotal Hours\nweek | per week | per week\n4 | 4 - - 6060\nPre-requisites Basic knowledge about Commercial Law & Islamic Commerce\nCourse | This course covers foundational principles, including the sources and\nSummary | objectives of Islamic Shariah, wealth and ownership concepts, and the\ngoals of economic activities.\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO1 Gain a thorough understanding of | U C Examinations\nthe fundamental principles of | Quiz\nIslamic law as they apply to\nAssignment\ncommercial transactions, including\ncontracts, property rights, and\neconomic activities.\nCO2 Learn to apply Islamic legal | An P Examination\nprinciples and rules to various | Assignment\naspects of commercial law\nCO3 Explore the ethical dimensions of | E P Project\ncommercial transactions in Islamic | Exam\nlaw\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive\nKnowledge (M)\nModule Unit Content Hrs Marks\nI Fundamentals of Islamic finance 10 15\n1 Fundamentals of Islamic finance, sources and Objectives of Islamic | 2\nshariah\n2 wealth and ownership in Islamic perspective 2\n3 Goals of economic activities in Islamic perspective 3\n4 The broad purposes of Shariah, The distinction between Islamic Laws | 3\n- Ibadath and Muamalath and its applicability in real life\nII Islamic law of contract 16 20\n5 Islamic law of contract 2\n6 elements of contracts 3\n7 offer and acceptance 2\n8 elements of subject matter-mutual consent 3\n9 Prohibition of Two Mutually Contingent Contracts 2\n10 Types of Contracts -Valid Contracts -Voidable (Fasid) Contracts and | 3\nVoid (Batil) Contracts\n11 commutative and non-commutative contracts 1\nIII Trading in Islamic commercial law 12 20\n12 Introduction toTrading in Islam 3\n13 Requirements of a valid sale contract 2\n14 conditional sales and two bargain in one sales 2\n15 ethics of sale contract | 2\n16 Zakath | 3\nIV Loan and debt in Islamic commercial law | 10 15\n17 Introduction to Loan and debt in Islamic commercial law | 2\n18 Rules of debt contract | 3\n19 time value of money in loans and debts | 3\n20 Termination of a loan contract | 2\nV Open Ended Module: Suggested Topics | 12\n1 Academic Visit to any Islamic Financial Institutions\nCalculation of zakath\nAny two case studies relating to the course\nReferences\n1) Hubbard, R. G. (2005). Money, the Financial System and the Economy (5th ed.). Boston: Pearson Addison-1) Hubbard, R. G. (2005). Money, the Financial System and the Economy (5th ed.). Boston: Pearson Addison\nWesley.\n2) Ibn ‘Ashur, M. A.-T. (2001-1421AH). Maqasid al-Shariah al-Islamiyyah. Jordan: Dar-al- Nafa_is. 3) Ibn\nHajar, al-A. (1928). Bulugh al-Maram min Adillah al-Ahkam. Matba‘ah al-Salafiyyah.Salafiyyah.\n4) IbnQayyim, a.-J. (n.d.). I„l_m al-Muwaqq_„in Vol. 3. Cairo: Id_rahalTib_‘ah al- Mun_riyyah.Mun_riyyah.\n5) Iqbal, Z. (June 1997). Islamic Financial Systems. Finance & Development, Vol. 34, 42-45.5) Iqbal, Z. (June 1997). Islamic Financial Systems. Finance & Development, Vol. 34, 42\n6) Iqbal, Z. &Mirakhor, A. (2007). An Introduction to Islamic Finance: Theory and Practice. Singapore: John\nWiley & Sons (Asia).\n7) Kahf, M. (Ed.) (1998). Lessons in Islamic Economics Vol. 1. Jeddah: Islamic Research and Training\nInstitute (IRTI). Seminar Proceedings No. 41.ngs No. 41.\n8) Kamali, M. H. (1998). Al-Maqasid alMaqasid al-Shari‘ah: The Objectives of Islamic Law. The Muslim Lawyer,\nVol.3(1), 1-7.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 170,
+  "pdfPageEnd": 172,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
+}

@@ -1,6 +1,6 @@
 import { GeminiClientError, createGeminiClient } from "../config/gemini.js";
 import { createOpenAiCompatibleClient } from "../config/openaiClient.js";
-import { getActiveAiProvider } from "../config/env.js";
+import { getAiProviderOrder } from "../config/env.js";
 import { createRagRetriever } from "../rag/retriever.js";
 import { executeDeterministicTools } from "../santa/deterministicTools.js";
 import {
@@ -171,28 +171,55 @@ export function buildDeterministicGroundedReply({
   };
 }
 
-export function createSantaService({ envConfig, geminiClientOverride = null, db = null }) {
-  const activeMeta = geminiClientOverride
-    ? { provider: "gemini", model: envConfig.geminiModel || "gemini-2.5-flash", configured: true }
-    : getActiveAiProvider(envConfig);
-
-  let client = null;
+export function createSantaService({ envConfig, geminiClientOverride = null, openAiClientOverride = null, db = null }) {
+  const providerClients = [];
   if (geminiClientOverride) {
-    client = geminiClientOverride;
-  } else if (activeMeta.provider === "openai") {
-    client = createOpenAiCompatibleClient({
-      apiKey: envConfig.openaiApiKey,
-      baseUrl: envConfig.openaiBaseUrl
+    providerClients.push({
+      provider: "gemini",
+      model: envConfig.geminiModel || "gemini-3.5-flash-lite",
+      timeoutMs: envConfig.geminiTimeoutMs || 25000,
+      client: geminiClientOverride
     });
-  } else if (activeMeta.provider === "gemini") {
-    client = createGeminiClient(envConfig.geminiApiKey);
+    if (openAiClientOverride) {
+      providerClients.push({
+        provider: "openai",
+        model: envConfig.openaiModel || "gpt-4o-mini",
+        timeoutMs: envConfig.openaiTimeoutMs || 20000,
+        client: openAiClientOverride
+      });
+    }
+  } else {
+    for (const entry of getAiProviderOrder(envConfig)) {
+      if (entry.provider === "gemini") {
+        const geminiClient = createGeminiClient(envConfig.geminiApiKey);
+        if (geminiClient) {
+          providerClients.push({
+            provider: "gemini",
+            model: entry.model,
+            timeoutMs: envConfig.geminiTimeoutMs || 25000,
+            client: geminiClient
+          });
+        }
+      } else if (entry.provider === "openai") {
+        const openAiClient =
+          openAiClientOverride ||
+          createOpenAiCompatibleClient({
+            apiKey: envConfig.openaiApiKey,
+            baseUrl: envConfig.openaiBaseUrl
+          });
+        if (openAiClient) {
+          providerClients.push({
+            provider: "openai",
+            model: entry.model,
+            timeoutMs: envConfig.openaiTimeoutMs || 20000,
+            client: openAiClient
+          });
+        }
+      }
+    }
   }
 
-  const activeModel = activeMeta.model;
-  const activeTimeoutMs =
-    activeMeta.provider === "openai"
-      ? envConfig.openaiTimeoutMs || 20000
-      : envConfig.geminiTimeoutMs || 25000;
+  const hasLiveProvider = providerClients.length > 0;
   const retriever = db ? createRagRetriever(db) : null;
 
   async function evaluatePipeline({
@@ -296,7 +323,7 @@ export function createSantaService({ envConfig, geminiClientOverride = null, db 
       ragResult.chunks[0]?.jurisdictionOrStandard ||
       "India / Commercia B.Com Curriculum";
 
-    if (!useGemini || !client) {
+    if (!useGemini || !hasLiveProvider) {
       const det = buildDeterministicGroundedReply({
         message,
         safeContext,
@@ -340,12 +367,35 @@ export function createSantaService({ envConfig, geminiClientOverride = null, db 
       }
     ];
 
-    const rawReply = await client.generateReply({
-      model: activeModel,
-      systemInstruction,
-      contents: turns,
-      timeoutMs: activeTimeoutMs
-    });
+    let rawReply = null;
+    let lastProviderError = null;
+    for (let i = 0; i < providerClients.length; i++) {
+      const target = providerClients[i];
+      try {
+        rawReply = await target.client.generateReply({
+          model: target.model,
+          systemInstruction,
+          contents: turns,
+          timeoutMs: target.timeoutMs
+        });
+        break;
+      } catch (err) {
+        lastProviderError = err;
+        const hasFallback = i + 1 < providerClients.length;
+        if (hasFallback && err instanceof GeminiClientError && err.code !== "EMPTY_RESPONSE") {
+          if (process.env.NODE_ENV !== "test") {
+            console.warn(
+              `[SANTA AI] Primary provider ${target.provider} (${target.model}) failed with ${err.code} (${err.status}); falling back to ${providerClients[i + 1].provider}.`
+            );
+          }
+          continue;
+        }
+        throw err;
+      }
+    }
+    if (!rawReply) {
+      throw lastProviderError || new GeminiClientError("API_UNAVAILABLE", "No AI provider available.", 503);
+    }
 
     return {
       sessionId: safeSessionId,
@@ -364,15 +414,15 @@ export function createSantaService({ envConfig, geminiClientOverride = null, db 
 
   return {
     async askSanta(params) {
-      if (!client) {
+      if (!hasLiveProvider) {
         if (process.env.NODE_ENV !== "test") {
           console.error(
-            `[SANTA AI] API_UNAVAILABLE: Neither OPENAI_API_KEY nor GEMINI_API_KEY is configured in process.env (AI_PROVIDER=${envConfig.aiProvider || "auto"}).`
+            `[SANTA AI] API_UNAVAILABLE: Neither GEMINI_API_KEY nor OPENAI_API_KEY is configured in process.env (AI_PROVIDER=${envConfig.aiProvider || "auto"}).`
           );
         }
         throw new GeminiClientError(
           "API_UNAVAILABLE",
-          "SANTA AI is not configured yet: add OPENAI_API_KEY (+ OPENAI_BASE_URL & OPENAI_MODEL) or GEMINI_API_KEY in Vercel Environment Variables and redeploy.",
+          "SANTA AI is not configured yet: add GEMINI_API_KEY (primary) or OPENAI_API_KEY (+ OPENAI_BASE_URL & OPENAI_MODEL) in Vercel Environment Variables and redeploy.",
           503
         );
       }

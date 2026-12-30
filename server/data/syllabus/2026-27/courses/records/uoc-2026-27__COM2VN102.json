@@ -1,0 +1,368 @@
+{
+  "id": "uoc-2026-27__COM2VN102",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2VN102",
+  "normalizedCourseCode": "COM2VN102",
+  "printedCourseCode": "COM2VN102",
+  "officialCourseTitle": "FRONT OFFICE MANAGEMENT",
+  "catalogTitle": "Front Office Management",
+  "courseCategory": "VOCATIONAL_MINOR",
+  "courseCategoryLabel": "Vocational Minor",
+  "specializationOrGroup": "G2: HOSPITALITY MANAGEMENT",
+  "semester": 2,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Basic idea about hotel industry",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Describe and evaluate the organizational structurestructure   Assignments/ andand rolerole ofof FrontFront OfficeOffice   Discussion/ External department in a hotel   ExaminationExamination",
+      "cognitiveLevel": "E P Quiz/Seminar/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Describe the various stages U C Quiz/Seminar/ of guest cycle and   Assignments/ reservation in hotels   Discussion/ External ExaminationExamination",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Identify and explain the process and records   Discussion/ External associated with Guest   ExaminationExamination registration",
+      "cognitiveLevel": "U C Seminar/ Assignments/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Illustrate the process of guest check-out/departure   Project",
+      "cognitiveLevel": "U C AssignmentAssignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO5",
+      "statement": "Demonstrate the skills related to Front Office Management",
+      "cognitiveLevel": "Ap P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Front Office",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Role and importance of Front Office in Hotel Operation",
+          "hours": 2,
+          "topics": [
+            "Role and importance of Front Office in Hotel Operation"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Functional areas of Front office",
+          "hours": 2,
+          "topics": [
+            "Functional areas of Front office"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Sections and lay out of Front Office Department",
+          "hours": 2,
+          "topics": [
+            "Sections and lay out of Front Office Department"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Organization of front office staff -Duties and responsibilities -FrontFront 7 Office Manager, Reservation Assistant, Receptionist, Information Assistant, Cashier, Telephone Operator, Bell Boy, Door Attendant",
+          "hours": null,
+          "topics": [
+            "Organization of front office staff",
+            "Duties and responsibilities",
+            "FrontFront 7",
+            "Office Manager",
+            "Reservation Assistant",
+            "Receptionist",
+            "Information",
+            "Assistant",
+            "Cashier",
+            "Telephone Operator",
+            "Bell Boy",
+            "Door Attendant"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Qualities and Attributes of front office Personnel",
+          "hours": 2,
+          "topics": [
+            "Qualities and Attributes of front office Personnel"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Guest Cycle & Reservation",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Stages of guest Cycle- Pre- arrival- Arrival - Occupancy_ Departure- 4 Post Departure",
+          "hours": null,
+          "topics": [
+            "Stages of guest Cycle",
+            "Pre",
+            "arrival",
+            "Arrival",
+            "Occupancy_ Departure",
+            "Post Departure"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Reservation-Importance-Types, modes, and sources 4",
+          "hours": null,
+          "topics": [
+            "Reservation",
+            "Importance",
+            "Types",
+            "modes",
+            "and sources 4"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Processing Reservation requests- Cancellation and Amendments Overbooking",
+          "hours": 4,
+          "topics": [
+            "Processing Reservation requests",
+            "Cancellation and Amendments",
+            "Overbooking"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Guest Registration",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Registration: Pre- Registration Activities and Registration Process – (GRC (F Form) and C Form Passport and Visa) - Guest",
+          "hours": 3,
+          "topics": [
+            "Registration: Pre",
+            "Registration Activities and Registration Process",
+            "(GRC (F Form) and C Form Passport and Visa)",
+            "Guest"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Registration Records 2",
+          "hours": null,
+          "topics": [
+            "Registration Records 2"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Registration Process 2",
+          "hours": null,
+          "topics": [
+            "Registration Process 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Check -in procedures in manual and semi-automated hotels- Guests with confirmed reservation-VIPs-Walk -in guests- Groups/Crews - Scanty Baggage Guest-Foreign Guests-Self Check-in terminals",
+          "hours": 5,
+          "topics": [
+            "Check",
+            "in procedures in manual and semi",
+            "automated hotels",
+            "Guests",
+            "with confirmed reservation",
+            "VIPs",
+            "Walk",
+            "in guests",
+            "Groups/Crews",
+            "Scanty Baggage Guest",
+            "Foreign Guests",
+            "Self Check",
+            "in terminals"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Guest Check-out / Departure Procedures",
+      "hours": 6,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Check-out procedure in manual or semi-automated system-Normal Check-out procedure",
+          "hours": 3,
+          "topics": [
+            "Check",
+            "out procedure in manual or semi",
+            "automated system",
+            "Normal",
+            "out procedure"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Express Check-out - Late check-out- Self heck-out 2",
+          "hours": null,
+          "topics": [
+            "Express Check",
+            "out",
+            "Late check",
+            "out",
+            "Self heck",
+            "out 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Collecting feedbacks from guest – procedures 1 V Practicum: It is recommended to conduct the following practical exercises 30",
+          "hours": null,
+          "topics": [
+            "Collecting feedbacks from guest",
+            "procedures 1",
+            "V Practicum: It is recommended to conduct the following practical exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Recommended to implement the following: Role Plays / case studies covering the following scenarios:",
+          "hours": null,
+          "topics": [
+            "Recommended to implement the following:",
+            "Role Plays / case studies covering the following scenarios:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Handling guest reservation requests, amendments, and cancellation",
+          "hours": null,
+          "topics": [
+            "Handling guest reservation requests",
+            "amendments",
+            "and",
+            "cancellation"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Guest check-in - Scanty baggage, Group, VIP etc",
+          "hours": null,
+          "topics": [
+            "Guest check",
+            "Scanty baggage",
+            "Group",
+            "VIP etc"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Handling Guest Complaints",
+          "hours": null,
+          "topics": [
+            "Handling Guest Complaints"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Receiving Guests with confirmed reservation",
+          "hours": null,
+          "topics": [
+            "Receiving Guests with confirmed reservation"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Present real-world problem-solving scenarios related to front office management.",
+          "hours": null,
+          "topics": [
+            "Present real",
+            "world problem",
+            "solving scenarios related to front office",
+            "management."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Direct to prepare a course project",
+          "hours": null,
+          "topics": [
+            "Direct to prepare a course project"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Introduce students to technology tools used in front office management, such as mobile apps and allow students to explore and practice using technologies.",
+          "hours": null,
+          "topics": [
+            "Introduce students to technology tools used in front office",
+            "management",
+            "such as mobile apps and allow students to explore and",
+            "practice using technologies."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Debate, discussions",
+          "hours": null,
+          "topics": [
+            "Debate",
+            "discussions"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Practical assignments",
+          "hours": null,
+          "topics": [
+            "Practical assignments"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Tewari, J.R. (2009), Hotel front office operations and Management, Oxford publication New Delhi"
+  ],
+  "rawTextExcerpt": "Course Code COM2VN102COM2VN102\nCourse Title FRONT OFFICE MANAGEMENT\nType of Course Vocational Minor\nSemester II\nAcademic | 100-199\nLevel\nCourse Details CreditCredit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 | 3 - 2 | 75\nPre-requisites Basic idea about hotel industry\nCourse | The students will gain an understanding about the operational aspects of\nSummary | Front office management.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Describe and evaluate the | E P Quiz/Seminar/\norganizational structurestructure | Assignments/\nandand rolerole ofof FrontFront OfficeOffice | Discussion/ External\ndepartment in a hotel | ExaminationExamination\nCO2 Describe the various stages U C Quiz/Seminar/\nof guest cycle and | Assignments/\nreservation in hotels | Discussion/ External\nExaminationExamination\nCO3 Identify and explain the | U C Seminar/ Assignments/\nprocess and records | Discussion/ External\nassociated with Guest | ExaminationExamination\nregistration\nCO4 Illustrate the process of | U C AssignmentAssignment\nguest check-out/departure | Project\nCO5 Demonstrate the skills | Ap P Project\nrelated to Front Office\nManagement\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit | Content | Hrs Marks\nI Introduction to Front Office | 15 20\n1 Role and importance of Front Office in Hotel Operation | 2\n2 Functional areas of Front office | 2\n3 Sections and lay out of Front Office Department | 2\n4 Organization of front office staff -Duties and responsibilities -FrontFront 7\nOffice Manager, Reservation Assistant, Receptionist, Information\nAssistant, Cashier, Telephone Operator, Bell Boy, Door Attendant\n5 Qualities and Attributes of front office Personnel | 2\nII Guest Cycle & Reservation | 12 20\n6 Stages of guest Cycle- Pre- arrival- Arrival - Occupancy_ Departure- 4\nPost Departure\n7 Reservation-Importance-Types, modes, and sources 4\n8 Processing Reservation requests- Cancellation and Amendments | 4\nOverbooking\nIII Guest Registration 12 15\n9 Registration: Pre- Registration Activities and Registration Process – | 3\n(GRC (F Form) and C Form Passport and Visa) - Guest\n10 Registration Records 2\n11 Registration Process 2\n12 Check -in procedures in manual and semi-automated hotels- Guests | 5\nwith confirmed reservation-VIPs-Walk -in guests- Groups/Crews -\nScanty Baggage Guest-Foreign Guests-Self Check-in terminals\nIV Guest Check-out / Departure Procedures 6 15\n13 Check-out procedure in manual or semi-automated system-Normal | 3\nCheck-out procedure\n14 Express Check-out - Late check-out- Self heck-out 2\n15 Collecting feedbacks from guest – procedures 1\nV Practicum: It is recommended to conduct the following practical exercises 30\n1 Recommended to implement the following:\nRole Plays / case studies covering the following scenarios:\n1. Handling guest reservation requests, amendments, and\ncancellation\n2. Guest check-in - Scanty baggage, Group, VIP etc\n3. Handling Guest Complaints\n4. Receiving Guests with confirmed reservation\n2 Present real-world problem-solving scenarios related to front office\nmanagement.\n3 Direct to prepare a course project\n4 Introduce students to technology tools used in front office\nmanagement, such as mobile apps and allow students to explore and\npractice using technologies.\n5 Debate, discussions\n6 Practical assignments\nReferences:\n1. Tewari, J.R. (2009), Hotel front office operations and Management, Oxford publication\nNew Delhi",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 349,
+  "pdfPageEnd": 351,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

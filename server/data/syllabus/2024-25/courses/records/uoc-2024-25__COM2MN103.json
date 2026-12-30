@@ -6,61 +6,37 @@
   "officialCourseCode": "COM2MN103",
   "normalizedCourseCode": "COM2MN103",
   "printedCourseCode": "COM2MN103",
-  "altMinorCode": null,
   "officialCourseTitle": "ACCOUNTING STANDARDS FOR FINANCIAL REPORTING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "ACCOUNTING STANDARDS FOR FINANCIAL REPORTING",
-    "structureCatalogTitle": "Accounting Standards for Financial Reporting",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Accounting Standards for Financial Reporting",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group B: PROFESSIONAL ACCOUNTING / B1: FINANCIAL REPORTING",
+  "specializationOrGroup": "B1: FINANCIAL REPORTING",
   "semester": 2,
-  "printedSemester": "II",
   "academicLevel": "100-199",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": "Studying accounting standards requires a foundational understanding of accounting principles and concepts.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
-  "courseSummary": "This covers a range of topics related to the principles and guidelines that govern financial reporting. AN overview of different financial reporting frameworks including International Financial Reporting Standards (IFRS) is included.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Studying accounting standards requires a foundational understanding of",
+  "courseSummary": null,
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "concept of financial",
-      "cognitiveLevel": "U U",
-      "knowledgeCategory": "C C",
-      "evaluationTools": "Instructor-created exams / Quiz Assignments Mini Project /"
-    },
-    {
-      "coCode": "CO2",
-      "statement": "of Accounting the global",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Seminar Presentation Assignments Examination Seminar"
+      "statement": "Understanding the nature and the concept of financial   Assignments reporting CO Gaining a thorough knowledge U C Mini Project / 2 of the creation, framework and   Seminar application of Accounting   Presentation Standards in India   Assignments Examination",
+      "cognitiveLevel": "U C Instructor-created uses of financial statements and",
+      "knowledgeCategory": "exams / Quiz",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "and reporting through the adoption",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Presentation / Group Tutorial Work Examination Project"
+      "statement": "Addressing the global accounting and reporting   Group Tutorial system through the adoption   Work and convergence of IFRS   Examination",
+      "cognitiveLevel": "An C Seminar requirements of a generalized",
+      "knowledgeCategory": "Presentation /",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "standards and its",
-      "cognitiveLevel": null,
+      "statement": "Appreciate the importance of application",
+      "cognitiveLevel": "An P Project accounting standards and its",
       "knowledgeCategory": null,
       "evaluationTools": null
     }
@@ -68,131 +44,235 @@
   "modules": [
     {
       "moduleNo": "I",
-      "title": "e",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Introduction to Financial Reporting 1 Financial Statements- Meaning, Role, Uses for different users, Characteristics, Advantages and disadvantages. 2 Financial Reporting- Meaning, objectives, importance, Advantages and Disadvantages",
+      "title": "Introduction to Financial Reporting",
       "hours": 11,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Financial Statements- Meaning, Role, Uses for different users, Characteristics, Advantages and disadvantages.",
+          "hours": 5,
+          "topics": [
+            "Financial Statements",
+            "Meaning",
+            "Role",
+            "Uses for different users",
+            "Characteristics",
+            "Advantages and disadvantages."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Financial Reporting- Meaning, objectives, importance, Advantages and Disadvantages",
+          "hours": 6,
+          "topics": [
+            "Financial Reporting",
+            "Meaning",
+            "objectives",
+            "importance",
+            "Advantages and",
+            "Disadvantages"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Introduction to Accounting Standards 3 Accounting Standards – Meaning and Definition – Objectives of AS – Scope & significance of AS 4 Development of AS in India –Formation of ASB – Objectives and functions of ASB – Procedure of issuing AS – Role of NFRA – Compliance with AS",
+      "title": "I Introduction to Accounting Standards",
       "hours": 11,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "3",
+          "content": "Accounting Standards – Meaning and Definition – Objectives of AS – Scope & significance of AS",
+          "hours": 5,
+          "topics": [
+            "Accounting Standards",
+            "Meaning and Definition",
+            "Objectives of AS",
+            "Scope & significance of AS"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Development of AS in India –Formation of ASB – Objectives and functions of ASB – Procedure of issuing AS – Role of NFRA – Compliance with AS",
+          "hours": 6,
+          "topics": [
+            "Development of AS in India",
+            "Formation of ASB",
+            "Objectives and",
+            "functions of ASB",
+            "Procedure of issuing AS",
+            "Role of NFRA",
+            "Compliance with AS"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "International Financial Reporting Standards(IFRS) 5 IFRS – Role of IASB –Features of IFRS – Need for IFRS – Assumptions in IFRS – Scope of IFRS –objectives of IFRS – Differences/ comparison between Ind AS and IFRS 6 IFRS adoption and Convergence in India – Difficulties and challenges in adopting IFRS – Benefits of convergence –Disadvantages of convergence- 7 Conceptual Framework- Definition of financial elements- Principles of recognition, measurements, presentation and disclosure.",
+      "title": "II International Financial Reporting Standards(IFRS)",
       "hours": 11,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "IFRS – Role of IASB –Features of IFRS – Need for IFRS – Assumptions in IFRS – Scope of IFRS –objectives of IFRS – Differences/ comparison between Ind AS and IFRS",
+          "hours": 3,
+          "topics": [
+            "IFRS",
+            "Role of IASB",
+            "Features of IFRS",
+            "Need for IFRS",
+            "Assumptions",
+            "in IFRS",
+            "Scope of IFRS",
+            "objectives of IFRS",
+            "Differences/ comparison",
+            "between Ind AS and IFRS"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "IFRS adoption and Convergence in India – Difficulties and challenges in adopting IFRS – Benefits of convergence –Disadvantages of convergence-",
+          "hours": 4,
+          "topics": [
+            "IFRS adoption and Convergence in India",
+            "Difficulties and challenges in",
+            "adopting IFRS",
+            "Benefits of convergence",
+            "Disadvantages of convergence"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Conceptual Framework- Definition of financial elements- Principles of recognition, measurements, presentation and disclosure.",
+          "hours": 4,
+          "topics": [
+            "Conceptual Framework",
+            "Definition of financial elements",
+            "Principles of",
+            "recognition",
+            "measurements",
+            "presentation and disclosure."
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Accounting standards relating to Revenue Recognition and Property, Plant and Equipment 8 Revenue from contracts with customers (Ind AS115/ IFRS 15)- Objective, Scope- Five step model on revenue recognition (with simple problems only) 9 Property, Plant and Equipment (Ind AS 16)- Objective, scope, recognition and measurement (Theory and problems) Practicum: It is recommended to conduct the following practical exercises 1 Group project: Assign group projects where students collaborate to solve accounting problems. Encourage discussions on how companies comply with accounting standards in their financial reporting. 2 Case study: Develop case studies that simulate real-world scenarios requiring the application of specific accounting standards and encourage students to analyze financial transactions, make accounting entries based on the given accounting standards. 3 Workshops on problem solving: Conduct workshops where students work on practical problems related to the application of accounting standards, where students actively participate in discussions, problem-solving, and hands-on activities related to accounting reports. 4 Organize debates or discussions on controversial accounting topics or emerging issues related to accounting standards. Note: Teacher can select any methods of practical training suitable for this course. By incorporating practical teaching methods, teacher can create an engaging learning experience ensuring that students are well-prepared for real-world challenges in the accounting field.",
+      "title": "V Accounting standards relating to Revenue Recognition and Property, Plant and",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Equipment",
+          "hours": null,
+          "topics": [
+            "Equipment"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Revenue from contracts with customers (Ind AS115/ IFRS 15)- Objective, Scope- Five step model on revenue recognition (with simple problems only)",
+          "hours": 6,
+          "topics": [
+            "Revenue from contracts with customers (Ind AS115/ IFRS 15)",
+            "Objective",
+            "Scope",
+            "Five step model on revenue recognition (with simple problems",
+            "only)"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Property, Plant and Equipment (Ind AS 16)- Objective, scope, recognition and measurement (Theory and problems) V Practicum: It is recommended to conduct the following 30 practical exercises",
+          "hours": 6,
+          "topics": [
+            "Property",
+            "Plant and Equipment (Ind AS 16)",
+            "Objective",
+            "scope",
+            "recognition",
+            "and measurement (Theory and problems)",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Group project: Assign group projects where students collaborate to solve accounting problems. Encourage discussions on how companies comply with accounting standards in their financial reporting.",
+          "hours": null,
+          "topics": [
+            "Group project:",
+            "Assign group projects where students collaborate to solve accounting",
+            "problems. Encourage discussions on how companies comply with",
+            "accounting standards in their financial reporting."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Case study: Develop case studies that simulate real-world scenarios requiring the application of specific accounting standards and encourage students to analyze financial transactions, make accounting entries based on the given accounting standards.",
+          "hours": null,
+          "topics": [
+            "Case study:",
+            "Develop case studies that simulate real",
+            "world scenarios requiring the",
+            "application of specific accounting standards and encourage students to",
+            "analyze financial transactions",
+            "make accounting entries based on the given",
+            "accounting standards."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Workshops on problem solving: Conduct workshops where students work on practical problems related to the application of accounting standards, where students actively participate in discussions, problem-solving, and hands-on activities related to accounting reports.",
+          "hours": null,
+          "topics": [
+            "Workshops on problem solving:",
+            "Conduct workshops where students work on practical problems related to",
+            "the application of accounting standards",
+            "where students actively participate",
+            "in discussions",
+            "problem",
+            "solving",
+            "and hands",
+            "on activities related to",
+            "accounting reports."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Organize debates or discussions on controversial accounting topics or emerging issues related to accounting standards. Note: Teacher can select any methods of practical training suitable for this course. By incorporating practical teaching methods, teacher can create an engaging learning experience ensuring that students are well-prepared for real-world challenges in the accounting field.",
+          "hours": null,
+          "topics": [
+            "Organize debates or discussions on controversial accounting topics or",
+            "emerging issues related to accounting standards.",
+            "Note: Teacher can select any methods of practical training suitable for this",
+            "course. By incorporating practical teaching methods",
+            "teacher can create an",
+            "engaging learning experience ensuring that students are well",
+            "prepared for",
+            "real",
+            "world challenges in the accounting field."
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "e",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Introduction to Financial Reporting 1 Financial Statements- Meaning, Role, Uses for different users, Characteristics, Advantages and disadvantages. 2 Financial Reporting- Meaning, objectives, importance, Advantages and Disadvantages",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Introduction to Accounting Standards 3 Accounting Standards – Meaning and Definition – Objectives of AS – Scope & significance of AS 4 Development of AS in India –Formation of ASB – Objectives and functions of ASB – Procedure of issuing AS – Role of NFRA – Compliance with AS",
-        "marks": 15
-      },
-      {
-        "moduleNo": "III",
-        "title": "International Financial Reporting Standards(IFRS) 5 IFRS – Role of IASB –Features of IFRS – Need for IFRS – Assumptions in IFRS – Scope of IFRS –objectives of IFRS – Differences/ comparison between Ind AS and IFRS 6 IFRS adoption and Convergence in India – Difficulties and challenges in adopting IFRS – Benefits of convergence –Disadvantages of convergence- 7 Conceptual Framework- Definition of financial elements- Principles of recognition, measurements, presentation and disclosure.",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Accounting standards relating to Revenue Recognition and Property, Plant and Equipment 8 Revenue from contracts with customers (Ind AS115/ IFRS 15)- Objective, Scope- Five step model on revenue recognition (with simple problems only) 9 Property, Plant and Equipment (Ind AS 16)- Objective, scope, recognition and measurement (Theory and problems) Practicum: It is recommended to conduct the following practical exercises 1 Group project: Assign group projects where students collaborate to solve accounting problems. Encourage discussions on how companies comply with accounting standards in their financial reporting. 2 Case study: Develop case studies that simulate real-world scenarios requiring the application of specific accounting standards and encourage students to analyze financial transactions, make accounting entries based on the given accounting standards. 3 Workshops on problem solving: Conduct workshops where students work on practical problems related to the application of accounting standards, where students actively participate in discussions, problem-solving, and hands-on activities related to accounting reports. 4 Organize debates or discussions on controversial accounting topics or emerging issues related to accounting standards. Note: Teacher can select any methods of practical training suitable for this course. By incorporating practical teaching methods, teacher can create an engaging learning experience ensuring that students are well-prepared for real-world challenges in the accounting field.",
-        "marks": 20
-      }
-    ],
-    "coEvaluationTools": [
-      "Instructor-created exams / Quiz Assignments Mini Project /",
-      "Seminar Presentation Assignments Examination Seminar",
-      "Presentation / Group Tutorial Work Examination Project"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. T.P Ghosh, Illustrated Guide to Indian Accounting Standards, Taxmann Publications",
-      "2.Financial Accounting Theory\" by William R. Scott",
-      "3.Understanding IFRS Fundamentals: International Financial Reporting Standards\" by Kamal Kant Agarwal"
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 230,
-    "pdfPageEnd": 232,
-    "printedPageStart": 228,
-    "printedPageEnd": 230
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "T.P Ghosh, Illustrated Guide to Indian Accounting Standards, Taxmann Publications 2.Financial Accounting Theory\" by William R. Scott 3.Understanding IFRS Fundamentals: International Financial Reporting Standards\" by Kamal Kant Agarwal"
+  ],
+  "rawTextExcerpt": "Course Code COM2MN103\nCourse Title ACCOUNTING STANDARDS FOR FINANCIAL REPORTING\nType of Course Minor\nSemester II\nAcademic Level 100-199\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites Studying accounting standards requires a foundational understanding of\naccounting principles and concepts.\nCourse | This covers a range of topics related to the principles and guidelines that\nSummary | govern financial reporting. AN overview of different financial reporting\nframeworks including International Financial Reporting Standards\n(IFRS) is included.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO | Understanding the nature and | U C Instructor-created\n1 | uses of financial statements and | exams / Quiz\nthe concept of financial | Assignments\nreporting\nCO Gaining a thorough knowledge U C Mini Project /\n2 of the creation, framework and | Seminar\napplication of Accounting | Presentation\nStandards in India | Assignments\nExamination\nCO | Addressing the global | An C Seminar\n3 | requirements of a generalized | Presentation /\naccounting and reporting | Group Tutorial\nsystem through the adoption | Work\nand convergence of IFRS | Examination\nCO | Appreciate the importance of | An P Project\n4 | accounting standards and its\napplication\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul Unit Content Hrs Marks\ne | 70\nI Introduction to Financial Reporting 11 15\n1 Financial Statements- Meaning, Role, Uses for different users, | 5\nCharacteristics, Advantages and disadvantages.\n2 Financial Reporting- Meaning, objectives, importance, Advantages and | 6\nDisadvantages\nII Introduction to Accounting Standards 11 15\n3 Accounting Standards – Meaning and Definition – Objectives of AS – | 5\nScope & significance of AS\n4 Development of AS in India –Formation of ASB – Objectives and | 6\nfunctions of ASB – Procedure of issuing AS – Role of NFRA –\nCompliance with AS\nIII International Financial Reporting Standards(IFRS) 11 20\n5 IFRS – Role of IASB –Features of IFRS – Need for IFRS – Assumptions | 3\nin IFRS – Scope of IFRS –objectives of IFRS – Differences/ comparison\nbetween Ind AS and IFRS\n6 IFRS adoption and Convergence in India – Difficulties and challenges in | 4\nadopting IFRS – Benefits of convergence –Disadvantages of convergence-\n7 Conceptual Framework- Definition of financial elements- Principles of | 4\nrecognition, measurements, presentation and disclosure.\nIV Accounting standards relating to Revenue Recognition and Property, Plant and | 12 20\nEquipment\n8 Revenue from contracts with customers (Ind AS115/ IFRS 15)- Objective, | 6\nScope- Five step model on revenue recognition (with simple problems\nonly)\n9 Property, Plant and Equipment (Ind AS 16)- Objective, scope, recognition | 6\nand measurement (Theory and problems)\nV Practicum: It is recommended to conduct the following | 30\npractical exercises\n1 Group project:\nAssign group projects where students collaborate to solve accounting\nproblems. Encourage discussions on how companies comply with\naccounting standards in their financial reporting.\n2 Case study:\nDevelop case studies that simulate real-world scenarios requiring the\napplication of specific accounting standards and encourage students to\nanalyze financial transactions, make accounting entries based on the given\naccounting standards.\n3 Workshops on problem solving:\nConduct workshops where students work on practical problems related to\nthe application of accounting standards, where students actively participate\nin discussions, problem-solving, and hands-on activities related to\naccounting reports.\n4 Organize debates or discussions on controversial accounting topics or\nemerging issues related to accounting standards.\nNote: Teacher can select any methods of practical training suitable for this\ncourse. By incorporating practical teaching methods, teacher can create an\nengaging learning experience ensuring that students are well-prepared for\nreal-world challenges in the accounting field.\nReferences\n1. T.P Ghosh, Illustrated Guide to Indian Accounting Standards, Taxmann Publications\n2.Financial Accounting Theory\" by William R. Scott\n3.Understanding IFRS Fundamentals: International Financial Reporting Standards\" by\nKamal Kant Agarwal",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 230,
+  "pdfPageEnd": 232,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

@@ -1,0 +1,294 @@
+{
+  "id": "uoc-2026-27__COM5EJ313-7",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ313(7)",
+  "normalizedCourseCode": "COM5EJ313",
+  "printedCourseCode": "COM5EJ313(7)",
+  "officialCourseTitle": "PRINCIPLES OF TAXATION",
+  "catalogTitle": "Principles of Taxation",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": "undefined: TAXATION",
+  "semester": 5,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Studying the principles of taxation requires a foundational",
+  "courseSummary": "This course gives an overview of various principles of taxation, fundamental concepts related to taxation systems, policies, and taxation practice.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop solid understanding of the Examinations fundamental principles and   Quizzes/ concepts related to taxation. U C   Assignments Exam Apply taxation concepts and principles to analyse case studies, Assignments evaluating the practical",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Ap P implications of different tax policies. Develop critical thinking skills, Project enabling them to analyse and solve   E",
+      "cognitiveLevel": "Exam",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "P problems related to taxation. Case study",
+      "cognitiveLevel": "Exam",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Principles of Taxation",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning - Objectives of Taxation – Effects of taxation on Production distribution and employment",
+          "hours": 3,
+          "topics": [
+            "Meaning",
+            "Objectives of Taxation",
+            "Effects of taxation on Production",
+            "distribution and employment"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Cannons of Taxation – Tax- GDP Ratio: Meaning – Significance and determinants – Trends in Tax - GDP Ratio",
+          "hours": 3,
+          "topics": [
+            "Cannons of Taxation",
+            "Tax",
+            "GDP Ratio: Meaning",
+            "Significance and",
+            "determinants",
+            "Trends in Tax",
+            "GDP Ratio"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Features of Good Taxation System – Tax equity: benefit Principles of Taxation",
+          "hours": 3,
+          "topics": [
+            "Features of Good Taxation System",
+            "Tax equity: benefit Principles of",
+            "Taxation"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Ability to pay - Principles of Taxation – Tax capacity and Tax Effort 3",
+          "hours": null,
+          "topics": [
+            "Ability to pay",
+            "Principles of Taxation",
+            "Tax capacity and Tax Effort 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Classification of Taxes",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Direct and Indirect Taxes – Relative role of Direct and Indirect Taxes in 5 Indian Economy – Advantages and disadvantages of Direct and Indirect taxes",
+          "hours": null,
+          "topics": [
+            "Direct and Indirect Taxes",
+            "Relative role of Direct and Indirect Taxes in 5",
+            "Indian Economy",
+            "Advantages and disadvantages of Direct and Indirect",
+            "taxes"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "OECD classification: Progressive, Proportional and Regressive Taxes – Ad valorem and specific taxes",
+          "hours": 5,
+          "topics": [
+            "OECD classification: Progressive",
+            "Proportional and Regressive Taxes",
+            "Ad valorem and specific taxes"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "An overview of Direct and Indirect Taxes in India 2",
+          "hours": null,
+          "topics": [
+            "An overview of Direct and Indirect Taxes in India 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Central and State Direct and Indirect Taxes - Distinction between direct and indirect taxes",
+          "hours": 3,
+          "topics": [
+            "Central and State Direct and Indirect Taxes",
+            "Distinction between direct",
+            "and indirect taxes"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "ncidence of Taxation",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Impact and incidence - Meaning – types of Tax incidence- Factors determining extent of tax shifting",
+          "hours": 3,
+          "topics": [
+            "Impact and incidence",
+            "Meaning",
+            "types of Tax incidence",
+            "Factors",
+            "determining extent of tax shifting"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Taxation & efficiency - Excess burden of taxation-Distribution of Tax Burden",
+          "hours": 3,
+          "topics": [
+            "Taxation & efficiency",
+            "Excess burden of taxation",
+            "Distribution of Tax",
+            "Burden"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Tax evasion in India-Causes and consequences of tax evasion 2",
+          "hours": null,
+          "topics": [
+            "Tax evasion in India",
+            "Causes and consequences of tax evasion 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Methods to curb tax evasion 2",
+          "hours": null,
+          "topics": [
+            "Methods to curb tax evasion 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Double Taxation and Tax Duplication",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "International double taxation: Assignment rules of foreign income – Source Vs residence",
+          "hours": 2,
+          "topics": [
+            "International double taxation: Assignment rules of foreign income",
+            "Source Vs residence"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "methods to alleviate international tax duplication: Exemption – tax credit method - bilateral tax treaty – multilateral tax treaty",
+          "hours": 4,
+          "topics": [
+            "methods to alleviate international tax duplication: Exemption",
+            "tax",
+            "credit method",
+            "bilateral tax treaty",
+            "multilateral tax treaty"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "OECD Model & United Nations Model – Tax Convention 2",
+          "hours": null,
+          "topics": [
+            "OECD Model & United Nations Model",
+            "Tax Convention 2"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "International tax avoidance and evasion - India Law on double Tax Relief",
+          "hours": 3,
+          "topics": [
+            "International tax avoidance and evasion",
+            "India Law on double Tax",
+            "Relief"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 30,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "This open-ended module aims to provide students with the opportunity to explore recent developments in the field of taxation. Conducting a comprehensive literature review on the chosen topic. 1.Equity and fairness in taxation",
+          "hours": null,
+          "topics": [
+            "This open",
+            "ended module aims to provide students with the opportunity",
+            "to explore recent developments in the field of taxation.",
+            "Conducting a comprehensive literature review on the chosen topic.",
+            "1.Equity and fairness in taxation"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Applying taxation principles to real-world case studies related to the chosen topic. 3.Contemporary challenges in taxation or Emerging trends in tax policy",
+          "hours": null,
+          "topics": [
+            "Applying taxation principles to real",
+            "world case studies related to the",
+            "chosen topic.",
+            "3.Contemporary challenges in taxation or Emerging trends in tax policy"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Dr. Vinod K. Singhania : Direct Taxes - Law and Practice, Taxman publication.",
+    "Dr. Mehrotra and Dr. Goyal: Direct Taxes - Law and Practice, Sahitya Bhavan Publication.",
+    "B.B. Lai: Direct Taxes, Konark Publisher (P) ltd.",
+    "BhagwathiPrasad : Direct Taxes - Law and Practice. WishwaPrakashana.",
+    "Dinakar Pagare : Law and Practice of Income Tax. Sultan Chand and sons",
+    "Gaur &Narang : Income Tax."
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ313 (7)\nCourse Title PRINCIPLES OF TAXATION\nType of Course Major\nSemester V\nAcademic | 300-399\nLevel\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites Studying the principles of taxation requires a foundational\nunderstanding of certain concepts in accounting, finance, and law.\nCourse | This course gives an overview of various principles of taxation,\nSummary | fundamental concepts related to taxation systems, policies, and taxation\npractice.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO1 Develop solid understanding of the Examinations\nfundamental principles and | Quizzes/\nconcepts related to taxation. U C | Assignments\nExam\nApply taxation concepts and\nprinciples to analyse case studies,\nAssignments\nevaluating the practical\nCO2 | Ap P | Exam\nimplications of different tax\npolicies.\nDevelop critical thinking skills,\nProject\nenabling them to analyse and solve | E\nCO3 | P | Exam\nproblems related to taxation.\nCase study\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nPrinciples of Taxation 12 15\n1 Meaning - Objectives of Taxation – Effects of taxation on Production | 3\ndistribution and employment\nI\n2 Cannons of Taxation – Tax- GDP Ratio: Meaning – Significance and | 3\ndeterminants – Trends in Tax - GDP Ratio\n3 Features of Good Taxation System – Tax equity: benefit Principles of | 3\nTaxation\n4 Ability to pay - Principles of Taxation – Tax capacity and Tax Effort 3\nClassification of Taxes 15 20\n5 Direct and Indirect Taxes – Relative role of Direct and Indirect Taxes in 5\nII | Indian Economy – Advantages and disadvantages of Direct and Indirect\ntaxes\n6 OECD classification: Progressive, Proportional and Regressive Taxes – | 5\nAd valorem and specific taxes\n7 An overview of Direct and Indirect Taxes in India 2\n8 Central and State Direct and Indirect Taxes - Distinction between direct | 3\nand indirect taxes\nIncidence of Taxation 10 15\n9 Impact and incidence - Meaning – types of Tax incidence- Factors | 3\ndetermining extent of tax shifting\nIII\n10 Taxation & efficiency - Excess burden of taxation-Distribution of Tax | 3\nBurden\n11 Tax evasion in India-Causes and consequences of tax evasion 2\n12 Methods to curb tax evasion 2\nDouble Taxation and Tax Duplication 11 20\n13 International double taxation: Assignment rules of foreign income – | 2\nSource Vs residence\nIV\n14 methods to alleviate international tax duplication: Exemption – tax | 4\ncredit method - bilateral tax treaty – multilateral tax treaty\n15 OECD Model & United Nations Model – Tax Convention 2\n16 International tax avoidance and evasion - India Law on double Tax | 3\nRelief\nOpen Ended Module\nThis open-ended module aims to provide students with the opportunity\nto explore recent developments in the field of taxation.\nConducting a comprehensive literature review on the chosen topic.\n1.Equity and fairness in taxation\nV\n2. Applying taxation principles to real-world case studies related to the\nchosen topic.\n3.Contemporary challenges in taxation or Emerging trends in tax policy\nReferences:\n1. Dr. Vinod K. Singhania : Direct Taxes - Law and Practice, Taxman publication.\n2. Dr. Mehrotra and Dr. Goyal: Direct Taxes - Law and Practice, Sahitya Bhavan Publication.\n3. B.B. Lai: Direct Taxes, Konark Publisher (P) ltd.\n4. BhagwathiPrasad : Direct Taxes - Law and Practice. WishwaPrakashana.\n5. Dinakar Pagare : Law and Practice of Income Tax. Sultan Chand and sons\n6. Gaur &Narang : Income Tax.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 176,
+  "pdfPageEnd": 178,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

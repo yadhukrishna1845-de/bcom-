@@ -4,211 +4,247 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM6EJ314(7)",
-  "normalizedCourseCode": "COM6EJ314(7)",
+  "normalizedCourseCode": "COM6EJ314",
   "printedCourseCode": "COM6EJ314(7)",
-  "altMinorCode": null,
   "officialCourseTitle": "INCOME TAX ASSESSMENT",
-  "titleComparison": {
-    "syllabusHeaderTitle": "INCOME TAX ASSESSMENT",
-    "structureCatalogTitle": "Income Tax Assessment",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Income Tax Assessment",
   "courseCategory": "MAJOR_ELECTIVE",
-  "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major",
-  "specializationOrGroup": "TAXATION",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": "undefined: TAXATION",
   "semester": 5,
-  "printedSemester": "V",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
-    "moduleHoursSum": 48,
-    "openEndedHours": 12
-  },
-  "prerequisites": "Studying income tax assessment requires a foundational understanding of various concepts in finance, accounting, and tax law",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Studying income tax assessment requires a foundational understanding",
   "courseSummary": "This course covers a range of topics related to the calculation, analysis, and reporting of individual and business income for taxation purposes.",
-  "courseOutcomes": [
-    {
-      "coCode": "CO1",
-      "statement": "Gain an enhanced understanding of the foundational principles and concepts underpinning the income tax system. Calculate taxable income for",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations Assignment Examinations"
-    },
-    {
-      "coCode": "CO2",
-      "statement": "individuals and businesses, incorporating diverse sources of income, deductions, exemptions, and credits.",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Assignment"
-    },
-    {
-      "coCode": "CO3",
-      "statement": "Demonstrate analytical and critical thinking skills in assessing the tax procedures of different entities. Develop tax planning strategies for",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Assignment Project Project"
-    },
-    {
-      "coCode": "CO4",
-      "statement": "individuals and businesses, aligning with both short-term and long-term objectives",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Case study"
-    }
-  ],
+  "courseOutcomes": [],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Assessment of Agricultural Income, Individuals and HUF 1 Agricultural Income – Definition – Kinds of Agricultural income – Partly Agricultural and Partly non- agricultural – Integration – Computation of Agricultural Income Assessment of Individuals: Treatment of Income received from different institutions – Computation of Taxable Income and Tax 2 Liability – Application of Alternate Minimum Tax (AMT) on Individuals Assessment of Hindu Undivided Family: Residential Status of HUF – 3 Income not to be treated as Family Income – Computation of Total Income of HUF and Tax Liability",
+      "title": "Assessment of Agricultural Income, Individuals and HUF",
       "hours": 14,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Agricultural Income – Definition – Kinds of Agricultural income – 5 Partly Agricultural and Partly non- agricultural – Integration – Computation of Agricultural Income different institutions – Computation of Taxable Income and Tax 2 5 Liability – Application of Alternate Minimum Tax (AMT) on Individuals",
+          "hours": null,
+          "topics": [
+            "Agricultural Income",
+            "Definition",
+            "Kinds of Agricultural income",
+            "Partly Agricultural and Partly non",
+            "agricultural",
+            "Integration",
+            "Computation of Agricultural Income",
+            "different institutions",
+            "Computation of Taxable Income and Tax",
+            "2 5",
+            "Liability",
+            "Application of Alternate Minimum Tax (AMT) on",
+            "Individuals"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Income not to be treated as Family Income – Computation of Total Income of HUF and Tax Liability",
+          "hours": 4,
+          "topics": [
+            "Income not to be treated as Family Income",
+            "Computation of Total",
+            "Income of HUF and Tax Liability"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Assessment of Firms and Association of Persons/ Body of Individuals",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Remuneration to Partners–Computation of Total Income and Tax Liability",
+          "hours": 5,
+          "topics": [
+            "Remuneration to Partners",
+            "Computation of Total Income and Tax",
+            "Liability"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "AOP/BOI–Tax liability of AOP/BOI– Treatment of Shares of income received by members of AOP/BOI",
+          "hours": 5,
+          "topics": [
+            "AOP/BOI",
+            "Tax liability of AOP/BOI",
+            "Treatment of Shares of income",
+            "received by members of AOP/BOI"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Assessment of Firms and Association of Persons/ Body of Individuals Assessment of Firms including LLPs–Computation of Book Profit– 4 Remuneration to Partners–Computation of Total Income and Tax Liability Assessment of AOP/BOI–Computation of Total Income of 5 AOP/BOI–Tax liability of AOP/BOI– Treatment of Shares of income received by members of AOP/BOI",
-      "hours": 10,
-      "marks": 15,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "IV",
-      "title": "Assessment of Cooperative Societies, Trusts and Non-Resident Indians Assessment of Cooperative Societies: Cooperative Societies – 6 Meaning – Deductions u/s.80P – Other deductions – Computation of taxable income and tax liability Assessment of Trusts:Definition–Creation–Registration– 7 TypesofTrusts–Taxexemptions–Accumulationofincome– income not exempted – Assessment of Trust Income exempt from tax –relief to Non Resident person – Determination of income under Rule 10: various businesses of NRIs: 8 Shipping Business, Business operations of Aircraft, Business of exploration of mineral oils, civil constructions, Royalty, Insurance business - c o m p u t a t i o n o f I n c o m e o f N R I s",
+      "title": "Assessment of Cooperative Societies, Trusts and Non-Resident Indians",
       "hours": 14,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Meaning – Deductions u/s.80P – Other deductions – Computation of taxable income and tax liability",
+          "hours": 4,
+          "topics": [
+            "Meaning",
+            "Deductions u/s.80P",
+            "Other deductions",
+            "Computation of",
+            "taxable income and tax liability"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "TypesofTrusts–Taxexemptions–Accumulationofincome– income not exempted – Assessment of Trust Income exempt from tax –relief to Non Resident person – Determination of income under Rule 10: various businesses of NRIs:",
+          "hours": 5,
+          "topics": [
+            "TypesofTrusts",
+            "Taxexemptions",
+            "Accumulationofincome",
+            "income not",
+            "exempted",
+            "Assessment of Trust",
+            "Income exempt from tax",
+            "relief to Non Resident person",
+            "Determination of income under Rule 10: various businesses of NRIs:"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Shipping Business, Business operations of Aircraft, Business of exploration of mineral oils, civil constructions, Royalty, Insurance business - c o m p u t a t i o n o f I n c o m e o f N R I s",
+          "hours": 5,
+          "topics": [
+            "Shipping Business",
+            "Business operations of Aircraft",
+            "Business of",
+            "exploration of mineral oils",
+            "civil constructions",
+            "Royalty",
+            "Insurance",
+            "business",
+            "c o m p u t a t i o n o f I n c o m e o f N R I s"
+          ]
+        }
+      ]
     },
     {
-      "moduleNo": "V",
-      "title": "Procedure for Assessment 9 Types of Assessment – Deduction and Collection of Tax at Source 10 Advance Payment of Tax–Recovery of Tax–Income Tax Authorities 11 Appeals and Revisions – Penalties and Prosecutions",
+      "moduleNo": "IV",
+      "title": "Procedure for Assessment",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Types of Assessment – Deduction and Collection of Tax at Source 3",
+          "hours": null,
+          "topics": [
+            "Types of Assessment",
+            "Deduction and Collection of Tax at Source 3"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Advance Payment of Tax–Recovery of Tax–Income Tax Authorities 4",
+          "hours": null,
+          "topics": [
+            "Advance Payment of Tax",
+            "Recovery of Tax",
+            "Income Tax Authorities 4"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Appeals and Revisions – Penalties and Prosecutions 3",
+          "hours": null,
+          "topics": [
+            "Appeals and Revisions",
+            "Penalties and Prosecutions 3"
+          ]
+        }
+      ]
     },
     {
-      "moduleNo": "VI",
-      "title": "Open Ended Module",
+      "moduleNo": "V",
+      "title": "Open Ended Module 12",
       "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "This open-ended module aims to allow students to explore advanced topics within the realm of income tax assessment. a. Emerging Trends in Income Taxation b. Ethical Considerations in Taxation c. Strategies in tax planning Practical exercises: 1. Prepare Tax Planning for Individuals with respect to all five heads of income 2. Hands on training related to assessment of various entities 3. Applying income tax assessment principles to real-world case studies related to the chosen advanced topic."
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "This open-ended module aims to allow students to explore advanced topics within the realm of income tax assessment. a. Emerging Trends in Income Taxation b. Ethical Considerations in Taxation c. Strategies in tax planning Practical exercises:",
+          "hours": null,
+          "topics": [
+            "This open",
+            "ended module aims to allow students to explore",
+            "advanced topics within the realm of income tax assessment.",
+            "a. Emerging Trends in Income Taxation",
+            "b. Ethical Considerations in Taxation",
+            "c. Strategies in tax planning",
+            "Practical exercises:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Prepare Tax Planning for Individuals with respect to all five heads of income",
+          "hours": null,
+          "topics": [
+            "Prepare Tax Planning for Individuals with respect to all five",
+            "heads of income"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Hands on training related to assessment of various entities",
+          "hours": null,
+          "topics": [
+            "Hands on training related to assessment of various entities"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Applying income tax assessment principles to real-world case studies related to the chosen advanced topic.",
+          "hours": null,
+          "topics": [
+            "Applying income tax assessment principles to real",
+            "world case",
+            "studies related to the chosen advanced topic."
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "VI",
-      "title": "Open Ended Module",
-      "hours": 12,
-      "content": "This open-ended module aims to allow students to explore advanced topics within the realm of income tax assessment. a. Emerging Trends in Income Taxation b. Ethical Considerations in Taxation c. Strategies in tax planning Practical exercises: 1. Prepare Tax Planning for Individuals with respect to all five heads of income 2. Hands on training related to assessment of various entities 3. Applying income tax assessment principles to real-world case studies related to the chosen advanced topic."
-    },
-    "practicumMentions": [],
-    "activities": [
-      "Module VI (Open-Ended): This open-ended module aims to allow students to explore advanced topics within the realm of income tax assessment. a. Emerging Trends in Income Taxation b. Ethical Considerations in Taxation c. Strategies in tax planning Practical exercises: 1. Prepare Tax Planning for Individuals with respect to all five heads of income 2. Hands on training related to assessment of various entities 3. Applying income tax assessment principles to real-world case studies related to the chosen advanced topic."
-    ],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Assessment of Agricultural Income, Individuals and HUF 1 Agricultural Income – Definition – Kinds of Agricultural income – Partly Agricultural and Partly non- agricultural – Integration – Computation of Agricultural Income Assessment of Individuals: Treatment of Income received from different institutions – Computation of Taxable Income and Tax 2 Liability – Application of Alternate Minimum Tax (AMT) on Individuals Assessment of Hindu Undivided Family: Residential Status of HUF – 3 Income not to be treated as Family Income – Computation of Total Income of HUF and Tax Liability",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "Assessment of Firms and Association of Persons/ Body of Individuals Assessment of Firms including LLPs–Computation of Book Profit– 4 Remuneration to Partners–Computation of Total Income and Tax Liability Assessment of AOP/BOI–Computation of Total Income of 5 AOP/BOI–Tax liability of AOP/BOI– Treatment of Shares of income received by members of AOP/BOI",
-        "marks": 15
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Assessment of Cooperative Societies, Trusts and Non-Resident Indians Assessment of Cooperative Societies: Cooperative Societies – 6 Meaning – Deductions u/s.80P – Other deductions – Computation of taxable income and tax liability Assessment of Trusts:Definition–Creation–Registration– 7 TypesofTrusts–Taxexemptions–Accumulationofincome– income not exempted – Assessment of Trust Income exempt from tax –relief to Non Resident person – Determination of income under Rule 10: various businesses of NRIs: 8 Shipping Business, Business operations of Aircraft, Business of exploration of mineral oils, civil constructions, Royalty, Insurance business - c o m p u t a t i o n o f I n c o m e o f N R I s",
-        "marks": 20
-      },
-      {
-        "moduleNo": "V",
-        "title": "Procedure for Assessment 9 Types of Assessment – Deduction and Collection of Tax at Source 10 Advance Payment of Tax–Recovery of Tax–Income Tax Authorities 11 Appeals and Revisions – Penalties and Prosecutions",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations Assignment Examinations",
-      "Assignment",
-      "Assignment Project Project",
-      "Case study"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Dr. Vinod K. Singhania : Direct Taxes - Law and Practice, Taxman publication.",
-      "2. Dr. Mehrotra and Dr. Goyal: Direct Taxes - Law and Practice, Sahitya Bhavan Publication.",
-      "3. B.B. Lai: Direct Taxes, Konark Publisher (P) ltd.",
-      "4. BhagwathiPrasad : Direct Taxes - Law and Practice. WishwaPrakashana.",
-      "5. Dinakar Pagare : Law and Practice of Income Tax. Sultan Chand and sons",
-      "6. Gaur &Narang : Income Tax."
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 180,
-    "pdfPageEnd": 182,
-    "printedPageStart": 178,
-    "printedPageEnd": 180
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Dr. Vinod K. Singhania : Direct Taxes - Law and Practice, Taxman publication.",
+    "Dr. Mehrotra and Dr. Goyal: Direct Taxes - Law and Practice, Sahitya Bhavan Publication.",
+    "B.B. Lai: Direct Taxes, Konark Publisher (P) ltd.",
+    "BhagwathiPrasad : Direct Taxes - Law and Practice. WishwaPrakashana.",
+    "Dinakar Pagare : Law and Practice of Income Tax. Sultan Chand and sons",
+    "Gaur &Narang : Income Tax. MAJOR ELECTIVE 8: INVESTMENT BANKING"
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ314(7)\nCourse Title INCOME TAX ASSESSMENT\nType of Course Major\nSemester V\nAcademic Level 300-399\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites Studying income tax assessment requires a foundational understanding\nof various concepts in finance, accounting, and tax law\nCourse | This course covers a range of topics related to the calculation, analysis,\nSummary | and reporting of individual and business income for taxation purposes.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nGain an enhanced understanding of | Examinations\nCO | the foundational principles and | Assignment\nU C\n1 | concepts underpinning the income tax\nsystem.\nCalculate taxable income for | Examinations\nindividuals and businesses, | Assignment\nCO\nincorporating diverse sources of | An P\nincome, deductions, exemptions, and\ncredits.\nDemonstrate analytical and critical | Assignment\nCO\nthinking skills in assessing the tax | Ap P | Project\nprocedures of different entities.\nDevelop tax planning strategies for | Project\nCO | individuals and businesses, aligning | Case study\nAp P\n4 | with both short-term and long-term\nobjectives\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni Content Hr Marks\ne | t | s | 70\nI Assessment of Agricultural Income, Individuals and HUF 14 20\n1 Agricultural Income – Definition – Kinds of Agricultural income – 5\nPartly Agricultural and Partly non- agricultural – Integration –\nComputation of Agricultural Income\nAssessment of Individuals: Treatment of Income received from\ndifferent institutions – Computation of Taxable Income and Tax\n2 | 5\nLiability – Application of Alternate Minimum Tax (AMT) on\nIndividuals\nAssessment of Hindu Undivided Family: Residential Status of HUF –\n3 | Income not to be treated as Family Income – Computation of Total | 4\nIncome of HUF and Tax Liability\nAssessment of Firms and Association of Persons/ Body of Individuals 10 15\nAssessment of Firms including LLPs–Computation of Book Profit–\n4 | Remuneration to Partners–Computation of Total Income and Tax | 5\nII | Liability\nAssessment of AOP/BOI–Computation of Total Income of\n5 | AOP/BOI–Tax liability of AOP/BOI– Treatment of Shares of income | 5\nreceived by members of AOP/BOI\nAssessment of Cooperative Societies, Trusts and Non-Resident Indians 14 20\nAssessment of Cooperative Societies: Cooperative Societies –\n6 | Meaning – Deductions u/s.80P – Other deductions – Computation of | 4\ntaxable income and tax liability\nAssessment of Trusts:Definition–Creation–Registration–\nIII | 7 | TypesofTrusts–Taxexemptions–Accumulationofincome– income not | 5\nexempted – Assessment of Trust\nIncome exempt from tax –relief to Non Resident person –\nDetermination of income under Rule 10: various businesses of NRIs:\n8 | Shipping Business, Business operations of Aircraft, Business of | 5\nexploration of mineral oils, civil constructions, Royalty, Insurance\nbusiness - c o m p u t a t i o n o f I n c o m e o f N R I s\nProcedure for Assessment 10 15\n9 Types of Assessment – Deduction and Collection of Tax at Source 3\nIV\n10 Advance Payment of Tax–Recovery of Tax–Income Tax Authorities 4\n11 Appeals and Revisions – Penalties and Prosecutions 3\nOpen Ended Module 12\nThis open-ended module aims to allow students to explore\nadvanced topics within the realm of income tax assessment.\na. Emerging Trends in Income Taxation\nb. Ethical Considerations in Taxation\nV | c. Strategies in tax planning\nPractical exercises:\n1. Prepare Tax Planning for Individuals with respect to all five\nheads of income\n2. Hands on training related to assessment of various entities\n3. Applying income tax assessment principles to real-world case\nstudies related to the chosen advanced topic.\nReferences\n1. Dr. Vinod K. Singhania : Direct Taxes - Law and Practice, Taxman publication.\n2. Dr. Mehrotra and Dr. Goyal: Direct Taxes - Law and Practice, Sahitya Bhavan Publication.\n3. B.B. Lai: Direct Taxes, Konark Publisher (P) ltd.\n4. BhagwathiPrasad : Direct Taxes - Law and Practice. WishwaPrakashana.\n5. Dinakar Pagare : Law and Practice of Income Tax. Sultan Chand and sons\n6. Gaur &Narang : Income Tax.\nMAJOR ELECTIVE 8: INVESTMENT BANKING",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 180,
+  "pdfPageEnd": 183,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
 }

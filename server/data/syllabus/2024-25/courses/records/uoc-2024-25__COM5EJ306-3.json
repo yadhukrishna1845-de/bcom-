@@ -4,210 +4,313 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM5EJ306(3)",
-  "normalizedCourseCode": "COM5EJ306(3)",
-  "printedCourseCode": "COM5EJ306 (3)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM5EJ306",
+  "printedCourseCode": "COM5EJ306(3)",
   "officialCourseTitle": "LEGAL ENVIRONMENT FOR CO-OPERATIVES",
-  "titleComparison": {
-    "syllabusHeaderTitle": "LEGAL ENVIRONMENT FOR CO-OPERATIVES",
-    "structureCatalogTitle": "Legal Environment for Co-Operatives",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Legal Environment for Co-Operatives",
   "courseCategory": "MAJOR_ELECTIVE",
-  "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major (Elective)",
-  "specializationOrGroup": "CO OPERATION",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "undefined: CO OPERATION",
   "semester": 5,
-  "printedSemester": "V",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
-    "moduleHoursSum": 48,
-    "openEndedHours": 12
-  },
-  "prerequisites": "Having a background in a related field such as business, management or a similar discipline can be beneficial",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Having a background in a related field such as business, management or",
   "courseSummary": "This course provides a comprehensive exploration of the legal foundations, regulatory frameworks, and governance structures that shape the operation and management of cooperative organizations",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U An",
-      "knowledgeCategory": "C C",
-      "evaluationTools": "Examinations Assignment Examinations"
+      "statement": "Students will gain a understanding of the legal foundations of cooperatives, including relevant statutes, regulations",
+      "cognitiveLevel": "U C Examinations comprehensive",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Assignment Case study"
+      "statement": "Analyze cooperative laws incorporation requirements, governance structures, membership rights, and dissolution procedures.",
+      "cognitiveLevel": "An C Examinations and regulations, including",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Exam Project"
+      "statement": "Provide an insight into the legal system",
+      "cognitiveLevel": "An C Case study prevailing cooperative",
+      "knowledgeCategory": "Exam",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Exam"
+      "statement": "Apply the knowledge in cooperatives.",
+      "cognitiveLevel": "Ap P Project analysing the legal setup of",
+      "knowledgeCategory": "Exam",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "COOPERATIVE LEGISLATION 1 Features and important landmarks in the history of co- operativelegislation in India 2 Co-operative Credit Societies Act, 1904 - Features -Co-Co-operative Societies Act, 1912 - Features - Kerala Co-operative Societies Act, 1969 -Features 3 MultistageCo-operativeSocietiesAct,1984– ModelCooperativeSocietiesAct,1991 &2002-Features 4 Recent Trends and Developments-Vaidyanathan Committee Report 5 Recent initiatives of Ministry of Cooperation",
+      "title": "COOPERATIVE LEGISLATION",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Features and important landmarks in the history of co- 2 operativelegislation in India",
+          "hours": null,
+          "topics": [
+            "Features and important landmarks in the history of co",
+            "operativelegislation in India"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Co-operative Credit Societies Act, 1904 - Features -Co-Co-operative 3 Societies Act, 1912 - Features - Kerala Co-operative Societies Act, 1969 -Features",
+          "hours": null,
+          "topics": [
+            "operative Credit Societies Act",
+            "1904",
+            "Features",
+            "operative 3",
+            "Societies Act",
+            "1912",
+            "Kerala Co",
+            "operative Societies Act",
+            "1969"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "MultistageCo-operativeSocietiesAct,1984– ModelCooperativeSocietiesAct,1991 &2002-Features",
+          "hours": 3,
+          "topics": [
+            "MultistageCo",
+            "operativeSocietiesAct",
+            "1984",
+            "ModelCooperativeSocietiesAct",
+            "1991 &2002",
+            "Features"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Recent Trends and Developments-Vaidyanathan Committee Report 2",
+          "hours": null,
+          "topics": [
+            "Recent Trends and Developments",
+            "Vaidyanathan Committee Report 2"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Recent initiatives of Ministry of Cooperation 2",
+          "hours": null,
+          "topics": [
+            "Recent initiatives of Ministry of Cooperation 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "REGISTRATION OF CO-OPERATIVE SOCIETIES 5 Registration-Formalities, ByeLaw-Model and its amendment- Formalities, Change of name and liability–Formalities. 6 Membership formalities - Qualifications and disqualifications Associate or nominal member - Qualifications and disqualifications of members of the Board. 7 Election -Procedure-Settlement of disputes-Enquiry-Inspection- Supervision 8 Liquidation and its formalities 9 Board of Directors' meeting - Annual General Body meeting - Minutes - Quorum for the meetings -Removal and expulsion of members – Restrictions on holding shares 10 Privileges of cooperatives",
+      "title": "I REGISTRATION OF CO-OPERATIVE SOCIETIES",
       "hours": 18,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Registration-Formalities, ByeLaw-Model and its amendment- 3 Formalities, Change of name and liability–Formalities.",
+          "hours": null,
+          "topics": [
+            "Registration",
+            "Formalities",
+            "ByeLaw",
+            "Model and its amendment",
+            "Change of name and liability",
+            "Formalities."
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Membership formalities - Qualifications and disqualifications - 4 Associate or nominal member - Qualifications and disqualifications of members of the Board.",
+          "hours": null,
+          "topics": [
+            "Membership formalities",
+            "Qualifications and disqualifications",
+            "Associate or nominal member",
+            "Qualifications and disqualifications of",
+            "members of the Board."
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Election -Procedure-Settlement of disputes-Enquiry-Inspection- 3 Supervision",
+          "hours": null,
+          "topics": [
+            "Election",
+            "Procedure",
+            "Settlement of disputes",
+            "Enquiry",
+            "Inspection",
+            "Supervision"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Liquidation and its formalities 2",
+          "hours": null,
+          "topics": [
+            "Liquidation and its formalities 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Board of Directors' meeting - Annual General Body meeting - Minutes 4 - Quorum for the meetings -Removal and expulsion of members – Restrictions on holding shares",
+          "hours": null,
+          "topics": [
+            "Board of Directors' meeting",
+            "Annual General Body meeting",
+            "Minutes 4",
+            "Quorum for the meetings",
+            "Removal and expulsion of members",
+            "Restrictions on holding shares"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Privileges of cooperatives 2",
+          "hours": null,
+          "topics": [
+            "Privileges of cooperatives 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "ADMINISTRATIVE SET-UP OF THE CO-OPERATIVE DEPARTMENT IN KERALA 11 Delegation of powers of Co-operative Department in Kerala. 12 State and the co-operative movement in India 13 Role of state in the development of cooperatives - De- officialisationoftheco-operativemovement- Reconstructingcooperativeadministration.",
+      "title": "II ADMINISTRATIVE SET-UP OF THE CO-OPERATIVE",
       "hours": 10,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "DEPARTMENT IN KERALA",
+          "hours": null,
+          "topics": [
+            "DEPARTMENT IN KERALA"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Delegation of powers of Co-operative Department in Kerala. 4",
+          "hours": null,
+          "topics": [
+            "Delegation of powers of Co",
+            "operative Department in Kerala. 4"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "State and the co-operative movement in India 2",
+          "hours": null,
+          "topics": [
+            "State and the co",
+            "operative movement in India 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Role of state in the development of cooperatives - De- 4 officialisationoftheco-operativemovement- Reconstructingcooperativeadministration.",
+          "hours": null,
+          "topics": [
+            "Role of state in the development of cooperatives",
+            "officialisationoftheco",
+            "operativemovement",
+            "Reconstructingcooperativeadministration."
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "BANKING REGULATION ACT 1949 14 Salient Features of Banking Regulation Act 1949 (As applicable to co- operative societies) 15 Impact of Co-operative Lawonco-operative management",
+      "title": "V BANKING REGULATION ACT 1949",
       "hours": 8,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Salient Features of Banking Regulation Act 1949 (As applicable to co- 4 operative societies)",
+          "hours": null,
+          "topics": [
+            "Salient Features of Banking Regulation Act 1949 (As applicable to co",
+            "operative societies)"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Impact of Co-operative Lawonco-operative management 4",
+          "hours": null,
+          "topics": [
+            "Impact of Co",
+            "operative Lawonco",
+            "operative management 4"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "OPEN ENDED MODULE",
+      "title": "OPEN ENDED MODULE 12",
       "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "It is recommended to prepare syllabus of the fifth module of this course by ensuring a balance between theoretical exploration and practical application. Participants should not only understand cooperative theories but also be able to apply them in real-world scenarios. Suggested topics: 1.Emerging legal issues in co-operative law 2.Co-operative succession planning and dissolution 2 Conduct case studies relating to the course"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "It is recommended to prepare syllabus of the fifth module of this course by ensuring a balance between theoretical exploration and practical application. Participants should not only understand cooperative theories but also be able to apply them in real-world scenarios. Suggested topics: 1.Emerging legal issues in co-operative law 2.Co-operative succession planning and dissolution",
+          "hours": null,
+          "topics": [
+            "It is recommended to prepare syllabus of the fifth module of this",
+            "course by ensuring a balance between theoretical exploration and",
+            "practical application. Participants should not only understand",
+            "cooperative theories but also be able to apply them in real",
+            "world",
+            "scenarios.",
+            "Suggested topics:",
+            "1.Emerging legal issues in co",
+            "operative law",
+            "2.Co",
+            "operative succession planning and dissolution"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Conduct case studies relating to the course",
+          "hours": null,
+          "topics": [
+            "Conduct case studies relating to the course"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "OPEN ENDED MODULE",
-      "hours": 12,
-      "content": "It is recommended to prepare syllabus of the fifth module of this course by ensuring a balance between theoretical exploration and practical application. Participants should not only understand cooperative theories but also be able to apply them in real-world scenarios. Suggested topics: 1.Emerging legal issues in co-operative law 2.Co-operative succession planning and dissolution 2 Conduct case studies relating to the course"
-    },
-    "practicumMentions": [],
-    "activities": [
-      "Module V (Open-Ended): It is recommended to prepare syllabus of the fifth module of this course by ensuring a balance between theoretical exploration and practical application. Participants should not only understand cooperative theories but also be able to apply them in real-world scenarios. Suggested topics: 1.Emerging legal issues in co-operative law 2.Co-operative succession planning and dissolution 2 Conduct case studies relating to the course"
-    ],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "COOPERATIVE LEGISLATION 1 Features and important landmarks in the history of co- operativelegislation in India 2 Co-operative Credit Societies Act, 1904 - Features -Co-Co-operative Societies Act, 1912 - Features - Kerala Co-operative Societies Act, 1969 -Features 3 MultistageCo-operativeSocietiesAct,1984– ModelCooperativeSocietiesAct,1991 &2002-Features 4 Recent Trends and Developments-Vaidyanathan Committee Report 5 Recent initiatives of Ministry of Cooperation",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "REGISTRATION OF CO-OPERATIVE SOCIETIES 5 Registration-Formalities, ByeLaw-Model and its amendment- Formalities, Change of name and liability–Formalities. 6 Membership formalities - Qualifications and disqualifications Associate or nominal member - Qualifications and disqualifications of members of the Board. 7 Election -Procedure-Settlement of disputes-Enquiry-Inspection- Supervision 8 Liquidation and its formalities 9 Board of Directors' meeting - Annual General Body meeting - Minutes - Quorum for the meetings -Removal and expulsion of members – Restrictions on holding shares 10 Privileges of cooperatives",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "ADMINISTRATIVE SET-UP OF THE CO-OPERATIVE DEPARTMENT IN KERALA 11 Delegation of powers of Co-operative Department in Kerala. 12 State and the co-operative movement in India 13 Role of state in the development of cooperatives - De- officialisationoftheco-operativemovement- Reconstructingcooperativeadministration.",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "BANKING REGULATION ACT 1949 14 Salient Features of Banking Regulation Act 1949 (As applicable to co- operative societies) 15 Impact of Co-operative Lawonco-operative management",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations Assignment Examinations",
-      "Assignment Case study",
-      "Exam Project",
-      "Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Kerala Co-operative Societies Act,1959 (Bare Act)",
-      "2. Goyal, D.B , Co-operative Legislation :Trends and Dimensions",
-      "3. Mohanan, P.N , Co-operative Societies Laws in Kerala, Kerala State Publications",
-      "4. Trivedi, B.B , Law and Management of Co-operatives",
-      "5. Pillai F.R (ed) , Kerala Co-operative Societies Ac"
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 141,
-    "pdfPageEnd": 143,
-    "printedPageStart": 139,
-    "printedPageEnd": 141
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Kerala Co-operative Societies Act,1959 (Bare Act)",
+    "Goyal, D.B , Co-operative Legislation :Trends and Dimensions",
+    "Mohanan, P.N , Co-operative Societies Laws in Kerala, Kerala State Publications",
+    "Trivedi, B.B , Law and Management of Co-operatives",
+    "Pillai F.R (ed) , Kerala Co-operative Societies Ac"
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ306 (3)\nCourse Title LEGAL ENVIRONMENT FOR CO-OPERATIVES\nType of Course Major (Elective)\nSemester V\nAcademic Level 300-399\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites Having a background in a related field such as business, management or\na similar discipline can be beneficial\nCourse | This course provides a comprehensive exploration of the legal\nSummary | foundations, regulatory frameworks, and governance structures that\nshape the operation and management of cooperative organizations\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Students will gain a | U C Examinations\n1 | comprehensive | Assignment\nunderstanding of the legal\nfoundations of\ncooperatives, including\nrelevant statutes,\nregulations\nCO | Analyze cooperative laws | An C Examinations\n2 | and regulations, including | Assignment\nincorporation\nrequirements, governance\nstructures, membership\nrights, and dissolution\nprocedures.\nCO | Provide an insight into the | An C Case study\n3 | prevailing cooperative | Exam\nlegal system\nCO | Apply the knowledge in | Ap P Project\n4 | analysing the legal setup of | Exam\ncooperatives.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni | Content Hr | Marks\ne | t | s | 70\nI COOPERATIVE LEGISLATION 12 15\n1 Features and important landmarks in the history of co- 2\noperativelegislation in India\n2 Co-operative Credit Societies Act, 1904 - Features -Co-Co-operative 3\nSocieties Act, 1912 - Features - Kerala Co-operative Societies Act,\n1969 -Features\n3 MultistageCo-operativeSocietiesAct,1984– | 3\nModelCooperativeSocietiesAct,1991 &2002-Features\n4 Recent Trends and Developments-Vaidyanathan Committee Report 2\n5 Recent initiatives of Ministry of Cooperation 2\nII REGISTRATION OF CO-OPERATIVE SOCIETIES 18 20\n5 Registration-Formalities, ByeLaw-Model and its amendment- 3\nFormalities, Change of name and liability–Formalities.\n6 Membership formalities - Qualifications and disqualifications - 4\nAssociate or nominal member - Qualifications and disqualifications of\nmembers of the Board.\n7 Election -Procedure-Settlement of disputes-Enquiry-Inspection- 3\nSupervision\n8 Liquidation and its formalities 2\n9 Board of Directors' meeting - Annual General Body meeting - Minutes 4\n- Quorum for the meetings -Removal and expulsion of members –\nRestrictions on holding shares\n10 Privileges of cooperatives 2\nIII ADMINISTRATIVE SET-UP OF THE CO-OPERATIVE 10 20\nDEPARTMENT IN KERALA\n11 Delegation of powers of Co-operative Department in Kerala. 4\n12 State and the co-operative movement in India 2\n13 Role of state in the development of cooperatives - De- 4\nofficialisationoftheco-operativemovement-\nReconstructingcooperativeadministration.\nIV BANKING REGULATION ACT 1949 8 15\n14 Salient Features of Banking Regulation Act 1949 (As applicable to co- 4\noperative societies)\n15 Impact of Co-operative Lawonco-operative management 4\nV OPEN ENDED MODULE 12\nIt is recommended to prepare syllabus of the fifth module of this\ncourse by ensuring a balance between theoretical exploration and\npractical application. Participants should not only understand\ncooperative theories but also be able to apply them in real-world\nscenarios.\nSuggested topics:\n1.Emerging legal issues in co-operative law\n2.Co-operative succession planning and dissolution\n2 Conduct case studies relating to the course\nReferences\n1. Kerala Co-operative Societies Act,1959 (Bare Act)\n2. Goyal, D.B , Co-operative Legislation :Trends and Dimensions\n3. Mohanan, P.N , Co-operative Societies Laws in Kerala, Kerala State Publications\n4. Trivedi, B.B , Law and Management of Co-operatives\n5. Pillai F.R (ed) , Kerala Co-operative Societies Ac",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 141,
+  "pdfPageEnd": 143,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

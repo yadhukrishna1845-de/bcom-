@@ -1,0 +1,195 @@
+{
+  "id": "uoc-2026-27__COM2MN104",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2MN104",
+  "normalizedCourseCode": "COM2MN104",
+  "printedCourseCode": "COM2MN104",
+  "officialCourseTitle": "Cost Book Keeping and Cost Accounting Standards",
+  "catalogTitle": "Cost Book Keeping and Cost Accounting Standards",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "B2: COST AND MANAGEMENT ACCOUNTING",
+  "semester": 2,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "An understanding of various fundamental concepts in Cost Accounting",
+  "courseSummary": "This course intends students to use practical exercises, case studies, and discussions to apply cost accounting standards to real-world scenarios. Besides understanding the significance of Cost Accounting and cost bookkeeping in service-based industries.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Demonstrate a solid understanding of the latest Cost   exams. Accounting Standards Applicable   Assignment in India.",
+      "cognitiveLevel": "U C Instructor-created",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Enable the students to apply Cost Accounting Principles, especially   Project in the Service Industry. Examination",
+      "cognitiveLevel": "Ap P Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Build a strong foundation on Cost Bookkeeping and   Case study Reconciliation of Costing and Exam Financial Profit.",
+      "cognitiveLevel": "An P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "II Cost Bookkeeping :Different Dimensions",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "8",
+          "content": "Cost Bookkeeping 2",
+          "hours": null,
+          "topics": [
+            "Cost Bookkeeping 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Reconciliation of Costing and Financial Profit 4",
+          "hours": null,
+          "topics": [
+            "Reconciliation of Costing and Financial Profit 4"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Ind AS and Cost Accounting Standards: Differences. 4",
+          "hours": null,
+          "topics": [
+            "Ind AS and Cost Accounting Standards: Differences. 4"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Integrated Accounting System 2",
+          "hours": null,
+          "topics": [
+            "Integrated Accounting System 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "V Operating Costing and Cost of Quality",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "12",
+          "content": "Application of Operating Costing Principles 3",
+          "hours": null,
+          "topics": [
+            "Application of Operating Costing Principles 3"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Cost of Quality: Measurement and Presentation 3",
+          "hours": null,
+          "topics": [
+            "Cost of Quality: Measurement and Presentation 3"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Cost Book Keeping in service Industries 3",
+          "hours": null,
+          "topics": [
+            "Cost Book Keeping in service Industries 3"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Operation Costing and Operating Costing 3 V Practicum: It is recommended to conduct the following practical exercises 30 Recommended to conduct the following: Industrial visits to Companies with at least 100 crore rupees Annual",
+          "hours": null,
+          "topics": [
+            "Operation Costing and Operating Costing 3",
+            "V Practicum: It is recommended to conduct the following practical exercises 30",
+            "Recommended to conduct the following:",
+            "Industrial visits to Companies with at least 100 crore rupees Annual"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Turnover to understand Cost Records.",
+          "hours": null,
+          "topics": [
+            "Turnover to understand Cost Records."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Present case studies based on actual business scenarios that require application of Generally Accepted Cost Accounting Principles",
+          "hours": null,
+          "topics": [
+            "Present case studies based on actual business scenarios that require",
+            "application of Generally Accepted Cost Accounting Principles"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Case studies related to Pharma Companies.",
+          "hours": null,
+          "topics": [
+            "Case studies related to Pharma Companies."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Collection of at least Cost Audit report of 10 Public Limited Companies",
+          "hours": null,
+          "topics": [
+            "Collection of at least Cost Audit report of 10 Public Limited",
+            "Companies"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Conduct workshops on Latest developments in the area of Operating Costing.",
+          "hours": null,
+          "topics": [
+            "Conduct workshops on Latest developments in the area of Operating",
+            "Costing."
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Interview with Practicing Cost Accountants to know the pulse of the Industry",
+          "hours": null,
+          "topics": [
+            "Interview with Practicing Cost Accountants to know the pulse of the",
+            "Industry"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Principles & Practice of Cost Accounting. Prentice Hall (PHI). Dr. Ashish K. Bhattacharyya",
+    "Principles and Practice of Cost Accounting. Book Syndicate Pvt Ltd. N K Prasad 3.Cost Accounting: Text and Problems.M P Gupta.S. Chand Publishing, 2007",
+    "ICMAI Study Materials.https://icmai.in/CASB/casb-resources.php."
+  ],
+  "rawTextExcerpt": "Course Code COM2MN104\nCourse Title Cost Book Keeping and Cost Accounting Standards\nType of Course Minor\nSemester II\nAcademic | 100-199\nLevel\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites An understanding of various fundamental concepts in Cost Accounting\nCourse | This course intends students to use practical exercises, case studies, and\nSummary | discussions to apply cost accounting standards to real-world scenarios.\nBesides understanding the significance of Cost Accounting and cost\nbookkeeping in service-based industries.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO1 Demonstrate a solid | U C Instructor-created\nunderstanding of the latest Cost | exams.\nAccounting Standards Applicable | Assignment\nin India.\nCO2 Enable the students to apply Cost | Ap P Assignment\nAccounting Principles, especially | Project\nin the Service Industry.\nExamination\nCO3 Build a strong foundation on | An P Project\nCost Bookkeeping and | Case study\nReconciliation of Costing and\nExam\nFinancial Profit.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Cost Accounting Standards:Evolution. 10 15\n1 Significance of Cost Accounting Standards. 3\n2 Legal Provisions Relating to Cost Accounting Standards in India. 3\n3 History of Cost Accounting Standards in India. 4\nII Cost Accounting Standards (CAS 1 to CAS 24). 11 15\n4 Issued Generally Accepted Cost Accounting Principles (GACAP) 2\n5 CAS 1 to CAS 24 3\n6 Applications of Cost Accounting Standards in Manufacturing Firms 2\n7 Applications of Cost Accounting Standards in Educational | 4\nInstitutions and Government Companies (Latest developments also)\nIII Cost Bookkeeping :Different Dimensions 12 20\n8 Cost Bookkeeping 2\n9 Reconciliation of Costing and Financial Profit 4\n10 Ind AS and Cost Accounting Standards: Differences. 4\n11 Integrated Accounting System 2\nIV Operating Costing and Cost of Quality 12 20\n12 Application of Operating Costing Principles 3\n13 Cost of Quality: Measurement and Presentation 3\n14 Cost Book Keeping in service Industries 3\n15 Operation Costing and Operating Costing 3\nV Practicum: It is recommended to conduct the following practical exercises 30\nRecommended to conduct the following:\nIndustrial visits to Companies with at least 100 crore rupees Annual\n1 | Turnover to understand Cost Records.\n2 Present case studies based on actual business scenarios that require\napplication of Generally Accepted Cost Accounting Principles\n3 Case studies related to Pharma Companies.\n4 Collection of at least Cost Audit report of 10 Public Limited\nCompanies\n5 Conduct workshops on Latest developments in the area of Operating\nCosting.\n6 Interview with Practicing Cost Accountants to know the pulse of the\nIndustry\nReferences\n1. Principles & Practice of Cost Accounting. Prentice Hall (PHI). Dr. Ashish K. Bhattacharyya\n2. Principles and Practice of Cost Accounting. Book Syndicate Pvt Ltd. N K Prasad\n3.Cost Accounting: Text and Problems.M P Gupta.S. Chand Publishing, 2007\n4. ICMAI Study Materials.https://icmai.in/CASB/casb-resources.php.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 243,
+  "pdfPageEnd": 245,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

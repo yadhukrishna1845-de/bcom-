@@ -1,0 +1,331 @@
+{
+  "id": "uoc-2026-27__COM5EJ303-2",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ303(2)",
+  "normalizedCourseCode": "COM5EJ303",
+  "printedCourseCode": "COM5EJ303(2)",
+  "officialCourseTitle": "FUNDAMENTALS OF BANKING AND INSURANCE",
+  "catalogTitle": "Fundamentals of Banking and Insurance",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major (Elective)(Elective)",
+  "specializationOrGroup": "undefined: BANKING AND INSURANCE",
+  "semester": 5,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "A foundational understanding of financial concepts such as savings,",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop comprehensive understanding of the financial   created exams / services industry, including the roles   QuizQuiz of banks and insurance   AssignmentAssignment",
+      "cognitiveLevel": "U C Instructor-Instructor",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Analyse the core functions and operations of commercial banks,   AssignmentAssignment including deposit mobilization and lending",
+      "cognitiveLevel": "An C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Analyse the regulatory environment governing banking and insurance   AssignmentAssignment sectors Examinations",
+      "cognitiveLevel": "An C SeminarSeminar",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Evaluate the role of technology in modern banking operations.",
+      "cognitiveLevel": "E P Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO5",
+      "statement": "Interpret the concepts and classification of risks and annotate   created exams on the principles and terms of   Assignment insurance",
+      "cognitiveLevel": "An C Instructor-",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO6",
+      "statement": "Analyse the regulatory system for insurance sector in India",
+      "cognitiveLevel": "An C Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Banking",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning and definition - Origin and development of banking 2",
+          "hours": null,
+          "topics": [
+            "Meaning and definition",
+            "Origin and development of banking 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Structure of banking in India - Functions of commercial banks (conventional and innovative functions)",
+          "hours": 3,
+          "topics": [
+            "Structure of banking in India",
+            "Functions of commercial banks",
+            "(conventional and innovative functions)"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Central bank -RBI – Functions 2",
+          "hours": null,
+          "topics": [
+            "Central bank",
+            "RBI",
+            "Functions 2"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Banks and economic development, Emerging trends in banking 2",
+          "hours": null,
+          "topics": [
+            "Banks and economic development",
+            "Emerging trends in banking 2"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Negotiable Instruments : Definition - Characteristics - Types - Parties to negotiable instruments -Cheques - Types of cheques - Crossing of cheques - Drafts - Cheque vs. Draft",
+          "hours": 3,
+          "topics": [
+            "Negotiable Instruments : Definition",
+            "Characteristics",
+            "Types",
+            "Parties to",
+            "negotiable instruments",
+            "Cheques",
+            "Types of cheques",
+            "Crossing of cheques",
+            "Drafts",
+            "Cheque vs. Draft"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I E-Banking",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Centralized online real time electronic banking ( CORE) 2",
+          "hours": null,
+          "topics": [
+            "Centralized online real time electronic banking ( CORE) 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Electronic payments - Electronic Clearing service (ECS) - Electronic Fund Transfer - Real Time Gross settlement (RTGS)—National Electronic Fund transfer (NEFT)- Society for Worldwide Interbank Financial Telecommunication (SWIFT)",
+          "hours": 3,
+          "topics": [
+            "Electronic payments",
+            "Electronic Clearing service (ECS)",
+            "Electronic Fund",
+            "Transfer",
+            "Real Time Gross settlement (RTGS)",
+            "National Electronic Fund",
+            "transfer (NEFT)",
+            "Society for Worldwide Interbank Financial",
+            "Telecommunication (SWIFT)"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "E-cheque - Any Time Money - ATM.s- Credit card - Debit card-smart card 3",
+          "hours": null,
+          "topics": [
+            "cheque",
+            "Any Time Money",
+            "ATM.s",
+            "Credit card",
+            "Debit card",
+            "smart card 3"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Internet banking – Mobile banking - Tele-banking 2",
+          "hours": null,
+          "topics": [
+            "Internet banking",
+            "Mobile banking",
+            "Tele",
+            "banking 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Financial inclusion - Recent initiatives in financial inclusion 2",
+          "hours": null,
+          "topics": [
+            "Financial inclusion",
+            "Recent initiatives in financial inclusion 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Fundamentals of Insurance",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Concept - Need for Insurance- Insurance as a social security tool - Insurance and economic development",
+          "hours": 3,
+          "topics": [
+            "Concept",
+            "Need for Insurance",
+            "Insurance as a social security tool",
+            "Insurance and economic development"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Principles of Insurance 4",
+          "hours": null,
+          "topics": [
+            "Principles of Insurance 4"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Classification of Insurance - Life and General insurance (fire, marine, medical, personal accident, property and motor vehicle insurance) – Features- Life insurance Vs. General insurance",
+          "hours": 5,
+          "topics": [
+            "Classification of Insurance",
+            "Life and General insurance (fire",
+            "marine",
+            "medical",
+            "personal accident",
+            "property and motor vehicle insurance)",
+            "Features",
+            "Life insurance Vs. General insurance"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Regulatory Framework",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Law relating to life insurance - General principles of life insurance contract 3",
+          "hours": null,
+          "topics": [
+            "Law relating to life insurance",
+            "General principles of life insurance contract 3"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Proposal and policy—Assignment and nomination - title and claims",
+          "hours": 3,
+          "topics": [
+            "Proposal and policy",
+            "Assignment and nomination",
+            "title and claims"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "General insurance - Law relating to general Insurance",
+          "hours": 3,
+          "topics": [
+            "General insurance",
+            "Law relating to general Insurance"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "IRDA - Powers and functions - Insurance business in India",
+          "hours": 3,
+          "topics": [
+            "IRDA",
+            "Powers and functions",
+            "Insurance business in India"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "OPEN ENDED MODULE 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "This open-ended module is designed to allow students to explore various dynamics within the banking and insurance sectors Suggested topics: A) Examining recent regulatory changes and their impact on industry dynamics. B) Customer relationship management strategies in banking or insurance. Suggested practical exercises: a) Activity: Procedure for creating SB account in a scheduled bank b) Design real-life case studies to simulate scenarios that professionals in banking and insurance might encounter.",
+          "hours": null,
+          "topics": [
+            "This open",
+            "ended module is designed to allow students to explore various",
+            "dynamics within the banking and insurance sectors",
+            "Suggested topics:",
+            "A) Examining recent regulatory changes and their impact on industry",
+            "dynamics.",
+            "B) Customer relationship management strategies in banking or",
+            "insurance.",
+            "Suggested practical exercises:",
+            "a) Activity: Procedure for creating SB account in a scheduled bank",
+            "b) Design real",
+            "life case studies to simulate scenarios that professionals",
+            "in banking and insurance might encounter."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Maheshwari. S.N , Banking Law and Practice.",
+    "Shekar. K.C, Banking Theory Law and Practice.",
+    "B.S Khubchandani, Practice and Law of Banking, Mac Millan India Ltd, 2000",
+    "Bedi. H.L & V.K Hardikar, Practical Banking. K.C Nanda, Credit and Banking, Response Book, Sage Publications, 1999",
+    "Pannandikar&Mithami, Banking in India Kenneth Black Jr., Harold D. Skipper Jr., Life and Health Insurance, Pearson EducationKenneth Black Jr., Harold D. Skipper Jr., Life and Health Insurance, Pearson Edu",
+    "P.S.Palande, R.S.Shah, M.L.Lunawat, Insurance in India, Response Books. 7.7.7. D.C.Srinivasan, ShashankShashankShashank SrivastsavaSrivastsavaSrivastsava ,,, IndianIndianIndian InsuranceInsuranceInsurance Industry,Industry,Industry, NewNewNew centurycenturycentury publications."
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ303 (2)\nCourse Title FUNDAMENTALS OF BANKING AND INSURANCE\nType of Course Major (Elective)(Elective)\nSemester V\nAcademic | 300 - 399\nLevel\nCourse Details CreditCredit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 | 4 - | 60\nPre-requisites A foundational understanding of financial concepts such as savings,\ninvestments, interest rates etc is helpful.\nCourse | A course on the fundamentals of banking and insurance provides an\nSummary | overview of the key principles, practices, and regulations governing\nbanking and insurance sectors.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO1 Develop comprehensive | U C Instructor-Instructor\nunderstanding of the financial | created exams /\nservices industry, including the roles | QuizQuiz\nof banks and insurance | AssignmentAssignment\nCO2 Analyse the core functions and | An C Examinations\noperations of commercial banks, | AssignmentAssignment\nincluding deposit mobilization and\nlending\nCO3 Analyse the regulatory environment | An C SeminarSeminar\ngoverning banking and insurance | AssignmentAssignment\nsectors Examinations\nCO4 Evaluate the role of technology in | E P Assignment\nmodern banking operations.\nCO5 Interpret the concepts and | An C Instructor-\nclassification of risks and annotate | created exams\non the principles and terms of | Assignment\ninsurance\nCO6 Analyse the regulatory system for | An C Project\ninsurance sector in India\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Introduction to Banking 12 15\n1 Meaning and definition - Origin and development of banking 2\n2 Structure of banking in India - Functions of commercial banks | 3\n(conventional and innovative functions)\n3 Central bank -RBI – Functions 2\n4 Banks and economic development, Emerging trends in banking 2\n5 Negotiable Instruments : Definition - Characteristics - Types - Parties to | 3\nnegotiable instruments -Cheques - Types of cheques - Crossing of cheques\n- Drafts - Cheque vs. Draft\nII E-Banking 12 20\n6 Centralized online real time electronic banking ( CORE) 2\n7 Electronic payments - Electronic Clearing service (ECS) - Electronic Fund | 3\nTransfer - Real Time Gross settlement (RTGS)—National Electronic Fund\ntransfer (NEFT)- Society for Worldwide Interbank Financial\nTelecommunication (SWIFT)\n8 E-cheque - Any Time Money - ATM.s- Credit card - Debit card-smart card 3\n9 Internet banking – Mobile banking - Tele-banking 2\n10 Financial inclusion - Recent initiatives in financial inclusion 2\nIII Fundamentals of Insurance 12 20\n11 Concept - Need for Insurance- Insurance as a social security tool - | 3\nInsurance and economic development\n12 Principles of Insurance 4\n13 Classification of Insurance - Life and General insurance (fire, marine, | 5\nmedical, personal accident, property and motor vehicle insurance) –\nFeatures- Life insurance Vs. General insurance\nIV Regulatory Framework | 12 15\n14 Law relating to life insurance - General principles of life insurance contract 3\n15 Proposal and policy—Assignment and nomination - title and claims | 3\n16 General insurance - Law relating to general Insurance | 3\n17 IRDA - Powers and functions - Insurance business in India | 3\nV OPEN ENDED MODULE | 12\n1 This open-ended module is designed to allow students to explore various\ndynamics within the banking and insurance sectors\nSuggested topics:\nA) Examining recent regulatory changes and their impact on industry\ndynamics.\nB) Customer relationship management strategies in banking or\ninsurance.\nSuggested practical exercises:\na) Activity: Procedure for creating SB account in a scheduled bank\nb) Design real-life case studies to simulate scenarios that professionals\nin banking and insurance might encounter.\nc) Create role-playing scenarios where students take on the roles of\nbankers, insurance agents, or clients.\nd) Assignment: Identify the role of AI in banking sector\ne) Organize visit to nearby banks to give students a first-hand look at\nthe industry's operations and prepare a report about it.\nReferences\n1.Maheshwari. S.N , Banking Law and Practice.\n2. Shekar. K.C, Banking Theory Law and Practice.\n3. B.S Khubchandani, Practice and Law of Banking, Mac Millan India Ltd, 2000\n4. Bedi. H.L & V.K Hardikar, Practical Banking.\nK.C Nanda, Credit and Banking, Response Book, Sage Publications, 1999\n5. Pannandikar&Mithami, Banking in India\nKenneth Black Jr., Harold D. Skipper Jr., Life and Health Insurance, Pearson EducationKenneth Black Jr., Harold D. Skipper Jr., Life and Health Insurance, Pearson Edu\n6. P.S.Palande, R.S.Shah, M.L.Lunawat, Insurance in India, Response Books.\n7.7.7. D.C.Srinivasan, ShashankShashankShashank SrivastsavaSrivastsavaSrivastsava ,,, IndianIndianIndian InsuranceInsuranceInsurance Industry,Industry,Industry, NewNewNew centurycenturycentury\npublications.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 131,
+  "pdfPageEnd": 133,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

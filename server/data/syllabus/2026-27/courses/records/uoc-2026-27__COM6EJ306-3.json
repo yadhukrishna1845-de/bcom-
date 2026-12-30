@@ -1,0 +1,311 @@
+{
+  "id": "uoc-2026-27__COM6EJ306-3",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ306(3)",
+  "normalizedCourseCode": "COM6EJ306",
+  "printedCourseCode": "COM6EJ306(3)",
+  "officialCourseTitle": "CO-OPERATIVE MANAGEMENT AND ADMINISTRATION",
+  "catalogTitle": "Co-operative Management and Administration",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major (Electives)",
+  "specializationOrGroup": "undefined: CO OPERATION",
+  "semester": 6,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Familiarity with the fundamental principles of cooperation are essential",
+  "courseSummary": "This course provides a comprehensive exploration of the principles, practices, and challenges associated with managing and administering cooperative organizations.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gain a comprehensive understanding of the   Assignment principles underlying cooperative organizations, including democratic member control, economic participation, and concern for the community.",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Familiarize the students with the principles and   Assignment practice of co-operative Seminar management and administration.",
+      "cognitiveLevel": "U C Instructor-created exams",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Enable the students to identify the issues in the   Exam process of management and administration of co- operatives",
+      "cognitiveLevel": "Ap P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Develop leadership skills necessary for effective   Exam cooperative management, including communication, decision-making, conflict resolution, and strategic planning.",
+      "cognitiveLevel": "Ap P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "MANAGEMENT OF SOCIETIES",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "General body-Representative general body-Election-Supersession 4",
+          "hours": null,
+          "topics": [
+            "General body",
+            "Representative general body",
+            "Election",
+            "Supersession 4"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Properties and funds of co-operatives-Disposal of net profit-Co- 4 operative education fund",
+          "hours": null,
+          "topics": [
+            "Properties and funds of co",
+            "operatives",
+            "Disposal of net profit",
+            "operative education fund"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Winding up and cancellation of registration-Execution-Appeals- 4 Revision and Review",
+          "hours": null,
+          "topics": [
+            "Winding up and cancellation of registration",
+            "Execution",
+            "Appeals",
+            "Revision and Review"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I ROLE OF MANAGEMENT IN THE DEVELOPMENT OF CO-",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "OPERATIVE ORGANIZATIONS",
+          "hours": null,
+          "topics": [
+            "OPERATIVE ORGANIZATIONS"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Co-operative management - Unique features of co-operative 4 management –Integrating the principles of co-operation and principles of management",
+          "hours": null,
+          "topics": [
+            "operative management",
+            "Unique features of co",
+            "operative 4",
+            "management",
+            "Integrating the principles of co",
+            "operation and principles",
+            "of management"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Professional management for co-operatives-Meaning-Importance and 4 evaluation criteria",
+          "hours": null,
+          "topics": [
+            "Professional management for co",
+            "operatives",
+            "Meaning",
+            "Importance and 4",
+            "evaluation criteria"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Organizational structure of a co-operative-Designing organization 3 structure for cooperatives.",
+          "hours": null,
+          "topics": [
+            "Organizational structure of a co",
+            "operative",
+            "Designing organization 3",
+            "structure for cooperatives."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II FINANCIAL MANAGEMENT IN COOPERATIVES",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "An overview of financial management of Co-operatives 1",
+          "hours": null,
+          "topics": [
+            "An overview of financial management of Co",
+            "operatives 1"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Financing sources and capital management- Owned and borrowed- 2 State aid to co-operatives",
+          "hours": null,
+          "topics": [
+            "Financing sources and capital management",
+            "Owned and borrowed",
+            "State aid to co",
+            "operatives"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Long-term financial planning and growth strategies 5",
+          "hours": null,
+          "topics": [
+            "Long",
+            "term financial planning and growth strategies 5"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Ethical considerations in cooperative financial management 2 20 IV CO-OPERATIVE AUDIT 15",
+          "hours": null,
+          "topics": [
+            "Ethical considerations in cooperative financial management 2 20",
+            "IV CO",
+            "OPERATIVE AUDIT 15"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Features - Difference between co-operative audit and general audit, 3 financial audit and administrative audit",
+          "hours": null,
+          "topics": [
+            "Features",
+            "Difference between co",
+            "operative audit and general audit",
+            "financial audit and administrative audit"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Auditor - Duties, rights and responsibilities 3",
+          "hours": null,
+          "topics": [
+            "Auditor",
+            "Duties",
+            "rights and responsibilities 3"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Stages of audit work-Preparation of audit programs- Vouching - Verification & valuation of assets &liabilities",
+          "hours": 4,
+          "topics": [
+            "Stages of audit work",
+            "Preparation of audit programs",
+            "Vouching",
+            "Verification & valuation of assets &liabilities"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Auditing of reserves & provisions -Audit memorandum - Audit classification –Audit certificate-Audit fees.",
+          "hours": 3,
+          "topics": [
+            "Auditing of reserves & provisions",
+            "Audit memorandum",
+            "Audit classification",
+            "Audit certificate",
+            "Audit fees."
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Code of cooperative governance 2",
+          "hours": null,
+          "topics": [
+            "Code of cooperative governance 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "This module is intended to engage students in self-directed exploration and practical applications to enhance their skills in leading and administering cooperative enterprises. It is recommended to prepare syllabus of this module as a capstone project of this course.",
+          "hours": null,
+          "topics": [
+            "This module is intended to engage students in self",
+            "directed exploration",
+            "and practical applications to enhance their skills in leading and",
+            "administering cooperative enterprises. It is recommended to prepare",
+            "syllabus of this module as a capstone project of this course."
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Practical problems on Preparation of Receipts and Disbursement Statement of Primary Societies.",
+          "hours": null,
+          "topics": [
+            "Practical problems on Preparation of Receipts and",
+            "Disbursement Statement of Primary Societies."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Hands-on training on Statutory Forms used by cooperatives",
+          "hours": null,
+          "topics": [
+            "Hands",
+            "on training on Statutory Forms used by cooperatives"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Discussion on the assessment and Levy of Audit Fees in case of cooperatives",
+          "hours": null,
+          "topics": [
+            "Discussion on the assessment and Levy of Audit Fees in case",
+            "of cooperatives"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Home,J.C.Van:\"Financial Management and Policy\".Prentice Hall of India,New Delhi.",
+    "KhanandJain:\"Financial Management Text and Problems\",TataMcGrawHill, New Delhi.",
+    "Pandey,I.M:\"Financial Management\", Vikas Publications.",
+    "Bhalla,V.K.:\"Financial Management &Policy,\"Anmol Publications. Delhi.",
+    "Chandra,P:\"Financial Management-Theory and Practice\",Tata Me GrawHill. 6.Singh,J.K.:\"FinancialManagement-TextandProblems\".DhanpatRaiandCompany.Delhi. 7.R.S.Kulshrestha: Financial Management. Sahitya Bhawan. 8.R.P.Rastogi: Fundamentals of Financial Management, GalgotiaPublications .New Delhi. 9.Ravi M Kishore: Fundamentals of Financial Management. Tax man Publications.). 10Battacharya,Hrishikas:Working Capital Management-Strategies and Techniques, Prentice Hall of India,New Delhi MAJOR ELECTIVE: 4 COMPUTER APPLICATIONS"
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ306 (3)\nCourse Title CO-OPERATIVE MANAGEMENT AND ADMINISTRATION\nType of Course Major (Electives)\nSemester VI\nAcademic | 300-399\nLevel\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites Familiarity with the fundamental principles of cooperation are essential\nCourse | This course provides a comprehensive exploration of the principles,\nSummary | practices, and challenges associated with managing and administering\ncooperative organizations.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Gain a comprehensive | U C Examinations\nunderstanding of the | Assignment\nprinciples underlying\ncooperative\norganizations, including\ndemocratic member\ncontrol, economic\nparticipation, and\nconcern for the\ncommunity.\nCO2 Familiarize the students | U C Instructor-created exams\nwith the principles and | Assignment\npractice of co-operative\nSeminar\nmanagement and\nadministration.\nCO3 Enable the students to | Ap P Project\nidentify the issues in the | Exam\nprocess of management\nand administration of co-\noperatives\nCO4 Develop leadership skills | Ap P Project\nnecessary for effective | Exam\ncooperative management,\nincluding communication,\ndecision-making, conflict\nresolution, and strategic\nplanning.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI MANAGEMENT OF SOCIETIES 12 15\n1 General body-Representative general body-Election-Supersession 4\n2 Properties and funds of co-operatives-Disposal of net profit-Co- 4\noperative education fund\n3 Winding up and cancellation of registration-Execution-Appeals- 4\nRevision and Review\nII ROLE OF MANAGEMENT IN THE DEVELOPMENT OF CO- 11 20\nOPERATIVE ORGANIZATIONS\n4 Co-operative management - Unique features of co-operative 4\nmanagement –Integrating the principles of co-operation and principles\nof management\n5 Professional management for co-operatives-Meaning-Importance and 4\nevaluation criteria\n6 Organizational structure of a co-operative-Designing organization 3\nstructure for cooperatives.\nIII FINANCIAL MANAGEMENT IN COOPERATIVES 10 15\n7 An overview of financial management of Co-operatives 1\n8 Financing sources and capital management- Owned and borrowed- 2\nState aid to co-operatives\n9 Long-term financial planning and growth strategies 5\n10 Ethical considerations in cooperative financial management 2 20\nIV CO-OPERATIVE AUDIT 15\n11 Features - Difference between co-operative audit and general audit, 3\nfinancial audit and administrative audit\n12 Auditor - Duties, rights and responsibilities 3\n13 Stages of audit work-Preparation of audit programs- | 4\nVouching - Verification & valuation of assets &liabilities\n14 Auditing of reserves & provisions -Audit memorandum - | 3\nAudit classification –Audit certificate-Audit fees.\n15 Code of cooperative governance 2\nV Open Ended Module 12\n1 This module is intended to engage students in self-directed exploration\nand practical applications to enhance their skills in leading and\nadministering cooperative enterprises. It is recommended to prepare\nsyllabus of this module as a capstone project of this course.\n1. Practical problems on Preparation of Receipts and\nDisbursement Statement of Primary Societies.\n2. Hands-on training on Statutory Forms used by cooperatives\n3. Discussion on the assessment and Levy of Audit Fees in case\nof cooperatives\nReferences\n1. Home,J.C.Van:\"Financial Management and Policy\".Prentice Hall of India,New\nDelhi.\n2. KhanandJain:\"Financial Management Text and Problems\",TataMcGrawHill, New\nDelhi.\n3. Pandey,I.M:\"Financial Management\", Vikas Publications.\n4. Bhalla,V.K.:\"Financial Management &Policy,\"Anmol Publications. Delhi.\n5. Chandra,P:\"Financial Management-Theory and Practice\",Tata Me GrawHill.\n6.Singh,J.K.:\"FinancialManagement-TextandProblems\".DhanpatRaiandCompany.Delhi.\n7.R.S.Kulshrestha: Financial Management. Sahitya Bhawan.\n8.R.P.Rastogi: Fundamentals of Financial Management, GalgotiaPublications .New\nDelhi.\n9.Ravi M Kishore: Fundamentals of Financial Management. Tax man Publications.).\n10Battacharya,Hrishikas:Working Capital Management-Strategies and Techniques,\nPrentice Hall of India,New Delhi\nMAJOR ELECTIVE: 4 COMPUTER APPLICATIONS",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 150,
+  "pdfPageEnd": 153,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

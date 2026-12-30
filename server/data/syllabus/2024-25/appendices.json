@@ -1,0 +1,65 @@
+{
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageRange": [
+    434,
+    438
+  ],
+  "count": 9,
+  "sections": [
+    {
+      "title": "Appendix",
+      "pdfPageStart": 434,
+      "pdfPageEnd": 434,
+      "content": ""
+    },
+    {
+      "title": "1. Format of the Internship Report",
+      "pdfPageStart": 434,
+      "pdfPageEnd": 435,
+      "content": "1. Title Page:\n Title of the report, Name of the organization, Name of the intern, Duration of the\ninternship, Date of submission.\n2. Certificate, Declaration and Acknowledgments:\n Internship completion certificate from the organization\n Include a declaration stating that the internship report is original work and has not\nbeen submitted elsewhere.\n Express gratitude.\n3. Table of Contents:\n Provide a list of sections and subsections with corresponding page numbers.\n4. Introduction:\n Introduce the organization where the internship was conducted, including its\nbackground, mission, products/services, industry sector, and any other relevant\ninformation.\n State the objectives of the internship report.\n5. Description of the Organization:\n Provide a detailed overview of the organization, its history, organizational structure,\ncore functions, target market, competitors, and industry trends.\n Describe the department or division where the internship was undertaken and its role\nwithin the organization.\n6. Internship Experience:\n Describe the tasks, projects, and responsibilities undertaken during the internship.\n Discuss the skills, knowledge, and competencies acquired or enhanced through\npractical experience.\n Provide examples of significant achievements, challenges faced, and how they were\novercome.\n7. Learning Outcomes:\n Reflect on the key learning and insights gained from the internship experience.\n Discuss how the internship contributed to personal and professional development,\nincluding skill development, industry knowledge, and career aspirations.\n8. Recommendations:\n Offer recommendations for the organization based on observations and experiences\nduring the internship.\n Suggest areas for improvement, future opportunities, or strategies to enhance\norganizational effectiveness.\n9. Conclusion:\n Summarize the main findings and outcomes of the internship experience.\n10. appendices:\n11. Include any references, sources, or materials cited in the internship report.\n12. References:\n Attach any supplementary materials."
+    },
+    {
+      "title": "2. Format of Internship Daily Report",
+      "pdfPageStart": 435,
+      "pdfPageEnd": 435,
+      "content": "1. Title: Daily Report of Internship in [Organization Name]\n2. Date:\n3. Internship Details:\n Intern Name:\n Department/Division:\n Supervisor/Mentor:\n4. Objective/Task for the Day:\n Briefly describe the main objective or tasks assigned for the day.\n5. Work Activities:\n List the activities performed during the day, including:\n6. Challenges Faced:\n Identify any challenges or obstacles encountered during the day.\n Describe how the challenges were addressed or mitigated.\n7. Learning and Insights:\n Reflect on the key learning, insights, or new skills acquired during the day.\n8. Feedback and Comments:\n Provide feedback on the internship experience,\n9. Signature:\n Intern's Signature:\n Date:"
+    },
+    {
+      "title": "3. Format of Internship Certificate",
+      "pdfPageStart": 435,
+      "pdfPageEnd": 436,
+      "content": "Certificate of Internship Completion\nThis is to certify that [Intern's Name] has successfully completed the internship program at\n[Organization Name] from [Start Date] to [End Date].\nDuring this period, [he/she] actively participated in [brief description of internship\nresponsibilities and projects], demonstrating [list of skills developed] and achieving [mention\nany notable achievements].\n[Signature]\n[Name and Title of Signatory]\nSignature and Name of Faculty in Charge\nSignature of HoD\n[Date]"
+    },
+    {
+      "title": "4. Format of Optional Project Report",
+      "pdfPageStart": 436,
+      "pdfPageEnd": 436,
+      "content": "Sl.no Content\n1 Introduction\n1.1 Background of the Study\n1.2 Statement of the Problem\n1.3 Relevance & Scope of the Study\n1.4 Objectives of the Study\n2 Review of Literature\n2.1 An Overview of Earlier Studies\n2.2 Uniqueness of Research Study\n3 Methodology of the Study\n3.1 Research Approach and design\n3.2 Sources of Data\n3.3 Sampling Design – Reliability & Content Validity\n3.4 Data Analysis Tools\n3.5 Report Structure\n3.6 Limitations of the Study\n4 Data Analysis, Interpretation and Inference\n5 Findings and Conclusion\n6 Suggestions"
+    },
+    {
+      "title": "Appendix",
+      "pdfPageStart": 436,
+      "pdfPageEnd": 436,
+      "content": "Bibliography"
+    },
+    {
+      "title": "5. Format of Research Diary",
+      "pdfPageStart": 437,
+      "pdfPageEnd": 437,
+      "content": "Name of the Student:\nTitle of the research work:\nMonth:\nSl.No Date Particulars of Research Work done Signature of the\nresearch Scholar\nSignature of the Supervisor Signature of the HOD"
+    },
+    {
+      "title": "6. Format of Practicum Record Book (Front Page)",
+      "pdfPageStart": 437,
+      "pdfPageEnd": 437,
+      "content": "Index page\nSl.No Date Title of the Practicum Page No Remarks"
+    },
+    {
+      "title": "7. Format of Practicum Record Book (Inner Page)",
+      "pdfPageStart": 437,
+      "pdfPageEnd": 437,
+      "content": "Practicum No: Date:\nTitle of the activity:\nBrief description of the practical activity:\nSignature of the Course Teacher"
+    }
+  ]
+}

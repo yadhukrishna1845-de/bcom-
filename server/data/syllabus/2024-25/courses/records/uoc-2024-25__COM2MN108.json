@@ -6,99 +6,238 @@
   "officialCourseCode": "COM2MN108",
   "normalizedCourseCode": "COM2MN108",
   "printedCourseCode": "COM2MN108",
-  "altMinorCode": null,
   "officialCourseTitle": "STRATEGIES FOR BRAND BUILDING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "STRATEGIES FOR BRAND BUILDING",
-    "structureCatalogTitle": "Strategies for Brand Building",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Strategies for Brand Building",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group D: MARKETING / D2: LOGISTICS",
+  "specializationOrGroup": "D2: LOGISTICS",
   "semester": 2,
-  "printedSemester": "II",
   "academicLevel": "100-199",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": null,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details per week per week per week Hours | 4 3 - 2 75",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": "The learner should have a basic understanding about different concepts and principles of marketing",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "The learner should have a basic understanding about different concepts",
   "courseSummary": "This course gives an overview of principles, theories, and concepts underlying brand building in the modern marketplace.",
-  "courseOutcomes": [
+  "courseOutcomes": [],
+  "modules": [
     {
-      "coCode": "CO1",
-      "statement": "Understand the fundamental concepts of brand and brand management. Analyze various branding",
-      "cognitiveLevel": "U An",
-      "knowledgeCategory": "C C",
-      "evaluationTools": "Examinations/Review Questions/Quizzes/ Assignment/Seminar Examinations/"
+      "moduleNo": "I",
+      "title": "NTRODUCTION TO BRANDING",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Branding: Meaning- Definition-Nature-Types of Brands. 4",
+          "hours": null,
+          "topics": [
+            "Branding: Meaning",
+            "Definition",
+            "Nature",
+            "Types of Brands. 4"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Brand Management: Meaning and Objectives 2",
+          "hours": null,
+          "topics": [
+            "Brand Management: Meaning and Objectives 2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Marketing Advantages of Strong Brands- Financial Brand Value 2",
+          "hours": null,
+          "topics": [
+            "Marketing Advantages of Strong Brands",
+            "Financial Brand Value 2"
+          ]
+        }
+      ]
     },
     {
-      "coCode": "CO2",
-      "statement": "strategies used by businesses to create and maintain strong brands",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Assignment Project"
+      "moduleNo": "II",
+      "title": "CONSUMER PERCEPTION AND BEHAVIOUR IN BRANDING",
+      "hours": 8,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Factors Influencing Consumer Perception 2 Ii",
+          "hours": null,
+          "topics": [
+            "Factors Influencing Consumer Perception 2"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Models of Consumer Behavior 3",
+          "hours": null,
+          "topics": [
+            "Models of Consumer Behavior 3"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Challenges in Predicting Consumer Behavior 3",
+          "hours": null,
+          "topics": [
+            "Challenges in Predicting Consumer Behavior 3"
+          ]
+        }
+      ]
     },
     {
-      "coCode": "CO3",
-      "statement": "Critically analyse and appreciate the importance of ethics and CSR in branding practices.",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Exam"
+      "moduleNo": "III",
+      "title": "BRANDING TOOLS AND STRATEGY",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Tool for Marketing and Branding 3",
+          "hours": null,
+          "topics": [
+            "Tool for Marketing and Branding 3"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Marketing Mix, BCG Charts, SWOT Analysis, Benchmarking, 4",
+          "hours": null,
+          "topics": [
+            "Marketing Mix",
+            "BCG Charts",
+            "SWOT Analysis",
+            "Benchmarking"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Market Research and the Creation of a Branding Strategy 3",
+          "hours": null,
+          "topics": [
+            "Market Research and the Creation of a Branding Strategy 3"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Strategic Brand Management Process 2",
+          "hours": null,
+          "topics": [
+            "Strategic Brand Management Process 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "BRAND EQUITY AND LOYALTY",
+      "hours": 17,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Concept- need and advantage of brand communication. 4 Brand loyalty and equity-factors affecting brand loyalty -Benefits- 5 Types of brand loyalty. Building brand loyalty",
+          "hours": null,
+          "topics": [
+            "Concept",
+            "need and advantage of brand communication. 4",
+            "Brand loyalty and equity",
+            "factors affecting brand loyalty",
+            "Benefits",
+            "Types of brand loyalty. Building brand loyalty"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Brand Positioning and Brand Associations 5",
+          "hours": null,
+          "topics": [
+            "Brand Positioning and Brand Associations 5"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Brand Architecture-Brand Crisis (Concepts) 3 V Practicum: It is recommended to conduct the following 30 practical exercises",
+          "hours": null,
+          "topics": [
+            "Brand Architecture",
+            "Brand Crisis (Concepts) 3",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Discussions on the use of brand-based marketing campaigns",
+          "hours": null,
+          "topics": [
+            "Discussions on the use of brand",
+            "based marketing campaigns"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Case study on various brands like Coca-Cola, Nokia, Loreal, Vodafone",
+          "hours": null,
+          "topics": [
+            "Case study on various brands like Coca",
+            "Cola",
+            "Nokia",
+            "Loreal",
+            "Vodafone"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Discussions on Internet and social media branding",
+          "hours": null,
+          "topics": [
+            "Discussions on Internet and social media branding"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Group presentation on the topic a) Branding and ethics b) CSR image of companies",
+          "hours": null,
+          "topics": [
+            "Group presentation on the topic",
+            "a) Branding and ethics",
+            "b) CSR image of companies"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Discussion on the internationalization of brands",
+          "hours": null,
+          "topics": [
+            "Discussion on the internationalization of brands"
+          ]
+        }
+      ]
     }
   ],
-  "modules": [],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [],
-    "coEvaluationTools": [
-      "Examinations/Review Questions/Quizzes/ Assignment/Seminar Examinations/",
-      "Assignment Project",
-      "Project Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 285,
-    "pdfPageEnd": 287,
-    "printedPageStart": 283,
-    "printedPageEnd": 285
-  },
-  "extractionQuality": {
-    "status": "incomplete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "modules",
-      "references"
-    ],
-    "flags": [],
-    "needsManualReview": true
-  }
+  "references": [
+    "\"Strategic Brand Management: Building, Measuring, and Managing Brand Equity\" by Kevin Lane Keller",
+    "\"Building Strong Brands\" by David A. Aaker",
+    "\"Brand Leadership: Building Assets In an Information Economy\" by David A. Aaker and Erich Joachimsthaler",
+    "\"Brand Management: Research, Theory, and Practice\" by Tilde Heding, Charlotte F. Knudtzen, and Mogens Bjerre",
+    "\"The New Strategic Brand Management: Advanced Insights and Strategic Thinking\" by Jean-Noël Kapferer",
+    "\"Brand Portfolio Strategy: Creating Relevance, Differentiation, Energy, Leverage, and Clarity\" by David A. Aaker"
+  ],
+  "rawTextExcerpt": "Course Code COM2MN108\nCourse Title STRATEGIES FOR BRAND BUILDING\nType of Course Minor\nSemester II\nAcademic Level 100-199\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites The learner should have a basic understanding about different concepts\nand principles of marketing\nCourse | This course gives an overview of principles, theories, and concepts\nSummary | underlying brand building in the modern marketplace.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nUnderstand the\nExaminations/Review\nCO | fundamental concepts of\nU C | Questions/Quizzes/\n1 | brand and brand\nAssignment/Seminar\nmanagement.\nCO Analyze various branding An C Examinations/\nstrategies used by\nAssignment\n2 | businesses to create and\nProject\nmaintain strong brands\nCritically analyse and\nCO | appreciate the importance | Project\nE P\n3 | of ethics and CSR in | Exam\nbranding practices.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nModul | Unit Content Hrs Mar\ne | ks\nINTRODUCTION TO BRANDING 8 15\n1 Branding: Meaning- Definition-Nature-Types of Brands. 4\nI\n2 Brand Management: Meaning and Objectives 2\n3 Marketing Advantages of Strong Brands- Financial Brand Value 2\nCONSUMER PERCEPTION AND BEHAVIOUR IN BRANDING 8 20\nFactors Influencing Consumer Perception 2\nIi\n5 Models of Consumer Behavior 3\n6 Challenges in Predicting Consumer Behavior 3\nBRANDING TOOLS AND STRATEGY 12 20\n7 Tool for Marketing and Branding 3\nIII | 8 Marketing Mix, BCG Charts, SWOT Analysis, Benchmarking, 4\n9 Market Research and the Creation of a Branding Strategy 3\n10 Strategic Brand Management Process 2\nBRAND EQUITY AND LOYALTY 17 15\n11 Concept- need and advantage of brand communication. 4\nBrand loyalty and equity-factors affecting brand loyalty -Benefits- | 5\nIV | 12\nTypes of brand loyalty. Building brand loyalty\n13 Brand Positioning and Brand Associations 5\n14 Brand Architecture-Brand Crisis (Concepts) 3\nV Practicum: It is recommended to conduct the following | 30\npractical exercises\n1 Discussions on the use of brand-based marketing campaigns\n2 Case study on various brands like Coca-Cola, Nokia, Loreal, Vodafone\n3 Discussions on Internet and social media branding\n4 Group presentation on the topic\na) Branding and ethics\nb) CSR image of companies\n5 Discussion on the internationalization of brands\nReferences:\n1. \"Strategic Brand Management: Building, Measuring, and Managing Brand Equity\" by\nKevin Lane Keller\n2. \"Building Strong Brands\" by David A. Aaker\n3. \"Brand Leadership: Building Assets In an Information Economy\" by David A. Aaker\nand Erich Joachimsthaler\n4. \"Brand Management: Research, Theory, and Practice\" by Tilde Heding, Charlotte F.\nKnudtzen, and Mogens Bjerre\n5. \"The New Strategic Brand Management: Advanced Insights and Strategic Thinking\"\nby Jean-Noël Kapferer\n6. \"Brand Portfolio Strategy: Creating Relevance, Differentiation, Energy, Leverage, and\nClarity\" by David A. Aaker",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 285,
+  "pdfPageEnd": 287,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
 }

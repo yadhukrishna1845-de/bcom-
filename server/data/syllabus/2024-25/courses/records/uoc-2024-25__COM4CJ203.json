@@ -6,140 +6,269 @@
   "officialCourseCode": "COM4CJ203",
   "normalizedCourseCode": "COM4CJ203",
   "printedCourseCode": "COM4CJ203",
-  "altMinorCode": null,
-  "officialCourseTitle": "Corporate Regulations and Governance",
-  "titleComparison": {
-    "syllabusHeaderTitle": null,
-    "structureCatalogTitle": "Corporate Regulations and Governance",
-    "exactMatchCaseInsensitive": null
-  },
+  "officialCourseTitle": "CORPORATE REGULATIONS AND GOVERNANCE",
+  "catalogTitle": "Corporate Regulations and Governance",
   "courseCategory": "MAJOR",
   "courseCategoryLabel": "Major",
-  "printedTypeOfCourse": "Major",
   "specializationOrGroup": null,
   "semester": 4,
-  "printedSemester": "IV",
   "academicLevel": "200-299",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": null,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details per week per week per week Hours | 4 3 - 2 75",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": "A basic understanding about various concepts of companies and its management",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding about various concepts of companies and its",
   "courseSummary": "This course aims to equip students with a comprehensive understanding of the legal and regulatory environment in which corporations operate.",
-  "courseOutcomes": [
-    {
-      "coCode": "CO1",
-      "statement": "Develop comprehensive understanding of the legal and regulatory frameworks governing corporations.",
-      "cognitiveLevel": "a U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations Quizzes/ Assignment"
-    },
-    {
-      "coCode": "CO2",
-      "statement": "Develop skills to identify, interpret, and adhere to relevant laws and regulations. Evaluate the role of",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations Project Case analysis"
-    },
-    {
-      "coCode": "CO3",
-      "statement": "corporate law in protecting stakeholders' interests, including creditors, employees, consumers, and the",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Debate Case analysis Examination"
-    },
-    {
-      "coCode": "CO4",
-      "statement": "public Develop the ability to make ethical decisions within the legal framework..",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Debates/Discussions Practical exercises"
-    }
-  ],
+  "courseOutcomes": [],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Introduction to Companies Act 2013 1 Companies Act 2013-Objects – Features of the Act 2 Meaning and definition of company-Features Kinds of Companies - Private company - Public company - Associate 3 company - Dormant company - Government company - One person company -Small company- Producer company - LLP 4 Lifting of corporate veil Modul Unit Content e Formation of Companies Promotion - Role of promoters - Incorporation - Capital subscription - 5 Commencement of business - Pre-incorporation and provisional contracts. Document of companies: Memorandum of Association - Contents and 6 alteration - Doctrine of Ultravires Articles of Association - Contents and alteration - Distinction between 7 Memorandum and Articles - Constructive notice of Memorandum and Articles - Doctrine of Indoor management - 8 Prospectus - Contents - Liabilities for misstatement. 9 Share capital-Public issue of shares- book building-listing of shares 10 Share certificate and share warrant- buyback of shares- Dematerialization and rematerialization of shares-transfer and 11 transmission of shares III Management of Companies Board and Governance – Directors- Appointment – Types of Directors- 12 Position Powers of Directors- Rights - Duties and Liabilities - Qualification - 13 Disqualification - Removal - Key Managerial Personnel Introduction to Corporate Governance - Need and importance of 14 Corporate Governance. IV Company Meetings and Winding up Company Meetings-Requisites of a valid meeting - Statutory meeting - Annual general body meeting - Extra ordinary meeting - Board meetings 15 - Resolutions - Types 16 Company Secretary : Qualification - Appointment - Duties Winding up : Meaning - Modes of winding up - Winding up by Tribunal - 17 Members' voluntary winding up - Creditors' voluntary winding up 18 Liquidator: Powers - Duties and liabilities -Consequences of winding up Practicum: It is recommended to conduct the following practical exercises Role playing: Simulate a shareholder meeting scenario and assign students specific roles, such as executives, board members, and shareholders, to understand the regulatory aspects of these meetings Provide case studies relating to governance issues and ask students to assess the governance structures and recommend improvements based on regulatory guidelines Organizing site visits to regulatory agencies or corporate headquarters that allows students to observe first-hand experience on how regulations are enforced, governance practices are implemented in organisation and prepare a report about it. Assigning group projects that require students to analyze specific corporate regulations, compliance requirements in corporate sector The practical exercise may cover a range of corporate regulatory topics, providing students with opportunities to analyze, interpret, and implement regulatory requirements in a corporate context",
-      "hours": null,
-      "marks": 2,
+      "title": "ntroduction to Companies Act 2013",
+      "hours": 10,
+      "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Companies Act 2013-Objects – Features of the Act 2",
+          "hours": null,
+          "topics": [
+            "Companies Act 2013",
+            "Objects",
+            "Features of the Act 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Meaning and definition of company-Features 2 Kinds of Companies - Private company - Public company - Associate 5",
+          "hours": null,
+          "topics": [
+            "Meaning and definition of company",
+            "Features 2",
+            "Kinds of Companies",
+            "Private company",
+            "Public company",
+            "Associate 5"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "company - Dormant company - Government company - One person company -Small company- Producer company - LLP",
+          "hours": null,
+          "topics": [
+            "company",
+            "Dormant company",
+            "Government company",
+            "One person",
+            "Small company",
+            "Producer company",
+            "LLP"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Lifting of corporate veil 1 Modul Hrs Unit Content e",
+          "hours": null,
+          "topics": [
+            "Lifting of corporate veil 1",
+            "Modul Hrs",
+            "Unit Content"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Formation of Companies",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Promotion - Role of promoters - Incorporation - Capital subscription - 3",
+          "hours": null,
+          "topics": [
+            "Promotion",
+            "Role of promoters",
+            "Incorporation",
+            "Capital subscription"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Commencement of business - Pre-incorporation and provisional contracts. Document of companies: Memorandum of Association - Contents and 2 alteration - Doctrine of Ultravires Articles of Association - Contents and alteration - Distinction between 2",
+          "hours": null,
+          "topics": [
+            "Commencement of business",
+            "Pre",
+            "incorporation and provisional",
+            "contracts.",
+            "Document of companies: Memorandum of Association",
+            "Contents and 2",
+            "alteration",
+            "Doctrine of Ultravires",
+            "Articles of Association",
+            "Contents and alteration",
+            "Distinction between 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Memorandum and Articles - Constructive notice of Memorandum and Articles - Doctrine of Indoor management -",
+          "hours": null,
+          "topics": [
+            "Memorandum and Articles",
+            "Constructive notice of Memorandum and",
+            "Articles",
+            "Doctrine of Indoor management"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Prospectus - Contents - Liabilities for misstatement. 2",
+          "hours": null,
+          "topics": [
+            "Prospectus",
+            "Contents",
+            "Liabilities for misstatement. 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Share capital-Public issue of shares- book building-listing of shares 2",
+          "hours": null,
+          "topics": [
+            "Share capital",
+            "Public issue of shares",
+            "book building",
+            "listing of shares 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Share certificate and share warrant- buyback of shares- 2 Dematerialization and rematerialization of shares-transfer and 2 transmission of shares",
+          "hours": null,
+          "topics": [
+            "Share certificate and share warrant",
+            "buyback of shares",
+            "Dematerialization and rematerialization of shares",
+            "transfer and 2",
+            "transmission of shares"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Management of Companies",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Board and Governance – Directors- Appointment – Types of Directors- 12 4 Position Powers of Directors- Rights - Duties and Liabilities - Qualification - 13 4 Disqualification - Removal - Key Managerial Personnel Introduction to Corporate Governance - Need and importance of 14 2 Corporate Governance.",
+          "hours": null,
+          "topics": [
+            "Board and Governance",
+            "Directors",
+            "Appointment",
+            "Types of Directors",
+            "12 4",
+            "Position",
+            "Powers of Directors",
+            "Rights",
+            "Duties and Liabilities",
+            "Qualification",
+            "13 4",
+            "Disqualification",
+            "Removal",
+            "Key Managerial Personnel"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Company Meetings and Winding up",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Company Meetings-Requisites of a valid meeting - Statutory meeting - Annual general body meeting - Extra ordinary meeting - Board meetings 15 4 - Resolutions - Types",
+          "hours": null,
+          "topics": [
+            "Company Meetings",
+            "Requisites of a valid meeting",
+            "Statutory meeting",
+            "Annual general body meeting",
+            "Extra ordinary meeting",
+            "Board meetings",
+            "15 4",
+            "Resolutions",
+            "Types"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Company Secretary : Qualification - Appointment - Duties 1 Winding up : Meaning - Modes of winding up - Winding up by Tribunal - 17 4 Members' voluntary winding up - Creditors' voluntary winding up",
+          "hours": null,
+          "topics": [
+            "Company Secretary : Qualification",
+            "Appointment",
+            "Duties 1",
+            "Winding up : Meaning",
+            "Modes of winding up",
+            "Winding up by Tribunal",
+            "17 4",
+            "Members' voluntary winding up",
+            "Creditors' voluntary winding up"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Liquidator: Powers - Duties and liabilities -Consequences of winding up 1 V Practicum: It is recommended to conduct the following practical exercises Role playing: Simulate a shareholder meeting scenario and assign students specific roles, such as executives, board members, and shareholders, to understand the regulatory aspects of these meetings Provide case studies relating to governance issues and ask students to assess the governance structures and recommend improvements based on regulatory 30",
+          "hours": null,
+          "topics": [
+            "Liquidator: Powers",
+            "Duties and liabilities",
+            "Consequences of winding up 1",
+            "V Practicum: It is recommended to conduct the following",
+            "practical exercises",
+            "Role playing:",
+            "Simulate a shareholder meeting scenario and assign students specific roles",
+            "such",
+            "as executives",
+            "board members",
+            "and shareholders",
+            "to understand the regulatory",
+            "aspects of these meetings",
+            "Provide case studies relating to governance issues and ask students to assess the"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Introduction to Companies Act 2013 1 Companies Act 2013-Objects – Features of the Act 2 Meaning and definition of company-Features Kinds of Companies - Private company - Public company - Associate 3 company - Dormant company - Government company - One person company -Small company- Producer company - LLP 4 Lifting of corporate veil Modul Unit Content e Formation of Companies Promotion - Role of promoters - Incorporation - Capital subscription - 5 Commencement of business - Pre-incorporation and provisional contracts. Document of companies: Memorandum of Association - Contents and 6 alteration - Doctrine of Ultravires Articles of Association - Contents and alteration - Distinction between 7 Memorandum and Articles - Constructive notice of Memorandum and Articles - Doctrine of Indoor management - 8 Prospectus - Contents - Liabilities for misstatement. 9 Share capital-Public issue of shares- book building-listing of shares 10 Share certificate and share warrant- buyback of shares- Dematerialization and rematerialization of shares-transfer and 11 transmission of shares III Management of Companies Board and Governance – Directors- Appointment – Types of Directors- 12 Position Powers of Directors- Rights - Duties and Liabilities - Qualification - 13 Disqualification - Removal - Key Managerial Personnel Introduction to Corporate Governance - Need and importance of 14 Corporate Governance. IV Company Meetings and Winding up Company Meetings-Requisites of a valid meeting - Statutory meeting - Annual general body meeting - Extra ordinary meeting - Board meetings 15 - Resolutions - Types 16 Company Secretary : Qualification - Appointment - Duties Winding up : Meaning - Modes of winding up - Winding up by Tribunal - 17 Members' voluntary winding up - Creditors' voluntary winding up 18 Liquidator: Powers - Duties and liabilities -Consequences of winding up Practicum: It is recommended to conduct the following practical exercises Role playing: Simulate a shareholder meeting scenario and assign students specific roles, such as executives, board members, and shareholders, to understand the regulatory aspects of these meetings Provide case studies relating to governance issues and ask students to assess the governance structures and recommend improvements based on regulatory guidelines Organizing site visits to regulatory agencies or corporate headquarters that allows students to observe first-hand experience on how regulations are enforced, governance practices are implemented in organisation and prepare a report about it. Assigning group projects that require students to analyze specific corporate regulations, compliance requirements in corporate sector The practical exercise may cover a range of corporate regulatory topics, providing students with opportunities to analyze, interpret, and implement regulatory requirements in a corporate context",
-        "marks": 2
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations Quizzes/ Assignment",
-      "Examinations Project Case analysis",
-      "Debate Case analysis Examination",
-      "Debates/Discussions Practical exercises"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1.M.C. Shukla &Gulshan :Principles of Company Law.",
-      "2. N.D. Kapoor : Company Law and Secretarial Practice.",
-      "3. Mannual of Companies Act, Corporate Laws and SEBI Guidelines\", Bharat Law House, New Delhi.",
-      "4. M.C. Bhandari: Guide to Company Law Procedures.",
-      "5. Tuteja :Company Administration and Meetings.",
-      "6. S.C. Kuchal :Company Law and Secretarial Practice.",
-      "7. Dr. P.N. Reddy and H.R. Appanaiah : Essentials of Company Law and Secretarial, Himalaya Publishers.",
-      "9. Ashok Bagrial: Secretarial Practice."
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 66,
-    "pdfPageEnd": 69,
-    "printedPageStart": 64,
-    "printedPageEnd": 67
-  },
-  "extractionQuality": {
-    "status": "partial",
-    "missingFields": [
-      "officialCourseTitle",
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (2) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "1.M.C. Shukla &Gulshan :Principles of Company Law.",
+    "N.D. Kapoor : Company Law and Secretarial Practice.",
+    "Mannual of Companies Act, Corporate Laws and SEBI Guidelines\", Bharat Law House, New Delhi.",
+    "M.C. Bhandari: Guide to Company Law Procedures.",
+    "Tuteja :Company Administration and Meetings.",
+    "S.C. Kuchal :Company Law and Secretarial Practice.",
+    "Dr. P.N. Reddy and H.R. Appanaiah : Essentials of Company Law and Secretarial, Himalaya Publishers.",
+    "Ashok Bagrial: Secretarial Practice."
+  ],
+  "rawTextExcerpt": "Course Code COM4CJ203\nCORPORATE REGULATIONS AND GOVERNANCE\nCourse Title\nType of Course Major\nSemester IV\nAcademic Level 200-299\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites A basic understanding about various concepts of companies and its\nmanagement\nCourse Code COM4CJ203\nCORPORATE REGULATIONS AND GOVERNANCE\nCourse Title\nType of Course Major\nSemester IV\nAcademic Level 200-299\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites A basic understanding about various concepts of companies and its\nmanagement\nCourse | This course aims to equip students with a comprehensive understanding\nSummary | of the legal and regulatory environment in which corporations operate.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nDevelop a\ncomprehensive\nunderstanding of\nExaminations\nCO | the legal and\nU C | Quizzes/\n1 | regulatory\nAssignment\nframeworks\ngoverning\ncorporations.\nDevelop skills to\nidentify, interpret, | Examinations\nCO\nand adhere to | An P | Project\nrelevant laws and | Case analysis\nregulations.\nEvaluate the role of\ncorporate law in\nprotecting\nstakeholders' | Debate\nCO\ninterests, including | E P | Case analysis\ncreditors, | Examination\nemployees,\nconsumers, and the\npublic\nDevelop the ability\nCO | to make ethical | Debates/Discussions\nE P\n4 | decisions within the | Practical exercises\nlegal framework..\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModule Unit Content Hrs Ma\nrks\nIntroduction to Companies Act 2013 10 15\n1 Companies Act 2013-Objects – Features of the Act 2\n2 Meaning and definition of company-Features 2\nI\nKinds of Companies - Private company - Public company - Associate | 5\n3 | company - Dormant company - Government company - One person\ncompany -Small company- Producer company - LLP\n4 Lifting of corporate veil 1\nModul | Hrs\nUnit Content\ne\nFormation of Companies 15 20\nPromotion - Role of promoters - Incorporation - Capital subscription - | 3\n5 | Commencement of business - Pre-incorporation and provisional\ncontracts.\nDocument of companies: Memorandum of Association - Contents and | 2\nalteration - Doctrine of Ultravires\nArticles of Association - Contents and alteration - Distinction between | 2\nII\n7 | Memorandum and Articles - Constructive notice of Memorandum and\nArticles - Doctrine of Indoor management -\n8 Prospectus - Contents - Liabilities for misstatement. 2\n9 Share capital-Public issue of shares- book building-listing of shares 2\n10 Share certificate and share warrant- buyback of shares- 2\nDematerialization and rematerialization of shares-transfer and | 2\ntransmission of shares\nIII Management of Companies 10 15\nBoard and Governance – Directors- Appointment – Types of Directors-\n12 | 4\nPosition\nPowers of Directors- Rights - Duties and Liabilities - Qualification -\n13 | 4\nDisqualification - Removal - Key Managerial Personnel\nIntroduction to Corporate Governance - Need and importance of\n14 | 2\nCorporate Governance.\nIV Company Meetings and Winding up 10 20\nCompany Meetings-Requisites of a valid meeting - Statutory meeting -\nAnnual general body meeting - Extra ordinary meeting - Board meetings\n15 | 4\n- Resolutions - Types\n16 Company Secretary : Qualification - Appointment - Duties 1\nWinding up : Meaning - Modes of winding up - Winding up by Tribunal -\n17 | 4\nMembers' voluntary winding up - Creditors' voluntary winding up\n18 Liquidator: Powers - Duties and liabilities -Consequences of winding up 1\nV Practicum: It is recommended to conduct the following\npractical exercises\nRole playing:\nSimulate a shareholder meeting scenario and assign students specific roles, such\nas executives, board members, and shareholders, to understand the regulatory\naspects of these meetings\nProvide case studies relating to governance issues and ask students to assess the\ngovernance structures and recommend improvements based on regulatory 30\nguidelines\nOrganizing site visits to regulatory agencies or corporate headquarters that\nallows students to observe first-hand experience on how regulations are\nenforced, governance practices are implemented in organisation and prepare a\nreport about it.\nAssigning group projects that require students to analyze specific corporate\nregulations, compliance requirements in corporate sector\nThe practical exercise may cover a range of corporate regulatory topics,\nproviding students with opportunities to analyze, interpret, and implement\nregulatory requirements in a corporate context\nReferences:\n1.M.C. Shukla &Gulshan :Principles of Company Law.\n2. N.D. Kapoor : Company Law and Secretarial Practice.\n3. Mannual of Companies Act, Corporate Laws and SEBI Guidelines\", Bharat Law House, New\nDelhi.\n4. M.C. Bhandari: Guide to Company Law Procedures.\n5. Tuteja :Company Administration and Meetings.\n6. S.C. Kuchal :Company Law and Secretarial Practice.\n7. Dr. P.N. Reddy and H.R. Appanaiah : Essentials of Company Law and Secretarial, Himalaya\nPublishers.\n9. Ashok Bagrial: Secretarial Practice.",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 66,
+  "pdfPageEnd": 69,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "DUPLICATE_HEADER_IN_PDF: Identical Course Code header block printed twice consecutively in official PDF; merged cleanly.",
+    "NO_CO_PARSED"
+  ]
 }

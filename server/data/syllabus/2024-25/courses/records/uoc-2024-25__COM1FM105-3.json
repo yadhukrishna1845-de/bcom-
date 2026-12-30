@@ -4,210 +4,325 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM1FM105(3)",
-  "normalizedCourseCode": "COM1FM105(3)",
-  "printedCourseCode": "COM1FM105 (3)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM1FM105",
+  "printedCourseCode": "COM1FM105(3)",
   "officialCourseTitle": "CONSUMER AWARENESS AND PROTECTION",
-  "titleComparison": {
-    "syllabusHeaderTitle": "CONSUMER AWARENESS AND PROTECTION",
-    "structureCatalogTitle": "Consumer Awareness and Protection",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Consumer Awareness and Protection",
   "courseCategory": "MDC",
-  "courseCategoryLabel": "Multi-Disciplinary Course (MDC)",
-  "printedTypeOfCourse": "MDC",
+  "courseCategoryLabel": "MDC",
   "specializationOrGroup": null,
   "semester": 1,
-  "printedSemester": "I",
   "academicLevel": "100-199",
   "credits": 3,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 3,
-    "totalHours": 45,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 3 3 45",
-    "moduleHoursSum": 36,
-    "openEndedHours": 9
-  },
-  "prerequisites": "There are no formal prerequisites for the course, but a basic understanding of consumer behaviour, business ethics, and legal principles may be beneficial",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 3,
+  "totalHours": 45,
+  "prerequisites": "There are no formal prerequisites for the course, but a basic",
   "courseSummary": "This course is designed to educate students about their rights as consumers, empower them to make informed purchasing decisions, and equip them with the knowledge and skills to protect themselves from deceptive practices",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U An",
-      "knowledgeCategory": "C C",
-      "evaluationTools": "Instructor- created exams / Quiz Assignment Project"
+      "statement": "Gain an understanding of basic right to safety, information,   Quiz choice, and redress, as well as   Assignment their corresponding responsibilities in the marketplace.",
+      "cognitiveLevel": "U C Instructor- consumer rights, such as the",
+      "knowledgeCategory": "created exams /",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations"
-    },
-    {
-      "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Project Project"
+      "statement": "Develop critical thinking skills product claims, and pricing strategies, and to assess the credibility of information in the marketplace. CO Learn how to advocate for An P Examinations 3 consumer rights and contribute   Project to positive change by raising awareness, reporting violations, participating in consumer movements,",
+      "cognitiveLevel": "An C Project to evaluate marketing practices,",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Case study"
+      "statement": "Learn to recognize common practices, such as false advertising, fraud etc",
+      "cognitiveLevel": "An C Project consumer issues and deceptive",
+      "knowledgeCategory": "Case study",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 50,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "INTRODUCTION TO CONSUMER PROTECTION 1 Concept of consumer Protection-Importance of consumer protection 2 Role of consumer protection agencies and organizations 3 Concept of Consumer awareness 4 Fundamental consumer rights and responsibilities 5 Case studies illustrating violations and resolutions 6 Ethical considerations in consumer behaviour",
+      "title": "INTRODUCTION TO CONSUMER PROTECTION",
       "hours": 8,
       "marks": 12,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Concept of consumer Protection-Importance of consumer protection 1",
+          "hours": null,
+          "topics": [
+            "Concept of consumer Protection",
+            "Importance of consumer protection 1"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Role of consumer protection agencies and organizations 1",
+          "hours": null,
+          "topics": [
+            "Role of consumer protection agencies and organizations 1"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Concept of Consumer awareness 1",
+          "hours": null,
+          "topics": [
+            "Concept of Consumer awareness 1"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Fundamental consumer rights and responsibilities 1",
+          "hours": null,
+          "topics": [
+            "Fundamental consumer rights and responsibilities 1"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Case studies illustrating violations and resolutions 3",
+          "hours": null,
+          "topics": [
+            "Case studies illustrating violations and resolutions 3"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Ethical considerations in consumer behaviour 1",
+          "hours": null,
+          "topics": [
+            "Ethical considerations in consumer behaviour 1"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "THE CONSUMER PROTECTION LAW IN INDIA 7 Consumer rights- UN Guidelines on consumer protection 8 Consumer goods-defect in goods-spurious goods and services 9 Service-deficiency in service 10 Unfair trade practice- Restrictive trade practices",
+      "title": "I THE CONSUMER PROTECTION LAW IN INDIA",
       "hours": 10,
       "marks": 14,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Consumer rights- UN Guidelines on consumer protection 3",
+          "hours": null,
+          "topics": [
+            "Consumer rights",
+            "UN Guidelines on consumer protection 3"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Consumer goods-defect in goods-spurious goods and services 2",
+          "hours": null,
+          "topics": [
+            "Consumer goods",
+            "defect in goods",
+            "spurious goods and services 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Service-deficiency in service 3",
+          "hours": null,
+          "topics": [
+            "Service",
+            "deficiency in service 3"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Unfair trade practice- Restrictive trade practices 2",
+          "hours": null,
+          "topics": [
+            "Unfair trade practice",
+            "Restrictive trade practices 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "ORGANIZATIONAL SET-UP UNDER THE CONSUMER PROTECTION ACT 11 Advisory Bodies: Consumer Protection Councils at the Central, State, and District Levels 12 Adjudicatory Bodies: District Forums and State Commissions 13 National Commission: Their Composition, Powers, and Jurisdiction (Pecuniary and Territorial) 14 Role of Supreme Court",
+      "title": "II ORGANIZATIONAL SET-UP UNDER THE CONSUMER",
       "hours": 10,
       "marks": 12,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "PROTECTION ACT",
+          "hours": null,
+          "topics": [
+            "PROTECTION ACT"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Advisory Bodies: Consumer Protection Councils at the Central, State, and District Levels",
+          "hours": 3,
+          "topics": [
+            "Advisory Bodies: Consumer Protection Councils at the Central",
+            "State",
+            "and District Levels"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Adjudicatory Bodies: District Forums and State Commissions 2",
+          "hours": null,
+          "topics": [
+            "Adjudicatory Bodies: District Forums and State Commissions 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "National Commission: Their Composition, Powers, and Jurisdiction (Pecuniary and Territorial)",
+          "hours": 3,
+          "topics": [
+            "National Commission: Their Composition",
+            "Powers",
+            "and Jurisdiction",
+            "(Pecuniary and Territorial)"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Role of Supreme Court 2",
+          "hours": null,
+          "topics": [
+            "Role of Supreme Court 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "GRIEVANCE REDRESSAL MECHANISM UNDER THE INDIAN CONSUMER PROTECTION LAW 15 Who can file a complaint - Grounds of filing a complaint- Limitation period 16 Procedure for filing and hearing of a complaint 17 Disposal of cases-Relief/Remedy available 18 Temporary Injunction- Enforcement of order- Appeal- frivolous and vexatious complaints 19 Offences and penalties",
+      "title": "V GRIEVANCE REDRESSAL MECHANISM UNDER THE INDIAN",
       "hours": 8,
       "marks": 12,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "CONSUMER PROTECTION LAW",
+          "hours": null,
+          "topics": [
+            "CONSUMER PROTECTION LAW"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Who can file a complaint - Grounds of filing a complaint- Limitation period",
+          "hours": 2,
+          "topics": [
+            "Who can file a complaint",
+            "Grounds of filing a complaint",
+            "Limitation",
+            "period"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Procedure for filing and hearing of a complaint 2",
+          "hours": null,
+          "topics": [
+            "Procedure for filing and hearing of a complaint 2"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Disposal of cases-Relief/Remedy available 2",
+          "hours": null,
+          "topics": [
+            "Disposal of cases",
+            "Relief/Remedy available 2"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Temporary Injunction- Enforcement of order- Appeal- frivolous and vexatious complaints",
+          "hours": 1,
+          "topics": [
+            "Temporary Injunction",
+            "Enforcement of order",
+            "Appeal",
+            "frivolous and",
+            "vexatious complaints"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Offences and penalties 1",
+          "hours": null,
+          "topics": [
+            "Offences and penalties 1"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "Open Ended Module",
+      "title": "Open Ended Module 9",
       "hours": 9,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "1 Case studies on consumer rights violations or fraud cases 2 Role plays by dividing students into groups and assign them roles of consumers, sellers, and regulatory authorities and enact scenarios such as purchasing defective products, lodging complaints, and resolving disputes 3 Arrange filed visits to consumer protection agencies, regulatory bodies, or consumer courts where students can observe complaint resolution processes and interact with officials to understand how consumer rights are upheld"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Case studies on consumer rights violations or fraud cases",
+          "hours": null,
+          "topics": [
+            "Case studies on consumer rights violations or fraud cases"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Role plays by dividing students into groups and assign them roles of consumers, sellers, and regulatory authorities and enact scenarios such as purchasing defective products, lodging complaints, and resolving disputes",
+          "hours": null,
+          "topics": [
+            "Role plays by dividing students into groups and assign them roles of",
+            "consumers",
+            "sellers",
+            "and regulatory authorities and enact scenarios such",
+            "as purchasing defective products",
+            "lodging complaints",
+            "and resolving",
+            "disputes"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Arrange filed visits to consumer protection agencies, regulatory bodies, or consumer courts where students can observe complaint resolution processes and interact with officials to understand how consumer rights are upheld",
+          "hours": null,
+          "topics": [
+            "Arrange filed visits to consumer protection agencies",
+            "regulatory",
+            "bodies",
+            "or consumer courts where students can observe complaint",
+            "resolution processes and interact with officials to understand how",
+            "consumer rights are upheld"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "Open Ended Module",
-      "hours": 9,
-      "content": "1 Case studies on consumer rights violations or fraud cases 2 Role plays by dividing students into groups and assign them roles of consumers, sellers, and regulatory authorities and enact scenarios such as purchasing defective products, lodging complaints, and resolving disputes 3 Arrange filed visits to consumer protection agencies, regulatory bodies, or consumer courts where students can observe complaint resolution processes and interact with officials to understand how consumer rights are upheld"
-    },
-    "practicumMentions": [],
-    "activities": [
-      "Module V (Open-Ended): 1 Case studies on consumer rights violations or fraud cases 2 Role plays by dividing students into groups and assign them roles of consumers, sellers, and regulatory authorities and enact scenarios such as purchasing defective products, lodging complaints, and resolving disputes 3 Arrange filed visits to consumer protection agencies, regulatory bodies, or consumer courts where students can observe complaint resolution processes and interact with officials to understand how consumer rights are upheld"
-    ],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 25,
-    "externalMarks": 50,
-    "totalMarks": 75,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 50
-      },
-      {
-        "moduleNo": "I",
-        "title": "INTRODUCTION TO CONSUMER PROTECTION 1 Concept of consumer Protection-Importance of consumer protection 2 Role of consumer protection agencies and organizations 3 Concept of Consumer awareness 4 Fundamental consumer rights and responsibilities 5 Case studies illustrating violations and resolutions 6 Ethical considerations in consumer behaviour",
-        "marks": 12
-      },
-      {
-        "moduleNo": "II",
-        "title": "THE CONSUMER PROTECTION LAW IN INDIA 7 Consumer rights- UN Guidelines on consumer protection 8 Consumer goods-defect in goods-spurious goods and services 9 Service-deficiency in service 10 Unfair trade practice- Restrictive trade practices",
-        "marks": 14
-      },
-      {
-        "moduleNo": "III",
-        "title": "ORGANIZATIONAL SET-UP UNDER THE CONSUMER PROTECTION ACT 11 Advisory Bodies: Consumer Protection Councils at the Central, State, and District Levels 12 Adjudicatory Bodies: District Forums and State Commissions 13 National Commission: Their Composition, Powers, and Jurisdiction (Pecuniary and Territorial) 14 Role of Supreme Court",
-        "marks": 12
-      },
-      {
-        "moduleNo": "IV",
-        "title": "GRIEVANCE REDRESSAL MECHANISM UNDER THE INDIAN CONSUMER PROTECTION LAW 15 Who can file a complaint - Grounds of filing a complaint- Limitation period 16 Procedure for filing and hearing of a complaint 17 Disposal of cases-Relief/Remedy available 18 Temporary Injunction- Enforcement of order- Appeal- frivolous and vexatious complaints 19 Offences and penalties",
-        "marks": 12
-      }
-    ],
-    "coEvaluationTools": [
-      "Instructor- created exams / Quiz Assignment Project",
-      "Examinations",
-      "Project Project",
-      "Case study"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (25 internal + 50 external = 75 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Consumer protection law in India- N V Paranjape",
-      "2. Consumer protection act: a commentary – G B Reddy",
-      "3. Consumer protection laws – Dr R K Bangia",
-      "4. Consumer awareness and protection – Dr S J Maheshwari",
-      "5. Consumer awareness, welfare and protection: problems and prospects – G Ganesan & M Sumathy"
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 357,
-    "pdfPageEnd": 359,
-    "printedPageStart": 355,
-    "printedPageEnd": 357
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (100) != expected external marks (50)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Consumer protection law in India- N V Paranjape",
+    "Consumer protection act: a commentary – G B Reddy",
+    "Consumer protection laws – Dr R K Bangia",
+    "Consumer awareness and protection – Dr S J Maheshwari",
+    "Consumer awareness, welfare and protection: problems and prospects – G Ganesan & M Sumathy"
+  ],
+  "rawTextExcerpt": "Course Code COM1FM105 (3)\nCourse Title CONSUMER AWARENESS AND PROTECTION\nType of Course MDC\nSemester I\nAcademic Level 100-199\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n3 3 45\nPre-requisites There are no formal prerequisites for the course, but a basic\nunderstanding of consumer behaviour, business ethics, and legal\nprinciples may be beneficial\nCourse | This course is designed to educate students about their rights as\nSummary | consumers, empower them to make informed purchasing decisions, and\nequip them with the knowledge and skills to protect themselves from\ndeceptive practices\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO | Gain an understanding of basic | U C Instructor-\n1 | consumer rights, such as the | created exams /\nright to safety, information, | Quiz\nchoice, and redress, as well as | Assignment\ntheir corresponding\nresponsibilities in the\nmarketplace.\nCO | Develop critical thinking skills | An C Project\n2 | to evaluate marketing practices,\nproduct claims, and pricing\nstrategies, and to assess the\ncredibility of information in the\nmarketplace.\nCO Learn how to advocate for An P Examinations\n3 consumer rights and contribute | Project\nto positive change by raising\nawareness, reporting violations,\nparticipating in consumer\nmovements,\nCO | Learn to recognize common | An C Project\n4 | consumer issues and deceptive | Case study\npractices, such as false\nadvertising, fraud etc\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni Content Hr Marks\ne | t | s | 50\nI INTRODUCTION TO CONSUMER PROTECTION 8 12\n1 Concept of consumer Protection-Importance of consumer protection 1\n2 Role of consumer protection agencies and organizations 1\n3 Concept of Consumer awareness 1\n4 Fundamental consumer rights and responsibilities 1\n5 Case studies illustrating violations and resolutions 3\n6 Ethical considerations in consumer behaviour 1\nII THE CONSUMER PROTECTION LAW IN INDIA 10 14\n7 Consumer rights- UN Guidelines on consumer protection 3\n8 Consumer goods-defect in goods-spurious goods and services 2\n9 Service-deficiency in service 3\n10 Unfair trade practice- Restrictive trade practices 2\nIII ORGANIZATIONAL SET-UP UNDER THE CONSUMER | 10 12\nPROTECTION ACT\n11 Advisory Bodies: Consumer Protection Councils at the Central, State, | 3\nand District Levels\n12 Adjudicatory Bodies: District Forums and State Commissions 2\n13 National Commission: Their Composition, Powers, and Jurisdiction | 3\n(Pecuniary and Territorial)\n14 Role of Supreme Court 2\nIV GRIEVANCE REDRESSAL MECHANISM UNDER THE INDIAN | 8 12\nCONSUMER PROTECTION LAW\n15 Who can file a complaint - Grounds of filing a complaint- Limitation | 2\nperiod\n16 Procedure for filing and hearing of a complaint 2\n17 Disposal of cases-Relief/Remedy available 2\n18 Temporary Injunction- Enforcement of order- Appeal- frivolous and | 1\nvexatious complaints\n19 Offences and penalties 1\nV Open Ended Module 9\n1 Case studies on consumer rights violations or fraud cases\n2 Role plays by dividing students into groups and assign them roles of\nconsumers, sellers, and regulatory authorities and enact scenarios such\nas purchasing defective products, lodging complaints, and resolving\ndisputes\n3 Arrange filed visits to consumer protection agencies, regulatory\nbodies, or consumer courts where students can observe complaint\nresolution processes and interact with officials to understand how\nconsumer rights are upheld\nReferences\n1. Consumer protection law in India- N V Paranjape\n2. Consumer protection act: a commentary – G B Reddy\n3. Consumer protection laws – Dr R K Bangia\n4. Consumer awareness and protection – Dr S J Maheshwari\n5. Consumer awareness, welfare and protection: problems and prospects – G Ganesan &\nM Sumathy",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 357,
+  "pdfPageEnd": 359,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

@@ -19,6 +19,20 @@ export function sanitizeSecretErrorMessage(err, apiKey = "") {
   return text.slice(0, 500);
 }
 
+const DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite";
+const FALLBACK_GEMINI_MODEL = "gemini-3.5-flash-lite";
+
+function isModelNotFoundError(err) {
+  const status = Number(err?.status || err?.code || 0);
+  const msg = String(err?.message || "").toLowerCase();
+  return (
+    status === 404 ||
+    msg.includes("no longer available") ||
+    msg.includes("not_found") ||
+    msg.includes("model not found")
+  );
+}
+
 function isTransientOverloadError(err) {
   const status = Number(err?.status || err?.code || 0);
   const msg = String(err?.message || "").toLowerCase();
@@ -63,7 +77,8 @@ export function createGeminiClient(apiKey, { aiOverride = null, retryDelayMs = 3
         temperature: 0.35,
         maxOutputTokens: 768
       };
-      // Disable thinking overhead on gemini-2.5-flash for near-instant tutor replies
+      // Disable thinking overhead on gemini-2.5-flash for near-instant tutor replies.
+      // Gemini 3.x models (e.g., gemini-3.5-flash-lite) default to minimal thinking and reject thinkingBudget.
       if (String(model || "").startsWith("gemini-2.5-flash")) {
         config.thinkingConfig = { thinkingBudget: 0 };
       }
@@ -92,8 +107,9 @@ export function createGeminiClient(apiKey, { aiOverride = null, retryDelayMs = 3
   }
 
   return {
-    async generateReply({ model = "gemini-2.5-flash", systemInstruction, contents, timeoutMs = 25000 }) {
-      const safeModel = String(model || "gemini-2.5-flash").trim() || "gemini-2.5-flash";
+    async generateReply({ model = DEFAULT_GEMINI_MODEL, systemInstruction, contents, timeoutMs = 25000 }) {
+      let currentModel = String(model || DEFAULT_GEMINI_MODEL).trim() || DEFAULT_GEMINI_MODEL;
+      let triedFallbackModel = false;
       const startedAt = Date.now();
       let lastErr = null;
 
@@ -109,7 +125,7 @@ export function createGeminiClient(apiKey, { aiOverride = null, retryDelayMs = 3
 
         try {
           return await callOnce({
-            model: safeModel,
+            model: currentModel,
             systemInstruction,
             contents,
             timeoutMs: remainingMs
@@ -125,8 +141,21 @@ export function createGeminiClient(apiKey, { aiOverride = null, retryDelayMs = 3
 
           if (process.env.NODE_ENV !== "test") {
             console.error(
-              `[SANTA AI / Gemini] Attempt ${attempt}/2 failed (model=${safeModel}, status=${status || "n/a"}): ${safeMsg}`
+              `[SANTA AI / Gemini] Attempt ${attempt}/2 failed (model=${currentModel}, status=${status || "n/a"}): ${safeMsg}`
             );
+          }
+
+          // If a configured model returns 404 (e.g. deprecated gemini-2.5-flash for new users), retry once with FALLBACK_GEMINI_MODEL
+          if (
+            attempt === 1 &&
+            !triedFallbackModel &&
+            isModelNotFoundError(err) &&
+            currentModel !== FALLBACK_GEMINI_MODEL &&
+            remainingMs > 2000
+          ) {
+            triedFallbackModel = true;
+            currentModel = FALLBACK_GEMINI_MODEL;
+            continue;
           }
 
           // Retry ONCE on transient 503/500/overload errors if enough time budget remains
@@ -153,6 +182,13 @@ export function createGeminiClient(apiKey, { aiOverride = null, retryDelayMs = 3
           "GEMINI_AUTH_ERROR",
           "Gemini API rejected the server API key (401). Verify GEMINI_API_KEY in server/.env or Vercel Environment Variables.",
           401
+        );
+      }
+      if (isModelNotFoundError(lastErr)) {
+        throw new GeminiClientError(
+          "GEMINI_MODEL_NOT_FOUND",
+          `Configured Gemini model (${currentModel}) is unavailable (404). Update GEMINI_MODEL to ${FALLBACK_GEMINI_MODEL} and redeploy.`,
+          502
         );
       }
       if (isTransientOverloadError(lastErr)) {

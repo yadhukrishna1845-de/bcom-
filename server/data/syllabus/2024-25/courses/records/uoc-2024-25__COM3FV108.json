@@ -6,179 +6,76 @@
   "officialCourseCode": "COM3FV108",
   "normalizedCourseCode": "COM3FV108",
   "printedCourseCode": "COM3FV108",
-  "altMinorCode": null,
   "officialCourseTitle": "SUSTAINABLE MARKETING AND ETHICAL PRACTICES",
-  "titleComparison": {
-    "syllabusHeaderTitle": "SUSTAINABLE MARKETING AND ETHICAL PRACTICES",
-    "structureCatalogTitle": "Sustainable Marketing and Ethical Practices",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Sustainable Marketing and Ethical Practices",
   "courseCategory": "VAC",
-  "courseCategoryLabel": "Value Added Course (VAC)",
-  "printedTypeOfCourse": "VAC (For double Major Course only)",
-  "specializationOrGroup": "Double Major Only",
+  "courseCategoryLabel": "VAC (For double Major Course only)",
+  "specializationOrGroup": null,
   "semester": 3,
-  "printedSemester": "III",
   "academicLevel": null,
   "credits": 3,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 3,
-    "totalHours": 45,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 3 3 - 45",
-    "moduleHoursSum": 36,
-    "openEndedHours": 9
-  },
-  "prerequisites": null,
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 3,
+  "totalHours": 45,
+  "prerequisites": "",
   "courseSummary": "This course aims to equip students with the knowledge and skills necessary to navigate the complex landscape of modern marketing while promoting sustainability, social responsibility, and ethical conduct.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations/Review Questions/Quizzes/ Assignment/Seminar"
+      "statement": "Gain a solid understanding of key sustainability concepts, including environmental Examinations/Review conservation, social Questions/Quizzes/ responsibility, and economic Assignment/Seminar viability, and how these concepts relate to marketing activities.",
+      "cognitiveLevel": "U C",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations/ Assignment/Seminar/"
+      "statement": "Become aware of the ethical dilemmas and challenges faced by marketers, such as Examinations/ deceptive advertising, Assignment/Seminar/ greenwashing, and the exploitation of vulnerable populations.",
+      "cognitiveLevel": "An P",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Debates/Discussions/ project"
+      "statement": "Able to apply principles of sustainable marketing to develop strategies for   Ap P Debates/Discussions/ promoting environmentally   project friendly products, ethical sourcing, and socially responsible business practices.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
-      "moduleNo": "I",
-      "title": "Theoretical Foundation of Sustainability; Sustainable Marketing Meaning of Sustainability, Objectives of sustainability, Sustainable Development. Sustainable Marketing: Concept and Evolution of Sustainable Marketing, 3 Pillars of Sustainable Marketing, Rationale for Sustainable Marketing, Basic Tenets of Sustainable Marketing, Balancing Sustainability and Profitability, Sustainability Issues",
-      "hours": 9,
-      "marks": 12,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "II",
-      "title": "Sustainable Marketing Mix; Sustainable Consumption Sustainable Marketing Mix: Sustainable products and services, 3 R‘s- recycle, reuse and reduce, Sustainable Pricing Decisions, Sustainable Marketing Communication, Sustainability and Promotion Mix Decision, Creating Value through Sustainability. Triple Bottom Line approach Attitude- The Characteristics of a Sustainable Consumer",
-      "hours": 9,
-      "marks": 12,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "III",
-      "title": "Sustainability Marketing and Marketing Ethics; Theoretical Foundation of Ethics Sustainability Marketing and Marketing Ethics: Linkages, Sustainability and Ethical Decision Making in Marketing, Role of Marketing Ethics in Attaining Sustainability. Theoretical Foundation of Ethics: Concept of Ethics, Business Ethics and Marketing Ethics, Individual vs organisational Ethics, Normative Marketing Ethics: An Overview, Marketing Ethics and Decision Making, Ethicality vs Profitability.",
-      "hours": 9,
-      "marks": 12,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "IV",
-      "title": "Ethics and the P‟s; Marketing Ethics and Positive Corporate Culture Ethics and the P‟s: Ethical Issues Pertaining to the P‘s of Marketing including Marketing Research, Advertising and Sales, Ethical Dilemmas and Marketing, Marketing Types and Ethicality Issues, Role of Marketing Ethics in Building Positive Corporate Culture; Code of Conduct: Role of Code of Conduct in Ethical Behaviour, Challenges in Implementation",
-      "hours": 9,
-      "marks": 14,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
       "moduleNo": "V",
-      "title": "OPEN ENDED MODULE",
+      "title": "OPEN ENDED MODULE 9",
       "hours": 9,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "1 Contemporary themes in sustainable marketing 2 Sustainability in Advertising and Promotion"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Contemporary themes in sustainable marketing",
+          "hours": null,
+          "topics": [
+            "Contemporary themes in sustainable marketing"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Sustainability in Advertising and Promotion",
+          "hours": null,
+          "topics": [
+            "Sustainability in Advertising and Promotion"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "OPEN ENDED MODULE",
-      "hours": 9,
-      "content": "1 Contemporary themes in sustainable marketing 2 Sustainability in Advertising and Promotion"
-    },
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 25,
-    "externalMarks": 50,
-    "totalMarks": 75,
-    "externalTotalMarksFromTable": 50,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Theoretical Foundation of Sustainability; Sustainable Marketing Meaning of Sustainability, Objectives of sustainability, Sustainable Development. Sustainable Marketing: Concept and Evolution of Sustainable Marketing, 3 Pillars of Sustainable Marketing, Rationale for Sustainable Marketing, Basic Tenets of Sustainable Marketing, Balancing Sustainability and Profitability, Sustainability Issues",
-        "marks": 12
-      },
-      {
-        "moduleNo": "II",
-        "title": "Sustainable Marketing Mix; Sustainable Consumption Sustainable Marketing Mix: Sustainable products and services, 3 R‘s- recycle, reuse and reduce, Sustainable Pricing Decisions, Sustainable Marketing Communication, Sustainability and Promotion Mix Decision, Creating Value through Sustainability. Triple Bottom Line approach Attitude- The Characteristics of a Sustainable Consumer",
-        "marks": 12
-      },
-      {
-        "moduleNo": "III",
-        "title": "Sustainability Marketing and Marketing Ethics; Theoretical Foundation of Ethics Sustainability Marketing and Marketing Ethics: Linkages, Sustainability and Ethical Decision Making in Marketing, Role of Marketing Ethics in Attaining Sustainability. Theoretical Foundation of Ethics: Concept of Ethics, Business Ethics and Marketing Ethics, Individual vs organisational Ethics, Normative Marketing Ethics: An Overview, Marketing Ethics and Decision Making, Ethicality vs Profitability.",
-        "marks": 12
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Ethics and the P‟s; Marketing Ethics and Positive Corporate Culture Ethics and the P‟s: Ethical Issues Pertaining to the P‘s of Marketing including Marketing Research, Advertising and Sales, Ethical Dilemmas and Marketing, Marketing Types and Ethicality Issues, Role of Marketing Ethics in Building Positive Corporate Culture; Code of Conduct: Role of Code of Conduct in Ethical Behaviour, Challenges in Implementation",
-        "marks": 14
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations/Review Questions/Quizzes/ Assignment/Seminar",
-      "Examinations/ Assignment/Seminar/",
-      "Debates/Discussions/ project"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (25 internal + 50 external = 75 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1.Ethical Marketing and the new consumer” by Chris Arnold, John Wiley &Sons, Year of Publication: 2009.",
-      "2.Ethical Marketing” by Patrick E. Murphy, Gene R. Laczniak, Norman E. Bowie amd Thomas A. Klein, Pearson Publication, Year of Publication:2004.",
-      "3.Ethics in Marketing: International Cases and Perspectives”, 2nd edition by Patrick E. Murphy, Gene R. Laczniak & Fiona Harris, Routledge Publications, 2017.",
-      "4.Marketing Ethics and Society” by Lynne Eagle and Stephen Dahl, James Cook University, Year of Publication: 2015."
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 348,
-    "pdfPageEnd": 349,
-    "printedPageStart": 346,
-    "printedPageEnd": 347
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "1.Ethical Marketing and the new consumer” by Chris Arnold, John Wiley &Sons, Year of Publication: 2009. 2.Ethical Marketing” by Patrick E. Murphy, Gene R. Laczniak, Norman E. Bowie amd Thomas A. Klein, Pearson Publication, Year of Publication:2004. 3.Ethics in Marketing: International Cases and Perspectives”, 2nd edition by Patrick E. Murphy, Gene R. Laczniak & Fiona Harris, Routledge Publications, 2017. 4.Marketing Ethics and Society” by Lynne Eagle and Stephen Dahl, James Cook University, Year of Publication: 2015."
+  ],
+  "rawTextExcerpt": "Course Code COM3FV108\nCourse Title SUSTAINABLE MARKETING AND ETHICAL PRACTICES\nType of Course VAC (For double Major Course only)\nSemester III\nAcademic Level\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n3 3 - 45\nPre-requisites\nCourse | This course aims to equip students with the knowledge and skills\nSummary | necessary to navigate the complex landscape of modern marketing\nwhile promoting sustainability, social responsibility, and ethical\nconduct.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Gain a solid understanding of\n1 | key sustainability concepts, | U C\nincluding environmental\nExaminations/Review\nconservation, social\nQuestions/Quizzes/\nresponsibility, and economic\nAssignment/Seminar\nviability, and how these\nconcepts relate to marketing\nactivities.\nCO | Become aware of the ethical\n2 | dilemmas and challenges faced | An P\nby marketers, such as\nExaminations/\ndeceptive advertising,\nAssignment/Seminar/\ngreenwashing, and the\nexploitation of vulnerable\npopulations.\nCO | Able to apply principles of\n3 | sustainable marketing to\ndevelop strategies for | Ap P Debates/Discussions/\npromoting environmentally | project\nfriendly products, ethical\nsourcing, and socially\nresponsible business practices.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Unit Content Hr | Marks\ne | s | 50\nI Theoretical Foundation of Sustainability; Sustainable Marketing 9 12\nMeaning of Sustainability, Objectives of sustainability, Sustainable\nDevelopment. Sustainable Marketing: Concept and Evolution of Sustainable\nMarketing, 3 Pillars of Sustainable Marketing, Rationale for Sustainable\nMarketing, Basic Tenets of Sustainable Marketing, Balancing Sustainability\nand Profitability, Sustainability Issues\nII Sustainable Marketing Mix; Sustainable Consumption 9 12\nSustainable Marketing Mix: Sustainable products and services, 3 R‘s-\nrecycle, reuse and reduce, Sustainable Pricing Decisions, Sustainable\nMarketing Communication, Sustainability and Promotion Mix Decision,\nCreating Value through Sustainability. Triple Bottom Line approach Attitude-\nThe Characteristics of a Sustainable Consumer\nIII Sustainability Marketing and Marketing Ethics; Theoretical Foundation | 9 12\nof Ethics\nSustainability Marketing and Marketing Ethics: Linkages, Sustainability and\nEthical Decision Making in Marketing, Role of Marketing Ethics in Attaining\nSustainability.\nTheoretical Foundation of Ethics: Concept of Ethics, Business Ethics and\nMarketing Ethics, Individual vs organisational Ethics, Normative Marketing\nEthics: An Overview, Marketing Ethics and Decision Making, Ethicality vs\nProfitability.\nIV Ethics and the P‟s; Marketing Ethics and Positive Corporate Culture 9 14\nEthics and the P‟s: Ethical Issues Pertaining to the P‘s of Marketing\nincluding\nMarketing Research, Advertising and Sales, Ethical Dilemmas and\nMarketing,\nMarketing Types and Ethicality Issues, Role of Marketing Ethics in Building\nPositive Corporate Culture; Code of Conduct: Role of Code of Conduct in\nEthical Behaviour, Challenges in Implementation\nV OPEN ENDED MODULE 9\n1 Contemporary themes in sustainable marketing\n2 Sustainability in Advertising and Promotion\nReferences:\n1.Ethical Marketing and the new consumer” by Chris Arnold, John Wiley &Sons, Year of\nPublication: 2009.\n2.Ethical Marketing” by Patrick E. Murphy, Gene R. Laczniak, Norman E. Bowie amd\nThomas A. Klein, Pearson Publication, Year of Publication:2004.\n3.Ethics in Marketing: International Cases and Perspectives”, 2nd edition by Patrick E.\nMurphy, Gene R. Laczniak & Fiona Harris, Routledge Publications, 2017.\n4.Marketing Ethics and Society” by Lynne Eagle and Stephen Dahl, James Cook University,\nYear of Publication: 2015.",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 348,
+  "pdfPageEnd": 349,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

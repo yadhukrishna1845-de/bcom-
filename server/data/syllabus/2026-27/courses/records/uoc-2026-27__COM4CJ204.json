@@ -1,0 +1,377 @@
+{
+  "id": "uoc-2026-27__COM4CJ204",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM4CJ204",
+  "normalizedCourseCode": "COM4CJ204",
+  "printedCourseCode": "COM4CJ204",
+  "officialCourseTitle": "APPLIED COSTING AND CONTROL",
+  "catalogTitle": "Applied Costing and Control",
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": null,
+  "semester": 4,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding about the concept of cost accounting.",
+  "courseSummary": "This course aims to equip students with practical skills in applying cost accounting concepts to real-world business situations. Various applied cost accounting techniques such as job costing, batch costing, process costing and standard costing etc are included.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop a comprehensive understanding of   Practical exercises fundamental cost concepts and costing techniques",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Demonstrate proficiency in various costing methods   Assignment Examination Project",
+      "cognitiveLevel": "Ap P Seminar",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Evaluate the effectiveness of E P Project cost control measures and   Assignment identify opportunities for Examinations cost reduction and process improvement.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Communicate and present various statements related to   Examinations cost and enhancing the Project strategic decision-making skills.",
+      "cognitiveLevel": "Ap P Assignments",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Demonstrate the analytical and critical thinking ability   Case study with regard to cost   Examinations accounting",
+      "cognitiveLevel": "An P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Cost Accounting",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Cost Accounting: Basic Concepts, Objectives, Scope, Limitations- Elements of Cost",
+          "hours": 2,
+          "topics": [
+            "Cost Accounting: Basic Concepts",
+            "Objectives",
+            "Scope",
+            "Limitations",
+            "Elements of Cost"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Cost Unit, Composite Cost Unit, Cost Object, Cost Centre, Profit Centre, Investment Centre",
+          "hours": 1,
+          "topics": [
+            "Cost Unit",
+            "Composite Cost Unit",
+            "Cost Object",
+            "Cost Centre",
+            "Profit Centre",
+            "Investment Centre"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Material Cost: Various Concepts to material costs, including procurement, 1 storage, and usage",
+          "hours": null,
+          "topics": [
+            "Material Cost: Various Concepts to material costs",
+            "including procurement",
+            "storage",
+            "and usage"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Methods of Pricing Issue of Materials-FIFO,LIFO,Average Method, ABC 3 analysis, VED analysis, FSN analysis",
+          "hours": null,
+          "topics": [
+            "Methods of Pricing Issue of Materials",
+            "FIFO",
+            "LIFO",
+            "Average Method",
+            "ABC 3",
+            "analysis",
+            "VED analysis",
+            "FSN analysis"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Stock Level Determinations and Economic Order Quantity (EOQ) 3",
+          "hours": null,
+          "topics": [
+            "Stock Level Determinations and Economic Order Quantity (EOQ) 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Labour Cost and Overheads",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Labour Cost: Timekeeping and Time Booking 3",
+          "hours": null,
+          "topics": [
+            "Labour Cost: Timekeeping and Time Booking 3"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Systems of Wage Payment- different wage payment systems, including time-based, piece-rate, and incentive-based",
+          "hours": 3,
+          "topics": [
+            "Systems of Wage Payment",
+            "different wage payment systems",
+            "including",
+            "time",
+            "based",
+            "piece",
+            "rate",
+            "and incentive"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Overheads: Classification-Classify overhead costs based on their nature, behavior, and allocation",
+          "hours": 2,
+          "topics": [
+            "Overheads: Classification",
+            "Classify overhead costs based on their nature",
+            "behavior",
+            "and allocation"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Departmentalization, Allocation, and Apportionment-Absorption 4",
+          "hours": null,
+          "topics": [
+            "Departmentalization",
+            "Allocation",
+            "and Apportionment",
+            "Absorption 4"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Specific Order Costing",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Cost sheet, its purpose, and step-by-step procedure for its preparation. 3",
+          "hours": null,
+          "topics": [
+            "Cost sheet",
+            "its purpose",
+            "and step",
+            "step procedure for its preparation. 3"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Job Costing: Concepts, Accounting Procedure 3",
+          "hours": null,
+          "topics": [
+            "Job Costing: Concepts",
+            "Accounting Procedure 3"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Batch Costing: Concepts, Accounting Procedure 2",
+          "hours": null,
+          "topics": [
+            "Batch Costing: Concepts",
+            "Accounting Procedure 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Economic Batch Quantity 2",
+          "hours": null,
+          "topics": [
+            "Economic Batch Quantity 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Contract Costing: Concepts, Determination of Profit or Loss on Contracts 2",
+          "hours": null,
+          "topics": [
+            "Contract Costing: Concepts",
+            "Determination of Profit or Loss on Contracts 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Cost plus contracts - Escalation Clause -Sub-contracts. ( theory only) 1",
+          "hours": null,
+          "topics": [
+            "Cost plus contracts",
+            "Escalation Clause",
+            "Sub",
+            "contracts. ( theory only) 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Process Costing and Service Costing",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "16",
+          "content": "Process Costing: Features, Treatment of Process Losses and Abnormal Gain, Computation",
+          "hours": 3,
+          "topics": [
+            "Process Costing: Features",
+            "Treatment of Process Losses and Abnormal",
+            "Gain",
+            "Computation"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Joint Products and By-Products 2",
+          "hours": null,
+          "topics": [
+            "Joint Products and By",
+            "Products 2"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Methods of Apportioning Joint Costs, Equivalent Production-theory only 3",
+          "hours": null,
+          "topics": [
+            "Methods of Apportioning Joint Costs",
+            "Equivalent Production",
+            "theory only 3"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Meaning and features of service costing; concept of operating cost units with special reference to transport undertakings. V Practicum: It is recommended to conduct the following practical exercises 30 Recommended to conduct the following:",
+          "hours": 2,
+          "topics": [
+            "Meaning and features of service costing",
+            "concept of operating cost units with",
+            "special reference to transport undertakings.",
+            "V Practicum: It is recommended to conduct the following practical exercises 30",
+            "Recommended to conduct the following:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Practical assignments based on the first four modules of the course",
+          "hours": null,
+          "topics": [
+            "Practical assignments based on the first four modules of the course"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Organizing field visits to manufacturing units to allow students to observe costing and control practices in action and prepare a report about it.",
+          "hours": null,
+          "topics": [
+            "Organizing field visits to manufacturing units to allow students to observe",
+            "costing and control practices in action and prepare a report about it."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Conduct a case study related to the course: Example: Present a case study involving a process manufacturing industry and direct students to prepare a process cost report.",
+          "hours": null,
+          "topics": [
+            "Conduct a case study related to the course:",
+            "Example: Present a case study involving a process manufacturing",
+            "industry and direct students to prepare a process cost report."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Use Excel software to calculate costs, conduct variance analysis, and create financial reports.",
+          "hours": null,
+          "topics": [
+            "Use Excel software to calculate costs",
+            "conduct variance analysis",
+            "and",
+            "create financial reports."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Problem based learning: Present students with business cases that require them to apply cost accounting principles to solve specific challenges and encourage students to work through the problems collaboratively, discuss their solutions, and justify their reasoning.",
+          "hours": null,
+          "topics": [
+            "Problem based learning:",
+            "Present students with business cases that require them to apply cost",
+            "accounting principles to solve specific challenges and encourage students",
+            "to work through the problems collaboratively",
+            "discuss their solutions",
+            "and",
+            "justify their reasoning."
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Group Project: Assign group projects that require students to analyze cost structures, propose cost-saving initiatives for hypothetical companies.",
+          "hours": null,
+          "topics": [
+            "Group Project:",
+            "Assign group projects that require students to analyze cost structures",
+            "propose cost",
+            "saving initiatives for hypothetical companies."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Catherine Stenzel& Joe Stenzel, Essential of Cost Management, John Wiley and sons, Latest Edition.",
+    "Roman I wiel& Michael W mahr Hand book of Cost Management, John Wiley and Sons, Latest Edition.",
+    "Lianabel Oliver, The cost management tool box. AMA Publication, Latest Edition.",
+    "John K. Shank & Vijay Govindarajan, Strategic Cost management: The new tool for competitive advantage, The free press, Latest Edition.",
+    "K.P. Gupta, Cost Management: Measuring, monitoring and motivating performance, Global India Publications, Latest Edition.",
+    "Strategic Cost Management- Ravi M. Kishore, Taxman Publications"
+  ],
+  "rawTextExcerpt": "Course Code COM4CJ204\nCourse Title APPLIED COSTING AND CONTROL\nType of Course Major\nSemester IV\nAcademic | 200-299\nLevel\nCourse Details Credit Lecture per Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites A basic understanding about the concept of cost accounting.\nCourse | This course aims to equip students with practical skills in applying cost\nSummary | accounting concepts to real-world business situations. Various applied\ncost accounting techniques such as job costing, batch costing, process\ncosting and standard costing etc are included.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO1 Develop a comprehensive | U C Examinations\nunderstanding of | Practical exercises\nfundamental cost concepts\nand costing techniques\nCO2 Demonstrate proficiency in | Ap P Seminar\nvarious costing methods | Assignment\nExamination\nProject\nCO3 Evaluate the effectiveness of E P Project\ncost control measures and | Assignment\nidentify opportunities for\nExaminations\ncost reduction and process\nimprovement.\nCO3 Communicate and present | Ap P Assignments\nvarious statements related to | Examinations\ncost and enhancing the\nProject\nstrategic decision-making\nskills.\nCO4 Demonstrate the analytical | An P Project\nand critical thinking ability | Case study\nwith regard to cost | Examinations\naccounting\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Ma\nrks\nI Introduction to Cost Accounting 10 15\n1 Cost Accounting: Basic Concepts, Objectives, Scope, Limitations- | 2\nElements of Cost\n2 Cost Unit, Composite Cost Unit, Cost Object, Cost Centre, Profit Centre, | 1\nInvestment Centre\n3 Material Cost: Various Concepts to material costs, including procurement, 1\nstorage, and usage\n4 Methods of Pricing Issue of Materials-FIFO,LIFO,Average Method, ABC 3\nanalysis, VED analysis, FSN analysis\n5 Stock Level Determinations and Economic Order Quantity (EOQ) 3\nII Labour Cost and Overheads 12 20\n6 Labour Cost: Timekeeping and Time Booking 3\n7 Systems of Wage Payment- different wage payment systems, including | 3\ntime-based, piece-rate, and incentive-based\n8 Overheads: Classification-Classify overhead costs based on their nature, | 2\nbehavior, and allocation\n9 Departmentalization, Allocation, and Apportionment-Absorption 4\nIII Specific Order Costing 13 20\n10 Cost sheet, its purpose, and step-by-step procedure for its preparation. 3\n11 Job Costing: Concepts, Accounting Procedure 3\n12 Batch Costing: Concepts, Accounting Procedure 2\n13 Economic Batch Quantity 2\n14 Contract Costing: Concepts, Determination of Profit or Loss on Contracts 2\n15 Cost plus contracts - Escalation Clause -Sub-contracts. ( theory only) 1\nIV Process Costing and Service Costing 10 15\n16 Process Costing: Features, Treatment of Process Losses and Abnormal | 3\nGain, Computation\n17 Joint Products and By-Products 2\n18 Methods of Apportioning Joint Costs, Equivalent Production-theory only 3\n19 Meaning and features of service costing; concept of operating cost units with | 2\nspecial reference to transport undertakings.\nV Practicum: It is recommended to conduct the following practical exercises 30\nRecommended to conduct the following:\n1 | Practical assignments based on the first four modules of the course\n2 Organizing field visits to manufacturing units to allow students to observe\ncosting and control practices in action and prepare a report about it.\n3 Conduct a case study related to the course:\nExample: Present a case study involving a process manufacturing\nindustry and direct students to prepare a process cost report.\n4 Use Excel software to calculate costs, conduct variance analysis, and\ncreate financial reports.\n5 Problem based learning:\nPresent students with business cases that require them to apply cost\naccounting principles to solve specific challenges and encourage students\nto work through the problems collaboratively, discuss their solutions, and\njustify their reasoning.\n6 Group Project:\nAssign group projects that require students to analyze cost structures,\npropose cost-saving initiatives for hypothetical companies.\nReferences:\n1.Catherine Stenzel& Joe Stenzel, Essential of Cost Management, John Wiley and sons, Latest Edition.\n2. Roman I wiel& Michael W mahr Hand book of Cost Management, John Wiley and Sons, Latest Edition.\n3. Lianabel Oliver, The cost management tool box. AMA Publication, Latest Edition.\n4. John K. Shank & Vijay Govindarajan, Strategic Cost management: The new tool for competitive advantage, The free\npress, Latest Edition.\n5. K.P. Gupta, Cost Management: Measuring, monitoring and motivating performance, Global India Publications, Latest\nEdition.\n6. Strategic Cost Management- Ravi M. Kishore, Taxman Publications",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 68,
+  "pdfPageEnd": 70,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

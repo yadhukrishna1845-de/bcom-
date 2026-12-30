@@ -1,0 +1,200 @@
+{
+  "id": "uoc-2026-27__COM8VN301",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8VN301",
+  "normalizedCourseCode": "COM8VN301",
+  "printedCourseCode": "COM8VN301",
+  "officialCourseTitle": "Emerging Trends in Tourism Business",
+  "catalogTitle": "Emerging Trends in Tourism Business",
+  "courseCategory": "VOCATIONAL_MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "G1: TRAVEL AND TOURISM MANAGEMENT",
+  "semester": 8,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": "This course covers emerging trends in tourism, government initiatives, special interest tourism, and medical tourism, emphasizing their definitions, significance, and associated challenges. Students will gain insights into diverse tourism trends, understand government schemes, analyze special interest tourism types, and explore the concepts, processes, and challenges of medical tourism, particularly in India.processes, and challenges of medical tourism, particularly in",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Understand emerging trends: Identify and explain U C   Questions/Quizzes/ current trends in tourism.   AssignmentAssignment",
+      "cognitiveLevel": "Examinations/Review",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Analyze special interest tourism: Evaluate different   An P Project types, significance, and ExaminationExamination challenges of special interest tourism.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Develop tourism initiatives: Design tourism products Project and experiences tailored to Ap P Case analysis specific interests and markets.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Assess medical tourism: Evaluate the concept, process, challenges, and   AssignmentAssignment opportunities of medical   Project tourism, particularly in India.",
+      "cognitiveLevel": "An P",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "I Special Interest Tourism and its Resources",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Introduction to Special Interest Tourism-Definition and scope of special interest tourism- Importance in diversifying tourism offerings",
+          "hours": null,
+          "topics": [
+            "Introduction to Special Interest",
+            "Tourism",
+            "Definition and scope of",
+            "special interest tourism",
+            "Importance in diversifying",
+            "tourism offerings"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Types and Features of Special Interest Tourism-Exploration of various types of special interest tourism (e.g., adventure tourism, ecotourism, cultural tourism)- Unique features and characteristics of each type",
+          "hours": null,
+          "topics": [
+            "Types and Features of Special",
+            "Interest Tourism",
+            "Exploration of",
+            "various types of special interest",
+            "tourism (e.g.",
+            "adventure tourism",
+            "ecotourism",
+            "cultural tourism)",
+            "Unique features and",
+            "characteristics of each type"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Significance of Special Interest Tourism-Economic, social, and environmental significance of special interest tourism-",
+          "hours": null,
+          "topics": [
+            "Significance of Special Interest",
+            "Tourism",
+            "Economic",
+            "social",
+            "and",
+            "environmental significance of",
+            "special interest tourism"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Disadvantages of Special Interest Tourism",
+          "hours": null,
+          "topics": [
+            "Disadvantages of Special",
+            "Interest Tourism"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "II Developing and Designing Special Interest",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Tourism",
+          "hours": null,
+          "topics": [
+            "Tourism"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Understanding the Market- Market research techniques and methodologies",
+          "hours": null,
+          "topics": [
+            "Understanding the Market",
+            "Market research techniques and",
+            "methodologies"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Analyzing the Potential- Evaluation of market demand, competition, and feasibility",
+          "hours": null,
+          "topics": [
+            "Analyzing the Potential",
+            "Evaluation of market demand",
+            "competition",
+            "and feasibility"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Designing Special Interest Tourism-Conceptualization and development of special interest tourism products and experiences Medical Tourism 1313 15 18.18. Concept of Health, Wellness, and Medical Tourism-Definition and scope of medical tourism- Distinction between health, wellness, and medical tourism products 19.19. Types of Medical Tourism 20.20. Reasons for Medical Travel 21.21. Medical Tourism Products 22.22. Medical Tourism Process 23.23. Medical Tourism in India- Overview of India's medical",
+          "hours": null,
+          "topics": [
+            "Designing Special Interest",
+            "Tourism",
+            "Conceptualization and",
+            "development of special interest",
+            "tourism products and",
+            "experiences",
+            "Medical Tourism 1313 15",
+            "18.18. Concept of Health",
+            "Wellness",
+            "and Medical Tourism",
+            "Definition",
+            "and scope of medical tourism",
+            "Distinction between health",
+            "wellness"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 1212",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Advanced topics in the area GROUP G2.HOSPITALITY MANAGEMENT",
+          "hours": null,
+          "topics": [
+            "Advanced topics in the area",
+            "GROUP G2.HOSPITALITY MANAGEMENT"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [],
+  "rawTextExcerpt": "Course Code COM8VN301\nCourse Title Emerging Trends in Tourism Business\nType of Course Minor\nSemester VIII\nAcademic | 300-399\nLevel\nCourse Details Credit | Lecture per Tutorial | Practical | Total HoursTotal Hours\nweek | per week | per week\n4 | 4 - | 60\nPre-requisites\nCourse | This course covers emerging trends in tourism, government initiatives,\nSummary | special interest tourism, and medical tourism, emphasizing their\ndefinitions, significance, and associated challenges. Students will gain\ninsights into diverse tourism trends, understand government schemes,\nanalyze special interest tourism types, and explore the concepts,\nprocesses, and challenges of medical tourism, particularly in India.processes, and challenges of medical tourism, particularly in\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Understand emerging | Examinations/Review\ntrends: Identify and explain U C | Questions/Quizzes/\ncurrent trends in tourism. | AssignmentAssignment\nCO2 Analyze special interest\ntourism: Evaluate different | An P\nProject\ntypes, significance, and\nExaminationExamination\nchallenges of special interest\ntourism.\nCO3 Develop tourism initiatives:\nDesign tourism products\nProject\nand experiences tailored to Ap P\nCase analysis\nspecific interests and\nmarkets.\nCO4 Assess medical tourism: | An P\nEvaluate the concept,\nprocess, challenges, and | AssignmentAssignment\nopportunities of medical | Project\ntourism, particularly in\nIndia.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit | Content HrsHrs Marks\nI Emerging Trends in Tourism 1010 15\n1. Introduction-Definition of\nemerging trends in tourism\n2. Special Thrust Areas-Overview\nof various emerging trends in\ntourism:Volunteer Tourism-\nThana Tourism-Space Tourism-\nImpact of Climate Change on\nTourism\n3. Government Initiatives in\nTourism-Overview of key\ngovernment schemes and\ninitiatives:Swadesh Darshan\nScheme-PRASAD Scheme-\nUDAN Scheme-National Green\nTourism Mission\nII Special Interest Tourism and its Resources 12 20\n4. Introduction to Special Interest\nTourism-Definition and scope of\nspecial interest tourism-\nImportance in diversifying\ntourism offerings\n5. Types and Features of Special\nInterest Tourism-Exploration of\nvarious types of special interest\ntourism (e.g., adventure tourism,\necotourism, cultural tourism)-\nUnique features and\ncharacteristics of each type\n6. Significance of Special Interest\nTourism-Economic, social, and\nenvironmental significance of\nspecial interest tourism-\n7. Disadvantages of Special\nInterest Tourism\nIII Developing and Designing Special Interest | 13 20\nTourism\n11. Understanding the Market-\nMarket research techniques and\nmethodologies\n12. Analyzing the Potential-\nEvaluation of market demand,\ncompetition, and feasibility\n13. Designing Special Interest\nTourism-Conceptualization and\ndevelopment of special interest\ntourism products and\nexperiences\nIV | Medical Tourism 1313 15\n18.18. Concept of Health, Wellness,\nand Medical Tourism-Definition\nand scope of medical tourism-\nDistinction between health,\nwellness, and medical tourism\nproducts\n19.19. Types of Medical Tourism\n20.20. Reasons for Medical Travel\n21.21. Medical Tourism Products\n22.22. Medical Tourism Process\n23.23. Medical Tourism in India-\nOverview of India's medical\ntourism industry, including key\ndestinations, hospitals, and\nspecialties\nV | Open Ended Module 1212\nAdvanced topics in the area\nGROUP G2.HOSPITALITY MANAGEMENT",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 344,
+  "pdfPageEnd": 347,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

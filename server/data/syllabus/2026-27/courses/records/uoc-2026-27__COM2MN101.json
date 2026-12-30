@@ -1,0 +1,375 @@
+{
+  "id": "uoc-2026-27__COM2MN101",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2MN101",
+  "normalizedCourseCode": "COM2MN101",
+  "printedCourseCode": "COM2MN101",
+  "officialCourseTitle": "Course name ACCOUNTING AND FINANCE FOR ENTREPRENEURS",
+  "catalogTitle": "Accounting and Finance for Entrepreneurs",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "A1: ENTREPRENEURIAL FINANCE",
+  "semester": 2,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Knowledge of basic business concepts and terminology",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gaining a basic knowledge of the framework, application and   Quiz creation of accounting systems Seminar for entrepreneurship",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Gain an understanding of the various sources of financing   Assignment available to entrepreneurs, including equity financing, debt financing, and alternative funding",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Appreciate the importance of accounting and finance in   Assignment entrepreneurship Project",
+      "cognitiveLevel": "E C Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Identify the basic requirements for the setting up of an   Assignment accounting system in entrepreneurship",
+      "cognitiveLevel": "Ap P Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO5",
+      "statement": "Identify various sources of finance and its feasibility for   Assignment selection",
+      "cognitiveLevel": "Ap P Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Foundations of Accounting for Entrepreneurs",
+      "hours": 10,
+      "marks": 16,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Overview of Accounting Principles and Assumptions-Importance of accounting in Entrepreneurship-Functions of Accounting-Types of Accounting: Financial, Cost, Managerial, and Tax accounting",
+          "hours": 2,
+          "topics": [
+            "Overview of Accounting Principles and Assumptions",
+            "Importance of",
+            "accounting in Entrepreneurship",
+            "Functions of Accounting",
+            "Types of",
+            "Accounting: Financial",
+            "Cost",
+            "Managerial",
+            "and Tax accounting"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Basic Accounting Concepts-Debits and Credits-Accounting Equation- Double-entry accounting system",
+          "hours": 2,
+          "topics": [
+            "Basic Accounting Concepts",
+            "Debits and Credits",
+            "Accounting Equation",
+            "Double",
+            "entry accounting system"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Selection of Accounting Method for Business- Accrual and Cash basis accounting-Advantages and disadvantages of each method- Steps to open a Bank Account for Business",
+          "hours": 3,
+          "topics": [
+            "Selection of Accounting Method for Business",
+            "Accrual and Cash basis",
+            "accounting",
+            "Advantages and disadvantages of each method",
+            "Steps to open a",
+            "Bank Account for Business"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Recording transactions: Journal entries and Posting to Ledgers (an overview only)",
+          "hours": 3,
+          "topics": [
+            "Recording transactions: Journal entries and Posting to Ledgers (an",
+            "overview only)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Financial Statements",
+      "hours": 8,
+      "marks": 14,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Income Statement Essentials-Understanding Revenue, Expenses, and Net Profit",
+          "hours": 2,
+          "topics": [
+            "Income Statement Essentials",
+            "Understanding Revenue",
+            "Expenses",
+            "and Net",
+            "Profit"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "An overview of Balance Sheet-Assets, Liabilities, and Equity (theoretical concepts only)- Cash Flow Management-Basics of Cash Flow Statement",
+          "hours": 3,
+          "topics": [
+            "An overview of Balance Sheet",
+            "Assets",
+            "Liabilities",
+            "and Equity (theoretical",
+            "concepts only)",
+            "Cash Flow Management",
+            "Basics of Cash Flow Statement"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Preparation of Projected Financial Statements 3",
+          "hours": null,
+          "topics": [
+            "Preparation of Projected Financial Statements 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Financial Analysis and Decision Making",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "8",
+          "content": "Ratio Analysis for Entrepreneurs-Liquidity, Profitability, Solvency Ratios 4",
+          "hours": null,
+          "topics": [
+            "Ratio Analysis for Entrepreneurs",
+            "Liquidity",
+            "Profitability",
+            "Solvency Ratios 4"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Budgeting for Entrepreneurs-Importance of budgeting in entrepreneurship- Types of budgets: operating budget, cash budget, and capital budgets",
+          "hours": 2,
+          "topics": [
+            "Budgeting for Entrepreneurs",
+            "Importance of budgeting in entrepreneurship",
+            "Types of budgets: operating budget",
+            "cash budget",
+            "and capital budgets"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Cost of Financing- Overview of different types of financing costs-Factors influencing the cost of debt",
+          "hours": 3,
+          "topics": [
+            "Cost of Financing",
+            "Overview of different types of financing costs",
+            "Factors",
+            "influencing the cost of debt"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Basics of Business Taxation: Income Tax, GST 3",
+          "hours": null,
+          "topics": [
+            "Basics of Business Taxation: Income Tax",
+            "GST 3"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Basics of IT and GST Returns-Tax Planning Strategies for Entrepreneurs 3",
+          "hours": null,
+          "topics": [
+            "Basics of IT and GST Returns",
+            "Tax Planning Strategies for Entrepreneurs 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Entrepreneurial Finance",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Entrepreneurial Finance-Concept-Role of Finance in Entrepreneurship 4",
+          "hours": null,
+          "topics": [
+            "Entrepreneurial Finance",
+            "Concept",
+            "Role of Finance in Entrepreneurship 4"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Sources of Financing for Entrepreneurship- Various Sources of Funding- Bootstrapping and self-funding, Angel investors and venture capital-Crowd funding and Alternative Financing",
+          "hours": 2,
+          "topics": [
+            "Sources of Financing for Entrepreneurship",
+            "Various Sources of Funding",
+            "Bootstrapping and self",
+            "funding",
+            "Angel investors and venture capital",
+            "Crowd",
+            "funding and Alternative Financing"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Financial Planning for Entrepreneurs- Importance of financial planning in entrepreneurship-Developing a financial plan: budgeting, types of budgets",
+          "hours": 2,
+          "topics": [
+            "Financial Planning for Entrepreneurs",
+            "Importance of financial planning in",
+            "entrepreneurship",
+            "Developing a financial plan: budgeting",
+            "types of budgets"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Capital Structure Decisions: Debt vs. Equity Financing 2",
+          "hours": null,
+          "topics": [
+            "Capital Structure Decisions: Debt vs. Equity Financing 2"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Financial Forecasting Techniques-Forecasting sales and revenue projections -Cash flow forecasting and monitoring V Practicum: It is recommended to conduct the following practical exercises 30",
+          "hours": 2,
+          "topics": [
+            "Financial Forecasting Techniques",
+            "Forecasting sales and revenue",
+            "projections",
+            "Cash flow forecasting and monitoring",
+            "V Practicum: It is recommended to conduct the following practical exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Interactive Sessions and Discussions 1.Exploring sources of funds available for entrepreneurship 2.Group discussions on financial challenges and experiences",
+          "hours": null,
+          "topics": [
+            "Interactive Sessions and Discussions",
+            "1.Exploring sources of funds available for entrepreneurship",
+            "2.Group discussions on financial challenges and experiences"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Workshops and Visits 1.Workshops on commonly used financial tools 2.Visits to local businesses or financial institutions",
+          "hours": null,
+          "topics": [
+            "Workshops and Visits",
+            "1.Workshops on commonly used financial tools",
+            "2.Visits to local businesses or financial institutions"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Visit:",
+          "hours": null,
+          "topics": [
+            "Visit:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Organize visits to local businesses or financial institutions to give students a first-hand look at accounting and finance in action.",
+          "hours": null,
+          "topics": [
+            "Organize visits to local businesses or financial institutions to give",
+            "students a first",
+            "hand look at accounting and finance in action."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Case study:",
+          "hours": null,
+          "topics": [
+            "Case study:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Present real cases that entrepreneurs have faced and encourage students to analyse financial situations and propose solutions.",
+          "hours": null,
+          "topics": [
+            "Present real cases that entrepreneurs have faced and encourage",
+            "students to analyse financial situations and propose solutions."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Project work:",
+          "hours": null,
+          "topics": [
+            "Project work:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Assign projects that require students to apply accounting and finance concepts to develop business plans or budget proposals.",
+          "hours": null,
+          "topics": [
+            "Assign projects that require students to apply accounting and",
+            "finance concepts to develop business plans or budget proposals."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Jain S.P Narang K.L, Financial Accounting, Kalyani Publishers.",
+    "Reddy,T.S&Murthy ,Financial Accounting, Margham Publications.",
+    "Parthasarathy,S.&Jaffarulla, A Financial Accounting, Kalyani Publishers, New Delhi nd",
+    "Miranda S Lam, Gina Vega, Entrepreneurial Finance- Concepts and Cases, 2 Edition, Routledge",
+    "Desai Vasanth, Dynamics of Entrepreneurial development and Management",
+    "Arora Renu, Sood S K, Entreprenurial Development"
+  ],
+  "rawTextExcerpt": "Course Code COM2MN101\nCourse name ACCOUNTING AND FINANCE FOR ENTREPRENEURS\nType of Course Minor\nSemester II\nAcademic | 100-199\nLevel\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites Knowledge of basic business concepts and terminology\nCourse | The Course aims to explain the practical side of Entrepreneurial\nSummary | Accounting to gain insight into the recording and maintenance of Books\nof accounts, to get an awareness of the importance of financial reporting,\nunderstand the various sources of financing to help in financial decision-\nmaking\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO1 Gaining a basic knowledge of | U C Examinations\nthe framework, application and | Quiz\ncreation of accounting systems\nSeminar\nfor entrepreneurship\nCO2 Gain an understanding of the | U C Examinations\nvarious sources of financing | Assignment\navailable to entrepreneurs,\nincluding equity financing, debt\nfinancing, and alternative\nfunding\nCO3 Appreciate the importance of | E C Examination\naccounting and finance in | Assignment\nentrepreneurship\nProject\nCO4 Identify the basic requirements | Ap P Examinations\nfor the setting up of an | Assignment\naccounting system in\nentrepreneurship\nCO5 Identify various sources of | Ap P Examinations\nfinance and its feasibility for | Assignment\nselection\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Foundations of Accounting for Entrepreneurs 10 16\n1 Overview of Accounting Principles and Assumptions-Importance of | 2\naccounting in Entrepreneurship-Functions of Accounting-Types of\nAccounting: Financial, Cost, Managerial, and Tax accounting\n2 Basic Accounting Concepts-Debits and Credits-Accounting Equation- | 2\nDouble-entry accounting system\n3 Selection of Accounting Method for Business- Accrual and Cash basis | 3\naccounting-Advantages and disadvantages of each method- Steps to open a\nBank Account for Business\n4 Recording transactions: Journal entries and Posting to Ledgers (an | 3\noverview only)\nII Financial Statements 8 14\n5 Income Statement Essentials-Understanding Revenue, Expenses, and Net | 2\nProfit\n6 An overview of Balance Sheet-Assets, Liabilities, and Equity (theoretical | 3\nconcepts only)- Cash Flow Management-Basics of Cash Flow Statement\n7 Preparation of Projected Financial Statements 3\nIII Financial Analysis and Decision Making 15 20\n8 Ratio Analysis for Entrepreneurs-Liquidity, Profitability, Solvency Ratios 4\n9 Budgeting for Entrepreneurs-Importance of budgeting in entrepreneurship- | 2\nTypes of budgets: operating budget, cash budget, and capital budgets\n10 Cost of Financing- Overview of different types of financing costs-Factors | 3\ninfluencing the cost of debt\n11 Basics of Business Taxation: Income Tax, GST 3\n12 Basics of IT and GST Returns-Tax Planning Strategies for Entrepreneurs 3\nIV Entrepreneurial Finance 12 20\n13 Entrepreneurial Finance-Concept-Role of Finance in Entrepreneurship 4\n14 Sources of Financing for Entrepreneurship- Various Sources of Funding- | 2\nBootstrapping and self-funding, Angel investors and venture capital-Crowd\nfunding and Alternative Financing\n15 Financial Planning for Entrepreneurs- Importance of financial planning in | 2\nentrepreneurship-Developing a financial plan: budgeting, types of budgets\n16 Capital Structure Decisions: Debt vs. Equity Financing 2\n17 Financial Forecasting Techniques-Forecasting sales and revenue | 2\nprojections\n-Cash flow forecasting and monitoring\nV Practicum: It is recommended to conduct the following practical exercises 30\n1 Interactive Sessions and Discussions\n1.Exploring sources of funds available for entrepreneurship\n2.Group discussions on financial challenges and experiences\n2 Workshops and Visits\n1.Workshops on commonly used financial tools\n2.Visits to local businesses or financial institutions\n3 Visit:\n1. Organize visits to local businesses or financial institutions to give\nstudents a first-hand look at accounting and finance in action.\n4 Case study:\n1. Present real cases that entrepreneurs have faced and encourage\nstudents to analyse financial situations and propose solutions.\n5 Project work:\n1. Assign projects that require students to apply accounting and\nfinance concepts to develop business plans or budget proposals.\nReferences:\n1. Jain S.P Narang K.L, Financial Accounting, Kalyani Publishers.\n2. Reddy,T.S&Murthy ,Financial Accounting, Margham Publications.\n3. Parthasarathy,S.&Jaffarulla, A Financial Accounting, Kalyani Publishers, New Delhi\nnd\n4. Miranda S Lam, Gina Vega, Entrepreneurial Finance- Concepts and Cases, 2 Edition, Routledge\n5. Desai Vasanth, Dynamics of Entrepreneurial development and Management\n6. Arora Renu, Sood S K, Entreprenurial Development",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 213,
+  "pdfPageEnd": 215,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

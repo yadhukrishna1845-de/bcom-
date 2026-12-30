@@ -1,0 +1,200 @@
+{
+  "id": "uoc-2026-27__COM8MN308",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8MN308",
+  "normalizedCourseCode": "COM8MN308",
+  "printedCourseCode": "COM8MN308",
+  "officialCourseTitle": "LOGISTICSLOGISTICS",
+  "catalogTitle": "Logistics",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "D2: LOGISTICS",
+  "semester": 8,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "AAA foundational understanding ofofof businessbusinessbusiness principles,principles,principles, includingincludingincluding",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C concepts, and processes Assignment/Seminar involved in logistics Comprehend the importance of integrating logistics Examinations/",
+      "cognitiveLevel": "Quizzes/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "activities within the broader An P Assignment/Seminar context of supply chain management Learn how to design and implement effective distribution strategies to   Examinations/",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Ap C ensure the smooth flow of Assignment/Seminar goods from suppliers to customers",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Logistics",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Logistics- Definition - History and Evolution- Objectives-Elements- activities importance- The work of logistics-Logistics interface with marketing-retails logistics",
+          "hours": null,
+          "topics": [
+            "Logistics",
+            "Definition",
+            "History and Evolution",
+            "Objectives",
+            "Elements",
+            "activities importance",
+            "The work of logistics",
+            "Logistics interface with",
+            "marketing",
+            "retails logistics"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Logistics Management",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Logistics Management- Definition- Evolution of the concept- model - process-activities-Achievement of competitive advantage through logistics Framework-Role of Logistics management-Integrated Logistics Management-Key elements of logistics management,",
+          "hours": null,
+          "topics": [
+            "Logistics Management",
+            "Definition",
+            "Evolution of the concept",
+            "model",
+            "process",
+            "activities",
+            "Achievement of competitive advantage through",
+            "logistics Framework",
+            "Role of Logistics management",
+            "Integrated",
+            "Key elements of logistics management"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "including transportation, warehousing, inventory management, and logistics information system.",
+          "hours": null,
+          "topics": [
+            "including transportation",
+            "warehousing",
+            "inventory management",
+            "and",
+            "logistics information system."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Logistics Strategy",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Logistics Strategy-Strategic role of logistics-Definition-role of logistics managers in strategic decisions-Strategy options, lean strategy, Agile Strategies & Other strategies- Designing & implementing logistical strategy Emerging concept in logistics.",
+          "hours": null,
+          "topics": [
+            "Logistics Strategy",
+            "Strategic role of logistics",
+            "Definition",
+            "role of logistics",
+            "managers in strategic decisions",
+            "Strategy options",
+            "lean strategy",
+            "Agile",
+            "Strategies & Other strategies",
+            "Designing & implementing logistical",
+            "strategy Emerging concept in logistics."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Warehousing and Inventory Management",
+      "hours": 13,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Role of Warehousing in Logistics: Functions and types of warehouses- Importance of warehousing in inventory management and order fulfillment-Warehouse Operations and Layout-Warehouse design and layout principles for maximizing efficiency and space utilization- Material handling equipment and techniques-Inventory Management- Inventory control techniques and principles-Just-in-Time (JIT) inventory management and its applications-Emerging trends in logistics- Green Logistics: - Sustainable practices and initiatives in",
+          "hours": null,
+          "topics": [
+            "Role of Warehousing in Logistics: Functions and types of warehouses",
+            "Importance of warehousing in inventory management and order",
+            "fulfillment",
+            "Warehouse Operations and Layout",
+            "Warehouse design and",
+            "layout principles for maximizing efficiency and space utilization",
+            "Material handling equipment and techniques",
+            "Inventory Management",
+            "Inventory control techniques and principles",
+            "Just",
+            "Time (JIT)",
+            "inventory management and its applications",
+            "Emerging trends in",
+            "logistics"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module",
+      "hours": 30,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Advanced themes in logistics",
+          "hours": null,
+          "topics": [
+            "Advanced themes in logistics"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Introduction to Logistics Management by Frederick S. Hillier and Mark S. Hillier.",
+    "Logistics Management and Strategy: Competing Through the Supply Chain\" by Alan Harrison and Remko van Hoek.",
+    "Introduction to Logistics Systems Management by Gianpaolo Ghiani, Gilbert Laporte, and Roberto Musmanno.",
+    "Supply Chain Logistics Management by Donald J. Bowersox, David J. Closs, and M. Bixby Cooper.",
+    "Introduction to Materials Management by J.R. Tony Arnold, Stephen N. Chapman, and Lloyd M. Clive.",
+    "Logistics and Supply Chain Management by Martin Christopher. Logistics Engineering and Management by Benjamin S. Blanchard GROUPING OF MINOR COURSE (E): BUSINESS ANALYTICS AND INTELLIGENCE GROUP 9: BUSINESS ANALYTICS"
+  ],
+  "rawTextExcerpt": "Course Code COM8MN308COM8MN308\nCourse Title LOGISTICSLOGISTICS\nType of Course Minor\nSemester VIII\nAcademic | 300-399\nLevel\nLecture | Tutorial | Practical | Total\nCreditCredit\nCourse Details per week | per week | per week | Hours\n4 | 4 - - | 60\nPre-requisites AAA foundational understanding ofofof businessbusinessbusiness principles,principles,principles, includingincludingincluding\nmarketing\nThis course gives will help to comprehend the critical role of logistics in\nCourse\nfacilitating the flow of goods, services, and information across the\nSummary\nsupply chain.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nUnderstanding of the\nExaminations\nfundamental principles,\nCO1 | U C | Quizzes/\nconcepts, and processes\nAssignment/Seminar\ninvolved in logistics\nComprehend the importance\nof integrating logistics\nExaminations/\nCO2 activities within the broader An P\nAssignment/Seminar\ncontext of supply chain\nmanagement\nLearn how to design and\nimplement effective\ndistribution strategies to | Examinations/\nCO3 | Ap C\nensure the smooth flow of Assignment/Seminar\ngoods from suppliers to\ncustomers\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModule Unit Content Hrs Mar\nks\nLogistics 12 15\nLogistics- Definition - History and Evolution- Objectives-Elements-\nI\nactivities importance- The work of logistics-Logistics interface with\nmarketing-retails logistics\nLogistics Management 10 20\nLogistics Management- Definition- Evolution of the concept- model -\nprocess-activities-Achievement of competitive advantage through\nlogistics Framework-Role of Logistics management-Integrated\nLogistics Management-Key elements of logistics management,\nII\n2 | including transportation, warehousing, inventory management, and\nlogistics information system.\nLogistics Strategy 13 20\nLogistics Strategy-Strategic role of logistics-Definition-role of logistics\nIII | managers in strategic decisions-Strategy options, lean strategy, Agile\nStrategies & Other strategies- Designing & implementing logistical\nstrategy Emerging concept in logistics.\nWarehousing and Inventory Management 13 15\nRole of Warehousing in Logistics: Functions and types of warehouses-\nImportance of warehousing in inventory management and order\nfulfillment-Warehouse Operations and Layout-Warehouse design and\nlayout principles for maximizing efficiency and space utilization-\nMaterial handling equipment and techniques-Inventory Management-\nIV\nInventory control techniques and principles-Just-in-Time (JIT)\ninventory management and its applications-Emerging trends in\nlogistics- Green Logistics: - Sustainable practices and initiatives in\nlogistics management\nOpen Ended Module\nV\n1 Advanced themes in logistics\nReferences:\n1. Introduction to Logistics Management by Frederick S. Hillier and Mark S. Hillier.\n2. Logistics Management and Strategy: Competing Through the Supply Chain\" by Alan\nHarrison and Remko van Hoek.\n3. Introduction to Logistics Systems Management by Gianpaolo Ghiani, Gilbert Laporte,\nand Roberto Musmanno.\n4. Supply Chain Logistics Management by Donald J. Bowersox, David J. Closs, and M.\nBixby Cooper.\n5. Introduction to Materials Management by J.R. Tony Arnold, Stephen N. Chapman,\nand Lloyd M. Clive.\n6. Logistics and Supply Chain Management by Martin Christopher.\nLogistics Engineering and Management by Benjamin S. Blanchard\nGROUPING OF MINOR COURSE (E): BUSINESS ANALYTICS AND INTELLIGENCE\nGROUP 9: BUSINESS ANALYTICS",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 292,
+  "pdfPageEnd": 294,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

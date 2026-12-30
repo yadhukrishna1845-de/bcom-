@@ -6,200 +6,438 @@
   "officialCourseCode": "COM1MN101",
   "normalizedCourseCode": "COM1MN101",
   "printedCourseCode": "COM1MN101",
-  "altMinorCode": null,
   "officialCourseTitle": "FUNDAMENTALS OF ENTREPRENEURSHIP",
-  "titleComparison": {
-    "syllabusHeaderTitle": "FUNDAMENTALS OF ENTREPRENEURSHIP",
-    "structureCatalogTitle": "Fundamentals of Entrepreneurship",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Fundamentals of Entrepreneurship",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group A: ENTREPRENEURSHIP / A1: ENTREPRENEURIAL FINANCE",
+  "specializationOrGroup": "A1: ENTREPRENEURIAL FINANCE",
   "semester": 1,
-  "printedSemester": "I",
   "academicLevel": "100-199",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": "Having a basic understanding of business concepts and principles can be beneficial. An innate curiosity about how businesses work and a passion for creating something new are good.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Having a basic understanding of business concepts and principles can be",
   "courseSummary": "This course aims to develop students with the foundational knowledge and skills needed to start new entrepreneurial ventures. It covers essential concepts, tools, and strategies for identifying business opportunities, developing innovative ideas, and successfully launching and managing a business unit.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U Ap",
-      "knowledgeCategory": "C P",
-      "evaluationTools": "Examinations Assignment Project"
+      "statement": "Gain a comprehensive entrepreneurship entails, including its definition, characteristics, and significance in the business world.",
+      "cognitiveLevel": "U C Examinations understanding of what",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Case analysis Examinations"
+      "statement": "Ability to apply entrepreneurial world scenarios by developing feasible business plans",
+      "cognitiveLevel": "Ap P Project concepts and frameworks to real",
+      "knowledgeCategory": "Case analysis",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Assignment Project Case study"
+      "statement": "Learn how to recognize and opportunities, including market Project needs, trends, and gaps.",
+      "cognitiveLevel": "An P Examinations evaluate potential business",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Exam"
+      "statement": "Developing the skills of stories of entrepreneurs",
+      "cognitiveLevel": "E P Case study appreciation through success",
+      "knowledgeCategory": "Exam",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 70,
+      "title": "ntroduction to Entrepreneurship",
+      "hours": 10,
+      "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Entrepreneurship – Definition and characteristics of entrepreneurship- Evolution of entrepreneurship- Different Types of Entrepreneurs",
+          "hours": 3,
+          "topics": [
+            "Entrepreneurship",
+            "Definition and characteristics of entrepreneurship",
+            "Evolution of entrepreneurship",
+            "Different Types of Entrepreneurs"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Entrepreneurial Mind-set and Traits, Developing an Entrepreneurial Mind-set-Traits of successful entrepreneurs",
+          "hours": 2,
+          "topics": [
+            "Entrepreneurial Mind",
+            "set and Traits",
+            "Developing an Entrepreneurial",
+            "Mind",
+            "set",
+            "Traits of successful entrepreneurs"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Overcoming Common Entrepreneurial Challenges 2",
+          "hours": null,
+          "topics": [
+            "Overcoming Common Entrepreneurial Challenges 2"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Importance of entrepreneurship in the economy 1",
+          "hours": null,
+          "topics": [
+            "Importance of entrepreneurship in the economy 1"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Ethical considerations in entrepreneurship 2",
+          "hours": null,
+          "topics": [
+            "Ethical considerations in entrepreneurship 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Introduction to Entrepreneurship 1 Entrepreneurship – Definition and characteristics of entrepreneurship- Evolution of entrepreneurship- Different Types of Entrepreneurs 2 Entrepreneurial Mind-set and Traits, Developing an Entrepreneurial Mind-set-Traits of successful entrepreneurs 3 Overcoming Common Entrepreneurial Challenges 4 Importance of entrepreneurship in the economy 5 Ethical considerations in entrepreneurship",
+      "title": "Entrepreneurial Decision-making Process & Competencies",
       "hours": 10,
-      "marks": 15,
+      "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Entrepreneurial decision making process-Steps involved-Opportunity Recognition and Idea Generation",
+          "hours": 2,
+          "topics": [
+            "Entrepreneurial decision making process",
+            "Steps involved",
+            "Opportunity",
+            "Recognition and Idea Generation"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Identifying market needs and trends-Creativity and ideation techniques-Feasibility study",
+          "hours": 3,
+          "topics": [
+            "Identifying market needs and trends",
+            "Creativity and ideation",
+            "techniques",
+            "Feasibility study"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Business Planning- Resource mobilisation-Execution and implementation",
+          "hours": 2,
+          "topics": [
+            "Business Planning",
+            "Resource mobilisation",
+            "Execution and",
+            "implementation"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "An overview of Entrepreneurial Competencies-Risk-taking and 3 Decision-making, Vision and Goal Setting-Adaptability and Change Management",
+          "hours": null,
+          "topics": [
+            "An overview of Entrepreneurial Competencies",
+            "Risk",
+            "taking and 3",
+            "Decision",
+            "making",
+            "Vision and Goal Setting",
+            "Adaptability and Change",
+            "Management"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Entrepreneurial Decision-making Process & Competencies 6 Entrepreneurial decision making process-Steps involved-Opportunity Recognition and Idea Generation 7 Identifying market needs and trends-Creativity and ideation techniques-Feasibility study 8 Business Planning- Resource mobilisation-Execution and implementation 9 An overview of Entrepreneurial Competencies-Risk-taking and Decision-making, Vision and Goal Setting-Adaptability and Change Management",
-      "hours": 10,
-      "marks": 20,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "IV",
-      "title": "Entrepreneurial Support System 10 Entrepreneurial support system in India-Role of various agencies- 11 Incubators and Accelerators- Venture capital firms- Angel Investors- Start-up Hubs and Clusters-Role of education institutions 12 Overview of Kerala's Entrepreneurial Landscape- Role of Government and Private agencies in supporting entrepreneurs 13 Introduction to Kerala Start-up Mission (KSUM) and Other key organizations 14 Role of industries/entrepreneur’s associations and self-help Groups",
+      "title": "Entrepreneurial Support System",
       "hours": 13,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Entrepreneurial support system in India-Role of various agencies- 3",
+          "hours": null,
+          "topics": [
+            "Entrepreneurial support system in India",
+            "Role of various agencies"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Incubators and Accelerators- Venture capital firms- Angel Investors- Start-up Hubs and Clusters-Role of education institutions",
+          "hours": 3,
+          "topics": [
+            "Incubators and Accelerators",
+            "Venture capital firms",
+            "Angel Investors",
+            "Start",
+            "up Hubs and Clusters",
+            "Role of education institutions"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Overview of Kerala's Entrepreneurial Landscape- Role of Government and Private agencies in supporting entrepreneurs",
+          "hours": 3,
+          "topics": [
+            "Overview of Kerala's Entrepreneurial Landscape",
+            "Role of Government and Private agencies in supporting entrepreneurs"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Introduction to Kerala Start-up Mission (KSUM) and Other key organizations",
+          "hours": 2,
+          "topics": [
+            "Introduction to Kerala Start",
+            "up Mission (KSUM) and Other key",
+            "organizations"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Role of industries/entrepreneur’s associations and self-help Groups 2",
+          "hours": null,
+          "topics": [
+            "Role of industries/entrepreneur’s associations and self",
+            "help Groups 2"
+          ]
+        }
+      ]
     },
     {
-      "moduleNo": "V",
-      "title": "Dimensions of Entrepreneurship 15 Definition and Characteristics of Women Entrepreneurship- Significance of women's involvement in entrepreneurship- 16 Challenges faced by women entrepreneurs-Overcoming self-limiting beliefs-Steps taken by the Government to promote women entrepreneurship 17 Definition and Characteristics of Social Entrepreneurship-Significance of Social Entrepreneurship 18 Rural Entrepreneurship-Definition and characteristics-Importance of entrepreneurship in rural development 19 An overview of new forms of entrepreneurship-Digital entrepreneurship-Sustainable and Eco-Entrepreneurship-Health and Wellness Entrepreneurship-Food and Agri-Entrepreneurship Practicum: It is recommended to conduct the following practical exercises Seminar/Group discussions/debate on the topics: 1. Role of Students in Entrepreneurship in economic development 1 2. Conduct a seminar on new forms of entrepreneurship in Kerala 3. Entrepreneurial Opportunities in Kerala Field visit: 2 1. Arrange field trips or invite successful entrepreneurs to the campus to bridge theory and real-world experiences. 3 Group Discussion: 1.Government Initiatives to Promote Entrepreneurship 4 Role play /Simulations techniques: 1. Design role-playing exercises that simulate various entrepreneurial scenarios, allowing students to act as founders, investors, or customers. 2. Conduct brainstorming sessions to help students generate creative and viable business ideas. 3. Introduce unexpected challenges or scenarios, requiring students to adapt and solve problems on the spot. 5 Case study: 1. Conduct case studies from various industries, encouraging students to propose solutions and strategies. 3. Analyzing successful and failed entrepreneurial ventures in nearby locality 6 Project work: 1. Visit Kerala Institute for Entrepreneurship Development (KIED) and prepare a Report on their initiatives 2.Prepare a report on the functions of Kerala Start Up Mission",
+      "moduleNo": "IV",
+      "title": "Dimensions of Entrepreneurship",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Definition and Characteristics of Women Entrepreneurship- Significance of women's involvement in entrepreneurship-",
+          "hours": 2,
+          "topics": [
+            "Definition and Characteristics of Women Entrepreneurship",
+            "Significance of women's involvement in entrepreneurship"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Challenges faced by women entrepreneurs-Overcoming self-limiting beliefs-Steps taken by the Government to promote women entrepreneurship",
+          "hours": 3,
+          "topics": [
+            "Challenges faced by women entrepreneurs",
+            "Overcoming self",
+            "limiting",
+            "beliefs",
+            "Steps taken by the Government to promote women",
+            "entrepreneurship"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Definition and Characteristics of Social Entrepreneurship-Significance of Social Entrepreneurship",
+          "hours": 3,
+          "topics": [
+            "Definition and Characteristics of Social Entrepreneurship",
+            "Significance",
+            "of Social Entrepreneurship"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Rural Entrepreneurship-Definition and characteristics-Importance of entrepreneurship in rural development",
+          "hours": 2,
+          "topics": [
+            "Rural Entrepreneurship",
+            "Definition and characteristics",
+            "Importance of",
+            "entrepreneurship in rural development"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "An overview of new forms of entrepreneurship-Digital entrepreneurship-Sustainable and Eco-Entrepreneurship-Health and Wellness Entrepreneurship-Food and Agri-Entrepreneurship Practicum: It is recommended to conduct the following 30 practical exercises Seminar/Group discussions/debate on the topics:",
+          "hours": 2,
+          "topics": [
+            "An overview of new forms of entrepreneurship",
+            "Digital",
+            "entrepreneurship",
+            "Sustainable and Eco",
+            "Entrepreneurship",
+            "Health and",
+            "Wellness Entrepreneurship",
+            "Food and Agri",
+            "Practicum: It is recommended to conduct the following 30",
+            "practical exercises",
+            "Seminar/Group discussions/debate on the topics:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Role of Students in Entrepreneurship in economic development",
+          "hours": null,
+          "topics": [
+            "Role of Students in Entrepreneurship in economic development"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "2. Conduct a seminar on new forms of entrepreneurship in Kerala",
+          "hours": null,
+          "topics": [
+            "2. Conduct a seminar on new forms of entrepreneurship in Kerala"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Entrepreneurial Opportunities in Kerala Field visit:",
+          "hours": null,
+          "topics": [
+            "Entrepreneurial Opportunities in Kerala",
+            "Field visit:"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "1. Arrange field trips or invite successful entrepreneurs to the campus to bridge theory and real-world experiences.",
+          "hours": null,
+          "topics": [
+            "1. Arrange field trips or invite successful entrepreneurs to the",
+            "campus to bridge theory and real",
+            "world experiences."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Group Discussion: 1.Government Initiatives to Promote Entrepreneurship",
+          "hours": null,
+          "topics": [
+            "Group Discussion:",
+            "1.Government Initiatives to Promote Entrepreneurship"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Role play /Simulations techniques:",
+          "hours": null,
+          "topics": [
+            "Role play /Simulations techniques:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Design role-playing exercises that simulate various entrepreneurial scenarios, allowing students to act as founders, investors, or customers.",
+          "hours": null,
+          "topics": [
+            "Design role",
+            "playing exercises that simulate various",
+            "entrepreneurial scenarios",
+            "allowing students to act as founders",
+            "investors",
+            "or customers."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Conduct brainstorming sessions to help students generate creative and viable business ideas.",
+          "hours": null,
+          "topics": [
+            "Conduct brainstorming sessions to help students generate",
+            "creative and viable business ideas."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Introduce unexpected challenges or scenarios, requiring students to adapt and solve problems on the spot.",
+          "hours": null,
+          "topics": [
+            "Introduce unexpected challenges or scenarios",
+            "requiring",
+            "students to adapt and solve problems on the spot."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Case study:",
+          "hours": null,
+          "topics": [
+            "Case study:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Conduct case studies from various industries, encouraging students to propose solutions and strategies.",
+          "hours": null,
+          "topics": [
+            "Conduct case studies from various industries",
+            "encouraging students",
+            "to propose solutions and strategies."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Analyzing successful and failed entrepreneurial ventures in nearby locality",
+          "hours": null,
+          "topics": [
+            "Analyzing successful and failed entrepreneurial ventures in nearby",
+            "locality"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Project work:",
+          "hours": null,
+          "topics": [
+            "Project work:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Visit Kerala Institute for Entrepreneurship Development (KIED) and prepare a Report on their initiatives 2.Prepare a report on the functions of Kerala Start Up Mission",
+          "hours": null,
+          "topics": [
+            "Visit Kerala Institute for Entrepreneurship Development (KIED)",
+            "and prepare a Report on their initiatives",
+            "2.Prepare a report on the functions of Kerala Start Up Mission"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 70
-      },
-      {
-        "moduleNo": "II",
-        "title": "Introduction to Entrepreneurship 1 Entrepreneurship – Definition and characteristics of entrepreneurship- Evolution of entrepreneurship- Different Types of Entrepreneurs 2 Entrepreneurial Mind-set and Traits, Developing an Entrepreneurial Mind-set-Traits of successful entrepreneurs 3 Overcoming Common Entrepreneurial Challenges 4 Importance of entrepreneurship in the economy 5 Ethical considerations in entrepreneurship",
-        "marks": 15
-      },
-      {
-        "moduleNo": "III",
-        "title": "Entrepreneurial Decision-making Process & Competencies 6 Entrepreneurial decision making process-Steps involved-Opportunity Recognition and Idea Generation 7 Identifying market needs and trends-Creativity and ideation techniques-Feasibility study 8 Business Planning- Resource mobilisation-Execution and implementation 9 An overview of Entrepreneurial Competencies-Risk-taking and Decision-making, Vision and Goal Setting-Adaptability and Change Management",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Entrepreneurial Support System 10 Entrepreneurial support system in India-Role of various agencies- 11 Incubators and Accelerators- Venture capital firms- Angel Investors- Start-up Hubs and Clusters-Role of education institutions 12 Overview of Kerala's Entrepreneurial Landscape- Role of Government and Private agencies in supporting entrepreneurs 13 Introduction to Kerala Start-up Mission (KSUM) and Other key organizations 14 Role of industries/entrepreneur’s associations and self-help Groups",
-        "marks": 20
-      },
-      {
-        "moduleNo": "V",
-        "title": "Dimensions of Entrepreneurship 15 Definition and Characteristics of Women Entrepreneurship- Significance of women's involvement in entrepreneurship- 16 Challenges faced by women entrepreneurs-Overcoming self-limiting beliefs-Steps taken by the Government to promote women entrepreneurship 17 Definition and Characteristics of Social Entrepreneurship-Significance of Social Entrepreneurship 18 Rural Entrepreneurship-Definition and characteristics-Importance of entrepreneurship in rural development 19 An overview of new forms of entrepreneurship-Digital entrepreneurship-Sustainable and Eco-Entrepreneurship-Health and Wellness Entrepreneurship-Food and Agri-Entrepreneurship Practicum: It is recommended to conduct the following practical exercises Seminar/Group discussions/debate on the topics: 1. Role of Students in Entrepreneurship in economic development 1 2. Conduct a seminar on new forms of entrepreneurship in Kerala 3. Entrepreneurial Opportunities in Kerala Field visit: 2 1. Arrange field trips or invite successful entrepreneurs to the campus to bridge theory and real-world experiences. 3 Group Discussion: 1.Government Initiatives to Promote Entrepreneurship 4 Role play /Simulations techniques: 1. Design role-playing exercises that simulate various entrepreneurial scenarios, allowing students to act as founders, investors, or customers. 2. Conduct brainstorming sessions to help students generate creative and viable business ideas. 3. Introduce unexpected challenges or scenarios, requiring students to adapt and solve problems on the spot. 5 Case study: 1. Conduct case studies from various industries, encouraging students to propose solutions and strategies. 3. Analyzing successful and failed entrepreneurial ventures in nearby locality 6 Project work: 1. Visit Kerala Institute for Entrepreneurship Development (KIED) and prepare a Report on their initiatives 2.Prepare a report on the functions of Kerala Start Up Mission",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations Assignment Project",
-      "Case analysis Examinations",
-      "Assignment Project Case study",
-      "Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Anjan,R.Managing New Ventures, Concepts and Cases in Entrepreeurship, New Delhi,PHIL earning Private limited.",
-      "2. BhideA, The Origin and Evolution of New Businesses, New York,Oxford University Press.",
-      "3. Brandt,S.C.(1997).Entrepreneuring:The10Commandments forBuilding a Growth Company. New Delhi: Mc Millan Business Books.",
-      "4. Manjunath,N.(2008).Entrepreneurship&Management.Bangalore:SanguineTechnical Publishers.",
-      "5. KhankaSS-Entrepreneurial Development-S Chandand Sons.",
-      "6. Desai,Vasant-Small Scale Business and Entrepreneurship-Himalaya Publications.",
-      "7. AP Padnekar, Entrepreneurship, Himalaya Publishing House, Mumbai.",
-      "8. Rao,VSP-Business, Entrepreneurship and Management-Vika s Publishing House.",
-      "9. Pandya, Rameswary-. Skill Development and Entrepreneurship in India ,New Century Publications."
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 207,
-    "pdfPageEnd": 210,
-    "printedPageStart": 205,
-    "printedPageEnd": 208
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Anjan,R.Managing New Ventures, Concepts and Cases in Entrepreeurship, New Delhi,PHIL earning Private limited.",
+    "BhideA, The Origin and Evolution of New Businesses, New York,Oxford University Press.",
+    "Brandt,S.C.(1997).Entrepreneuring:The10Commandments forBuilding a Growth Company. New Delhi: Mc Millan Business Books.",
+    "Manjunath,N.(2008).Entrepreneurship&Management.Bangalore:SanguineTechnical Publishers.",
+    "KhankaSS-Entrepreneurial Development-S Chandand Sons.",
+    "Desai,Vasant-Small Scale Business and Entrepreneurship-Himalaya Publications.",
+    "AP Padnekar, Entrepreneurship, Himalaya Publishing House, Mumbai.",
+    "Rao,VSP-Business, Entrepreneurship and Management-Vika s Publishing House.",
+    "Pandya, Rameswary-. Skill Development and Entrepreneurship in India ,New Century Publications."
+  ],
+  "rawTextExcerpt": "Course Code COM1MN101\nCourse Title FUNDAMENTALS OF ENTREPRENEURSHIP\nType of Course Minor\nSemester I\nAcademic Level 100-199\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 2 75\nPre-requisites Having a basic understanding of business concepts and principles can be\nbeneficial. An innate curiosity about how businesses work and a passion\nfor creating something new are good.\nCourse | This course aims to develop students with the foundational knowledge\nSummary | and skills needed to start new entrepreneurial ventures. It covers\nessential concepts, tools, and strategies for identifying business\nopportunities, developing innovative ideas, and successfully launching\nand managing a business unit.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO | Gain a comprehensive | U C Examinations\n1 | understanding of what | Assignment\nentrepreneurship entails, including\nits definition, characteristics, and\nsignificance in the business world.\nCO | Ability to apply entrepreneurial | Ap P Project\n2 | concepts and frameworks to real | Case analysis\nworld scenarios by developing\nfeasible business plans\nCO | Learn how to recognize and | An P Examinations\n3 | evaluate potential business | Assignment\nopportunities, including market\nProject\nneeds, trends, and gaps.\nCO | Developing the skills of | E P Case study\n4 | appreciation through success | Exam\nstories of entrepreneurs\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni | Content Hr Marks\ne | t | s | 70\nIntroduction to Entrepreneurship 10 15\n1 Entrepreneurship – Definition and characteristics of entrepreneurship- | 3\nI | Evolution of entrepreneurship- Different Types of Entrepreneurs\n2 Entrepreneurial Mind-set and Traits, Developing an Entrepreneurial | 2\nMind-set-Traits of successful entrepreneurs\n3 Overcoming Common Entrepreneurial Challenges 2\n4 Importance of entrepreneurship in the economy 1\n5 Ethical considerations in entrepreneurship 2\nEntrepreneurial Decision-making Process & Competencies 10 20\n6 Entrepreneurial decision making process-Steps involved-Opportunity | 2\nII | Recognition and Idea Generation\n7 Identifying market needs and trends-Creativity and ideation | 3\ntechniques-Feasibility study\n8 Business Planning- Resource mobilisation-Execution and | 2\nimplementation\n9 An overview of Entrepreneurial Competencies-Risk-taking and 3\nDecision-making, Vision and Goal Setting-Adaptability and Change\nManagement\nEntrepreneurial Support System 13 20\n10 Entrepreneurial support system in India-Role of various agencies- 3\n11 Incubators and Accelerators- Venture capital firms- Angel Investors- | 3\nIII\nStart-up Hubs and Clusters-Role of education institutions\n12 Overview of Kerala's Entrepreneurial Landscape- | 3\nRole of Government and Private agencies in supporting entrepreneurs\n13 Introduction to Kerala Start-up Mission (KSUM) and Other key | 2\norganizations\n14 Role of industries/entrepreneur’s associations and self-help Groups 2\nDimensions of Entrepreneurship 12 15\n15 Definition and Characteristics of Women Entrepreneurship- | 2\nSignificance of women's involvement in entrepreneurship-\nIV\n16 Challenges faced by women entrepreneurs-Overcoming self-limiting | 3\nbeliefs-Steps taken by the Government to promote women\nentrepreneurship\n17 Definition and Characteristics of Social Entrepreneurship-Significance | 3\nof Social Entrepreneurship\n18 Rural Entrepreneurship-Definition and characteristics-Importance of | 2\nentrepreneurship in rural development\n19 An overview of new forms of entrepreneurship-Digital | 2\nentrepreneurship-Sustainable and Eco-Entrepreneurship-Health and\nWellness Entrepreneurship-Food and Agri-Entrepreneurship\nPracticum: It is recommended to conduct the following | 30\npractical exercises\nSeminar/Group discussions/debate on the topics:\n1. Role of Students in Entrepreneurship in economic development\n1 | 2. Conduct a seminar on new forms of entrepreneurship in Kerala\n3. Entrepreneurial Opportunities in Kerala\nV\nField visit:\n2 | 1. Arrange field trips or invite successful entrepreneurs to the\ncampus to bridge theory and real-world experiences.\n3 Group Discussion:\n1.Government Initiatives to Promote Entrepreneurship\n4 Role play /Simulations techniques:\n1. Design role-playing exercises that simulate various\nentrepreneurial scenarios, allowing students to act as founders,\ninvestors, or customers.\n2. Conduct brainstorming sessions to help students generate\ncreative and viable business ideas.\n3. Introduce unexpected challenges or scenarios, requiring\nstudents to adapt and solve problems on the spot.\n5 Case study:\n1. Conduct case studies from various industries, encouraging students\nto propose solutions and strategies.\n3. Analyzing successful and failed entrepreneurial ventures in nearby\nlocality\n6 Project work:\n1. Visit Kerala Institute for Entrepreneurship Development (KIED)\nand prepare a Report on their initiatives\n2.Prepare a report on the functions of Kerala Start Up Mission\nReferences\n1. Anjan,R.Managing New Ventures, Concepts and Cases in Entrepreeurship, New\nDelhi,PHIL earning Private limited.\n2. BhideA, The Origin and Evolution of New Businesses, New York,Oxford University\nPress.\n3. Brandt,S.C.(1997).Entrepreneuring:The10Commandments forBuilding a Growth\nCompany.\nNew Delhi: Mc Millan Business Books.\n4. Manjunath,N.(2008).Entrepreneurship&Management.Bangalore:SanguineTechnical\nPublishers.\n5. KhankaSS-Entrepreneurial Development-S Chandand Sons.\n6. Desai,Vasant-Small Scale Business and Entrepreneurship-Himalaya Publications.\n7. AP Padnekar, Entrepreneurship, Himalaya Publishing House, Mumbai.\n8. Rao,VSP-Business, Entrepreneurship and Management-Vika s Publishing House.\n9. Pandya, Rameswary-. Skill Development and Entrepreneurship in India ,New Century\nPublications.",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 207,
+  "pdfPageEnd": 210,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

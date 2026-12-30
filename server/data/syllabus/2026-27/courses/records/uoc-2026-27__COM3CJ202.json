@@ -1,0 +1,367 @@
+{
+  "id": "uoc-2026-27__COM3CJ202",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3CJ202",
+  "normalizedCourseCode": "COM3CJ202",
+  "printedCourseCode": "COM3CJ202",
+  "officialCourseTitle": "CORPORATE ACCOUNTING",
+  "catalogTitle": "Corporate Accounting",
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": null,
+  "semester": 3,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding about various aspects of the preparation and",
+  "courseSummary": "This course explores the accounting entries relating to the issue of shares and debentures of Companies. It also provides the process of issuing bonus shares, right issue, buyback and redemption of shares. A brief outline of accounting for Banking and Life insurance companies are also covered.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Provide an in-depth knowledge in   Quiz/assignment theories, principles, practices and regulatory framework of corporate accounting",
+      "cognitiveLevel": "U C Examinations /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Applying the learned knowledge about   Project / accounting of shares, case study debentures, preparation of final accounts of companies and its consolidation",
+      "cognitiveLevel": "Ap P Examinations / Assignments/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Exhibit the skill to carry out the   Case analysis functions of business, Examination solve problems and help in managerial decision-making using the acquired knowledge in corporate accounting",
+      "cognitiveLevel": "Ap P Project work",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Efficiently illustrate accounting data to   Assignment communicate examination effectively with all stakeholders",
+      "cognitiveLevel": "An P Project work",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO5",
+      "statement": "Demonstrate analytical and critical   Presentation/examination thinking required for the preparation of final accounts of companies for corporate decision- making",
+      "cognitiveLevel": "An P Mini Project / Seminar",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO6",
+      "statement": "Quantitatively analyse An P Assignment and present the   Project business data, plans and programmes",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Preparation of Final Accounts of Joint Stock Companies (As per Schedule III",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "of Companies Act)",
+          "hours": null,
+          "topics": [
+            "of Companies Act)"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Introduction to Company Final Accounts and Regulatory Framework- Need and objectives of company final accounts- Objectives and scope of Ind AS–1",
+          "hours": 2,
+          "topics": [
+            "Introduction to Company Final Accounts and Regulatory Framework",
+            "Need and objectives of company final accounts",
+            "Objectives and scope of",
+            "Ind AS"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Statement of Profit and Loss 2",
+          "hours": null,
+          "topics": [
+            "Statement of Profit and Loss 2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Statement of Financial Position (Balance Sheet) 4",
+          "hours": null,
+          "topics": [
+            "Statement of Financial Position (Balance Sheet) 4"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Statement of Changes in Equity and Notes to Accounts 2",
+          "hours": null,
+          "topics": [
+            "Statement of Changes in Equity and Notes to Accounts 2"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Brief Introduction to Accounting Standards 2",
+          "hours": null,
+          "topics": [
+            "Brief Introduction to Accounting Standards 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Accounting for bonus issue and right issue and Debentures",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Issue of Bonus Shares-Provisions of the companies Act-Journal entries 4",
+          "hours": null,
+          "topics": [
+            "Issue of Bonus Shares",
+            "Provisions of the companies Act",
+            "Journal entries 4"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Right Issue-Accounting for Right Issue 3",
+          "hours": null,
+          "topics": [
+            "Right Issue",
+            "Accounting for Right Issue 3"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Accounting for debenture- Accounting entries for issue of redeemable debentures",
+          "hours": 3,
+          "topics": [
+            "Accounting for debenture",
+            "Accounting entries for issue of redeemable",
+            "debentures"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Consolidated Financial Statements (Ind AS 110)",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Group Companies and Group Structures– need for consolidation – Calculation of pre-acquisition Calculation of profit- post-acquisition profit-)",
+          "hours": 3,
+          "topics": [
+            "Group Companies and Group Structures",
+            "need for consolidation",
+            "Calculation of pre",
+            "acquisition Calculation of profit",
+            "post",
+            "acquisition",
+            "profit"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Calculation of Non-Controlling Interest – Calculation of Cost of Control (Goodwill) or Capital Reserve",
+          "hours": 4,
+          "topics": [
+            "Calculation of Non",
+            "Controlling Interest",
+            "Calculation of Cost of Control",
+            "(Goodwill) or Capital Reserve"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Preparation of Consolidated Balance Sheet (simple problems only) 4",
+          "hours": null,
+          "topics": [
+            "Preparation of Consolidated Balance Sheet (simple problems only) 4"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Accounting of Banking and Life Insurance Companies",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "12",
+          "content": "Meaning of banking- Slip system of ledger posting- Important terms used- - Interest on doubtful debts with problems",
+          "hours": 2,
+          "topics": [
+            "Meaning of banking",
+            "Slip system of ledger posting",
+            "Important terms used",
+            "Interest on doubtful debts with problems"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Revenue recognition in banks 1",
+          "hours": null,
+          "topics": [
+            "Revenue recognition in banks 1"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Rebate on bills discounted with problems 2",
+          "hours": null,
+          "topics": [
+            "Rebate on bills discounted with problems 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Non-Performing Assets- Classification- Provisions for NPA (simple problems)",
+          "hours": 2,
+          "topics": [
+            "Non",
+            "Performing Assets",
+            "Classification",
+            "Provisions for NPA (simple",
+            "problems)"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Meaning of life insurance- Features- Types of life insurance- Important terms used",
+          "hours": 1,
+          "topics": [
+            "Meaning of life insurance",
+            "Features",
+            "Types of life insurance",
+            "Important",
+            "terms used"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Preparation of revenue accounts of Life Insurance companies 2",
+          "hours": null,
+          "topics": [
+            "Preparation of revenue accounts of Life Insurance companies 2"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Calculation of Life fund with problems- Valuation balance sheet. 2 V Practicum: It is recommended to conduct the following practical exercises 30",
+          "hours": null,
+          "topics": [
+            "Calculation of Life fund with problems",
+            "Valuation balance sheet. 2",
+            "V Practicum: It is recommended to conduct the following practical exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Recommended to conduct the following: Seminar / Group discussions / Assignments on practical problems related to the first four modules of the course",
+          "hours": null,
+          "topics": [
+            "Recommended to conduct the following:",
+            "Seminar / Group discussions / Assignments on practical problems related",
+            "to the first four modules of the course"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Using excel to perform hands-on exercises and analyse financial data",
+          "hours": null,
+          "topics": [
+            "Using excel to perform hands",
+            "on exercises and analyse financial data"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Conduct at least two Case Studies relating to the Course",
+          "hours": null,
+          "topics": [
+            "Conduct at least two Case Studies relating to the Course"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Assign group projects where students work together to analyse a company’s financial statements, evaluate its financial performance and make recommendations.",
+          "hours": null,
+          "topics": [
+            "Assign group projects where students work together to analyse a",
+            "company’s financial statements",
+            "evaluate its financial performance and",
+            "make recommendations."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Course Project Example:",
+          "hours": null,
+          "topics": [
+            "Course Project",
+            "Example:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Prepare a report about the non-performing assets of banks",
+          "hours": null,
+          "topics": [
+            "Prepare a report about the non",
+            "performing assets of banks"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Examine the real consolidated balance sheets of various companies and prepare a report about it. Implement regular quizzes, assignments, and exams to assess students understanding of corporate accounting concepts The practical exercises may cover a range of corporate accounting topics, allowing students to apply their knowledge to real-world situations",
+          "hours": null,
+          "topics": [
+            "Examine the real consolidated balance sheets of various companies and",
+            "prepare a report about it.",
+            "Implement regular quizzes",
+            "assignments",
+            "and exams to assess students",
+            "understanding of corporate accounting concepts",
+            "The practical exercises may cover a range of corporate accounting topics",
+            "allowing students to apply their knowledge to real",
+            "world situations"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1, S.P. Jain and N.L. Narang, Advanced Accounting Vol I, Kalyani Publication, New Delhi. 2 R.L. Gupta and M. Radhaswamy, Advanced Accounts Vol I, Sultan Chand, New Delhi. 3 Broman, Corporate Accounting, Taxmann, New Delhi. 4 Shukla, Grewal and Gupta- Advanced Accounts VolI,S.Chand, New Delhi. 5 M.C.Shukla, Advanced accounting Vol I, S.Chand, New Delhi."
+  ],
+  "rawTextExcerpt": "Course Code COM3CJ202\nCourse Title CORPORATE ACCOUNTING\nType of Course Major\nSemester III\nAcademic | 200-299\nLevel\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites A basic understanding about various aspects of the preparation and\npresentation of financial statements of joint stock companies.\nCourse | This course explores the accounting entries relating to the issue of\nSummary | shares and debentures of Companies. It also provides the process of\nissuing bonus shares, right issue, buyback and redemption of shares. A\nbrief outline of accounting for Banking and Life insurance companies\nare also covered.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Provide an in-depth | U C Examinations /\nknowledge in | Quiz/assignment\ntheories, principles,\npractices and\nregulatory framework\nof corporate\naccounting\nCO2 Applying the learned | Ap P Examinations / Assignments/\nknowledge about | Project /\naccounting of shares,\ncase study\ndebentures,\npreparation of final\naccounts of\ncompanies and its\nconsolidation\nCO3 Exhibit the skill to | Ap P Project work\ncarry out the | Case analysis\nfunctions of business,\nExamination\nsolve problems and\nhelp in managerial\ndecision-making\nusing the acquired\nknowledge in\ncorporate accounting\nCO4 Efficiently illustrate | An P Project work\naccounting data to | Assignment\ncommunicate\nexamination\neffectively with all\nstakeholders\nCO5 Demonstrate | An P Mini Project / Seminar\nanalytical and critical | Presentation/examination\nthinking required for\nthe preparation of\nfinal accounts of\ncompanies for\ncorporate decision-\nmaking\nCO6 Quantitatively analyse An P Assignment\nand present the | Project\nbusiness data, plans\nand programmes\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Preparation of Final Accounts of Joint Stock Companies (As per Schedule III 12 15\nof Companies Act)\n1 Introduction to Company Final Accounts and Regulatory Framework- | 2\nNeed and objectives of company final accounts- Objectives and scope of\nInd AS–1\n2 Statement of Profit and Loss 2\n3 Statement of Financial Position (Balance Sheet) 4\n4 Statement of Changes in Equity and Notes to Accounts 2\n5 Brief Introduction to Accounting Standards 2\nII Accounting for bonus issue and right issue and Debentures 10 15\n6 Issue of Bonus Shares-Provisions of the companies Act-Journal entries 4\n7 Right Issue-Accounting for Right Issue 3\n8 Accounting for debenture- Accounting entries for issue of redeemable | 3\ndebentures\nIII Consolidated Financial Statements (Ind AS 110) 11 20\n9 Group Companies and Group Structures– need for consolidation – | 3\nCalculation of pre-acquisition Calculation of profit- post-acquisition\nprofit-)\n10 Calculation of Non-Controlling Interest – Calculation of Cost of Control | 4\n(Goodwill) or Capital Reserve\n11 Preparation of Consolidated Balance Sheet (simple problems only) 4\nIV Accounting of Banking and Life Insurance Companies 12 20\n12 Meaning of banking- Slip system of ledger posting- Important terms used- | 2\n- Interest on doubtful debts with problems\n13 Revenue recognition in banks 1\n14 Rebate on bills discounted with problems 2\n15 Non-Performing Assets- Classification- Provisions for NPA (simple | 2\nproblems)\n16 Meaning of life insurance- Features- Types of life insurance- Important | 1\nterms used\n17 Preparation of revenue accounts of Life Insurance companies 2\n18 Calculation of Life fund with problems- Valuation balance sheet. 2\nV Practicum: It is recommended to conduct the following practical exercises 30\n1 Recommended to conduct the following:\nSeminar / Group discussions / Assignments on practical problems related\nto the first four modules of the course\n2 Using excel to perform hands-on exercises and analyse financial data\n3 Conduct at least two Case Studies relating to the Course\n4 Assign group projects where students work together to analyse a\ncompany’s financial statements, evaluate its financial performance and\nmake recommendations.\n5 Course Project\nExample:\n1. Prepare a report about the non-performing assets of banks\n2. Examine the real consolidated balance sheets of various companies and\nprepare a report about it.\nImplement regular quizzes, assignments, and exams to assess students\nunderstanding of corporate accounting concepts\nThe practical exercises may cover a range of corporate accounting topics,\nallowing students to apply their knowledge to real-world situations\nReferences\n1, S.P. Jain and N.L. Narang, Advanced Accounting Vol I, Kalyani Publication, New Delhi.\n2 R.L. Gupta and M. Radhaswamy, Advanced Accounts Vol I, Sultan Chand, New Delhi.\n3 Broman, Corporate Accounting, Taxmann, New Delhi.\n4 Shukla, Grewal and Gupta- Advanced Accounts VolI,S.Chand, New Delhi.\n5 M.C.Shukla, Advanced accounting Vol I, S.Chand, New Delhi.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 62,
+  "pdfPageEnd": 65,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

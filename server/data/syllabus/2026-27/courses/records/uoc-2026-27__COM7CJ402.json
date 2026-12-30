@@ -1,0 +1,322 @@
+{
+  "id": "uoc-2026-27__COM7CJ402",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM7CJ402",
+  "normalizedCourseCode": "COM7CJ402",
+  "printedCourseCode": "COM7CJ402",
+  "officialCourseTitle": "Mergers, Acquisitions and Corporate Restructuring",
+  "catalogTitle": "Mergers, Acquisitions and Corporate Restructuring",
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": null,
+  "semester": 7,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Familiarity with financial management concepts and frameworks will",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Acquire conceptual understanding of Mergers, its   AssignmentAssignment strategic perspective & strategic approaches to M&A.",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Explain the concept of Corporate Restructuring and its   SeminarSeminar methods   Presentation ExamExam",
+      "cognitiveLevel": "An C Mini Project /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Describe the various Valuation An P Seminar / Group Approaches   Tutorial Work Examinations",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Understand the Takeover process, TakeoverAn P Instructor-created defenses in detail and analyze the issues   exams / involved in takeover process and identify areas   Assignments of reform.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO5",
+      "statement": "Evaluate the Legal and regulatory   Case study framework of M&A   Exam and the Taxation and Accounting aspects of M&A",
+      "cognitiveLevel": "E P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Corporate Restructuring",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Corporate re structuring–different methods of restructuring– joint ventures–sell-off and spin4 divestitures– equity carve-out",
+          "hours": null,
+          "topics": [
+            "Corporate re structuring",
+            "different methods of restructuring",
+            "joint ventures",
+            "sell",
+            "off and spin4",
+            "divestitures",
+            "equity carve",
+            "out"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Management buy outs– master limited partnerships – employee stock ownership plans /stock option plan(ESOP)-",
+          "hours": 4,
+          "topics": [
+            "Management buy outs",
+            "master limited partnerships",
+            "employee stock ownership",
+            "plans /stock option plan(ESOP)"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Dynamics of M&A process- identification of targets negotiation-closing the deal. Five-stage model. Process of merger integration –organizational and human aspects–managerial challenges of M&A",
+          "hours": 4,
+          "topics": [
+            "Dynamics of M&A process",
+            "identification of targets negotiation",
+            "closing the",
+            "deal. Five",
+            "stage model. Process of merger integration",
+            "organizational and",
+            "human aspects",
+            "managerial challenges of M&A"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Legal & Taxation Aspect",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Legal and regulatory frame work of M & A – provisions of Companies Act 2013, Provisions of Competition Act.",
+          "hours": 2,
+          "topics": [
+            "Legal and regulatory frame work of M & A",
+            "provisions of Companies",
+            "Act 2013",
+            "Provisions of Competition Act."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "SEBI Take over Code SEBI Buy back of Securities Regulations SEBI (Substantial Acquisition of shares and Takeover Regulations)",
+          "hours": 2,
+          "topics": [
+            "SEBI Take over Code SEBI Buy back of Securities Regulations",
+            "SEBI (Substantial Acquisition of shares and Takeover",
+            "Regulations)"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Taxation of Mergers, Acquisitions and Amalgamations: Amalgamation, Demerger – Special provisions for computation of cost of acquisition- Conditions for availing loss and depreciation –Tax Neutrality.",
+          "hours": 4,
+          "topics": [
+            "Taxation of Mergers",
+            "Acquisitions and Amalgamations: Amalgamation",
+            "Demerger",
+            "Special provisions for computation of cost of acquisition",
+            "Conditions for availing",
+            "loss and depreciation",
+            "Tax Neutrality."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Takeover",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Takeover: Concept, Benefits and disadvantages of Takeover, Takeovers, types, hostile takeover approaches",
+          "hours": 2,
+          "topics": [
+            "Takeover: Concept",
+            "Benefits and disadvantages of Takeover",
+            "Takeovers",
+            "types",
+            "hostile takeover approaches"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Takeover defences –bid resistance strategies-bid defence strategies-–pre offer defences-poison pill defence-shark repellents-post offer defences-greenmail- white knight-financial defensive measures –",
+          "hours": 4,
+          "topics": [
+            "Takeover defences",
+            "bid resistance strategies",
+            "bid defence strategies",
+            "pre offer",
+            "defences",
+            "poison pill defence",
+            "shark repellents",
+            "post offer defences",
+            "greenmail",
+            "white knight",
+            "financial defensive measures"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Coercive offers and defense – anti-takeover amendments– impact of takeover defences on shareholder value. 11 2 Buy back of Shares and its process",
+          "hours": 4,
+          "topics": [
+            "Coercive offers and defense",
+            "anti",
+            "takeover amendments",
+            "impact of takeover",
+            "defences on shareholder value.",
+            "11 2",
+            "Buy back of Shares and its process"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Accounting for Mergers",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "12",
+          "content": "Accounting for Mergers: AS14, Methods of Accounting, Balance Sheet Treatments after M &A- Due Deligence- Scope and Types of Due Diligence, Transactions requiring Due Diligence- Due Deligence Process- Parties interested in Due diligence-Due diligence in cross border deals.",
+          "hours": 3,
+          "topics": [
+            "Accounting for Mergers: AS14",
+            "Methods of Accounting",
+            "Balance Sheet",
+            "Treatments after M &A",
+            "Due Deligence",
+            "Scope and Types of Due Diligence",
+            "Transactions requiring Due Diligence",
+            "Due Deligence Process",
+            "Parties interested",
+            "in Due diligence",
+            "Due diligence in cross border deals."
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Exchange Ratio and Synergy: Concept, ER based on EPS, MPS,PE, Combined EPS, Combined MPS, Combined PE. Minimum and Maximum Exchange Ratio based on MPS and EPS, Market value of merged firm, Cost and Benefits of a merger",
+          "hours": 3,
+          "topics": [
+            "Exchange Ratio and Synergy: Concept",
+            "ER based on EPS",
+            "MPS",
+            "Combined",
+            "EPS",
+            "Combined MPS",
+            "Combined PE. Minimum and Maximum Exchange Ratio",
+            "based on MPS and EPS",
+            "Market value of merged firm",
+            "Cost and Benefits of a",
+            "merger"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Different Approaches of Valuation of M&A: Asset Based Valuation : Net Asset Method- Book Value basis, Market Value basis, Liquidation Value basis, Income Based Valuation: Discounted Cash flow Method, EquityValuationandFirmValuationcoveringStablegrowthandtwostagegrowthmodel, Dividend Yield Method, Capitalization Method, Market Based Valuation: Comparable company and Transaction Analysis Method Fair Value Method 15 3 Post Acquisition Integration- Types of Integration, Tools for Integration- Issues",
+          "hours": 4,
+          "topics": [
+            "Different Approaches of Valuation of M&A: Asset Based Valuation : Net Asset",
+            "Method",
+            "Book Value basis",
+            "Market Value basis",
+            "Liquidation Value basis",
+            "Income",
+            "Based Valuation: Discounted Cash flow Method",
+            "EquityValuationandFirmValuationcoveringStablegrowthandtwostagegrowthmodel",
+            "Dividend Yield Method",
+            "Capitalization Method",
+            "Market Based Valuation:",
+            "Comparable company and Transaction Analysis Method Fair Value Method",
+            "15 3",
+            "Post Acquisition Integration"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Contemporary themes in Mergers and Acquisitions",
+          "hours": null,
+          "topics": [
+            "Contemporary themes in Mergers and Acquisitions"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "A) Analyzing real-world case studies of successful and unsuccessful corporate restructuring and acquisition transactions. B) Group projects: Students work in teams to develop strategic plans for hypothetical restructuring or acquisition scenarios .",
+          "hours": null,
+          "topics": [
+            "A) Analyzing real",
+            "world case studies of successful and unsuccessful corporate",
+            "restructuring and acquisition transactions.",
+            "B) Group projects: Students work in teams to develop strategic plans for",
+            "hypothetical restructuring or acquisition scenarios"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "A case report correlating the theories and valuation model must be prepared by using the data and example of M&A deals occurred in the past. (For preparing this case report, any sector and any deal pertaining to that sector can be taken as per choice and discretion)",
+          "hours": null,
+          "topics": [
+            "A case report correlating the theories and valuation model must be prepared by",
+            "using the data and example of M&A deals occurred in the past. (For preparing this",
+            "case report",
+            "any sector and any deal pertaining to that sector can be taken as per",
+            "choice and discretion)"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Sudi Sudarsanam,ValueCreationFromMergersAndAcquisitions,PearsonEducation",
+    "Fred Weston,K wang S Chung,Susan E Hoag ,Mergers, Restructuring and Corporate Control – Pearson Education, Ravindhar Vadapalli , Mergers acquisitions and Business valuation, Excel books",
+    "Valuation for mergers Buy outs & Restructuring, Arzak,Wiley India (P) Ltd.",
+    "Merger Acquisitions & Corporate Restructuring, Chandrashekar Krishna Murthy&Vishwanath.S.R, Sage Publication.",
+    "Weston,MitchelAndMulherin,Takeovers,RestructuringAndCorporateGovernancePear sonEducation,ShivRamu,CorporateGrowthThroughMergersAndAcquisitions,Respon seBooks",
+    "P Mohan Rao,MergersAndAcquisitions,DeepAnd Deep Publications",
+    "Machiraju, Mergers And Acquisitions, New Age Publishers",
+    "HandbookofInternationalMergers&Acquisitions,GerardPicot,PalgravePublishersLtd."
+  ],
+  "rawTextExcerpt": "Course code COM7CJ402COM7CJ402\nType of Course Major\nSemester VII\nAcademic | 400-499\nLevel\nCourse Details CreditCredit Lecture | Tutorial | Practical | Total\nper week | Hours\nper week | per week\n4 | 3 - 2 | 75\nPre-requisites Familiarity with financial management concepts and frameworks will\nhelp in analyzing the rationale behind mergers, acquisitions, and\nrestructuring activities.\nCourse | Mergers, Acquisitions and Corporate Restructuring is a comprehensive\nSummary\ncourse which explores the core concepts of mergers and acquisitions\nandandand corporatecorporatecorporate restructuring andandand thethethe challengeschallengeschallenges encounteredencounteredencountered ininin\nimplementing them.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO1 Acquire conceptual | U C Examinations\nunderstanding of Mergers, its | AssignmentAssignment\nstrategic perspective & strategic\napproaches to M&A.\nCO2 Explain the concept of | An C Mini Project /\nCorporate Restructuring and its | SeminarSeminar\nmethods | Presentation\nExamExam\nCO3 Describe the various Valuation An P Seminar / Group\nApproaches | Tutorial Work\nExaminations\nCO4 Understand the Takeover process, TakeoverAn P Instructor-created\ndefenses in detail and analyze the issues | exams /\ninvolved in takeover process and identify areas | Assignments\nof reform.\nCO5 Evaluate the Legal | E P Project\nand regulatory | Case study\nframework of M&A | Exam\nand the Taxation and\nAccounting aspects of\nM&A\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Corporate Restructuring 12 15\n1 Corporate re structuring–different methods of restructuring– joint ventures–sell-off and spin4\ndivestitures– equity carve-out\n2 Management buy outs– master limited partnerships – employee stock ownership | 4\nplans /stock option plan(ESOP)-\n3 Dynamics of M&A process- identification of targets negotiation-closing the | 4\ndeal. Five-stage model. Process of merger integration –organizational and\nhuman aspects–managerial challenges of M&A\nII Legal & Taxation Aspect 8 15\n4 Legal and regulatory frame work of M & A – provisions of Companies | 2\nAct 2013, Provisions of Competition Act.\n5 SEBI Take over Code SEBI Buy back of Securities Regulations | 2\nSEBI (Substantial Acquisition of shares and Takeover\nRegulations)\n6 Taxation of Mergers, Acquisitions and Amalgamations: Amalgamation, Demerger | 4\n– Special provisions for computation of cost of acquisition- Conditions for availing\nloss and depreciation –Tax Neutrality.\nIII Takeover 12 20\n7 Takeover: Concept, Benefits and disadvantages of Takeover, Takeovers, types, | 2\nhostile takeover approaches\n8 Takeover defences –bid resistance strategies-bid defence strategies-–pre offer | 4\ndefences-poison pill defence-shark repellents-post offer defences-greenmail-\nwhite knight-financial defensive measures –\n10 Coercive offers and defense – anti-takeover amendments– impact of takeover | 4\ndefences on shareholder value.\n11 | 2\nBuy back of Shares and its process\nIV Accounting for Mergers 13 20\n12 Accounting for Mergers: AS14, Methods of Accounting, Balance Sheet | 3\nTreatments after M &A- Due Deligence- Scope and Types of Due Diligence,\nTransactions requiring Due Diligence- Due Deligence Process- Parties interested\nin Due diligence-Due diligence in cross border deals.\n13 Exchange Ratio and Synergy: Concept, ER based on EPS, MPS,PE, Combined | 3\nEPS, Combined MPS, Combined PE. Minimum and Maximum Exchange Ratio\nbased on MPS and EPS, Market value of merged firm, Cost and Benefits of a\nmerger\n14 Different Approaches of Valuation of M&A: Asset Based Valuation : Net Asset | 4\nMethod- Book Value basis, Market Value basis, Liquidation Value basis, Income\nBased Valuation: Discounted Cash flow Method,\nEquityValuationandFirmValuationcoveringStablegrowthandtwostagegrowthmodel,\nDividend Yield Method, Capitalization Method, Market Based Valuation:\nComparable company and Transaction Analysis Method Fair Value Method\n15 | 3\nPost Acquisition Integration- Types of Integration, Tools for Integration- Issues\ninvolved in Integration- Role of HRM in M&A Integration- Integrating Cross-border\nAcquisitions\nV Practicum: It is recommended to conduct the following practical exercises 30\n1 Contemporary themes in Mergers and Acquisitions\n2 A) Analyzing real-world case studies of successful and unsuccessful corporate\nrestructuring and acquisition transactions.\nB) Group projects: Students work in teams to develop strategic plans for\nhypothetical restructuring or acquisition scenarios\n.\n3 A case report correlating the theories and valuation model must be prepared by\nusing the data and example of M&A deals occurred in the past. (For preparing this\ncase report, any sector and any deal pertaining to that sector can be taken as per\nchoice and discretion)\nReferences\n1. Sudi Sudarsanam,ValueCreationFromMergersAndAcquisitions,PearsonEducation\n2. Fred Weston,K wang S Chung,Susan E Hoag ,Mergers, Restructuring and Corporate\nControl\n– Pearson Education, Ravindhar Vadapalli , Mergers acquisitions and Business\nvaluation, Excel books\n3. Valuation for mergers Buy outs & Restructuring, Arzak,Wiley India (P) Ltd.\n4. Merger Acquisitions & Corporate Restructuring, Chandrashekar Krishna\nMurthy&Vishwanath.S.R, Sage Publication.\n5. Weston,MitchelAndMulherin,Takeovers,RestructuringAndCorporateGovernancePear\nsonEducation,ShivRamu,CorporateGrowthThroughMergersAndAcquisitions,Respon\nseBooks\n6. P Mohan Rao,MergersAndAcquisitions,DeepAnd Deep Publications\n7. Machiraju, Mergers And Acquisitions, New Age Publishers\n8. HandbookofInternationalMergers&Acquisitions,GerardPicot,PalgravePublishersLtd.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 96,
+  "pdfPageEnd": 99,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

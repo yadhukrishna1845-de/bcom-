@@ -1,0 +1,329 @@
+{
+  "id": "uoc-2026-27__COM6FS113-3",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6FS113(3)",
+  "normalizedCourseCode": "COM6FS113",
+  "printedCourseCode": "COM6FS113(3)",
+  "officialCourseTitle": "DATA ANALYSIS USING STATISTICAL SOFTWARE",
+  "catalogTitle": "Data Analysis using Statistical Software",
+  "courseCategory": "SEC",
+  "courseCategoryLabel": "SEC",
+  "specializationOrGroup": null,
+  "semester": 6,
+  "academicLevel": null,
+  "credits": 3,
+  "hoursPerWeek": 3,
+  "totalHours": 45,
+  "prerequisites": "Familiarity with fundamental statistical concepts, such as descriptive",
+  "courseSummary": "This course provides students with the knowledge and skills necessary to conduct data analysis using Statistical Package for the Social Sciences.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gain a thorough understanding of fundamental statistical concepts   created exams / such as probability distributions,   QuizQuiz hypothesis testing, regression   AssignmentAssignment analysis",
+      "cognitiveLevel": "Ap P Instructor-Instructor",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "AcquireAcquire skillsskills toto performperform descriptivedescriptive analysisanalysis ofof data,data,   created exams / includingincluding calculatingcalculating measuresmeasures ofof   practicalpractical centralcentral tendency,tendency, dispersion,dispersion, andand   assignmentassignment graphicalgraphical representation ofof datadata distributions.",
+      "cognitiveLevel": "Ap P Instructor-Instructor",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Interpret the results of statistical analyses performed using SPSS in   An C   ProjectProject the context of research questions or hypotheses.",
+      "cognitiveLevel": "Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Apply data analysis techniques to real-world datasets   Ap P",
+      "cognitiveLevel": "ProjectProject",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to statistical software",
+      "hours": 9,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Planning the study, Choosing appropriate scales and measures, Reliability, Validity, Preparing a questionnaire- Question types, Response format, Wording the questions.",
+          "hours": 3,
+          "topics": [
+            "Planning the study",
+            "Choosing appropriate scales and measures",
+            "Reliability",
+            "Validity",
+            "Preparing a questionnaire",
+            "Question types",
+            "Response format",
+            "Wording the questions."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Preparing a codebook: Variable names, Coding Responses, Coding Open-ended question.",
+          "hours": 3,
+          "topics": [
+            "Preparing a codebook: Variable names",
+            "Coding Responses",
+            "Coding",
+            "Open",
+            "ended question."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Starting SPSS statistics, Opening an existing data file, Working with data files, Windows, Menus, Dialogue Boxes, Closing IBM SPSS Statistics, Getting Help",
+          "hours": 3,
+          "topics": [
+            "Starting SPSS statistics",
+            "Opening an existing data file",
+            "Working with",
+            "data files",
+            "Windows",
+            "Menus",
+            "Dialogue Boxes",
+            "Closing IBM SPSS",
+            "Statistics",
+            "Getting Help"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Preparing the Data File",
+      "hours": 12,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Creating a data file and entering data: Changing the SPSS statistics options.",
+          "hours": 3,
+          "topics": [
+            "Creating a data file and entering data: Changing the SPSS statistics",
+            "options."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Defining the variables: Procedure – Name, Type, Width, Decimals, Label, Missing, Columns, Align, Measure, and Role. Optional shortcuts.",
+          "hours": 3,
+          "topics": [
+            "Defining the variables: Procedure",
+            "Name",
+            "Type",
+            "Width",
+            "Decimals",
+            "Label",
+            "Missing",
+            "Columns",
+            "Align",
+            "Measure",
+            "and Role. Optional",
+            "shortcuts."
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Entering Data, Modifying the data file, 2",
+          "hours": null,
+          "topics": [
+            "Entering Data",
+            "Modifying the data file"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Data entry using excel, Useful SPSS statistics features, Merging files, Using Sets.",
+          "hours": 2,
+          "topics": [
+            "Data entry using excel",
+            "Useful SPSS statistics features",
+            "Merging files",
+            "Using Sets."
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Screening and Cleaning the data: Check for errors, Find and correct the error in the data file",
+          "hours": 2,
+          "topics": [
+            "Screening and Cleaning the data: Check for errors",
+            "Find and correct",
+            "the error in the data file"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Preliminary analysis",
+      "hours": 7,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Descriptive statistics, Categorical variables, Continuous variable, Missing data",
+          "hours": 2,
+          "topics": [
+            "Descriptive statistics",
+            "Categorical variables",
+            "Continuous variable",
+            "Missing data"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Assessing normality, Checking for outliers 2",
+          "hours": null,
+          "topics": [
+            "Assessing normality",
+            "Checking for outliers 2"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Histograms, Bar graphs, Line graphs, Scatter plots, Box plots – Interpretation of output from all the graphs.",
+          "hours": 1,
+          "topics": [
+            "Histograms",
+            "Bar graphs",
+            "Line graphs",
+            "Scatter plots",
+            "Box plots",
+            "Interpretation of output from all the graphs."
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Editing a graph, Importing graphs into word documents 1",
+          "hours": null,
+          "topics": [
+            "Editing a graph",
+            "Importing graphs into word documents 1"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Interpretation of output from reliability, Presenting the result from reliability",
+          "hours": 1,
+          "topics": [
+            "Interpretation of output from reliability",
+            "Presenting the result from",
+            "reliability"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Overview of the different statistical",
+      "hours": 8,
+      "marks": 14,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "techniques",
+          "hours": null,
+          "topics": [
+            "techniques"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Exploring the relationships: Correlation, Partial correlation, Multiple Regressions",
+          "hours": 2,
+          "topics": [
+            "Exploring the relationships: Correlation",
+            "Partial correlation",
+            "Multiple",
+            "Regressions"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Factor analysis",
+          "hours": 2,
+          "topics": [
+            "Factor analysis"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Exploring difference between groups: T-tests, One-way analysis of variance,",
+          "hours": 2,
+          "topics": [
+            "Exploring difference between groups: T",
+            "tests",
+            "One",
+            "way",
+            "analysis of variance"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Two-way analysis of variance, Multiple analyses of variance, Analysis of covariance",
+          "hours": 2,
+          "topics": [
+            "Two",
+            "way analysis of variance",
+            "Multiple",
+            "analyses of variance",
+            "Analysis of covariance"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 9",
+      "hours": 9,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Provide students with datasets relevant to their field of study and guide them through the process of importing, cleaning, analyzing, and interpreting data using SPSS",
+          "hours": null,
+          "topics": [
+            "Provide students with datasets relevant to their field of study and guide them",
+            "through the process of importing",
+            "cleaning",
+            "analyzing",
+            "and interpreting data",
+            "using SPSS"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.IBM 2016, IBM Knowledge Center: SPSS Statistics, IBM, viewed 18 May 2016, https://www.ibm.com/support/knowledgecenter/SSLVMB/welcome/",
+    "HOW TO USE SPSS A Step-By-Step Guide to Analysis and2. HOW TO USE SPSS A Step Interpretation, Brian C. Cronk, Tenth edition published in 2018 by Routledge.",
+    "SPSS for Intermediate Statistics: Use and Interpretation, Nancy L. Leech et. al., Second edition published in 2005 by Lawrence Erlbaum Associates, Inc.",
+    "Using IBM SPSS statistics for research methods and social science statistics, William E. Wagner, Fifth edition published in 2015 by SAGE Publications, Inc"
+  ],
+  "rawTextExcerpt": "Course Code COM6FS113 (3)\nCourse Title DATA ANALYSIS USING STATISTICAL SOFTWARE\nType of Course SEC\nSemester VI\nAcademic\nLevel\nCourse Details CreditCredit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n3 | 3 - | 45\nPre-requisites Familiarity with fundamental statistical concepts, such as descriptive\nstatistics such as mean, median, mode, standard deviation, probability\ndistributions, hypothesis testing, and regression analysis, is necessary\nfor interpreting data analysis results and selecting appropriate statistical\ntechniques.\nCourse | This course provides students with the knowledge and skills necessary\nSummary | to conduct data analysis using Statistical Package for the Social\nSciences.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO1 Gain a thorough understanding of | Ap P Instructor-Instructor\nfundamental statistical concepts | created exams /\nsuch as probability distributions, | QuizQuiz\nhypothesis testing, regression | AssignmentAssignment\nanalysis\nC02 AcquireAcquire skillsskills toto performperform | Ap P Instructor-Instructor\ndescriptivedescriptive analysisanalysis ofof data,data, | created exams /\nincludingincluding calculatingcalculating measuresmeasures ofof | practicalpractical\ncentralcentral tendency,tendency, dispersion,dispersion, andand | assignmentassignment\ngraphicalgraphical representation ofof datadata\ndistributions.\nCO3 Interpret the results of statistical | Examinations\nanalyses performed using SPSS in | An C | ProjectProject\nthe context of research questions or\nhypotheses.\nCO3 Apply data analysis techniques to | ProjectProject\nreal-world datasets | Ap P\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Introduction to statistical software 9 12\n1 Planning the study, Choosing appropriate scales and measures, | 3\nReliability, Validity, Preparing a questionnaire- Question types,\nResponse format, Wording the questions.\n2 Preparing a codebook: Variable names, Coding Responses, Coding | 3\nOpen-ended question.\n3 Starting SPSS statistics, Opening an existing data file, Working with | 3\ndata files, Windows, Menus, Dialogue Boxes, Closing IBM SPSS\nStatistics, Getting Help\nII Preparing the Data File 12 12\n4 Creating a data file and entering data: Changing the SPSS statistics | 3\noptions.\n5 Defining the variables: Procedure – Name, Type, Width, Decimals, | 3\nLabel, Missing, Columns, Align, Measure, and Role. Optional\nshortcuts.\n6 Entering Data, Modifying the data file, 2\n7 Data entry using excel, Useful SPSS statistics features, Merging files, | 2\nUsing Sets.\n8 Screening and Cleaning the data: Check for errors, Find and correct | 2\nthe error in the data file\nIII Preliminary analysis 7 12\n9 Descriptive statistics, Categorical variables, Continuous variable, | 2\nMissing data\n10 Assessing normality, Checking for outliers 2\n11 Histograms, Bar graphs, Line graphs, Scatter plots, Box plots – | 1\nInterpretation of output from all the graphs.\n12 Editing a graph, Importing graphs into word documents 1\n13 Interpretation of output from reliability, Presenting the result from | 1\nreliability\nIV Overview of the different statistical | 8 14\ntechniques\n14 Exploring the relationships: Correlation, Partial correlation, Multiple | 2\nRegressions\n15 Factor analysis | 2\n16 Exploring difference between groups: T-tests, One-way | 2\nanalysis of variance,\n17 Two-way analysis of variance, Multiple | 2\nanalyses of variance, Analysis of covariance\nV Open Ended Module | 9\nProvide students with datasets relevant to their field of study and guide them\nthrough the process of importing, cleaning, analyzing, and interpreting data\nusing SPSS\nReferences:\n1.IBM 2016, IBM Knowledge Center: SPSS Statistics, IBM,\nviewed 18 May 2016,\nhttps://www.ibm.com/support/knowledgecenter/SSLVMB/welcome/\n2. HOW TO USE SPSS A Step-By-Step Guide to Analysis and2. HOW TO USE SPSS A Step\nInterpretation, Brian C. Cronk, Tenth edition published in 2018 by\nRoutledge.\n3. SPSS for Intermediate Statistics: Use and Interpretation, Nancy L.\nLeech et. al., Second edition published in 2005 by Lawrence Erlbaum\nAssociates, Inc.\n4. Using IBM SPSS statistics for research methods and social science\nstatistics, William E. Wagner, Fifth edition published in 2015 by\nSAGE\nPublications, Inc",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 370,
+  "pdfPageEnd": 372,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

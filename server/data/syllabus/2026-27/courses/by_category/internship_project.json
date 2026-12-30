@@ -1,0 +1,148 @@
+[
+  {
+    "id": "uoc-2026-27__COM6CJ349",
+    "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+    "versionLabel": "2026-27",
+    "recordType": "guideline_component",
+    "officialCourseCode": "COM6CJ349",
+    "normalizedCourseCode": "COM6CJ349",
+    "printedCourseCode": "COM6CJ349",
+    "officialCourseTitle": "Internship in Commerce",
+    "catalogTitle": "Internship in Commerce",
+    "courseCategory": "INTERNSHIP_PROJECT",
+    "courseCategoryLabel": "Internship / Project",
+    "specializationOrGroup": null,
+    "semester": 6,
+    "academicLevel": "300-399",
+    "credits": 2,
+    "hoursPerWeek": null,
+    "totalHours": 60,
+    "prerequisites": null,
+    "courseSummary": "Official University of Calicut guideline-based component.",
+    "courseOutcomes": [],
+    "modules": [],
+    "evaluationRubric": [
+      {
+        "component": "Continuous evaluation via interim presentations & reports",
+        "weightagePct": 40,
+        "marks": 20
+      },
+      {
+        "component": "Institutional Visit",
+        "weightagePct": 10,
+        "marks": 5
+      },
+      {
+        "component": "End-semester viva-voce (internal committee)",
+        "weightagePct": 35,
+        "marks": 17
+      },
+      {
+        "component": "Day-to-day records and final report",
+        "weightagePct": 15,
+        "marks": 8
+      }
+    ],
+    "references": [],
+    "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+    "pdfPageStart": 36,
+    "pdfPageEnd": 39,
+    "status": "complete",
+    "needsManualReview": false,
+    "reviewFlags": []
+  },
+  {
+    "id": "uoc-2026-27__COM8CJ449",
+    "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+    "versionLabel": "2026-27",
+    "recordType": "guideline_component",
+    "officialCourseCode": "COM8CJ449",
+    "normalizedCourseCode": "COM8CJ449",
+    "printedCourseCode": "COM8CJ449",
+    "officialCourseTitle": "Project (Optional — B.Com Honours)",
+    "catalogTitle": "Project (Optional — B.Com Honours)",
+    "courseCategory": "INTERNSHIP_PROJECT",
+    "courseCategoryLabel": "Internship / Project",
+    "specializationOrGroup": null,
+    "semester": 8,
+    "academicLevel": "400-499",
+    "credits": 12,
+    "hoursPerWeek": null,
+    "totalHours": 360,
+    "prerequisites": null,
+    "courseSummary": "Official University of Calicut guideline-based component.",
+    "courseOutcomes": [],
+    "modules": [],
+    "evaluationRubric": [
+      {
+        "component": "Continuous evaluation (internal committee)",
+        "weightagePct": 30,
+        "marks": 90
+      },
+      {
+        "component": "End-semester viva-voce (external examiner)",
+        "weightagePct": 50,
+        "marks": 150
+      },
+      {
+        "component": "Day-to-day records & project report (external examiner)",
+        "weightagePct": 20,
+        "marks": 60
+      }
+    ],
+    "references": [],
+    "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+    "pdfPageStart": 40,
+    "pdfPageEnd": 43,
+    "status": "complete",
+    "needsManualReview": false,
+    "reviewFlags": []
+  },
+  {
+    "id": "uoc-2026-27__COM8CJ499",
+    "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+    "versionLabel": "2026-27",
+    "recordType": "guideline_component",
+    "officialCourseCode": "COM8CJ499",
+    "normalizedCourseCode": "COM8CJ499",
+    "printedCourseCode": "COM8CJ499",
+    "officialCourseTitle": "Research Project (B.Com Honours with Research)",
+    "catalogTitle": "Research Project (B.Com Honours with Research)",
+    "courseCategory": "INTERNSHIP_PROJECT",
+    "courseCategoryLabel": "Internship / Project",
+    "specializationOrGroup": null,
+    "semester": 8,
+    "academicLevel": "400-499",
+    "credits": 12,
+    "hoursPerWeek": null,
+    "totalHours": 360,
+    "prerequisites": null,
+    "courseSummary": "Official University of Calicut guideline-based component.",
+    "courseOutcomes": [],
+    "modules": [],
+    "evaluationRubric": [
+      {
+        "component": "Continuous evaluation (internal committee)",
+        "weightagePct": 30,
+        "marks": 90
+      },
+      {
+        "component": "End-semester viva-voce (external examiner)",
+        "weightagePct": 50,
+        "marks": 150
+      },
+      {
+        "component": "Day-to-day records & research report (external examiner)",
+        "weightagePct": 20,
+        "marks": 60
+      }
+    ],
+    "references": [],
+    "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+    "pdfPageStart": 43,
+    "pdfPageEnd": 47,
+    "status": "complete",
+    "needsManualReview": false,
+    "reviewFlags": []
+  }
+]

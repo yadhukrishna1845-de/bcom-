@@ -1,0 +1,327 @@
+{
+  "id": "uoc-2026-27__COM2CJ101",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2CJ101",
+  "normalizedCourseCode": "COM2CJ101",
+  "printedCourseCode": "COM2CJ101",
+  "officialCourseTitle": "FINANCIAL ACCOUNTING",
+  "catalogTitle": "Financial Accounting",
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": null,
+  "semester": 2,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding about various concepts, principles and",
+  "courseSummary": "This course provides an introduction to the principles and concepts of financial accounting. Students will learn how to prepare branch accounts, and statement of non-profit organisation and joint stock companies.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Build a strong foundation on theories, principles, practices   Assignment and regulatory framework of accounting",
+      "cognitiveLevel": "U C Examinations / Quiz/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Prepare and analyze financial An P Examinations/ statements, including the   Mini Project / income statement and balance Practical Exercises sheet",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Effectively communicate and present accounting data,   Presentation / Group issues, plans and decisions   Work Case analysis",
+      "cognitiveLevel": "Ap P Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Demonstrate analytical and critical thinking required for   Assignments/projects the preparation of final accounts and business decision-making",
+      "cognitiveLevel": "Ap P Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Preparation of Financial Statements of Sole Proprietorship",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction to Accounting: Accounting Principles, Concepts and Conventions 2 2 Income Statement of Sole Proprietorship: Items appearing in Profit and Loss Account-Calculation of Net Profit or Net Loss",
+          "hours": 2,
+          "topics": [
+            "Introduction to Accounting: Accounting Principles",
+            "Concepts and",
+            "Conventions",
+            "2 2",
+            "Income Statement of Sole Proprietorship: Items appearing in Profit and",
+            "Loss Account",
+            "Calculation of Net Profit or Net Loss"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Balance sheet: Format of Balance Sheet of a sole proprietorship 3",
+          "hours": null,
+          "topics": [
+            "Balance sheet: Format of Balance Sheet of a sole proprietorship 3"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Treatment of adjustments: Closing stock-Outstanding expenses and prepaid 4 expenses-Accrued income and income received in advance-Depreciation- Bad debts and provision for doubtful debts-Interest on capital and drawings",
+          "hours": null,
+          "topics": [
+            "Treatment of adjustments: Closing stock",
+            "Outstanding expenses and prepaid 4",
+            "expenses",
+            "Accrued income and income received in advance",
+            "Depreciation",
+            "Bad debts and provision for doubtful debts",
+            "Interest on capital and",
+            "drawings"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Introduction to the Single entry system",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Single Entry System of Accounting: Definition – Objectives - Advantages- 3 Limitations",
+          "hours": null,
+          "topics": [
+            "Single Entry System of Accounting: Definition",
+            "Objectives",
+            "Advantages",
+            "Limitations"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Distinction between Double entry and Single entry- Types of Single entry 2",
+          "hours": null,
+          "topics": [
+            "Distinction between Double entry and Single entry",
+            "Types of Single entry 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Determination of Profit or Loss under single entry- Statement of Affairs/ 4 Capital comparison method (with Practical Problems)",
+          "hours": null,
+          "topics": [
+            "Determination of Profit or Loss under single entry",
+            "Statement of Affairs/ 4",
+            "Capital comparison method (with Practical Problems)"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Distinction between Balance Sheet and Statement of Affairs- Distinction between Profit and loss account and Statement of Profit and Loss- Conversion method",
+          "hours": 2,
+          "topics": [
+            "Distinction between Balance Sheet and Statement of Affairs",
+            "Distinction",
+            "between Profit and loss account and Statement of Profit and Loss",
+            "Conversion method"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Preparation of Financial statements of Not for Profit Organisation",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Meaning and characteristics of Not-for-Profit Organisations; accounting records maintained by NPOs.",
+          "hours": 2,
+          "topics": [
+            "Meaning and characteristics of Not",
+            "for",
+            "Profit Organisations",
+            "accounting records",
+            "maintained by NPOs."
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Preparation of Receipts and Payments account 3",
+          "hours": null,
+          "topics": [
+            "Preparation of Receipts and Payments account 3"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Preparation of Income and Expenditure account 3",
+          "hours": null,
+          "topics": [
+            "Preparation of Income and Expenditure account 3"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Preparation of Balance Sheet; Ttreatment of subscriptions, donations, special funds, and capital receipts.",
+          "hours": 4,
+          "topics": [
+            "Preparation of Balance Sheet",
+            "Ttreatment of subscriptions",
+            "donations",
+            "special funds",
+            "and capital receipts."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Accounting for Shares",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Accounting for Shares - Types of Shares-Journal Entries for Issue of Shares for cash",
+          "hours": 3,
+          "topics": [
+            "Accounting for Shares",
+            "Types of Shares",
+            "Journal Entries for Issue of",
+            "Shares for cash"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Issue of Shares at Par, Premium and Discount 3",
+          "hours": null,
+          "topics": [
+            "Issue of Shares at Par",
+            "Premium and Discount 3"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Calls in Arrears and Calls in Advance 3",
+          "hours": null,
+          "topics": [
+            "Calls in Arrears and Calls in Advance 3"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Forfeiture and reissue of Shares 2 V Practicum: It is recommended to conduct the following practical exercises 30",
+          "hours": null,
+          "topics": [
+            "Forfeiture and reissue of Shares 2",
+            "V Practicum: It is recommended to conduct the following practical exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Recommended to implement the following: Assign problem solving exercises that require students to apply accounting principles to analyse transactions and prepare financial statements",
+          "hours": null,
+          "topics": [
+            "Recommended to implement the following:",
+            "Assign problem solving exercises that require students to apply accounting",
+            "principles to analyse transactions and prepare financial statements"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Utilize accounting software to facilitate learning and provide students with practical experience using industry-standard tools",
+          "hours": null,
+          "topics": [
+            "Utilize accounting software to facilitate learning and provide students with",
+            "practical experience using industry",
+            "standard tools"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Arrange visits to business or accounting firms to discuss how financial accounting principles are applied in real business settings and prepare a report about it.",
+          "hours": null,
+          "topics": [
+            "Arrange visits to business or accounting firms to discuss how financial",
+            "accounting principles are applied in real business settings and prepare a",
+            "report about it."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Conduct at least two Case Studies relating to the Course Example: The students may be directed to analyse recent news scandals related to financial reporting and ask them to prepare a report about it.",
+          "hours": null,
+          "topics": [
+            "Conduct at least two Case Studies relating to the Course",
+            "Example: The students may be directed to analyse recent news scandals",
+            "related to financial reporting and ask them to prepare a report about it."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Course Project Example:",
+          "hours": null,
+          "topics": [
+            "Course Project",
+            "Example:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Collect data from any nearby non-profit organisation including clubs and prepare a receipt and payment account.",
+          "hours": null,
+          "topics": [
+            "Collect data from any nearby non",
+            "profit organisation including clubs",
+            "and prepare a receipt and payment account."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Collect and examine the balance sheets of business organisation to learn how these are prepared.",
+          "hours": null,
+          "topics": [
+            "Collect and examine the balance sheets of business organisation to learn",
+            "how these are prepared."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "M.C. Shukla, T.S.Grewal& S.C .Gupta, Advanced Accounting, Sulthan Chand & Sons, New Delhi.",
+    "Reddy,T.S&Murthy ,Financial Accounting, Margham Publications.",
+    "Gupta,R.L&Gupta,V.K, Advanced Accounting, Sulthan Chand & Sons, New Delhi",
+    "Arulanandam& Raman, Advanced Accounting, Himalaya Publishing House ,Mumbai",
+    "Jain S.P Narang K.L, Financial Accounting, Kalyani Publishers.",
+    "Parthasarathy,S.&Jaffarulla, A Financial Accounting, Kalyani Publishers, New Delhi 7.https://resource.cdn.icai.org/75516asb61093-a.pdf"
+  ],
+  "rawTextExcerpt": "Course Code COM2CJ101\nCourse title FINANCIAL ACCOUNTING\nType of Course Major\nSemester II\nAcademic | 100-199\nLevel\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites A basic understanding about various concepts, principles and\nconventions about financial accounting\nCourse | This course provides an introduction to the principles and concepts of\nSummary | financial accounting. Students will learn how to prepare branch\naccounts, and statement of non-profit organisation and joint stock\ncompanies.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Build a strong foundation on | U C Examinations / Quiz/\ntheories, principles, practices | Assignment\nand regulatory framework of\naccounting\nCO2 Prepare and analyze financial An P Examinations/\nstatements, including the | Mini Project /\nincome statement and balance\nPractical Exercises\nsheet\nCO3 Effectively communicate and | Ap P Examination\npresent accounting data, | Presentation / Group\nissues, plans and decisions | Work\nCase analysis\nCO4 Demonstrate analytical and | Ap P Examination\ncritical thinking required for | Assignments/projects\nthe preparation of final\naccounts and business\ndecision-making\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Preparation of Financial Statements of Sole Proprietorship 11 15\n1 Introduction to Accounting: Accounting Principles, Concepts and | 2\nConventions\n2 | 2\nIncome Statement of Sole Proprietorship: Items appearing in Profit and\nLoss Account-Calculation of Net Profit or Net Loss\n3 Balance sheet: Format of Balance Sheet of a sole proprietorship 3\n4 Treatment of adjustments: Closing stock-Outstanding expenses and prepaid 4\nexpenses-Accrued income and income received in advance-Depreciation-\nBad debts and provision for doubtful debts-Interest on capital and\ndrawings\nII Introduction to the Single entry system 11 15\n5 Single Entry System of Accounting: Definition – Objectives - Advantages- 3\nLimitations\n6 Distinction between Double entry and Single entry- Types of Single entry 2\n7 Determination of Profit or Loss under single entry- Statement of Affairs/ 4\nCapital comparison method (with Practical Problems)\n8 Distinction between Balance Sheet and Statement of Affairs- Distinction | 2\nbetween Profit and loss account and Statement of Profit and Loss-\nConversion method\nIII Preparation of Financial statements of Not for Profit Organisation 12 20\n9 Meaning and characteristics of Not-for-Profit Organisations; accounting records | 2\nmaintained by NPOs.\n10 Preparation of Receipts and Payments account 3\n11 Preparation of Income and Expenditure account 3\n12 Preparation of Balance Sheet; Ttreatment of subscriptions, donations, | 4\nspecial funds, and capital receipts.\nIV Accounting for Shares 11 20\n13 Accounting for Shares - Types of Shares-Journal Entries for Issue of | 3\nShares for cash\n14 Issue of Shares at Par, Premium and Discount 3\n15 Calls in Arrears and Calls in Advance 3\n16 Forfeiture and reissue of Shares 2\nV Practicum: It is recommended to conduct the following practical exercises 30\n1 Recommended to implement the following:\nAssign problem solving exercises that require students to apply accounting\nprinciples to analyse transactions and prepare financial statements\n2 Utilize accounting software to facilitate learning and provide students with\npractical experience using industry-standard tools\n3 Arrange visits to business or accounting firms to discuss how financial\naccounting principles are applied in real business settings and prepare a\nreport about it.\n3 Conduct at least two Case Studies relating to the Course\nExample: The students may be directed to analyse recent news scandals\nrelated to financial reporting and ask them to prepare a report about it.\n4 Course Project\nExample:\n1. Collect data from any nearby non-profit organisation including clubs\nand prepare a receipt and payment account.\n2. Collect and examine the balance sheets of business organisation to learn\nhow these are prepared.\nReferences\n1. M.C. Shukla, T.S.Grewal& S.C .Gupta, Advanced Accounting, Sulthan Chand & Sons, New Delhi.\n2. Reddy,T.S&Murthy ,Financial Accounting, Margham Publications.\n3. Gupta,R.L&Gupta,V.K, Advanced Accounting, Sulthan Chand & Sons, New Delhi\n4. Arulanandam& Raman, Advanced Accounting, Himalaya Publishing House ,Mumbai\n5. Jain S.P Narang K.L, Financial Accounting, Kalyani Publishers.\n6. Parthasarathy,S.&Jaffarulla, A Financial Accounting, Kalyani Publishers, New Delhi\n7.https://resource.cdn.icai.org/75516asb61093-a.pdf",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 57,
+  "pdfPageEnd": 60,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

@@ -30,6 +30,22 @@ export function createAuthMiddleware(authService) {
         if (user) req.user = user;
       }
       return next();
+    },
+
+    requireRole(...allowedRoles) {
+      const allowed = new Set(allowedRoles.map((r) => String(r).toLowerCase()));
+      return (req, res, next) => {
+        if (!req.user) {
+          return res.status(401).json(formatError("UNAUTHORIZED", "Authentication required. Please log in."));
+        }
+        const role = String(req.user.role || "student").toLowerCase();
+        if (!allowed.has(role)) {
+          return res
+            .status(403)
+            .json(formatError("FORBIDDEN", `Access restricted to: ${[...allowed].join(", ")}.`));
+        }
+        return next();
+      };
     }
   };
 }

@@ -4,211 +4,321 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM6EJ301(1)",
-  "normalizedCourseCode": "COM6EJ301(1)",
-  "printedCourseCode": "COM6EJ301 (1)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM6EJ301",
+  "printedCourseCode": "COM6EJ301(1)",
   "officialCourseTitle": "FINANCIAL DERIVATIVES",
-  "titleComparison": {
-    "syllabusHeaderTitle": "FINANCIAL DERIVATIVES",
-    "structureCatalogTitle": "Financial Derivatives",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Financial Derivatives",
   "courseCategory": "MAJOR_ELECTIVE",
-  "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major (Elective)",
-  "specializationOrGroup": "FINANCE",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "undefined: FINANCE",
   "semester": 6,
-  "printedSemester": "6",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
-    "moduleHoursSum": 48,
-    "openEndedHours": 12
-  },
-  "prerequisites": "Understanding of fundamental financial concepts, such as time value of money, risk and return, and financial markets.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Understanding of fundamental financial concepts, such as time value of",
   "courseSummary": "This course provides a comprehensive exploration of financial derivatives, focusing on the theory, pricing, and applications of derivative instruments in financial markets.",
-  "courseOutcomes": [
-    {
-      "coCode": "CO1",
-      "statement": "of the concepts and practices of financial derivatives",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examination Assignment"
-    },
-    {
-      "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "C",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Assignment Exam"
-    },
-    {
-      "coCode": "CO3",
-      "statement": "present scenario",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Exam"
-    },
-    {
-      "coCode": "CO4",
-      "statement": "of different types of derivatives",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Exam"
-    }
-  ],
+  "courseOutcomes": [],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "INTRODUCTION TO DERIVATIVES 1 Derivatives - Meaning – Definition - Features – History of derivatives in India 2 Participants in derivatives market, Underlying asset 3 Types of derivatives, Commodity and financial derivatives 4 Forwards –Futures – Options – Swaps 5 Economic functions of derivative contracts 6 Regulatory frame work of derivatives in India",
+      "title": "INTRODUCTION TO DERIVATIVES",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Derivatives - Meaning – Definition - Features – History of derivatives in India",
+          "hours": 1,
+          "topics": [
+            "Derivatives",
+            "Meaning",
+            "Definition",
+            "Features",
+            "History of derivatives",
+            "in India"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Participants in derivatives market, Underlying asset 2",
+          "hours": null,
+          "topics": [
+            "Participants in derivatives market",
+            "Underlying asset 2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Types of derivatives, Commodity and financial derivatives 2",
+          "hours": null,
+          "topics": [
+            "Types of derivatives",
+            "Commodity and financial derivatives 2"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Forwards –Futures – Options – Swaps 3",
+          "hours": null,
+          "topics": [
+            "Forwards",
+            "Futures",
+            "Options",
+            "Swaps 3"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Economic functions of derivative contracts 2",
+          "hours": null,
+          "topics": [
+            "Economic functions of derivative contracts 2"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Regulatory frame work of derivatives in India 2",
+          "hours": null,
+          "topics": [
+            "Regulatory frame work of derivatives in India 2"
+          ]
+        }
+      ]
     },
     {
-      "moduleNo": "III",
-      "title": "FORWARDS AND FUTURES Forward Contracts : Features – Advantages and Limitations of 7 forwards Futures –Meaning and definition – Features, terminology – Difference 8 between forwards and Futures 9 Margin and Types of Margins – M2M Types of Future Contracts - Stock futures – Index Futures : Trading of 10 derivative contracts through stock exchanges India 11 Currency Futures – Interest Rate Futures 12 Commodity Futures - Commodity derivative exchanges in India Pricing of Futures Contracts - Positions in Futures - Futures Trading 13 Strategies- Futures pay-offs",
+      "moduleNo": "II",
+      "title": "FORWARDS AND FUTURES",
       "hours": 16,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Forward Contracts : Features – Advantages and Limitations of 1 forwards Futures –Meaning and definition – Features, terminology – Difference 1 between forwards and Futures",
+          "hours": null,
+          "topics": [
+            "Forward Contracts : Features",
+            "Advantages and Limitations of 1",
+            "forwards",
+            "Futures",
+            "Meaning and definition",
+            "Features",
+            "terminology",
+            "Difference 1",
+            "between forwards and Futures"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Margin and Types of Margins – M2M 2 Types of Future Contracts - Stock futures – Index Futures : Trading of 4 derivative contracts through stock exchanges India",
+          "hours": null,
+          "topics": [
+            "Margin and Types of Margins",
+            "M2M 2",
+            "Types of Future Contracts",
+            "Stock futures",
+            "Index Futures : Trading of 4",
+            "derivative contracts through stock exchanges India"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Currency Futures – Interest Rate Futures 2",
+          "hours": null,
+          "topics": [
+            "Currency Futures",
+            "Interest Rate Futures 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Commodity Futures - Commodity derivative exchanges in India 2 Pricing of Futures Contracts - Positions in Futures - Futures Trading 4 Strategies- Futures pay-offs",
+          "hours": null,
+          "topics": [
+            "Commodity Futures",
+            "Commodity derivative exchanges in India 2",
+            "Pricing of Futures Contracts",
+            "Positions in Futures",
+            "Futures Trading 4",
+            "Strategies",
+            "Futures pay",
+            "offs"
+          ]
+        }
+      ]
     },
     {
-      "moduleNo": "IV",
-      "title": "OPTIONS 14 Options-Meaning–Definition–Need– Parties - Option terminologies Types of Options - Call and Put options, European and American 15 options Option Premium- Value of Option – Intrinsic Value and Time Value of 16 option. Put Call Parity – Moneyness of Option-ITM, ATM, OTM options – 17 Option Chain Positions in option contract - Option payoff - Concept of Option 18 Greeks 19 Option Trading Strategies",
+      "moduleNo": "III",
+      "title": "OPTIONS",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Options-Meaning–Definition–Need– Parties - Option terminologies 2 Types of Options - Call and Put options, European and American 2 options Option Premium- Value of Option – Intrinsic Value and Time Value of 2 option. Put Call Parity – Moneyness of Option-ITM, ATM, OTM options – 2 Option Chain Positions in option contract - Option payoff - Concept of Option 2 Greeks",
+          "hours": null,
+          "topics": [
+            "Options",
+            "Meaning",
+            "Definition",
+            "Need",
+            "Parties",
+            "Option terminologies 2",
+            "Types of Options",
+            "Call and Put options",
+            "European and American 2",
+            "options",
+            "Option Premium",
+            "Value of Option",
+            "Intrinsic Value and Time Value of 2",
+            "option."
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Option Trading Strategies 2",
+          "hours": null,
+          "topics": [
+            "Option Trading Strategies 2"
+          ]
+        }
+      ]
     },
     {
-      "moduleNo": "V",
-      "title": "SWAPS SWAPS-Meaning – Definition – Features of swaps - SWAP 20 terminology - Difference between Futures and Swaps 21 Applications of Swaps – Types of swaps - Interest rate swaps 22 Currency swaps – Credit swaps 23 Commodity swap - Equity swap",
+      "moduleNo": "IV",
+      "title": "SWAPS",
       "hours": 8,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "SWAPS-Meaning – Definition – Features of swaps - SWAP 2 terminology - Difference between Futures and Swaps",
+          "hours": null,
+          "topics": [
+            "SWAPS",
+            "Meaning",
+            "Definition",
+            "Features of swaps",
+            "SWAP 2",
+            "terminology",
+            "Difference between Futures and Swaps"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Applications of Swaps – Types of swaps - Interest rate swaps 2",
+          "hours": null,
+          "topics": [
+            "Applications of Swaps",
+            "Types of swaps",
+            "Interest rate swaps 2"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Currency swaps – Credit swaps 2",
+          "hours": null,
+          "topics": [
+            "Currency swaps",
+            "Credit swaps 2"
+          ]
+        },
+        {
+          "unitNo": "23",
+          "content": "Commodity swap - Equity swap 2",
+          "hours": null,
+          "topics": [
+            "Commodity swap",
+            "Equity swap 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "OPEN-ENDED MODULE",
+      "title": "OPEN-ENDED MODULE 12",
       "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "This module is designed to allow students to learn advanced applications and emerging trends in financial derivatives. Suggested topics: 1. Study of Global Derivative Markets and Compare with Indian Derivative Market 2. Analyze the trading mechanism of futures and options mechanism of BSE and NSE 3. Identify the present derivative contracts available in Indian commodity and stock exchanges. 4. Case studies on how companies uses derivatives for risk management 5. Practical sessions on Futures and Options Trading strategies using Mock Trading Platforms"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "This module is designed to allow students to learn advanced applications and emerging trends in financial derivatives. 2 Suggested topics:",
+          "hours": null,
+          "topics": [
+            "This module is designed to allow students to learn advanced",
+            "applications and emerging trends in financial derivatives. 2",
+            "Suggested topics:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Study of Global Derivative Markets and Compare with Indian Derivative Market",
+          "hours": null,
+          "topics": [
+            "Study of Global Derivative Markets and Compare with Indian",
+            "Derivative Market"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Analyze the trading mechanism of futures and options mechanism of BSE and NSE",
+          "hours": null,
+          "topics": [
+            "Analyze the trading mechanism of futures and options",
+            "mechanism of BSE and NSE"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Identify the present derivative contracts available in Indian commodity and stock exchanges.",
+          "hours": null,
+          "topics": [
+            "Identify the present derivative contracts available in Indian",
+            "commodity and stock exchanges."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Case studies on how companies uses derivatives for risk management",
+          "hours": null,
+          "topics": [
+            "Case studies on how companies uses derivatives for risk",
+            "management"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Practical sessions on Futures and Options Trading strategies using Mock Trading Platforms",
+          "hours": null,
+          "topics": [
+            "Practical sessions on Futures and Options Trading strategies",
+            "using Mock Trading Platforms"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "OPEN-ENDED MODULE",
-      "hours": 12,
-      "content": "This module is designed to allow students to learn advanced applications and emerging trends in financial derivatives. Suggested topics: 1. Study of Global Derivative Markets and Compare with Indian Derivative Market 2. Analyze the trading mechanism of futures and options mechanism of BSE and NSE 3. Identify the present derivative contracts available in Indian commodity and stock exchanges. 4. Case studies on how companies uses derivatives for risk management 5. Practical sessions on Futures and Options Trading strategies using Mock Trading Platforms"
-    },
-    "practicumMentions": [],
-    "activities": [
-      "Module V (Open-Ended): This module is designed to allow students to learn advanced applications and emerging trends in financial derivatives. Suggested topics: 1. Study of Global Derivative Markets and Compare with Indian Derivative Market 2. Analyze the trading mechanism of futures and options mechanism of BSE and NSE 3. Identify the present derivative contracts available in Indian commodity and stock exchanges. 4. Case studies on how companies uses derivatives for risk management 5. Practical sessions on Futures and Options Trading strategies using Mock Trading Platforms"
-    ],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "INTRODUCTION TO DERIVATIVES 1 Derivatives - Meaning – Definition - Features – History of derivatives in India 2 Participants in derivatives market, Underlying asset 3 Types of derivatives, Commodity and financial derivatives 4 Forwards –Futures – Options – Swaps 5 Economic functions of derivative contracts 6 Regulatory frame work of derivatives in India",
-        "marks": 15
-      },
-      {
-        "moduleNo": "III",
-        "title": "FORWARDS AND FUTURES Forward Contracts : Features – Advantages and Limitations of 7 forwards Futures –Meaning and definition – Features, terminology – Difference 8 between forwards and Futures 9 Margin and Types of Margins – M2M Types of Future Contracts - Stock futures – Index Futures : Trading of 10 derivative contracts through stock exchanges India 11 Currency Futures – Interest Rate Futures 12 Commodity Futures - Commodity derivative exchanges in India Pricing of Futures Contracts - Positions in Futures - Futures Trading 13 Strategies- Futures pay-offs",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "OPTIONS 14 Options-Meaning–Definition–Need– Parties - Option terminologies Types of Options - Call and Put options, European and American 15 options Option Premium- Value of Option – Intrinsic Value and Time Value of 16 option. Put Call Parity – Moneyness of Option-ITM, ATM, OTM options – 17 Option Chain Positions in option contract - Option payoff - Concept of Option 18 Greeks 19 Option Trading Strategies",
-        "marks": 20
-      },
-      {
-        "moduleNo": "V",
-        "title": "SWAPS SWAPS-Meaning – Definition – Features of swaps - SWAP 20 terminology - Difference between Futures and Swaps 21 Applications of Swaps – Types of swaps - Interest rate swaps 22 Currency swaps – Credit swaps 23 Commodity swap - Equity swap",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examination Assignment",
-      "Assignment Exam",
-      "Project Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Hull, J. C, & Basu, S. (2017). Options, Futures, and Other Derivatives (9th Edition ). Pearson India Education Services Pvt. Ltd.",
-      "2. Gupta, S. L. (2017). Financial Derivatives - Theory Concepts and Problems (Second Edition). PHI Learning Private Limited",
-      "3. Kumar, S. S. S. (2015). Financial Derivatives. PHI Learning Private Limited.",
-      "4. Srivastava, R. (2014). Derivatives and Risk Management. Oxford University Press.",
-      "5. DonM.,DerivativesandRiskManagementBasics,CengageLearning,NewDelhi",
-      "6. Kevin,S. Security Analysis and Portfolio Management,, PHI Learning Pvt. Ltd",
-      "7. D.C.Patwari & A.Bhargava,OptionsandFutures,AnIndianPerspective,JAICO Publishing"
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 125,
-    "pdfPageEnd": 127,
-    "printedPageStart": 123,
-    "printedPageEnd": 125
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Hull, J. C, & Basu, S. (2017). Options, Futures, and Other Derivatives (9th Edition ). Pearson India Education Services Pvt. Ltd.",
+    "Gupta, S. L. (2017). Financial Derivatives - Theory Concepts and Problems (Second Edition). PHI Learning Private Limited",
+    "Kumar, S. S. S. (2015). Financial Derivatives. PHI Learning Private Limited.",
+    "Srivastava, R. (2014). Derivatives and Risk Management. Oxford University Press.",
+    "DonM.,DerivativesandRiskManagementBasics,CengageLearning,NewDelhi",
+    "Kevin,S. Security Analysis and Portfolio Management,, PHI Learning Pvt. Ltd",
+    "D.C.Patwari & A.Bhargava,OptionsandFutures,AnIndianPerspective,JAICO Publishing"
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ301 (1)\nCourse Title FINANCIAL DERIVATIVES\nType of Course Major (Elective)\nSemester 6\nAcademic Level 300-399\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites Understanding of fundamental financial concepts, such as time value of\nmoney, risk and return, and financial markets.\nCourse | This course provides a comprehensive exploration of financial\nSummary | derivatives, focusing on the theory, pricing, and applications of\nderivative instruments in financial markets.\nCourse Outcomes (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nGenerate an understanding\nCO | of the concepts and | Examination\nU C\n1 | practices of financial | Assignment\nderivatives\nCO | Create a positive attitude | Assignment\nC P\n2 | towards derivative trading. | Exam\nAppreciate the relevance of | Project\nCO\nderivative trading in the | Ap P | Exam\npresent scenario\nAnalytical and critical\nCO | evaluation on the practices | Project\nE P\n4 | of different types of | Exam\nderivatives\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni Content Hr Marks\ne | t | s | 70\nI INTRODUCTION TO DERIVATIVES 12 15\n1 Derivatives - Meaning – Definition - Features – History of derivatives | 1\nin India\n2 Participants in derivatives market, Underlying asset 2\n3 Types of derivatives, Commodity and financial derivatives 2\n4 Forwards –Futures – Options – Swaps 3\n5 Economic functions of derivative contracts 2\n6 Regulatory frame work of derivatives in India 2\nFORWARDS AND FUTURES 16 20\nForward Contracts : Features – Advantages and Limitations of | 1\nforwards\nFutures –Meaning and definition – Features, terminology – Difference | 1\nbetween forwards and Futures\n9 Margin and Types of Margins – M2M 2\nII\nTypes of Future Contracts - Stock futures – Index Futures : Trading of | 4\nderivative contracts through stock exchanges India\n11 Currency Futures – Interest Rate Futures 2\n12 Commodity Futures - Commodity derivative exchanges in India 2\nPricing of Futures Contracts - Positions in Futures - Futures Trading | 4\nStrategies- Futures pay-offs\nOPTIONS 12 20\n14 Options-Meaning–Definition–Need– Parties - Option terminologies 2\nTypes of Options - Call and Put options, European and American | 2\noptions\nOption Premium- Value of Option – Intrinsic Value and Time Value of | 2\nIII | option.\nPut Call Parity – Moneyness of Option-ITM, ATM, OTM options – | 2\nOption Chain\nPositions in option contract - Option payoff - Concept of Option | 2\nGreeks\n19 Option Trading Strategies 2\nSWAPS 8 15\nSWAPS-Meaning – Definition – Features of swaps - SWAP | 2\nterminology - Difference between Futures and Swaps\nIV\n21 Applications of Swaps – Types of swaps - Interest rate swaps 2\n22 Currency swaps – Credit swaps 2\n23 Commodity swap - Equity swap 2\nV OPEN-ENDED MODULE 12\nThis module is designed to allow students to learn advanced\napplications and emerging trends in financial derivatives. | 2\nSuggested topics:\n1. Study of Global Derivative Markets and Compare with Indian\nDerivative Market\n2. Analyze the trading mechanism of futures and options\nmechanism of BSE and NSE\n3. Identify the present derivative contracts available in Indian\ncommodity and stock exchanges.\n4. Case studies on how companies uses derivatives for risk\nmanagement\n5. Practical sessions on Futures and Options Trading strategies\nusing Mock Trading Platforms\nReferences:\n1. Hull, J. C, & Basu, S. (2017). Options, Futures, and Other Derivatives (9th Edition\n). Pearson India Education Services Pvt. Ltd.\n2. Gupta, S. L. (2017). Financial Derivatives - Theory Concepts and Problems\n(Second Edition). PHI Learning Private Limited\n3. Kumar, S. S. S. (2015). Financial Derivatives. PHI Learning Private Limited.\n4. Srivastava, R. (2014). Derivatives and Risk Management. Oxford University\nPress.\n5. DonM.,DerivativesandRiskManagementBasics,CengageLearning,NewDelhi\n6. Kevin,S. Security Analysis and Portfolio Management,, PHI Learning Pvt. Ltd\n7. D.C.Patwari & A.Bhargava,OptionsandFutures,AnIndianPerspective,JAICO\nPublishing",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 125,
+  "pdfPageEnd": 127,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
 }

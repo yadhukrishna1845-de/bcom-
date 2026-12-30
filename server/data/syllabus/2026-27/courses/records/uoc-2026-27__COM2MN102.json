@@ -1,0 +1,399 @@
+{
+  "id": "uoc-2026-27__COM2MN102",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2MN102",
+  "normalizedCourseCode": "COM2MN102",
+  "printedCourseCode": "COM2MN102",
+  "officialCourseTitle": "LEADERSHIP AND TEAM BUILDING",
+  "catalogTitle": "Leadership and Team Building",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "A2: ENTREPRENEURIAL LEADERSHIP",
+  "semester": 2,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Having basic knowledge of various concepts of Human Resource",
+  "courseSummary": "This course explores deeper into leadership theory and practice successful leadership models. Simultaneously, students will learn to build teamwork skills as well. Teamwork depends on different, complementary points of view to seize hidden opportunities, overcome difficult obstacles, and achieve challenging objectives to reach a common goal. Although this course focuses on leaders, it provides anyone with more effective skills to succeed in corporate life.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Understand leadership theories, styles, and approaches.   created exams / Quiz",
+      "cognitiveLevel": "U C Instructor-",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Apply team building skills through group collaboration.   Assignment / Exam Observation of Practical Skills",
+      "cognitiveLevel": "Ap P Practical",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Apply leadership theories to real-world scenarios and case studies. Exam Presentation / Group Tutorial Work",
+      "cognitiveLevel": "Ap P Seminar",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "An overview of Leadership",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Leadership Basics-Definition and importance of leadership-Key 2 features of effective leadership",
+          "hours": null,
+          "topics": [
+            "Leadership Basics",
+            "Definition and importance of leadership",
+            "Key 2",
+            "features of effective leadership"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Leadership Theories-Transactional, Transformational, Contingency, 4 Situational, Great Man, Trait, Behaviorist theories",
+          "hours": null,
+          "topics": [
+            "Leadership Theories",
+            "Transactional",
+            "Transformational",
+            "Contingency",
+            "Situational",
+            "Great Man",
+            "Trait",
+            "Behaviorist theories"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Styles of leadership- Democratic, Autocratic, Laissez-faire, 4 Transformational, Transactional leadership",
+          "hours": null,
+          "topics": [
+            "Styles of leadership",
+            "Democratic",
+            "Autocratic",
+            "Laissez",
+            "faire",
+            "Transformational",
+            "Transactional leadership"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Importance of self-awareness in leadership 2",
+          "hours": null,
+          "topics": [
+            "Importance of self",
+            "awareness in leadership 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Team Building",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Concept of team-Types of Team: Manager-led Teams, Self-managing 2 Teams, Cross-functional Teams, Virtual Teams",
+          "hours": null,
+          "topics": [
+            "Concept of team",
+            "Types of Team: Manager",
+            "led Teams",
+            "Self",
+            "managing 2",
+            "Teams",
+            "Cross",
+            "functional Teams",
+            "Virtual Teams"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Characteristics of effective teams in business-Barriers to teamwork 2 and how to overcome them",
+          "hours": null,
+          "topics": [
+            "Characteristics of effective teams in business",
+            "Barriers to teamwork 2",
+            "and how to overcome them"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Concept of team building-Guiding principles-Steps to building an 2 effective team",
+          "hours": null,
+          "topics": [
+            "Concept of team building",
+            "Guiding principles",
+            "Steps to building an 2",
+            "effective team"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Types of team-building activities-Core components of teamwork— 2 Teamwork skills",
+          "hours": null,
+          "topics": [
+            "Types of team",
+            "building activities",
+            "Core components of teamwork",
+            "Teamwork skills"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Group dynamics and team work- Group cohesiveness 2",
+          "hours": null,
+          "topics": [
+            "Group dynamics and team work",
+            "Group cohesiveness 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Motivation and Goal Setting",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Theories of motivation (Maslow's Hierarchy of Needs, Herzberg's 2 Two-Factor Theory, Self-Determination Theory)",
+          "hours": null,
+          "topics": [
+            "Theories of motivation (Maslow's Hierarchy of Needs",
+            "Herzberg's 2",
+            "Two",
+            "Factor Theory",
+            "Self",
+            "Determination Theory)"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Factors influencing motivation (biological, psychological, social)- 2 The role of motivation in personal and professional life",
+          "hours": null,
+          "topics": [
+            "Factors influencing motivation (biological",
+            "psychological",
+            "social)",
+            "The role of motivation in personal and professional life"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Motivating teams and individuals in a workplace setting 2",
+          "hours": null,
+          "topics": [
+            "Motivating teams and individuals in a workplace setting 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Introduction to Goal Setting-Importance of goal setting Benefits of setting clear and achievable goals",
+          "hours": 2,
+          "topics": [
+            "Introduction to Goal Setting",
+            "Importance of goal setting",
+            "Benefits of setting clear and achievable goals"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Goal Setting Techniques-SMART criteria for goal setting (Specific, 2 Measurable, Achievable, Relevant, Time-bound)",
+          "hours": null,
+          "topics": [
+            "Goal Setting Techniques",
+            "SMART criteria for goal setting (Specific",
+            "Measurable",
+            "Achievable",
+            "Relevant",
+            "Time",
+            "bound)"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Strategies for overcoming obstacles and setbacks 2",
+          "hours": null,
+          "topics": [
+            "Strategies for overcoming obstacles and setbacks 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Communication and Conflicts Resolution",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "16",
+          "content": "Communication skills in leadership-Effective communication strategies",
+          "hours": null,
+          "topics": [
+            "Communication skills in leadership",
+            "Effective communication",
+            "strategies"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Techniques for active listening and feedback 1",
+          "hours": null,
+          "topics": [
+            "Techniques for active listening and feedback 1"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Concept of conflict resolution-Techniques for managing conflicts constructively",
+          "hours": null,
+          "topics": [
+            "Concept of conflict resolution",
+            "Techniques for managing conflicts",
+            "constructively"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Ethical leadership principles 2",
+          "hours": null,
+          "topics": [
+            "Ethical leadership principles 2"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Digital leadership skills 2",
+          "hours": null,
+          "topics": [
+            "Digital leadership skills 2"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Emerging trends in leadership and team building process 2 Practicum: It is recommended to conduct the following practical exercises",
+          "hours": null,
+          "topics": [
+            "Emerging trends in leadership and team building process 2",
+            "Practicum: It is recommended to conduct the following practical",
+            "exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Seminar/Group discussions/debate 1.The role of recognition and rewards in team motivation 2.The impact of technology on leadership styles",
+          "hours": null,
+          "topics": [
+            "Seminar/Group discussions/debate",
+            "1.The role of recognition and rewards in team motivation",
+            "2.The impact of technology on leadership styles"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Role play/simulation training/ management game or any other hands-on training relating to leadership and team building process. 1.Create role-playing exercises that simulate workplace scenarios and assign different leadership roles and challenge students to respond to dynamic situations. 2.Conduct workshops focused on team-building exercises and activities.",
+          "hours": null,
+          "topics": [
+            "Role play/simulation training/ management game or any other",
+            "hands",
+            "on training relating to leadership and team building process.",
+            "1.Create role",
+            "playing exercises that simulate workplace scenarios",
+            "and assign different leadership roles and challenge students to",
+            "respond to dynamic situations.",
+            "2.Conduct workshops focused on team",
+            "building exercises and",
+            "activities."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Conduct at least two case studies: Design real or hypothetical leadership and team-building scenarios for analysis and encourage students to discuss and solve problems based on the cases.",
+          "hours": null,
+          "topics": [
+            "Conduct at least two case studies:",
+            "Design real or hypothetical leadership and team",
+            "building scenarios",
+            "for analysis and encourage students to discuss and solve problems",
+            "based on the cases."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Course Project",
+          "hours": null,
+          "topics": [
+            "Course Project"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Organize industrial visit to understand the corporate culture and HR practices.",
+          "hours": null,
+          "topics": [
+            "Organize industrial visit to understand the corporate culture and",
+            "HR practices."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Use self-assessment tools to help students understand their leadership styles and develop action plans based on assessment outcomes for personal leadership development.",
+          "hours": null,
+          "topics": [
+            "Use self",
+            "assessment tools to help students understand their",
+            "leadership styles and develop action plans based on assessment",
+            "outcomes for personal leadership development."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Outdoor team building activities: Plan team-building activities in an outdoor setting and explain the experiences to extract lessons applicable to teamwork and leadership.",
+          "hours": null,
+          "topics": [
+            "Outdoor team building activities:",
+            "Plan team",
+            "building activities in an outdoor setting and explain the",
+            "experiences to extract lessons applicable to teamwork and",
+            "leadership."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "The 17 Indisputable Laws of Teamwork: Embrace Them and Empower Your Team by John C Maxwell",
+    "The Five Dysfunctions of a Team: A Leadership Fable by Patrick Lencioni",
+    "Crucial Conversations: Tools for Talking When Stakes are High by Kerry Patterson, Joseph Grenny, et al",
+    "Talking to Strangers: What We Should Know about the People We Do Not Know by Malcolm Gladwell",
+    "Team of Teams: New Rules of Engagement for a Complex World by Stanley McChrystal, Tantum Collins, et al."
+  ],
+  "rawTextExcerpt": "Course Code COM2MN102\nCourse Title LEADERSHIP AND TEAM BUILDING\nType of Course Minor\nSemester II\nAcademic | 100 - 199\nLevel\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites Having basic knowledge of various concepts of Human Resource\nManagement and Entrepreneurship\nCourse | This course explores deeper into leadership theory and practice\nSummary | successful leadership models. Simultaneously, students will learn to\nbuild teamwork skills as well. Teamwork depends on different,\ncomplementary points of view to seize hidden opportunities, overcome\ndifficult obstacles, and achieve challenging objectives to reach a\ncommon goal. Although this course focuses on leaders, it provides\nanyone with more effective skills to succeed in corporate life.\nCourse Outcomes (CO):\nCO CO Statement Cognitive Knowledge Evaluation\nLevel* Category# Tools used\nCO1 Understand leadership theories, styles, | U C Instructor-\nand approaches. | created exams /\nQuiz\nCO2 Apply team building skills through | Ap P Practical\ngroup collaboration. | Assignment /\nExam\nObservation of\nPractical Skills\nCO3 Apply leadership theories to real-world | Ap P Seminar\nscenarios and case studies.\nExam\nPresentation /\nGroup Tutorial\nWork\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Content Hrs Marks\nAn overview of Leadership 12 15\n1 Leadership Basics-Definition and importance of leadership-Key 2\nfeatures of effective leadership\n2 Leadership Theories-Transactional, Transformational, Contingency, 4\nI\nSituational, Great Man, Trait, Behaviorist theories\n3 Styles of leadership- Democratic, Autocratic, Laissez-faire, 4\nTransformational, Transactional leadership\n4 Importance of self-awareness in leadership 2\nTeam Building 10 20\n5 Concept of team-Types of Team: Manager-led Teams, Self-managing 2\nTeams, Cross-functional Teams, Virtual Teams\n6 Characteristics of effective teams in business-Barriers to teamwork 2\nand how to overcome them\nII\n7 Concept of team building-Guiding principles-Steps to building an 2\neffective team\n8 Types of team-building activities-Core components of teamwork— 2\nTeamwork skills\n9 Group dynamics and team work- Group cohesiveness 2\nMotivation and Goal Setting 12 20\n10 Theories of motivation (Maslow's Hierarchy of Needs, Herzberg's 2\nIII\nTwo-Factor Theory, Self-Determination Theory)\n11 Factors influencing motivation (biological, psychological, social)- 2\nThe role of motivation in personal and professional life\n12 Motivating teams and individuals in a workplace setting 2\n13 Introduction to Goal Setting-Importance of goal setting | 2\nBenefits of setting clear and achievable goals\n14 Goal Setting Techniques-SMART criteria for goal setting (Specific, 2\nMeasurable, Achievable, Relevant, Time-bound)\n15 Strategies for overcoming obstacles and setbacks 2\nCommunication and Conflicts Resolution 11 15\n16 Communication skills in leadership-Effective communication\nstrategies\n17 Techniques for active listening and feedback 1\nIV\n18 Concept of conflict resolution-Techniques for managing conflicts\nconstructively\n19 Ethical leadership principles 2\n20 Digital leadership skills 2\n21 Emerging trends in leadership and team building process 2\nPracticum: It is recommended to conduct the following practical\nexercises\n1 Seminar/Group discussions/debate\n1.The role of recognition and rewards in team motivation\nV | 2.The impact of technology on leadership styles\n2 Role play/simulation training/ management game or any other\nhands-on training relating to leadership and team building process.\n1.Create role-playing exercises that simulate workplace scenarios\nand assign different leadership roles and challenge students to\nrespond to dynamic situations.\n2.Conduct workshops focused on team-building exercises and\nactivities.\n3 Conduct at least two case studies:\nDesign real or hypothetical leadership and team-building scenarios\nfor analysis and encourage students to discuss and solve problems\nbased on the cases.\n4 Course Project\n1. Organize industrial visit to understand the corporate culture and\nHR practices.\n2. Use self-assessment tools to help students understand their\nleadership styles and develop action plans based on assessment\noutcomes for personal leadership development.\n5 Outdoor team building activities:\nPlan team-building activities in an outdoor setting and explain the\nexperiences to extract lessons applicable to teamwork and\nleadership.\nReferences :\n1) The 17 Indisputable Laws of Teamwork: Embrace Them and Empower Your Team by John C Maxwell\n2) The Five Dysfunctions of a Team: A Leadership Fable by Patrick Lencioni\n3) Crucial Conversations: Tools for Talking When Stakes are High by Kerry Patterson, Joseph Grenny, et\nal\n4) Talking to Strangers: What We Should Know about the People We Do Not Know by Malcolm\nGladwell\n5) Team of Teams: New Rules of Engagement for a Complex World by Stanley McChrystal, Tantum\nCollins, et al.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 222,
+  "pdfPageEnd": 225,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

@@ -84,7 +84,11 @@ export default function DashboardSettings({
           Browser-Only Storage Notice ({storageAvailable ? "LocalStorage Active" : "Session Fallback Active"})
         </div>
         <p className="leading-relaxed text-[#7957F5] dark:text-[#D4D7E5]">
-          Your dashboard progress, saved roles, activity history, and achievements are stored locally in this browser using LocalStorage (`bcom_portal_dashboard_v1`, `bcom_career_lab_progress_v1`, `bcom_career_lab_state_v1`). This information is not synced across devices or browsers, and clearing browser data may remove your progress.
+          Your dashboard progress, saved roles, activity history, and achievements are stored locally in this browser using LocalStorage (
+          <code className="rounded bg-white/70 px-1 py-0.5 font-mono text-[11px] dark:bg-[#080B35]">bcom_portal_dashboard_v1</code>,{" "}
+          <code className="rounded bg-white/70 px-1 py-0.5 font-mono text-[11px] dark:bg-[#080B35]">bcom_career_lab_progress_v1</code>,{" "}
+          <code className="rounded bg-white/70 px-1 py-0.5 font-mono text-[11px] dark:bg-[#080B35]">bcom_career_lab_state_v1</code>
+          ). Sign in on the Login page to sync progress with the SQLite database; in Guest Mode, clearing browser data may remove local progress.
         </p>
 
         <div className="flex flex-wrap gap-3 pt-2">

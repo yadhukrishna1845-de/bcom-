@@ -1,0 +1,315 @@
+{
+  "id": "uoc-2026-27__COM6EJ302-1",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ302(1)",
+  "normalizedCourseCode": "COM6EJ302",
+  "printedCourseCode": "COM6EJ302(1)",
+  "officialCourseTitle": "FINANCIAL MANAGEMENT",
+  "catalogTitle": "Financial Management",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "undefined: FINANCE",
+  "semester": 6,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Studying financial management typically requires a foundation in",
+  "courseSummary": "This course provides a comprehensive study of financial management principles, practices, and techniques.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Build a basic foundation on concepts, tools and Practices of   AssignmentAssignment financial Management",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Application of skill to analyse the cost of different components   AssignmentAssignment of capital",
+      "cognitiveLevel": "Ap P Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Appreciate the importance of E P ProjectProject financial management in   Exam financing decisions",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Demonstrate analytical and critical thinking required for   ExaminationExamination working capital management Case studyCase study Decisions",
+      "cognitiveLevel": "An p AssignmentsAssignments",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO5",
+      "statement": "Developing the ability to communicate financial   Exam information effectively to various stakeholders, including senior management, investors, and external auditors",
+      "cognitiveLevel": "C P ProjectProject",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "NATURE & SCOPE OF FINANCIAL MANAGEMENT",
+      "hours": 10,
+      "marks": 10,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Nature & Scope of Financial Management - Objectives",
+          "hours": null,
+          "topics": [
+            "Nature & Scope of Financial Management",
+            "Objectives"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Primary Objective of Corporate Management",
+          "hours": null,
+          "topics": [
+            "Primary Objective of Corporate Management"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Principle – Agency problem",
+          "hours": null,
+          "topics": [
+            "Principle",
+            "Agency problem"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Organisation of Finance Function",
+          "hours": null,
+          "topics": [
+            "Organisation of Finance Function"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Emerging Role of Finance Managers",
+          "hours": null,
+          "topics": [
+            "Emerging Role of Finance Managers"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I WORKING CAPITAL MANAGEMENT",
+      "hours": 14,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Factors Affecting Composition of Working Capital",
+          "hours": null,
+          "topics": [
+            "Factors Affecting Composition of Working Capital"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Management of Cash & Marketable Securities",
+          "hours": null,
+          "topics": [
+            "Management of Cash & Marketable Securities"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Receivables Management – Inventory Management",
+          "hours": null,
+          "topics": [
+            "Receivables Management",
+            "Inventory Management"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Float Management – Operating Cycle",
+          "hours": null,
+          "topics": [
+            "Float Management",
+            "Operating Cycle"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Working Capital Financing",
+          "hours": null,
+          "topics": [
+            "Working Capital Financing"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II FINANCE& INVESTMENT DECISIONS",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Time value of Money",
+          "hours": null,
+          "topics": [
+            "Time value of Money"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Practical Applications of Compounding and Present Value Techniques",
+          "hours": null,
+          "topics": [
+            "Practical Applications of Compounding and Present Value",
+            "Techniques"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Conceptual Framework of Risk and Return",
+          "hours": null,
+          "topics": [
+            "Conceptual Framework of Risk and Return"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Cost of Capital, Cost of Different Sources of Finance Weighted Average Cost of Capital",
+          "hours": null,
+          "topics": [
+            "Cost of Capital",
+            "Cost of Different Sources of Finance",
+            "Weighted Average Cost of Capital"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Leverage, Operating Leverage, Application of operating leverage, Financial Leverage, Combined Leverage",
+          "hours": null,
+          "topics": [
+            "Leverage",
+            "Operating Leverage",
+            "Application of operating",
+            "leverage",
+            "Financial Leverage",
+            "Combined Leverage"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Capital Budgeting Decisions and Techniques",
+          "hours": null,
+          "topics": [
+            "Capital Budgeting Decisions and Techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V CAPITAL STRUCTURE AND DIVIDEND DECISIONS",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "17",
+          "content": "Capital Structure, Factors Affecting Capital Structure",
+          "hours": null,
+          "topics": [
+            "Capital Structure",
+            "Factors Affecting Capital Structure"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Theories of Capital Structure",
+          "hours": null,
+          "topics": [
+            "Theories of Capital Structure"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Dividend Decisions, Dividend Policies, Dividend & its Forms –Objectives of Dividend Policy – Dividend Payout Ratio",
+          "hours": null,
+          "topics": [
+            "Dividend Decisions",
+            "Dividend Policies",
+            "Dividend & its",
+            "Forms",
+            "Objectives of Dividend Policy",
+            "Dividend Payout",
+            "Ratio"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Dividend Yield – Stock Split, Reverse Split, Buyback of Share",
+          "hours": null,
+          "topics": [
+            "Dividend Yield",
+            "Stock Split",
+            "Reverse Split",
+            "Buyback of",
+            "Share"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open ended module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Suggested topics Advanced tools in financial management",
+          "hours": null,
+          "topics": [
+            "Suggested topics",
+            "Advanced tools in financial management"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Home,J.C.Van:\"Financial Management and Policy\".Prentice Hall of India, New Delhi.",
+    "Khan and Jain:\"Financial Management TextandProblems\",Tata Mc GrawHill,New Delhi.",
+    "Pandey, I.M:\"Financial Management\", Vikas Publications.",
+    "Bhalla,V.K.:\"Financial Management &Policy,\"AnmolPublications.Delhi.",
+    "Chandra,P:\"FinancialManagement-TheoryandPractice\",Tata McGraw Hill.",
+    "Singh,J.K.:\"FinancialManagement-Text and Problems\".DhanpatRaiandCompany.Delhi.",
+    "R.S.Kulshrestha: Financial Management, Sahitya Bhawan.",
+    "R.P.Rastogi: Fundamentals of Financial Management, Galgotia Publications. NewDelhi.",
+    "Ravi M Kishore: Fundamentals of Financial Management. Tax man Publications.). 10.Battacharya, Hrishikas: Working Capital Management- Strategies and Techniques ,Prentice Hall of India, New Delhi MAJOR ELECTIVE: (2) BANKING AND INSURANCE"
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ302 (1)\nCourse Title FINANCIAL MANAGEMENT\nType of Course Major (Elective)\nSemester VI\nAcademic | 300-399\nLevel\nCourse Details Credit | Lecture per | Tutorial | Practical | Total HoursTotal Hours\nweek | per week | per week\n4 | 4 - - | 60\nPre-requisites Studying financial management typically requires a foundation in\nvarious areas of finance, business, and quantitative skills\nCourse | This course provides a comprehensive study of financial management\nSummary | principles, practices, and techniques.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO1 Build a basic foundation on | U C Examinations\nconcepts, tools and Practices of | AssignmentAssignment\nfinancial Management\nCO2 Application of skill to analyse | Ap P Examinations\nthe cost of different components | AssignmentAssignment\nof capital\nCO3 Appreciate the importance of E P ProjectProject\nfinancial management in | Exam\nfinancing decisions\nCO4 Demonstrate analytical and | An p AssignmentsAssignments\ncritical thinking required for | ExaminationExamination\nworking capital management\nCase studyCase study\nDecisions\nCO5 Developing the ability to | C P ProjectProject\ncommunicate financial | Exam\ninformation effectively to\nvarious stakeholders, including\nsenior management, investors,\nand external auditors\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Content | HoursHours Marks\nI NATURE & SCOPE OF FINANCIAL MANAGEMENT 10 10\n1 Nature & Scope of Financial Management - Objectives\n2 Primary Objective of Corporate Management\n3 Principle – Agency problem\n4 Organisation of Finance Function\n5 Emerging Role of Finance Managers\nII WORKING CAPITAL MANAGEMENT 14 20\n6 Factors Affecting Composition of Working Capital\n7 Management of Cash & Marketable Securities\n8 Receivables Management – Inventory Management\n9 Float Management – Operating Cycle\n10 Working Capital Financing\nIII FINANCE& INVESTMENT DECISIONS 12 20\n11 Time value of Money\n12 Practical Applications of Compounding and Present Value\nTechniques\n13 Conceptual Framework of Risk and Return\n14 Cost of Capital, Cost of Different Sources of Finance\nWeighted Average Cost of Capital\n15 Leverage, Operating Leverage, Application of operating\nleverage, Financial Leverage, Combined Leverage\n16 Capital Budgeting Decisions and Techniques\nIV CAPITAL STRUCTURE AND DIVIDEND DECISIONS 12 20\n17 Capital Structure, Factors Affecting Capital Structure\n18. Theories of Capital Structure\n19 Dividend Decisions, Dividend Policies, Dividend & its\nForms –Objectives of Dividend Policy – Dividend Payout\nRatio\n20 Dividend Yield – Stock Split, Reverse Split, Buyback of\nShare\nV Open ended module 12\nSuggested topics\nAdvanced tools in financial management\nReferences\n1. Home,J.C.Van:\"Financial Management and Policy\".Prentice\nHall of India, New Delhi.\n2. Khan and Jain:\"Financial Management TextandProblems\",Tata\nMc GrawHill,New Delhi.\n3. Pandey, I.M:\"Financial Management\", Vikas Publications.\n4. Bhalla,V.K.:\"Financial Management &Policy,\"AnmolPublications.Delhi.\n5. Chandra,P:\"FinancialManagement-TheoryandPractice\",Tata McGraw Hill.\n6. Singh,J.K.:\"FinancialManagement-Text and\nProblems\".DhanpatRaiandCompany.Delhi.\n7. R.S.Kulshrestha: Financial Management, Sahitya Bhawan.\n8. R.P.Rastogi: Fundamentals of Financial Management, Galgotia\nPublications. NewDelhi.\n9. Ravi M Kishore: Fundamentals of Financial Management. Tax\nman Publications.).\n10.Battacharya, Hrishikas: Working Capital Management-\nStrategies and Techniques ,Prentice Hall of India, New Delhi\nMAJOR ELECTIVE: (2) BANKING AND INSURANCE",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 128,
+  "pdfPageEnd": 131,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

@@ -6,99 +6,253 @@
   "officialCourseCode": "COM1MN107",
   "normalizedCourseCode": "COM1MN107",
   "printedCourseCode": "COM1MN107",
-  "altMinorCode": null,
   "officialCourseTitle": "ESSENTIALS OF MARKETING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "ESSENTIALS OF MARKETING",
-    "structureCatalogTitle": "Essentials of Marketing",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Essentials of Marketing",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group D: MARKETING / D1: DIGITAL MARKETING",
+  "specializationOrGroup": "D1: DIGITAL MARKETING",
   "semester": 1,
-  "printedSemester": "I",
   "academicLevel": "100-199",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": null,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details per week per week per week Hours | 4 3 - 2 75",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": "A basic understanding of fundamental business concepts such as supply, demand, competition etc This introductory marketing course is designed to provide students with",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding of fundamental business concepts such as supply,",
   "courseSummary": "a foundational understanding of marketing principles, strategies, and tactics.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "Students understand the fundamental concepts of Marketing",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations/ Quizzes/ Assignment/Seminar"
+      "statement": "fundamental concepts of Marketing U C Quizzes/ Assignment/Seminar Analyse the marketing concepts to   Examination",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "Analyse the marketing concepts to real-world business scenarios.",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examination Assignment/Seminar"
+      "statement": "An P real-world business scenarios.   Assignment/Seminar",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "Conduct critical analysis and acknowledge the significance of fundamental marketing principles.",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Debates/Discussions Case analysis Exam"
+      "statement": "Conduct critical analysis and acknowledge the significance of   Case analysis fundamental marketing principles. Exam",
+      "cognitiveLevel": "An P Debates/Discussions",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
-  "modules": [],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [],
-    "coEvaluationTools": [
-      "Examinations/ Quizzes/ Assignment/Seminar",
-      "Examination Assignment/Seminar",
-      "Debates/Discussions Case analysis Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 269,
-    "pdfPageEnd": 272,
-    "printedPageStart": 267,
-    "printedPageEnd": 270
-  },
-  "extractionQuality": {
-    "status": "incomplete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "modules",
-      "references"
-    ],
-    "flags": [],
-    "needsManualReview": true
-  }
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "ntroduction to Marketing",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Definition of Marketing: Various marketing concepts: Production, 1 Product, Selling, Marketing, Societal Marketing Evolution of Marketing Concepts: Historical development of 2 marketing philosophies The role of marketing in business-Difference between Marketing and 2 Selling Overview of different marketing philosophies (Product, Sales, Market, 3 Societal)- Marketing environment and its impact on business strategy 1 20 Product and Pricing Concept of Marketing Mix: Introduction to the 4Ps framework: Product, Price, 1",
+          "hours": null,
+          "topics": [
+            "Definition of Marketing: Various marketing concepts: Production",
+            "Product",
+            "Selling",
+            "Marketing",
+            "Societal Marketing",
+            "Evolution of Marketing Concepts: Historical development of 2",
+            "marketing philosophies",
+            "The role of marketing in business",
+            "Difference between Marketing and 2",
+            "Overview of different marketing philosophies (Product",
+            "Sales",
+            "Market",
+            "Societal)",
+            "Marketing environment and its impact on business strategy"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Warranties and Guaranties 1",
+          "hours": null,
+          "topics": [
+            "Warranties and Guaranties 1"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Pricing objectives and policies in marketing strategy formulation 2 Factors Determining Price: Market demand, competition, costs, and other factors 2 influencing pricing decisions-Pricing methods and tactics: Cost-based pricing, Value-based pricing, Competition-based pricing, etc. 1 20 Distribution and Promotion",
+          "hours": null,
+          "topics": [
+            "Pricing objectives and policies in marketing strategy formulation 2",
+            "Factors Determining Price: Market demand",
+            "competition",
+            "costs",
+            "and other factors 2",
+            "influencing pricing decisions",
+            "Pricing methods and tactics: Cost",
+            "based pricing",
+            "Value",
+            "Competition",
+            "etc.",
+            "1 20",
+            "Distribution and Promotion"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Channels of Distribution: Distribution channels and their role in product",
+          "hours": 2,
+          "topics": [
+            "Channels of Distribution: Distribution channels and their role in product"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "distribution",
+          "hours": null,
+          "topics": [
+            "distribution"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Role of Marketing Channels: Importance of intermediaries and channel partners in",
+          "hours": null,
+          "topics": [
+            "Role of Marketing Channels: Importance of intermediaries and channel partners in"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "the distribution process",
+          "hours": null,
+          "topics": [
+            "the distribution process"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Types of Channels",
+          "hours": null,
+          "topics": [
+            "Types of Channels"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Sales Promotion- Techniques and strategies for promoting sales",
+          "hours": null,
+          "topics": [
+            "Sales Promotion",
+            "Techniques and strategies for promoting sales"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Personal Selling and Public Relations: Role and importance of personal selling-",
+          "hours": null,
+          "topics": [
+            "Personal Selling and Public Relations: Role and importance of personal selling"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Public relations 1 15 Sustainable Marketing",
+          "hours": null,
+          "topics": [
+            "Public relations",
+            "1 15",
+            "Sustainable Marketing"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Meaning- Pillars of Sustainable marketing",
+          "hours": null,
+          "topics": [
+            "Meaning",
+            "Pillars of Sustainable marketing"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Marketing with sustainability concern",
+          "hours": null,
+          "topics": [
+            "Marketing with sustainability concern"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Environmental Impact Management: Waste management strategies-Resource",
+          "hours": null,
+          "topics": [
+            "Environmental Impact Management: Waste management strategies",
+            "Resource"
+          ]
+        },
+        {
+          "unitNo": "0",
+          "content": "depletion mitigation",
+          "hours": null,
+          "topics": [
+            "depletion mitigation"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Energy Consumption Green Marketing: Strategies for promoting environmentally friendly products and practices 2 V Practicum: It is recommended to conduct the following practical 3 exercises 0 Recommended to organize the following: Field Project: Example: A project on Green Marketing Initiatives in different Organizations in nearby locality Conduct real case studies to analyze marketing challenges, and successes and encourage learners to apply marketing concepts to solve practical problems",
+          "hours": null,
+          "topics": [
+            "Energy Consumption",
+            "Green Marketing: Strategies for promoting environmentally friendly products and",
+            "practices 2",
+            "V Practicum: It is recommended to conduct the following practical 3",
+            "exercises 0",
+            "Recommended to organize the following:",
+            "Field Project:",
+            "Example: A project on Green Marketing Initiatives in different Organizations in",
+            "nearby locality",
+            "Conduct real case studies to analyze marketing challenges",
+            "and successes and",
+            "encourage learners to apply marketing concepts to solve practical problems"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Conduct role-playing exercises to simulate various marketing scenarios.",
+          "hours": null,
+          "topics": [
+            "Conduct role",
+            "playing exercises to simulate various marketing scenarios."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Conduct peer reviews using marketing periodicals and journals",
+          "hours": null,
+          "topics": [
+            "Conduct peer reviews using marketing periodicals and journals"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Marketing Management, S.A. Sherlakar,. Himalaya.",
+    "Fundamentals of Marketing,William J Stanton, Me Graw Hill Publishing Co,New York",
+    "Marketing by Lamb.Hair, Me Danniel -Thomson.",
+    "Marketing by Evans&.Berman,2/e, Biztantra.",
+    "Marketing-Concepts, strategies by William M Pride.OC Fewell.Biztantra.",
+    "Marketing Management, Ramaswamy &Namakumari,Macmillan.",
+    "Marketing Management, Arun Kumar&\"Meenakshi.Vikas.",
+    "Principles of Marketing, Philip Kotler, Armstrong, Pearson Education."
+  ],
+  "rawTextExcerpt": "Course Code COM1MN107\nCourse Title ESSENTIALS OF MARKETING\nType of Course Minor\nSemester I\nAcademic Level 100-199\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites A basic understanding of fundamental business concepts such as supply,\ndemand, competition etc\nThis introductory marketing course is designed to provide students with\nCourse Summary | a foundational understanding of marketing principles, strategies, and\ntactics.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nStudents understand the\nExaminations/\nCO1 fundamental concepts of Marketing U C\nQuizzes/ Assignment/Seminar\nAnalyse the marketing concepts to | Examination\nCO2 | An P\nreal-world business scenarios. | Assignment/Seminar\nCO3 Conduct critical analysis and | An P Debates/Discussions\nacknowledge the significance of | Case analysis\nfundamental marketing principles.\nExam\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive\nKnowledge (M)\nModul | Uni | Content Hr Marks\ne | t | s | 70\nIntroduction to Marketing 8 15\nDefinition of Marketing: Various marketing concepts: Production, | 1\nProduct, Selling, Marketing, Societal Marketing\nEvolution of Marketing Concepts: Historical development of | 2\nI | marketing philosophies\nThe role of marketing in business-Difference between Marketing and | 2\nSelling\nOverview of different marketing philosophies (Product, Sales, Market, 3\nSocietal)- Marketing environment and its impact on business strategy\n1 | 20\nProduct and Pricing\nConcept of Marketing Mix: Introduction to the 4Ps framework: Product, Price, | 1\nPlace, Promotion\nClassification of products: Consumer products, Industrial products, Services-New | 2\nproduct development process and strategies\nProduct Life Cycle Management: stages of the product life cycle and their | 1\nimplications for marketing strategy\nBrand and Brand Equity-Building and managing brand equity-Brand positioning | 2\nII | and differentiation\nBuilding and managing brand equity-Brand positioning and differentiation | 1\nstrategies\n1 | Warranties and Guaranties 1\n1 | Pricing objectives and policies in marketing strategy formulation 2\nFactors Determining Price: Market demand, competition, costs, and other factors | 2\ninfluencing pricing decisions-Pricing methods and tactics: Cost-based pricing,\nValue-based pricing, Competition-based pricing, etc.\nIII | 1 | 20\nDistribution and Promotion\n1 | Channels of Distribution: Distribution channels and their role in product | 2\n3 | distribution\n1 | Role of Marketing Channels: Importance of intermediaries and channel partners in\n4 | the distribution process\n1 Types of Channels\n1 Sales Promotion- Techniques and strategies for promoting sales\n1 Personal Selling and Public Relations: Role and importance of personal selling-\n7 Public relations\n1 15\nSustainable Marketing\n1 Meaning- Pillars of Sustainable marketing\n1 Marketing with sustainability concern\nIV | 2 Environmental Impact Management: Waste management strategies-Resource\n0 depletion mitigation\n2 Energy Consumption\nGreen Marketing: Strategies for promoting environmentally friendly products and\npractices 2\nV Practicum: It is recommended to conduct the following practical | 3\nexercises | 0\nRecommended to organize the following:\nField Project:\nExample: A project on Green Marketing Initiatives in different Organizations in\nnearby locality\nConduct real case studies to analyze marketing challenges, and successes and\nencourage learners to apply marketing concepts to solve practical problems\nAssign group projects where students develop marketing plans for hypothetical\nproducts or services\n4 Conduct role-playing exercises to simulate various marketing scenarios.\n5 Conduct peer reviews using marketing periodicals and journals\nReferences:\n1. Marketing Management, S.A. Sherlakar,. Himalaya.\n2. Fundamentals of Marketing,William J Stanton, Me Graw Hill Publishing Co,New York\n3. Marketing by Lamb.Hair, Me Danniel -Thomson.\n4. Marketing by Evans&.Berman,2/e, Biztantra.\n5. Marketing-Concepts, strategies by William M Pride.OC Fewell.Biztantra.\n6. Marketing Management, Ramaswamy &Namakumari,Macmillan.\n7. Marketing Management, Arun Kumar&\"Meenakshi.Vikas.\n8. Principles of Marketing, Philip Kotler, Armstrong, Pearson Education.",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 269,
+  "pdfPageEnd": 272,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

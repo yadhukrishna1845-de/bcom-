@@ -1,0 +1,209 @@
+{
+  "id": "uoc-2026-27__COM3MN204",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3MN204",
+  "normalizedCourseCode": "COM3MN204",
+  "printedCourseCode": "COM3MN204",
+  "officialCourseTitle": "Financial Statement analysis and Cost Audit",
+  "catalogTitle": "Financial Statement analysis and Cost Audit",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "B2: COST AND MANAGEMENT ACCOUNTING",
+  "semester": 3,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Understand fundamental accounting principles, including the accounting",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Understand fundamental basic tools and techniques of   exams / Quiz financial statement analysis   Examination",
+      "cognitiveLevel": "U C Instructor-created",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Familiarize students with the basic structure of Cost Auditing   Examination and Cost Audit Reports.",
+      "cognitiveLevel": "An P Seminar",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Enable the students to apply the financial analysis tools in   Assignment / practice   project Exam",
+      "cognitiveLevel": "Ap P Practical",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Develop critical thinking skills to assess the performance of   Exam entities objectively based on cost and results and make informed decisions.",
+      "cognitiveLevel": "An P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "II Cost Audit as per Companies(Cost Records and Audit) Rules,2014 (As",
+      "hours": 13,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Amended).",
+          "hours": null,
+          "topics": [
+            "Amended)."
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Audit ,CostAudit , Management Audit, Government of India Report on 3 Cost Accounting Records and Cost Audit 2024",
+          "hours": null,
+          "topics": [
+            "Audit",
+            "CostAudit",
+            "Management Audit",
+            "Government of India Report on 3",
+            "Cost Accounting Records and Cost Audit 2024"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Cost Auditor and Cost Audit Programme 3",
+          "hours": null,
+          "topics": [
+            "Cost Auditor and Cost Audit Programme 3"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Cost Auditing Assurance Standards 3",
+          "hours": null,
+          "topics": [
+            "Cost Auditing Assurance Standards 3"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Cost Audit Process, Preparation and filing of Cost audit report to MCA 4 in XBRL format. IV Fixed Capital and Working Capital. 10 15",
+          "hours": null,
+          "topics": [
+            "Cost Audit Process",
+            "Preparation and filing of Cost audit report to MCA 4",
+            "in XBRL format.",
+            "IV Fixed Capital and Working Capital. 10 15"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Working Capital: Concepts, Types, and Importance 2",
+          "hours": null,
+          "topics": [
+            "Working Capital: Concepts",
+            "Types",
+            "and Importance 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Factors Influencing Working Capital and Principles of Management 3",
+          "hours": null,
+          "topics": [
+            "Factors Influencing Working Capital and Principles of Management 3"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Estimation Techniques: Operating Cycle Method, Projected Balance Sheet Approach.",
+          "hours": 3,
+          "topics": [
+            "Estimation Techniques: Operating Cycle Method",
+            "Projected Balance",
+            "Sheet Approach."
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Presentation of Fixed Capital and Working Capital requirements concerning the proposed project in the project report. Practicum: It is recommended to conduct the following practical exercises V Recommended to conduct the following: 30",
+          "hours": 2,
+          "topics": [
+            "Presentation of Fixed Capital and Working Capital requirements",
+            "concerning the proposed project in the project report.",
+            "Practicum: It is recommended to conduct the following practical exercises",
+            "V Recommended to conduct the following: 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Workshops: Conduct workshops on using spreadsheet software for financial statement analysis and provide hands-on exercises where students can perform ratio analysis, and visualize financial data.",
+          "hours": null,
+          "topics": [
+            "Workshops:",
+            "Conduct workshops on using spreadsheet software for financial statement",
+            "analysis and provide hands",
+            "on exercises where students can perform ratio",
+            "analysis",
+            "and visualize financial data."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Case studies: Develop case studies reflecting real-world financial scenarios, requiring students to analyze corporate financial statements, perform calculations, and provide recommendations for decision-making",
+          "hours": null,
+          "topics": [
+            "Case studies:",
+            "Develop case studies reflecting real",
+            "world financial scenarios",
+            "requiring",
+            "students to analyze corporate financial statements",
+            "perform calculations",
+            "and",
+            "provide recommendations for decision",
+            "making"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Conducting mock Cost Audits of Institutions",
+          "hours": null,
+          "topics": [
+            "Conducting mock Cost Audits of Institutions"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Preparation of Project reports",
+          "hours": null,
+          "topics": [
+            "Preparation of Project reports"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Dr. S.N. Maheswari: Management Accounting.",
+    "Saxena: Management Accounting.",
+    "Made Gowda: Management Accounting.",
+    "Dr. S. N. Goyal and Manmohan: Management Accounting.",
+    "Advanced Management Accounting Taxmann Ravi M. Kishore.",
+    "R.S.N. Pillai and Bagavathi: Management Accounting.",
+    "Sharma and Gupta: Management Accounting. 8.ICMAI Study Materials"
+  ],
+  "rawTextExcerpt": "Course Code COM3MN204\nCourse Title Financial Statement analysis and Cost Audit\nType of Course Minor\nSemester III\nAcademic | 200 - 299\nLevel\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites Understand fundamental accounting principles, including the accounting\nequation, double-entry accounting, and the components of financial\nstatements.\nCourse | Financial statement analysis involves understanding financial statements\nSummary | and interpreting the information they contain. The evolution of\nperformance through statutory and non-statutory means is vital to\nentities and society.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO1 Understand fundamental basic | U C Instructor-created\ntools and techniques of | exams / Quiz\nfinancial statement analysis | Examination\nCO2 Familiarize students with the | An P Seminar\nbasic structure of Cost Auditing | Examination\nand Cost Audit Reports.\nCO3 Enable the students to apply the | Ap P Practical\nfinancial analysis tools in | Assignment /\npractice | project\nExam\nCO4 Develop critical thinking skills | An P Project\nto assess the performance of | Exam\nentities objectively based on\ncost and results and make\ninformed decisions.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hours Marks\nI Cost Reduction Techniques and Performance management. 10 15\n1 Cost control and cost reduction techniques –Contemporary Techniques 3\n2 Learning Curve 2\n3 Inventory Accounting and Valuation as per the Income Tax Act 2\n4 Balance Score Card ,Social-Cost Benefit Analysis and Social Audit 3\n5 Calculation of Different types costs related to the proposed\nproject.(Focus on Cost Reduction)\nII Financial Statement Analysis. 12 25\n6 Evolution of Financial Accounting ,Cost Accounting and Management 3\nAccounting\n7 Ratio Analysis: Meaning, Objectives, Utility, Limitations. RBI 3\nguidelines concerning different ratios and sector-specific thresholds.\n8 Fund Flow statement 3\n9 Cash Flow statement as per Ind AS 7. 3\nIII Cost Audit as per Companies(Cost Records and Audit) Rules,2014 (As 13 15\nAmended).\n10 Audit ,CostAudit , Management Audit, Government of India Report on 3\nCost Accounting Records and Cost Audit 2024\n11 Cost Auditor and Cost Audit Programme 3\n12 Cost Auditing Assurance Standards 3\n13 Cost Audit Process, Preparation and filing of Cost audit report to MCA 4\nin XBRL format.\nIV Fixed Capital and Working Capital. 10 15\n14 Working Capital: Concepts, Types, and Importance 2\n15 Factors Influencing Working Capital and Principles of Management 3\n16 Estimation Techniques: Operating Cycle Method, Projected Balance | 3\nSheet Approach.\n17 Presentation of Fixed Capital and Working Capital requirements | 2\nconcerning the proposed project in the project report.\nModule Unit Content Hours\nPracticum: It is recommended to conduct the following practical exercises\nV Recommended to conduct the following: 30\n1 Workshops:\nConduct workshops on using spreadsheet software for financial statement\nanalysis and provide hands-on exercises where students can perform ratio\nanalysis, and visualize financial data.\n2 Case studies:\nDevelop case studies reflecting real-world financial scenarios, requiring\nstudents to analyze corporate financial statements, perform calculations, and\nprovide recommendations for decision-making\n3 Conducting mock Cost Audits of Institutions\n4 Preparation of Project reports\nReferences :\n1. Dr. S.N. Maheswari: Management Accounting.\n2. Saxena: Management Accounting.\n3. Made Gowda: Management Accounting.\n4. Dr. S. N. Goyal and Manmohan: Management Accounting.\n5. Advanced Management Accounting Taxmann Ravi M. Kishore.\n6. R.S.N. Pillai and Bagavathi: Management Accounting.\n7. Sharma and Gupta: Management Accounting.\n8.ICMAI Study Materials",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 245,
+  "pdfPageEnd": 248,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

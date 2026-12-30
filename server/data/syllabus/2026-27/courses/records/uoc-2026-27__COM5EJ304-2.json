@@ -1,0 +1,345 @@
+{
+  "id": "uoc-2026-27__COM5EJ304-2",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ304(2)",
+  "normalizedCourseCode": "COM5EJ304",
+  "printedCourseCode": "COM5EJ304(2)",
+  "officialCourseTitle": "SERVICES MARKETING IN BANKING AND INSURANCEINSURANCE",
+  "catalogTitle": "Services Marketing in Banking and Insurance",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major / Elective/ Elective",
+  "specializationOrGroup": "undefined: BANKING AND INSURANCE",
+  "semester": 5,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "A basic understanding of financial services, including banking andbanking and",
+  "courseSummary": "This course is designed to provide students with a deep understanding of marketing strategies and practices specifically tailored to the financial services sector.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop a comprehensive understanding of the key principles, concepts, and challenges associated   created exams / with marketing in the banking and insurance   Quiz sectors.   Assignment",
+      "cognitiveLevel": "U CC Instructor-",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Apply the marketing strategies to design and promote banking and insurance products that   Seminar meet customer needs.   Presentation",
+      "cognitiveLevel": "Ap CC Mini Project /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Understand the role of digital channels in marketing financial services and demonstrate   Presentation / competence in leveraging digital marketing tools   Assignment and platforms.. Exam",
+      "cognitiveLevel": "U CC Seminar",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Analyse the market Segmentation and Marketing Mix of Insurance Marketing.   Project",
+      "cognitiveLevel": "An P",
+      "knowledgeCategory": "Examinations",
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Marketing and Services",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction to Services – Concept – Goods and Services – Features ofFeatures of 2 Marketing of Services",
+          "hours": null,
+          "topics": [
+            "Introduction to Services",
+            "Concept",
+            "Goods and Services",
+            "Features ofFeatures of 2",
+            "Marketing of Services"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Service Marketing – ConceptsConcepts –Significance of Service Marketing- Deficiency in Services- Ways to improve services",
+          "hours": 3,
+          "topics": [
+            "Service Marketing",
+            "ConceptsConcepts",
+            "Significance of Service Marketing",
+            "Deficiency in Services",
+            "Ways to improve services"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Market Segmentation and Positioning–Cross Selling and Up Selling",
+          "hours": 3,
+          "topics": [
+            "Market Segmentation and Positioning",
+            "Cross Selling and Up Selling"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Innovation in Banking services",
+          "hours": 2,
+          "topics": [
+            "Innovation in Banking services"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Bank Marketing",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Introduction–Bank Marketing–Concepts 2",
+          "hours": null,
+          "topics": [
+            "Introduction",
+            "Bank Marketing",
+            "Concepts 2"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Indian perspective–Application of Marketing Principles in Bank 2",
+          "hours": null,
+          "topics": [
+            "Indian perspective",
+            "Application of Marketing Principles in Bank 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Banker and Customer- Meaning and Definition- Relationship- Types of Deposits-Account Opening- Know Your Customer Guidelines",
+          "hours": 3,
+          "topics": [
+            "Banker and Customer",
+            "Meaning and Definition",
+            "Relationship",
+            "Types of",
+            "Deposits",
+            "Account Opening",
+            "Know Your Customer Guidelines"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Obligations of a banker- Garnishee Order- General and Special rights of a customer under Consumer Protection Act",
+          "hours": 3,
+          "topics": [
+            "Obligations of a banker",
+            "Garnishee Order",
+            "General and Special rights of a",
+            "customer under Consumer Protection Act"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Users of Banking Services- Factors influencing the Behavior of Users 2",
+          "hours": null,
+          "topics": [
+            "Users of Banking Services",
+            "Factors influencing the Behavior of Users 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Market Segmentation of Bank Marketing– Importance –Criteria– Marketing Mix for Banking Services.",
+          "hours": 3,
+          "topics": [
+            "Market Segmentation of Bank Marketing",
+            "Importance",
+            "Criteria",
+            "Marketing Mix for Banking Services."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Marketing of Financial Services",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Introduction – Financial Services – Concepts – Marketing of Financial Services",
+          "hours": 3,
+          "topics": [
+            "Introduction",
+            "Financial Services",
+            "Concepts",
+            "Marketing of Financial",
+            "Services"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Bancassurance-Mutual Funds – Types of Mutual Funds – Mutual Fund Marketing",
+          "hours": 4,
+          "topics": [
+            "Bancassurance",
+            "Mutual Funds",
+            "Types of Mutual Funds",
+            "Mutual Fund",
+            "Marketing"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Market Segmentation of Mutual Funds - Portfolio Management services 2",
+          "hours": null,
+          "topics": [
+            "Market Segmentation of Mutual Funds",
+            "Portfolio Management services 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Factoring Services–Types –Factoring Services Marketing 3",
+          "hours": null,
+          "topics": [
+            "Factoring Services",
+            "Types",
+            "Factoring Services Marketing 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Insurance Marketing",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Introduction–Insurance Marketing–Concept–Indian perspective 2",
+          "hours": null,
+          "topics": [
+            "Introduction",
+            "Insurance Marketing",
+            "Concept",
+            "Indian perspective 2"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Types of Policies–Term Life Policies–Whole Life Insurance Policies- EndowmentInsurancePolicies–PoliciesbasedonotherClassification– ULIPS- Loan Cover term Insurance-Money back-Group Insurance- Retirement planning- Annuities",
+          "hours": 5,
+          "topics": [
+            "Types of Policies",
+            "Term Life Policies",
+            "Whole Life Insurance Policies",
+            "EndowmentInsurancePolicies",
+            "PoliciesbasedonotherClassification",
+            "ULIPS",
+            "Loan Cover term Insurance",
+            "Money back",
+            "Group Insurance",
+            "Retirement planning",
+            "Annuities"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Significance–Marketing Mix for Insurance Services- Users of Insurance Services-Market segmentation in the Insurance Industry",
+          "hours": 4,
+          "topics": [
+            "Significance",
+            "Marketing Mix for Insurance Services",
+            "Users of Insurance",
+            "Services",
+            "Market segmentation in the Insurance Industry"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "OPEN ENDED MODULE 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Comparative study of the services offered by Private and Public Sector banks in India",
+          "hours": null,
+          "topics": [
+            "Comparative study of the services offered by Private and Public Sector",
+            "banks in India"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Case Study- Growth and Development of top banking and Insurance companies in India",
+          "hours": null,
+          "topics": [
+            "Case Study",
+            "Growth and Development of top banking and Insurance",
+            "companies in India"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Customer Preference towards different types of financial products and services available in the market",
+          "hours": null,
+          "topics": [
+            "Customer Preference towards different types of financial products and",
+            "services available in the market"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Comparative study of customer satisfaction towards insurance products of Public and Private insurance companies in India",
+          "hours": null,
+          "topics": [
+            "Comparative study of customer satisfaction towards insurance products of",
+            "Public and Private insurance companies in India"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Study the awareness level of various services offered by Banks in your locality amongst the local public",
+          "hours": null,
+          "topics": [
+            "Study the awareness level of various services offered by Banks in your",
+            "locality amongst the local public"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "D. S. Dwivedi, H. C. Shrivastava, and B. N. Yadav, Bank Marketing",
+    "Lambrecht and J. F. Clow, Insurance Marketing: Strategies and Tools for Growth",
+    "Heather Lockwood and Brett Wood, Insurance Marketing in the Digital Age"
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ304 (2)\nCourse Title SERVICES MARKETING IN BANKING AND INSURANCEINSURANCE\nType of Course Major / Elective/ Elective\nSemester V\nAcademic 300 - 399\nLevel\nCourse Details CreditCredit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 | 4 - | 60\nPre-requisites A basic understanding of financial services, including banking andbanking and\ninsurance products, is essential\nCourse | This course is designed to provide students with a deep understanding\nSummary | of marketing strategies and practices specifically tailored to the\nfinancial services sector.\nCourse Outcomes (CO):\nCO CO Statement Cognitive KnowledgeKnowledge Evaluation Tools\nLevel* | Category#Category# | used\nCO1 Develop a comprehensive understanding of the key | U CC Instructor-\nprinciples, concepts, and challenges associated | created exams /\nwith marketing in the banking and insurance | Quiz\nsectors. | Assignment\nCO2 Apply the marketing strategies to design and | Ap CC Mini Project /\npromote banking and insurance products that | Seminar\nmeet customer needs. | Presentation\nCO3 Understand the role of digital channels in | U CC Seminar\nmarketing financial services and demonstrate | Presentation /\ncompetence in leveraging digital marketing tools | Assignment\nand platforms..\nExam\nCO4 Analyse the market Segmentation and Marketing | An P | Examinations\nMix of Insurance Marketing. | Project\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive\nKnowledge (M)\nDetailed Syllabus:\nModule Unit Content | Hrs Marks\nI Introduction to Marketing and Services | 10 15\n1 Introduction to Services – Concept – Goods and Services – Features ofFeatures of 2\nMarketing of Services\n2 Service Marketing – ConceptsConcepts –Significance of Service Marketing- | 3\nDeficiency in Services- Ways to improve services\n3 Market Segmentation and Positioning–Cross Selling and Up Selling | 3\n4 Innovation in Banking services | 2\nII Bank Marketing | 15 20\n5 Introduction–Bank Marketing–Concepts 2\n6 Indian perspective–Application of Marketing Principles in Bank 2\n7 Banker and Customer- Meaning and Definition- Relationship- Types of | 3\nDeposits-Account Opening- Know Your Customer Guidelines\n8 Obligations of a banker- Garnishee Order- General and Special rights of a | 3\ncustomer under Consumer Protection Act\n9 Users of Banking Services- Factors influencing the Behavior of Users 2\n10 Market Segmentation of Bank Marketing– Importance –Criteria– | 3\nMarketing Mix for Banking Services.\nIII Marketing of Financial Services 12 20\n11 Introduction – Financial Services – Concepts – Marketing of Financial | 3\nServices\n12 Bancassurance-Mutual Funds – Types of Mutual Funds – Mutual Fund | 4\nMarketing\n13 Market Segmentation of Mutual Funds - Portfolio Management services 2\n14 Factoring Services–Types –Factoring Services Marketing 3\nIV Insurance Marketing 11 15\n15 Introduction–Insurance Marketing–Concept–Indian perspective 2\n16 Types of Policies–Term Life Policies–Whole Life Insurance Policies- | 5\nEndowmentInsurancePolicies–PoliciesbasedonotherClassification–\nULIPS- Loan Cover term Insurance-Money back-Group Insurance-\nRetirement planning- Annuities\n17 Significance–Marketing Mix for Insurance Services- Users of Insurance | 4\nServices-Market segmentation in the Insurance Industry\nV OPEN ENDED MODULE 12\n1 Comparative study of the services offered by Private and Public Sector\nbanks in India\n2 Case Study- Growth and Development of top banking and Insurance\ncompanies in India\n3 Customer Preference towards different types of financial products and\nservices available in the market\n4 Comparative study of customer satisfaction towards insurance products of\nPublic and Private insurance companies in India\n5 Study the awareness level of various services offered by Banks in your\nlocality amongst the local public\nReferences\n1. D. S. Dwivedi, H. C. Shrivastava, and B. N. Yadav, Bank Marketing\n2. Lambrecht and J. F. Clow, Insurance Marketing: Strategies and Tools for Growth\n3. Heather Lockwood and Brett Wood, Insurance Marketing in the Digital Age",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 133,
+  "pdfPageEnd": 135,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

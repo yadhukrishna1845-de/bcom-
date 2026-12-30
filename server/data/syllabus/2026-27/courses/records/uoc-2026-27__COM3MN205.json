@@ -1,0 +1,324 @@
+{
+  "id": "uoc-2026-27__COM3MN205",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3MN205",
+  "normalizedCourseCode": "COM3MN205",
+  "printedCourseCode": "COM3MN205",
+  "officialCourseTitle": "PERSONAL FINANCIAL PLANNING",
+  "catalogTitle": "Personal Financial Planning",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "C1: FINANCIAL STUDIES",
+  "semester": 3,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Basic knowledge of financial concepts such as income, expenses, assets,",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C Analyse the personal financial plans   Examinations/",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Assignment/Seminar An C,P Recognize the significance of a well- Project structured financial plan,",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "E P understanding its   Exam relevance in achieving financial goals and Case study securing financial stability.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Personal Finance",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning-Personal Financial Planning 2",
+          "hours": null,
+          "topics": [
+            "Meaning",
+            "Personal Financial Planning 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Financial Goals- Financial literacy- Components – Financial Knowledge, Financial Planning",
+          "hours": 3,
+          "topics": [
+            "Financial Goals",
+            "Financial literacy",
+            "Components",
+            "Financial",
+            "Knowledge",
+            "Financial Planning"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Financial attitude and financial discipline - Saving and investment- Guidelines for savings and investment- 50-30-20 principle Ponzi schemes",
+          "hours": 3,
+          "topics": [
+            "Financial attitude and financial discipline",
+            "Saving and investment",
+            "Guidelines for savings and investment",
+            "20 principle Ponzi",
+            "schemes"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Time Value of Money-Discounting-Compounding-Rule of 72 2",
+          "hours": null,
+          "topics": [
+            "Time Value of Money",
+            "Discounting",
+            "Compounding",
+            "Rule of 72 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Debt Management",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Budgeting income and payments 2",
+          "hours": null,
+          "topics": [
+            "Budgeting income and payments 2"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Personal Financial Deficit-Financing Alternatives-Personal Loan, Housing Loan,",
+          "hours": 2,
+          "topics": [
+            "Personal Financial Deficit",
+            "Financing Alternatives",
+            "Personal Loan",
+            "Housing Loan"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Education Loan, Vehicle loan, Credit Card and EMI 3",
+          "hours": null,
+          "topics": [
+            "Education Loan",
+            "Vehicle loan",
+            "Credit Card and EMI 3"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Good and Bad Debt- Networth-Credit Score (CIBIL Score)-Credit Report",
+          "hours": 3,
+          "topics": [
+            "Good and Bad Debt",
+            "Networth",
+            "Credit Score (CIBIL Score)",
+            "Credit",
+            "Report"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Insurance",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Meaning, Need for insurance 2",
+          "hours": null,
+          "topics": [
+            "Meaning",
+            "Need for insurance 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Insurance and wagering 2",
+          "hours": null,
+          "topics": [
+            "Insurance and wagering 2"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Types of insurance, Life and non-life insurance 2",
+          "hours": null,
+          "topics": [
+            "Types of insurance",
+            "Life and non",
+            "life insurance 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "ULIP 2",
+          "hours": null,
+          "topics": [
+            "ULIP 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Tax benefit schemes 2",
+          "hours": null,
+          "topics": [
+            "Tax benefit schemes 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Benefits of insurance, Limitations of Insurance 2",
+          "hours": null,
+          "topics": [
+            "Benefits of insurance",
+            "Limitations of Insurance 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Tax and Retirement Planning",
+      "hours": 13,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Personal tax planning 2",
+          "hours": null,
+          "topics": [
+            "Personal tax planning 2"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Income tax exemptions and deductions available to individuals 2",
+          "hours": null,
+          "topics": [
+            "Income tax exemptions and deductions available to individuals 2"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Concept of tax evasion & tax avoidance and Pension plans available in India",
+          "hours": 2,
+          "topics": [
+            "Concept of tax evasion & tax avoidance and Pension plans available in",
+            "India"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "NPS, APY, Pension schemes of mutual funds 5",
+          "hours": null,
+          "topics": [
+            "NPS",
+            "APY",
+            "Pension schemes of mutual funds 5"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Reverse Mortgage 2 V Practicum: It is recommended to conduct the following practical exercises 30",
+          "hours": null,
+          "topics": [
+            "Reverse Mortgage 2",
+            "V Practicum: It is recommended to conduct the following practical exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Assign students to create personal budgets based on different income levels, expenses, and financial goals.",
+          "hours": null,
+          "topics": [
+            "Assign students to create personal budgets based on different",
+            "income levels",
+            "expenses",
+            "and financial goals."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Organize debt management games where students learn about different types of debt, debt repayment strategies, and the impact of interest rates on debt repayment.",
+          "hours": null,
+          "topics": [
+            "Organize debt management games where students learn about",
+            "different types of debt",
+            "debt repayment strategies",
+            "and the",
+            "impact of interest rates on debt repayment."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Assign students to research and develop retirement plans based on their age, income, savings, and retirement goals.",
+          "hours": null,
+          "topics": [
+            "Assign students to research and develop retirement plans based",
+            "on their age",
+            "income",
+            "savings",
+            "and retirement goals."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Assign students to complete tax planning exercises where they learn about tax deductions, credits, and strategies to minimize taxes",
+          "hours": null,
+          "topics": [
+            "Assign students to complete tax planning exercises where they",
+            "learn about tax deductions",
+            "credits",
+            "and strategies to minimize",
+            "taxes"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "M.N Mishra , Insurance Principles & Practices.",
+    "Kothari &Bahl, Principles and Practices of Insurance.",
+    "E Srinivasan T, Vijay Nicole ,Income Tax Law And Practice Ay 2023-2024",
+    "Chandni Rani , Chetana M H , Vinayak L Hedge , Financial Markets and Services."
+  ],
+  "rawTextExcerpt": "Course Code COM3MN205\nCourse Title PERSONAL FINANCIAL PLANNING\nType of Course Minor\nSemester III\nAcademic | 200-299\nLevel\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites Basic knowledge of financial concepts such as income, expenses, assets,\nliabilities, budgeting, and savings is important for understanding the\nfundamentals of personal financial planning\nCourse | Personal Financial Planning is a comprehensive course designed to\nSummary | equip individuals with the knowledge and skills necessary to make\ninformed decisions about their personal finances.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category\nDevelop a strong\nfoundation on the\nconcepts of financial | Examinations/Quizzes/\nliteracy, debt management | Assignment/Seminar\nand financial planning.\nCO1 | U C\nAnalyse the personal\nfinancial plans | Examinations/\nCO2 | Assignment/Seminar\nAn C,P\nRecognize the\nsignificance of a well-\nProject\nstructured financial plan,\nCO3 | E P\nunderstanding its | Exam\nrelevance in achieving\nfinancial goals and\nCase study\nsecuring financial\nstability.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Personal Finance 10 15\n1 Meaning-Personal Financial Planning 2\n2 Financial Goals- Financial literacy- Components – Financial | 3\nKnowledge, Financial Planning\n3 Financial attitude and financial discipline - Saving and investment- | 3\nGuidelines for savings and investment- 50-30-20 principle Ponzi\nschemes\n4 Time Value of Money-Discounting-Compounding-Rule of 72 2\nII Debt Management 10 20\n5 Budgeting income and payments 2\n6 Personal Financial Deficit-Financing Alternatives-Personal Loan, | 2\nHousing Loan,\n7 Education Loan, Vehicle loan, Credit Card and EMI 3\n8 Good and Bad Debt- Networth-Credit Score (CIBIL Score)-Credit | 3\nReport\nIII Insurance 12 20\n9 Meaning, Need for insurance 2\n10 Insurance and wagering 2\n11 Types of insurance, Life and non-life insurance 2\n12 ULIP 2\n13 Tax benefit schemes 2\n14 Benefits of insurance, Limitations of Insurance 2\nIV Tax and Retirement Planning 13 15\n15 Personal tax planning 2\n16 Income tax exemptions and deductions available to individuals 2\n17 Concept of tax evasion & tax avoidance and Pension plans available in | 2\nIndia\n18 NPS, APY, Pension schemes of mutual funds 5\n19 Reverse Mortgage 2\nV Practicum: It is recommended to conduct the following practical exercises 30\n1. Assign students to create personal budgets based on different\nincome levels, expenses, and financial goals.\n2. Organize debt management games where students learn about\ndifferent types of debt, debt repayment strategies, and the\nimpact of interest rates on debt repayment.\n3. Assign students to research and develop retirement plans based\non their age, income, savings, and retirement goals.\n4. Assign students to complete tax planning exercises where they\nlearn about tax deductions, credits, and strategies to minimize\ntaxes\nReferences:\n1. M.N Mishra , Insurance Principles & Practices.\n2. Kothari &Bahl, Principles and Practices of Insurance.\n3. E Srinivasan T, Vijay Nicole ,Income Tax Law And Practice Ay 2023-2024\n4. Chandni Rani , Chetana M H , Vinayak L Hedge , Financial Markets and Services.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 256,
+  "pdfPageEnd": 258,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

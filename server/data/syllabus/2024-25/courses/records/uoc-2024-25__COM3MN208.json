@@ -6,138 +6,167 @@
   "officialCourseCode": "COM3MN208",
   "normalizedCourseCode": "COM3MN208",
   "printedCourseCode": "COM3MN208",
-  "altMinorCode": null,
   "officialCourseTitle": "RETAIL BUSINESS MANAGEMENT",
-  "titleComparison": {
-    "syllabusHeaderTitle": "RETAIL BUSINESS MANAGEMENT",
-    "structureCatalogTitle": "Retail Business Management",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Retail Business Management",
   "courseCategory": "MINOR",
-  "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "MINOR",
-  "specializationOrGroup": "Group D: MARKETING / D2: LOGISTICS",
+  "courseCategoryLabel": "MINOR",
+  "specializationOrGroup": "D2: LOGISTICS",
   "semester": 3,
-  "printedSemester": "III",
   "academicLevel": "200-299",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week | per week per week | 4 3 2 75",
-    "moduleHoursSum": 13,
-    "openEndedHours": null
-  },
+  "hoursPerWeek": 5,
+  "totalHours": 75,
   "prerequisites": "Students should know about the basic concepts of marketing",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
   "courseSummary": "By the end of this course, students will comprehend the fundamental principles and dynamics of retailing, distinguishing between organized and unorganized retail formats, and understanding the retail life cycle, challenges, and opportunities in the Indian context. They will also develop a comprehensive understanding of consumer behavior in retail settings, the significance of store formats, pricing strategies, and the integration of technology in retail decision-making processes.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examination Assignment"
+      "statement": "Gain a comprehensive understanding of the retail   Assignment industry, including its role, classification, growth patterns, and challenges, with a focus on the Indian context.",
+      "cognitiveLevel": "U C Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "Ap Ap",
-      "knowledgeCategory": "P P",
-      "evaluationTools": "Examination Assignment Case analysis Case Study Project Exam"
+      "statement": "Develop proficiency in analyzing factors influencing consumer   Assignment behavior in retail settings,   Case analysis identifying various types of retail stores, and evaluating location, positioning, and visual merchandising strategies. Demonstrate competence in   Ap P Case Study formulating retail pricing policies,   Project implementing pricing strategies,   Exam and designing effective sales promotion campaigns, while also understanding the role of technology and ethical considerations in retail decision- making processes.",
+      "cognitiveLevel": "Ap P Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "THE RETAIL FUNCTION 1 Introduction to Retailing – Role of Retailing 2 Organised vs Un-organised Retailing – Classification of Retail Stores – Growth of Retail Formats – Observation Study on Mall Management (Mall Visit Required) – Retail Life Cycle 3 An Overview of Retail Industry in India – Problems & Prospects of Retailing in India .4 Multi-Channel Retailing – Franchising – Non-Store Retailing Indian Scenario 5 Functions of Retailing UNDERSTANDING RETAIL CONSUMERS & STORE FORMATS 6. Factors Influencing Retail Shopper 7 Types of Retail Stores 8 Factors affecting Retail Location – Location Analysis - 9 Store Positioning – Store Design & Visual Merchandising RETAIL PRICING AND PROMOTION 10 Retail Pricing – Pricing Policies –Factors Influencing Pricing – Elements of Retail Price 11. Price Sensitivity and Mark Down Policy 12. Retail Pricing Strategies – Every Day Low Pricing (EDLP) – Discussion on Retail Pricing Strategies of Major Retail Groups in India – Case Studies 13.Retail Sales Promotion Strategies",
-      "hours": null,
-      "marks": null,
+      "title": "II",
+      "hours": 12,
+      "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "RETAIL PRICING AND PROMOTION",
+          "hours": null,
+          "topics": [
+            "RETAIL PRICING AND PROMOTION"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Retail Pricing – Pricing Policies –Factors Influencing Pricing – Elements of Retail Price",
+          "hours": null,
+          "topics": [
+            "Retail Pricing",
+            "Pricing Policies",
+            "Factors Influencing Pricing",
+            "Elements of Retail Price"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Price Sensitivity and Mark Down Policy",
+          "hours": null,
+          "topics": [
+            "Price Sensitivity and Mark Down Policy"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Retail Pricing Strategies – Every Day Low Pricing (EDLP) – Discussion on Retail Pricing Strategies of Major Retail Groups in India – Case Studies 13.Retail Sales Promotion Strategies",
+          "hours": null,
+          "topics": [
+            "Retail Pricing Strategies",
+            "Every Day Low Pricing (EDLP)",
+            "Discussion on Retail Pricing Strategies of Major Retail Groups in India",
+            "Case Studies",
+            "13.Retail Sales Promotion Strategies"
+          ]
+        }
+      ]
     },
     {
-      "moduleNo": "IV",
-      "title": "TECHNOLOGY AND RETAIL DECISIONS 14. Integrated Systems & Networking - EDI 15. Bar Coding – RFID – Its Applications in Retailing 16.Electronic Retailing – Role of Online Retailing 17. Consumerism & Ethics in Retailing Practicum: It is recommended to conduct the following practical exercises 1. Assign students to conduct a SWOT analysis of various retail businesses. They can analyze factors such as location, product assortment, pricing strategy, customer service, and competition. Students should identify key insights and propose strategies based on their analysis. 2. Divide students into groups and assign each group a specific retail market segment. Students should conduct market research to understand consumer preferences, market trends, competitive landscape, and growth opportunities within their assigned segment. They can present their findings and recommendations to the class.",
+      "moduleNo": "II",
+      "title": "V TECHNOLOGY AND RETAIL DECISIONS",
       "hours": 13,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Integrated Systems & Networking - EDI",
+          "hours": null,
+          "topics": [
+            "Integrated Systems & Networking",
+            "EDI"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Bar Coding – RFID – Its Applications in Retailing 16.Electronic Retailing – Role of Online Retailing",
+          "hours": null,
+          "topics": [
+            "Bar Coding",
+            "RFID",
+            "Its Applications in Retailing",
+            "16.Electronic Retailing",
+            "Role of Online Retailing"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Consumerism & Ethics in Retailing V Practicum: It is recommended to conduct the following 30 practical exercises",
+          "hours": null,
+          "topics": [
+            "Consumerism & Ethics in Retailing",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Assign students to conduct a SWOT analysis of various retail businesses. They can analyze factors such as location, product assortment, pricing strategy, customer service, and competition. Students should identify key insights and propose strategies based on their analysis.",
+          "hours": null,
+          "topics": [
+            "Assign students to conduct a SWOT analysis of various retail",
+            "businesses. They can analyze factors such as location",
+            "product",
+            "assortment",
+            "pricing strategy",
+            "customer service",
+            "and competition.",
+            "Students should identify key insights and propose strategies based",
+            "on their analysis."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Divide students into groups and assign each group a specific retail market segment. Students should conduct market research to understand consumer preferences, market trends, competitive landscape, and growth opportunities within their assigned segment. They can present their findings and recommendations to the class.",
+          "hours": null,
+          "topics": [
+            "Divide students into groups and assign each group a specific retail",
+            "market segment. Students should conduct market research to",
+            "understand consumer preferences",
+            "market trends",
+            "competitive",
+            "landscape",
+            "and growth opportunities within their assigned segment.",
+            "They can present their findings and recommendations to the class."
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "THE RETAIL FUNCTION 1 Introduction to Retailing – Role of Retailing 2 Organised vs Un-organised Retailing – Classification of Retail Stores – Growth of Retail Formats – Observation Study on Mall Management (Mall Visit Required) – Retail Life Cycle 3 An Overview of Retail Industry in India – Problems & Prospects of Retailing in India .4 Multi-Channel Retailing – Franchising – Non-Store Retailing Indian Scenario 5 Functions of Retailing UNDERSTANDING RETAIL CONSUMERS & STORE FORMATS 6. Factors Influencing Retail Shopper 7 Types of Retail Stores 8 Factors affecting Retail Location – Location Analysis - 9 Store Positioning – Store Design & Visual Merchandising RETAIL PRICING AND PROMOTION 10 Retail Pricing – Pricing Policies –Factors Influencing Pricing – Elements of Retail Price 11. Price Sensitivity and Mark Down Policy 12. Retail Pricing Strategies – Every Day Low Pricing (EDLP) – Discussion on Retail Pricing Strategies of Major Retail Groups in India – Case Studies 13.Retail Sales Promotion Strategies",
-        "marks": null
-      },
-      {
-        "moduleNo": "IV",
-        "title": "TECHNOLOGY AND RETAIL DECISIONS 14. Integrated Systems & Networking - EDI 15. Bar Coding – RFID – Its Applications in Retailing 16.Electronic Retailing – Role of Online Retailing 17. Consumerism & Ethics in Retailing Practicum: It is recommended to conduct the following practical exercises 1. Assign students to conduct a SWOT analysis of various retail businesses. They can analyze factors such as location, product assortment, pricing strategy, customer service, and competition. Students should identify key insights and propose strategies based on their analysis. 2. Divide students into groups and assign each group a specific retail market segment. Students should conduct market research to understand consumer preferences, market trends, competitive landscape, and growth opportunities within their assigned segment. They can present their findings and recommendations to the class.",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examination Assignment",
-      "Examination Assignment Case analysis Case Study Project Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Chetan Bajaj, Rajnish Thuli, Nidhi Varma Srivastava – Retail Management – Oxford Publishing, India",
-      "2. Michael Levy, Barton Weitz, Retail Management, McGraw Hill",
-      "3. Barman, Evans &Mathur – Retail Management- A Strategic Approach, Pearson Publications",
-      "4. David Gilbert – Retailing Management – Pearson Education",
-      "5. K.V.S. Madaan – Fundamentals of Retailing – Tata McGraw Hill"
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 287,
-    "pdfPageEnd": 290,
-    "printedPageStart": 285,
-    "printedPageEnd": 288
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (15) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (13) + Open-ended hrs (0) = 13 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Chetan Bajaj, Rajnish Thuli, Nidhi Varma Srivastava – Retail Management – Oxford Publishing, India",
+    "Michael Levy, Barton Weitz, Retail Management, McGraw Hill",
+    "Barman, Evans &Mathur – Retail Management- A Strategic Approach, Pearson Publications",
+    "David Gilbert – Retailing Management – Pearson Education",
+    "K.V.S. Madaan – Fundamentals of Retailing – Tata McGraw Hill"
+  ],
+  "rawTextExcerpt": "Course Code COM3MN208\nCourse Title RETAIL BUSINESS MANAGEMENT\nType of Course MINOR\nSemester III\nAcademic Level 200-299\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek\nper week | per week\n4 3 2 75\nPre-requisites Students should know about the basic concepts of marketing\nCourse Summary By the end of this course, students will comprehend the fundamental\nprinciples and dynamics of retailing, distinguishing between organized\nand unorganized retail formats, and understanding the retail life cycle,\nchallenges, and opportunities in the Indian context. They will also\ndevelop a comprehensive understanding of consumer behavior in retail\nsettings, the significance of store formats, pricing strategies, and the\nintegration of technology in retail decision-making processes.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge Evaluation Tools used\nLevel* | Category\nCO1 Gain a comprehensive | U C Examination\nunderstanding of the retail | Assignment\nindustry, including its role,\nclassification, growth patterns, and\nchallenges, with a focus on the\nIndian context.\nCO2 Develop proficiency in analyzing | Ap P Examination\nfactors influencing consumer | Assignment\nbehavior in retail settings, | Case analysis\nidentifying various types of retail\nstores, and evaluating location,\npositioning, and visual\nmerchandising strategies.\nDemonstrate competence in | Ap P Case Study\nformulating retail pricing policies, | Project\nimplementing pricing strategies, | Exam\nand designing effective sales\npromotion campaigns, while also\nunderstanding the role of\ntechnology and ethical\nconsiderations in retail decision-\nmaking processes.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI | 10 15\nTHE RETAIL FUNCTION\n1 Introduction to Retailing – Role of Retailing\n2 Organised vs Un-organised Retailing – Classification of Retail\nStores – Growth of Retail Formats – Observation Study on Mall\nManagement (Mall Visit Required) – Retail Life Cycle\n3 An Overview of Retail Industry in India – Problems & Prospects\nof Retailing in India\n.4 Multi-Channel Retailing – Franchising – Non-Store Retailing\nIndian Scenario\n5 Functions of Retailing\nII | 10 20\nUNDERSTANDING RETAIL CONSUMERS & STORE FORMATS\n6. Factors Influencing Retail Shopper\n7 Types of Retail Stores\n8 Factors affecting Retail Location – Location Analysis -\n9 Store Positioning – Store Design & Visual Merchandising\nIII | 12 20\nRETAIL PRICING AND PROMOTION\n10 Retail Pricing – Pricing Policies –Factors Influencing Pricing –\nElements of Retail Price\n11. Price Sensitivity and Mark Down Policy\n12. Retail Pricing Strategies – Every Day Low Pricing (EDLP) –\nDiscussion on Retail Pricing Strategies of Major Retail Groups in India –\nCase Studies\n13.Retail Sales Promotion Strategies\nIV TECHNOLOGY AND RETAIL DECISIONS 13 15\n14. Integrated Systems & Networking - EDI\n15. Bar Coding – RFID – Its Applications in Retailing\n16.Electronic Retailing – Role of Online Retailing\n17. Consumerism & Ethics in Retailing\nV Practicum: It is recommended to conduct the following | 30\npractical exercises\n1. Assign students to conduct a SWOT analysis of various retail\nbusinesses. They can analyze factors such as location, product\nassortment, pricing strategy, customer service, and competition.\nStudents should identify key insights and propose strategies based\non their analysis.\n2. Divide students into groups and assign each group a specific retail\nmarket segment. Students should conduct market research to\nunderstand consumer preferences, market trends, competitive\nlandscape, and growth opportunities within their assigned segment.\nThey can present their findings and recommendations to the class.\nReferences:\n1. Chetan Bajaj, Rajnish Thuli, Nidhi Varma Srivastava – Retail Management – Oxford\nPublishing, India\n2. Michael Levy, Barton Weitz, Retail Management, McGraw Hill\n3. Barman, Evans &Mathur – Retail Management- A Strategic Approach, Pearson\nPublications\n4. David Gilbert – Retailing Management – Pearson Education\n5. K.V.S. Madaan – Fundamentals of Retailing – Tata McGraw Hill",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 287,
+  "pdfPageEnd": 290,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

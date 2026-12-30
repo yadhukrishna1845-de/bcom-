@@ -2,8 +2,10 @@ import syllabusData from "../data/syllabus.json";
 import {
   ROMAN_SEMESTERS,
   SYLLABUS_CATEGORIES,
+  SYLLABUS_FILTER_PILLS,
   normalizeSearchToken,
   matchesSyllabusQuery,
+  getPathwayById as getPathwayByIdPure,
   getRevisionById as getRevisionByIdPure,
   getEvaluationPattern as getEvaluationPatternPure,
   getTotalCourseHours,
@@ -19,6 +21,7 @@ import {
 export {
   ROMAN_SEMESTERS,
   SYLLABUS_CATEGORIES,
+  SYLLABUS_FILTER_PILLS,
   normalizeSearchToken,
   matchesSyllabusQuery,
   getTotalCourseHours,
@@ -30,6 +33,10 @@ export {
 
 export function getSyllabusData() {
   return syllabusData;
+}
+
+export function getPathwayById(pathwayId) {
+  return getPathwayByIdPure(syllabusData, pathwayId);
 }
 
 export function getRevisionById(revisionId) {
@@ -48,6 +55,6 @@ export function getUpcomingMinorGroups(revisionId) {
   return getUpcomingMinorGroupsPure(syllabusData, revisionId);
 }
 
-export function buildUnifiedSemesterEntries(revisionId) {
-  return buildUnifiedSemesterEntriesPure(syllabusData, revisionId);
+export function buildUnifiedSemesterEntries(revisionId, pathwayId = null) {
+  return buildUnifiedSemesterEntriesPure(syllabusData, revisionId, pathwayId);
 }

@@ -4,108 +4,376 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM5EJ315(8)",
-  "normalizedCourseCode": "COM5EJ315(8)",
-  "printedCourseCode": "COM5EJ315 (8)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM5EJ315",
+  "printedCourseCode": "COM5EJ315(8)",
   "officialCourseTitle": "FUNDAMENTALS OF INVESTMENT BANKING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "FUNDAMENTALS OF INVESTMENT BANKING",
-    "structureCatalogTitle": "Fundamentals of Investment Banking",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Fundamentals of Investment Banking",
   "courseCategory": "MAJOR_ELECTIVE",
-  "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major (Elective)",
-  "specializationOrGroup": "INVESTMENT BANKING",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "undefined: INVESTMENT BANKING",
   "semester": 5,
-  "printedSemester": "V",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week | per week per week | 4 4 - - 60",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": null,
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
-  "courseSummary": "The course is designed to provide students with a foundational understanding of the investment banking industry. The aim of this course is to furnish students with fundamental knowledge and comprehension of the investment banking industry, alongside detailed discussions on the regulatory framework governing investment banking in India.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": null,
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "Gain a comprehensive understanding of the fundamental principles, concepts, and practices within the investment banking industry.",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Written examination Assignment"
+      "statement": "Gain a comprehensive understanding ofU C Written examination the fundamental principles, concepts, and practices within the investment banking industry.",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "Acquire knowledge about various financial markets, including equity, debt, and derivative markets, and understand how they operate within the context of",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Written examination Assignment Project"
+      "statement": "Acquire knowledge about variousU C Written examination financial markets, including equity, debt, and derivative markets, and understand   Project how they operate within the context of investment banking.",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "investment banking. Students will stay abreast of industry trends, innovations, and emerging technologies",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Written examination Assignment Project Case analysis"
+      "statement": "Students will stay abreast An P Written examination of industry trends, innovations, and   Project Case analysis emerging technologies shaping the investment banking landscape, preparing them for the dynamic nature of the industry.",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "shaping the investment banking landscape, preparing them for the dynamic nature of the industry. Develop a deep understanding of the regulatory framework governing investment banking activities, particularly in the context of Indian regulations, ensuring compliance and ethical conduct.",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Written examination Assignment Project"
+      "statement": "Develop a deep understanding of theAn C Written examination regulatory framework governing investment banking activities,   Project particularly in the context of Indian regulations, ensuring compliance and ethical conduct.",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
-  "modules": [],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [],
-    "coEvaluationTools": [
-      "Written examination Assignment",
-      "Written examination Assignment Project",
-      "Written examination Assignment Project Case analysis"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 183,
-    "pdfPageEnd": 187,
-    "printedPageStart": 181,
-    "printedPageEnd": 185
-  },
-  "extractionQuality": {
-    "status": "incomplete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "modules",
-      "references"
-    ],
-    "flags": [],
-    "needsManualReview": true
-  }
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Investment Banking",
+      "hours": 16,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning, Definition, Concept, Importance of Investment Banking, Commercial Banks vs. Investment banks",
+          "hours": 1,
+          "topics": [
+            "Meaning",
+            "Definition",
+            "Concept",
+            "Importance of Investment Banking",
+            "Commercial Banks vs. Investment banks"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "History and Emergence of Investment Banking-Functions of Investment 2 Banks; Types of Investment Banking Operations",
+          "hours": null,
+          "topics": [
+            "History and Emergence of Investment Banking",
+            "Functions of Investment 2",
+            "Banks",
+            "Types of Investment Banking Operations"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Concept of Financial Services, Importance, Fund based and Fee based advisory services",
+          "hours": 1,
+          "topics": [
+            "Concept of Financial Services",
+            "Importance",
+            "Fund based and Fee based",
+            "advisory services"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Regulatory Environment -- Financial crisis of 2008 and Dodd-Frank Act 3 (DFA) - European Market Infrastructure Regulation (EMIR) - Markets in Financial Instruments Directive (MiFID)",
+          "hours": null,
+          "topics": [
+            "Regulatory Environment",
+            "Financial crisis of 2008 and Dodd",
+            "Frank Act 3",
+            "(DFA)",
+            "European Market Infrastructure Regulation (EMIR)",
+            "Markets",
+            "in Financial Instruments Directive (MiFID)"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Regulatory Framework for Investment Banking in India, Evolution, Introduction to various relevant regulations - SEBI (Merchant Bankers) Regulations, 1992, SEBI (Issue of Capital and Disclosure Requirements) Regulations 2018, SEBI Listing Obligations and Disclosure Requirements (LODR) Regulations 2015,",
+          "hours": 3,
+          "topics": [
+            "Regulatory Framework for Investment Banking in India",
+            "Evolution",
+            "Introduction to various relevant regulations",
+            "SEBI (Merchant Bankers)",
+            "Regulations",
+            "1992",
+            "SEBI (Issue of Capital and Disclosure",
+            "Requirements) Regulations 2018",
+            "SEBI Listing Obligations and",
+            "Disclosure Requirements (LODR) Regulations 2015"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "SEBI (Foreign Portfolio Investors) Regulations, 2019, SEBI (Research Analyst) Regulations, 2014, SEBI (Investment Adviser) Regulations, 2013",
+          "hours": 3,
+          "topics": [
+            "SEBI (Foreign Portfolio Investors) Regulations",
+            "2019",
+            "SEBI (Research",
+            "Analyst) Regulations",
+            "2014",
+            "SEBI (Investment Adviser) Regulations",
+            "2013"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "SEBI guidelines for Merchant Bankers, SEBI (Investment Advisors) Regulations 2013, Recent Developments in Regulatory Environment, Industry Association of Investment Bankers of India (AIBI), AIBI‘s Code of Conduct for Merchant Bankers.",
+          "hours": 3,
+          "topics": [
+            "SEBI guidelines for Merchant Bankers",
+            "SEBI (Investment Advisors)",
+            "Regulations 2013",
+            "Recent Developments in Regulatory Environment",
+            "Industry Association of Investment Bankers of India (AIBI)",
+            "AIBI‘s",
+            "Code of Conduct for Merchant Bankers."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Investment Banking and Business Valuation",
+      "hours": 14,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "8",
+          "content": "Corporate Value vs Investment Value, Drivers for Value Creation 2",
+          "hours": null,
+          "topics": [
+            "Corporate Value vs Investment Value",
+            "Drivers for Value Creation 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Corporate Valuation using Business Valuation Models 2",
+          "hours": null,
+          "topics": [
+            "Corporate Valuation using Business Valuation Models 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Market Approach to Valuation: Comparable Companies Analysis (CCA) 2 & Precedent transaction analysis (PTA) (Basic Problems)",
+          "hours": null,
+          "topics": [
+            "Market Approach to Valuation: Comparable Companies Analysis (CCA) 2",
+            "& Precedent transaction analysis (PTA)",
+            "(Basic Problems)"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Income Approach to Valuation: The discounted cash flow analysis (DCF) and the leveraged buyout analysis (LBO) (Basic Problems)",
+          "hours": 2,
+          "topics": [
+            "Income Approach to Valuation: The discounted cash flow analysis",
+            "(DCF) and the leveraged buyout analysis (LBO)",
+            "(Basic Problems)"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Asset Approach to Valuation: The book value method and the liquidation value method. (Basic Problems)",
+          "hours": 2,
+          "topics": [
+            "Asset Approach to Valuation: The book value method and the",
+            "liquidation value method.",
+            "(Basic Problems)"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Special Cases in Valuation, Arriving at fair value 2",
+          "hours": null,
+          "topics": [
+            "Special Cases in Valuation",
+            "Arriving at fair value 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Valuation and Investment Banking 2",
+          "hours": null,
+          "topics": [
+            "Valuation and Investment Banking 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Business of Investment Bankers",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Business of Investment Bankers- Full-service Investment Banking – Core Investment Banking",
+          "hours": 2,
+          "topics": [
+            "Business of Investment Bankers",
+            "Full",
+            "service Investment Banking",
+            "Core Investment Banking"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Business of raising funds through issue of equity and debt/Fixed income 2 instruments including international funding and rating. Business of trading.",
+          "hours": null,
+          "topics": [
+            "Business of raising funds through issue of equity and debt/Fixed income 2",
+            "instruments including international funding and rating. Business of",
+            "trading."
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Accrediting Agency-Credit Rating Agencies 2",
+          "hours": null,
+          "topics": [
+            "Accrediting Agency",
+            "Credit Rating Agencies 2"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Credit Rating Concept-Rating Process and Methodology-Credit rating in India-SEBI Regulations for Credit Rating Agencies in India.",
+          "hours": 2,
+          "topics": [
+            "Credit Rating Concept",
+            "Rating Process and Methodology",
+            "Credit rating",
+            "in India",
+            "SEBI Regulations for Credit Rating Agencies in India."
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Background of Anti Money Laundering/KYC - Prevention of Money Laundering Act 2002, Case Studies in Money Laundering, Three Stages of Money Laundering, Placement and the Methods Adopted, Layering and Methods Adopted, Need for KYC",
+          "hours": 2,
+          "topics": [
+            "Background of Anti Money Laundering/KYC",
+            "Prevention of Money",
+            "Laundering Act 2002",
+            "Case Studies in Money Laundering",
+            "Three Stages",
+            "of Money Laundering",
+            "Placement and the Methods Adopted",
+            "Layering",
+            "and Methods Adopted",
+            "Need for KYC"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Financial Technology (FinTech) in Investment Banking",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "20",
+          "content": "Role of FinTech in Investment Banking, Block chain and Crypto currencies",
+          "hours": 2,
+          "topics": [
+            "Role of FinTech in Investment Banking",
+            "Block chain and Crypto",
+            "currencies"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Algorithmic Trading, Robo-Advisors and Automation overview 2",
+          "hours": null,
+          "topics": [
+            "Algorithmic Trading",
+            "Robo",
+            "Advisors and Automation overview 2"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Basic Over View of Aladdin Application & Charles River Application 2",
+          "hours": null,
+          "topics": [
+            "Basic Over View of Aladdin Application & Charles River Application 2"
+          ]
+        },
+        {
+          "unitNo": "23",
+          "content": "Introduction to Major Financial Data sources 2",
+          "hours": null,
+          "topics": [
+            "Introduction to Major Financial Data sources 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open-Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "This module aims to promote critical examination and analysis of emerging developments in investment banking industry. Through the analysis of real-world cases and recent trends, students will get a more profound understanding of the constantly evolving nature of investment banking industry. Suggested topics:  Identify and discuss specific cases related to SEBI regulations for Investment Banking  Identify and discuss latest cases in Business Valuations  Identify and discuss latest Case studies in Mergers and",
+          "hours": null,
+          "topics": [
+            "This module aims to promote critical examination and analysis of",
+            "emerging developments in investment banking industry. Through the",
+            "analysis of real",
+            "world cases and recent trends",
+            "students will get a more",
+            "profound understanding of the constantly evolving nature of investment",
+            "banking industry.",
+            "Suggested topics:",
+            " Identify and discuss specific cases related to SEBI regulations",
+            "for Investment Banking",
+            " Identify and discuss latest cases in Business Valuations",
+            " Identify and discuss latest Case studies in Mergers and"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    " Joshua Rosenbaum & Joshua Pearl, Investment Banking, Valuation, Leveraged Buy outs and Mergers and Acquisitions, John Wiley & Sons, Inc., Hoboken, New Jersey, 2013.  PrathapGiri S, Investment Banking-Concept, Analysis and Cases, Tata McGrawHill.  PunithavathyPandiyan, Financial Services and Markets, Vikas Publishing HouseLtd.  Giuliano Iannotta, Investment Banking: A Guide to Underwriting and Advisory Services, Springer-Verlag Berlin Heidelberg, 2010  Michel Fleuriet, Investment Banking Explained: An Insider's Guide to the Industry, McGraw Hill Publishing, 2008  Matthew Krantz; Robert R. Johnson, Investment Banking for Dummies, Wiley, 2020  AIBI’s Due Diligence Handbook  AIBI’s Code of Conduct for Merchant Bankers  Alex K Mathews & K Sasidharan, Financial Services and Systems, McGraw Hill Education  I.M. Pandey, Financial Management, Vikas Publishing HouseLtd."
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ315 (8)\nCourse Title FUNDAMENTALS OF INVESTMENT BANKING\nType of Course Major (Elective)\nSemester V\nAcademic Level 300-399\nCourse Details Credit Lecture per Tutorial | Practical | Total Hours\nweek\nper week | per week\n4 4 - - 60\nPre-requisites\nCourse | The course is designed to provide students with a foundational\nSummary | understanding of the investment banking industry. The aim of this\ncourse is to furnish students with fundamental knowledge and\ncomprehension of the investment banking industry, alongside detailed\ndiscussions on the regulatory framework governing investment banking\nin India.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Gain a comprehensive understanding ofU C Written examination\n1 | the fundamental principles, concepts, | Assignment\nand practices within the investment\nbanking industry.\nCO | Acquire knowledge about variousU C Written examination\n2 | financial markets, including equity, debt, | Assignment\nand derivative markets, and understand | Project\nhow they operate within the context of\ninvestment banking.\nCO | Students will stay abreast An P Written examination\n3 | of industry trends, | Assignment\ninnovations, and | Project\nCase analysis\nemerging technologies\nshaping the investment\nbanking landscape,\npreparing them for the\ndynamic nature of the\nindustry.\nCO | Develop a deep understanding of theAn C Written examination\n4 | regulatory framework governing | Assignment\ninvestment banking activities, | Project\nparticularly in the context of Indian\nregulations, ensuring compliance and\nethical conduct.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModul | Uni | Content Hours Marks\ne | t\nI Introduction to Investment Banking 16 20\n1 Meaning, Definition, Concept, Importance of Investment Banking, | 1\nCommercial Banks vs. Investment banks\n2 History and Emergence of Investment Banking-Functions of Investment 2\nBanks; Types of Investment Banking Operations\n3 Concept of Financial Services, Importance, Fund based and Fee based | 1\nadvisory services\n4 Regulatory Environment -- Financial crisis of 2008 and Dodd-Frank Act 3\n(DFA) - European Market Infrastructure Regulation (EMIR) - Markets\nin Financial Instruments Directive (MiFID)\n5 Regulatory Framework for Investment Banking in India, Evolution, | 3\nIntroduction to various relevant regulations - SEBI (Merchant Bankers)\nRegulations, 1992, SEBI (Issue of Capital and Disclosure\nRequirements) Regulations 2018, SEBI Listing Obligations and\nDisclosure Requirements (LODR) Regulations 2015,\n6 SEBI (Foreign Portfolio Investors) Regulations, 2019, SEBI (Research | 3\nAnalyst) Regulations, 2014, SEBI (Investment Adviser) Regulations,\n2013\n7 SEBI guidelines for Merchant Bankers, SEBI (Investment Advisors) | 3\nRegulations 2013, Recent Developments in Regulatory Environment,\nIndustry Association of Investment Bankers of India (AIBI), AIBI‘s\nCode of Conduct for Merchant Bankers.\nII Investment Banking and Business Valuation 14 20\n8 Corporate Value vs Investment Value, Drivers for Value Creation 2\n9 Corporate Valuation using Business Valuation Models 2\n10 Market Approach to Valuation: Comparable Companies Analysis (CCA) 2\n& Precedent transaction analysis (PTA)\n(Basic Problems)\n11 Income Approach to Valuation: The discounted cash flow analysis | 2\n(DCF) and the leveraged buyout analysis (LBO)\n(Basic Problems)\n12 Asset Approach to Valuation: The book value method and the | 2\nliquidation value method.\n(Basic Problems)\n13 Special Cases in Valuation, Arriving at fair value 2\n14 Valuation and Investment Banking 2\nIII Business of Investment Bankers 10 15\n15 Business of Investment Bankers- Full-service Investment Banking – | 2\nCore Investment Banking\n16 Business of raising funds through issue of equity and debt/Fixed income 2\ninstruments including international funding and rating. Business of\ntrading.\n17 Accrediting Agency-Credit Rating Agencies 2\n18 Credit Rating Concept-Rating Process and Methodology-Credit rating | 2\nin India-SEBI Regulations for Credit Rating Agencies in India.\n19 Background of Anti Money Laundering/KYC - Prevention of Money | 2\nLaundering Act 2002, Case Studies in Money Laundering, Three Stages\nof Money Laundering, Placement and the Methods Adopted, Layering\nand Methods Adopted, Need for KYC\nIV Financial Technology (FinTech) in Investment Banking 8 15\n20 Role of FinTech in Investment Banking, Block chain and Crypto | 2\ncurrencies\n21 Algorithmic Trading, Robo-Advisors and Automation overview 2\n22 Basic Over View of Aladdin Application & Charles River Application 2\n23 Introduction to Major Financial Data sources 2\nV Open-Ended Module 12\nThis module aims to promote critical examination and analysis of\nemerging developments in investment banking industry. Through the\nanalysis of real-world cases and recent trends, students will get a more\nprofound understanding of the constantly evolving nature of investment\nbanking industry.\nSuggested topics:\n Identify and discuss specific cases related to SEBI regulations\nfor Investment Banking\n Identify and discuss latest cases in Business Valuations\n Identify and discuss latest Case studies in Mergers and\nAcquisitions in India\n Discuss Credit Rating Agencies role in Investment Banking with\nspecific cases\n Discuss latest trends in Fin-tech\n Practical exposure to financial data sources such as\nBloomberg, WFO, Thomson Reuters etc. (Basic exposure)\n Practical exposure to Aladdin Application & Charles River\nApplication (basic exposure)\n Any other relevant assignments/cases seem fit to be discussed\nin the subject domain\nReferences\n Joshua Rosenbaum & Joshua Pearl, Investment Banking, Valuation, Leveraged Buy\nouts and Mergers and Acquisitions, John Wiley & Sons, Inc., Hoboken, New Jersey,\n2013.\n PrathapGiri S, Investment Banking-Concept, Analysis and Cases, Tata McGrawHill.\n Puni",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 183,
+  "pdfPageEnd": 187,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

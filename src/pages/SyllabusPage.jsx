@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import {
   BookOpen,
+  CheckCircle2,
   GraduationCap,
   KeyRound,
   RotateCcw,
@@ -20,10 +21,11 @@ import {
 } from "../components/syllabus/MinorAndElectivePanels";
 import {
   ROMAN_SEMESTERS,
-  SYLLABUS_CATEGORIES,
+  SYLLABUS_FILTER_PILLS,
   buildUnifiedSemesterEntries,
   filterSyllabusEntries,
   getMinorGroupsForRevision,
+  getPathwayById,
   getSyllabusData,
   getUpcomingMinorGroups,
   groupEntriesBySemester
@@ -39,13 +41,18 @@ export default function SyllabusPage() {
     ? data.electiveSpecialisations
     : [];
 
-  const [searchParams] = useSearchParams();
+  const [searchParams, setSearchParams] = useSearchParams();
   const urlQuery = searchParams.get("q") || "";
   const urlRev = searchParams.get("rev") || "";
+  const urlPathway = searchParams.get("pathway") || "";
   const validUrlRev = revisions.some((r) => r.id === urlRev) ? urlRev : "";
+  const validUrlPathway = pathways.some((p) => p.id === urlPathway) ? urlPathway : "";
 
   const [activeRevisionId, setActiveRevisionId] = useState(
     validUrlRev || programme.defaultRevisionId || "2026-27"
+  );
+  const [selectedPathwayId, setSelectedPathwayId] = useState(
+    validUrlPathway || "honours-4yr"
   );
   const [semesterFilter, setSemesterFilter] = useState("all");
   const [categoryFilter, setCategoryFilter] = useState("All");
@@ -58,14 +65,75 @@ export default function SyllabusPage() {
     }
   }, [urlQuery]);
 
+  useEffect(() => {
+    if (validUrlRev && validUrlRev !== activeRevisionId) {
+      setActiveRevisionId(validUrlRev);
+    }
+  }, [validUrlRev, activeRevisionId]);
+
+  useEffect(() => {
+    if (validUrlPathway && validUrlPathway !== selectedPathwayId) {
+      setSelectedPathwayId(validUrlPathway);
+    }
+  }, [validUrlPathway, selectedPathwayId]);
+
+  const activePathway = useMemo(
+    () => getPathwayById(selectedPathwayId) || pathways[1] || pathways[0] || null,
+    [selectedPathwayId, pathways]
+  );
+
+  const availableSemesters = useMemo(
+    () => (Array.isArray(activePathway?.semesters) && activePathway.semesters.length > 0
+      ? activePathway.semesters
+      : [1, 2, 3, 4, 5, 6, 7, 8]),
+    [activePathway]
+  );
+
+  const syncUrlParams = (patch) => {
+    const next = new URLSearchParams(searchParams);
+    Object.entries(patch).forEach(([k, v]) => {
+      if (v) next.set(k, v);
+      else next.delete(k);
+    });
+    setSearchParams(next, { replace: true });
+  };
+
+  const handleSelectRevision = (revId) => {
+    setActiveRevisionId(revId);
+    syncUrlParams({ rev: revId });
+  };
+
+  const handleSelectPathway = (pathwayId) => {
+    setSelectedPathwayId(pathwayId);
+    syncUrlParams({ pathway: pathwayId });
+    const target = getPathwayById(pathwayId);
+    const maxSem = target?.semesters ? Math.max(...target.semesters) : 8;
+    if (semesterFilter !== "all" && Number(semesterFilter) > maxSem) {
+      setSemesterFilter("all");
+    }
+    if (pathwayId === "honours-research-4yr") {
+      setExpandedIds((prev) => new Set([...prev, "com6cj306", "com8cj489", "com8cj449"]));
+    } else if (pathwayId === "degree-3yr") {
+      setExpandedIds((prev) => new Set([...prev, "com6cj349"]));
+    }
+  };
+
+  const handleJumpToSearch = (nextQuery, nextCategory = "All") => {
+    setCategoryFilter(nextCategory);
+    setSemesterFilter("all");
+    setQuery(nextQuery);
+    const listEl = document.getElementById("syllabus-courses-list");
+    if (listEl) listEl.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
   const majorCoreCount = useMemo(
     () => courses.filter((c) => c.category === "Major Core").length,
     [courses]
   );
 
   const unifiedEntries = useMemo(
-    () => buildUnifiedSemesterEntries(activeRevisionId),
-    [activeRevisionId]
+    () => buildUnifiedSemesterEntries(activeRevisionId, selectedPathwayId),
+    [activeRevisionId, selectedPathwayId]
   );
 
   const filteredEntries = useMemo(
@@ -182,70 +250,123 @@ export default function SyllabusPage() {
           </div>
         </div>
 
-        {/* 3 Pathways Credit Summary Cards */}
-        <div className="grid gap-3 sm:grid-cols-3 lg:col-span-5 lg:grid-cols-1">
-          {pathways.map((pathway, idx) => (
-            <div
-              key={pathway.id}
-              className={`flex items-center justify-between gap-4 rounded-[22px] p-4 sm:p-5 ${
-                idx === 1
-                  ? "corp-bento-sapphire"
-                  : "corp-card"
-              }`}
-            >
-              <div className="min-w-0">
-                <p
-                  className={`text-[11px] font-bold uppercase tracking-wider ${
-                    idx === 1
-                      ? "text-[#7BF2C0]"
-                      : "text-[#7957F5] dark:text-[#15D4D9]"
-                  }`}
-                >
-                  {pathway.duration}
-                </p>
-                <h2
-                  className={`mt-0.5 font-display text-[15px] font-extrabold leading-snug ${
-                    idx === 1
-                      ? "text-white"
-                      : "text-[#10122F] dark:text-white"
-                  }`}
-                >
-                  {pathway.title}
-                </h2>
-                <p
-                  className={`mt-1 text-[11.5px] leading-snug ${
-                    idx === 1
-                      ? "text-white/85"
-                      : "text-[#626879] dark:text-[#D4D7E5]"
-                  }`}
-                >
-                  {pathway.description}
-                </p>
-              </div>
-              <div
-                className={`shrink-0 rounded-2xl px-3.5 py-2.5 text-center ${
-                  idx === 1
-                    ? "bg-white/15 text-white ring-1 ring-white/25"
-                    : "bg-[#F7F8FC] text-[#080B35] ring-1 ring-[#080B35]/10 dark:bg-[#080B35] dark:text-white dark:ring-white/15"
+        {/* 3 Selectable Programme Pathway Cards */}
+        <div
+          className="grid gap-3 sm:grid-cols-3 lg:col-span-5 lg:grid-cols-1"
+          role="group"
+          aria-label="Select B.Com Programme Pathway"
+        >
+          {pathways.map((pathway) => {
+            const isSelected = pathway.id === selectedPathwayId;
+            return (
+              <button
+                key={pathway.id}
+                type="button"
+                aria-pressed={isSelected}
+                onClick={() => handleSelectPathway(pathway.id)}
+                className={`group flex w-full cursor-pointer items-center justify-between gap-4 rounded-[22px] p-4 text-left transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#15D4D9] focus-visible:ring-offset-2 sm:p-5 ${
+                  isSelected
+                    ? "corp-bento-sapphire ring-2 ring-[#7BF2C0]/70"
+                    : "corp-card hover:-translate-y-0.5 hover:border-[#15D4D9]"
                 }`}
               >
-                <span className="block font-display text-[22px] font-extrabold leading-none tabular-nums">
-                  {pathway.credits}
-                </span>
-                <span className="mt-1 block text-[10px] font-bold uppercase tracking-wider opacity-80">
-                  Credits
-                </span>
-              </div>
-            </div>
-          ))}
+                <div className="min-w-0">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <p
+                      className={`text-[11px] font-bold uppercase tracking-wider ${
+                        isSelected
+                          ? "text-[#7BF2C0]"
+                          : "text-[#7957F5] dark:text-[#15D4D9]"
+                      }`}
+                    >
+                      {pathway.duration}
+                    </p>
+                    {isSelected && (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-[#7BF2C0] px-2 py-0.5 text-[10px] font-extrabold text-[#080B35]">
+                        <CheckCircle2 className="h-3 w-3" />
+                        Selected
+                      </span>
+                    )}
+                  </div>
+                  <h2
+                    className={`mt-0.5 font-display text-[15px] font-extrabold leading-snug ${
+                      isSelected
+                        ? "text-white"
+                        : "text-[#10122F] group-hover:text-[#1A7DF0] dark:text-white dark:group-hover:text-[#15D4D9]"
+                    }`}
+                  >
+                    {pathway.title}
+                  </h2>
+                  <p
+                    className={`mt-1 text-[11.5px] leading-snug ${
+                      isSelected
+                        ? "text-white/85"
+                        : "text-[#626879] dark:text-[#D4D7E5]"
+                    }`}
+                  >
+                    {pathway.description}
+                  </p>
+                </div>
+                <div
+                  className={`shrink-0 rounded-2xl px-3.5 py-2.5 text-center ${
+                    isSelected
+                      ? "bg-white/15 text-white ring-1 ring-white/25"
+                      : "bg-[#F7F8FC] text-[#080B35] ring-1 ring-[#080B35]/10 dark:bg-[#080B35] dark:text-white dark:ring-white/15"
+                  }`}
+                >
+                  <span className="block font-display text-[22px] font-extrabold leading-none tabular-nums">
+                    {pathway.credits}
+                  </span>
+                  <span className="mt-1 block text-[10px] font-bold uppercase tracking-wider opacity-80">
+                    Credits
+                  </span>
+                </div>
+              </button>
+            );
+          })}
         </div>
       </section>
+
+      {/* Active Programme Summary Strip */}
+      {activePathway && (
+        <section
+          aria-label="Selected Programme Summary"
+          className="flex flex-col gap-3 rounded-2xl border border-[#15D4D9]/40 bg-[#F2FCFD] p-4 sm:flex-row sm:items-center sm:justify-between dark:border-[#15D4D9]/35 dark:bg-[#111648]"
+        >
+          <div className="min-w-0 space-y-0.5">
+            <p className="text-[11px] font-extrabold uppercase tracking-wider text-[#1A7DF0] dark:text-[#7BF2C0]">
+              Active Programme Curriculum
+            </p>
+            <p className="text-[14.5px] font-extrabold text-[#10122F] dark:text-white">
+              {activePathway.title} &mdash; {availableSemesters.length} Semesters (I&ndash;
+              {ROMAN_SEMESTERS[availableSemesters[availableSemesters.length - 1]]}) &bull;{" "}
+              {activePathway.credits} Credits
+            </p>
+            <p className="text-[12.5px] text-[#626879] dark:text-[#D4D7E5]">
+              {activePathway.id === "degree-3yr"
+                ? "Showing Semesters I–VI curriculum exit option including mandatory 2-credit Major Internship (COM6CJ349). Semesters VII–VIII excluded."
+                : activePathway.id === "honours-research-4yr"
+                ? "Showing Semesters I–VIII research track highlighting COM6CJ306 (Research Foundation), COM8CJ489 (Advanced Methodology), and mandatory 12-credit dissertation (COM8CJ499)."
+                : "Showing Semesters I–VIII Honours curriculum with optional 12-credit Project (COM8CJ449) or Core Courses COM8CJ406–408 plus Sem VIII electives."}
+            </p>
+          </div>
+          {activePathway.id === "honours-research-4yr" && (
+            <button
+              type="button"
+              onClick={() => handleJumpToSearch("", "Research")}
+              className="shrink-0 rounded-full bg-[#7957F5] px-4 py-2 text-[12px] font-bold text-white transition hover:bg-[#1A7DF0]"
+            >
+              Show Research Courses
+            </button>
+          )}
+        </section>
+      )}
 
       {/* Revision Selector & Changelog Banner */}
       <RevisionBanner
         revisions={revisions}
         activeRevisionId={activeRevisionId}
-        onSelectRevision={setActiveRevisionId}
+        onSelectRevision={handleSelectRevision}
       />
 
       {/* Search & Filter Toolbar */}
@@ -279,8 +400,10 @@ export default function SyllabusPage() {
               onChange={(e) => setSemesterFilter(e.target.value)}
               className="corp-input min-h-[44px] w-full rounded-full px-4 py-2.5 text-[13.5px] font-semibold"
             >
-              <option value="all">All Semesters (I–VIII)</option>
-              {[1, 2, 3, 4, 5, 6, 7, 8].map((sem) => (
+              <option value="all">
+                All Semesters (I–{ROMAN_SEMESTERS[availableSemesters[availableSemesters.length - 1]] || "VIII"})
+              </option>
+              {availableSemesters.map((sem) => (
                 <option key={sem} value={String(sem)}>
                   Semester {ROMAN_SEMESTERS[sem]}
                 </option>
@@ -321,7 +444,10 @@ export default function SyllabusPage() {
         {/* Category Filter Pills */}
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap gap-2" role="group" aria-label="Course category filter">
-            {SYLLABUS_CATEGORIES.map((cat) => {
+            {[
+              ...SYLLABUS_FILTER_PILLS,
+              ...(selectedPathwayId === "honours-research-4yr" ? ["Research"] : [])
+            ].map((cat) => {
               const active = categoryFilter === cat;
               return (
                 <button
@@ -348,7 +474,7 @@ export default function SyllabusPage() {
       </section>
 
       {/* Semester-wise Course Listing */}
-      <section aria-label="Semester-wise Syllabus" className="space-y-8">
+      <section id="syllabus-courses-list" aria-label="Semester-wise Syllabus" className="scroll-mt-6 space-y-8">
         {groupedBySemester.length > 0 ? (
           groupedBySemester.map((group) => (
             <div key={`sem-${group.semester}`} className="space-y-3">
@@ -401,7 +527,8 @@ export default function SyllabusPage() {
       {/* Elective Specialisation Tracks */}
       <ElectiveSpecialisationsGrid
         specialisations={electiveSpecialisations}
-        generalElectives={generalElectives}
+        generalElectives={selectedPathwayId === "degree-3yr" || selectedPathwayId === "honours-research-4yr" ? [] : generalElectives}
+        onSelectSpecialisation={(specName) => handleJumpToSearch(specName, "Elective")}
       />
 
       {/* Minor & Vocational Minor Groups */}
@@ -409,7 +536,8 @@ export default function SyllabusPage() {
         groups={visibleMinorGroups}
         activeRevisionId={activeRevisionId}
         upcomingGroups={upcomingMinorGroups}
-        onSelectRevision={setActiveRevisionId}
+        onSelectRevision={handleSelectRevision}
+        onSelectCourse={(code) => handleJumpToSearch(code, "Minor")}
       />
     </div>
   );

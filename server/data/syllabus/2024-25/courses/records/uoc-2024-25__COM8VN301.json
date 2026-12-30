@@ -6,201 +6,310 @@
   "officialCourseCode": "COM8VN301",
   "normalizedCourseCode": "COM8VN301",
   "printedCourseCode": "COM8VN301",
-  "altMinorCode": null,
   "officialCourseTitle": "Emerging Trends in Tourism Business",
-  "titleComparison": {
-    "syllabusHeaderTitle": "Emerging Trends in Tourism Business",
-    "structureCatalogTitle": "Emerging Trends in Tourism Business",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Emerging Trends in Tourism Business",
   "courseCategory": "VOCATIONAL_MINOR",
-  "courseCategoryLabel": "Vocational Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group F: TOURISM MANAGEMENT / F1: TRAVEL AND TOURISM MANAGEMENT",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "F1: TRAVEL AND TOURISM MANAGEMENT",
   "semester": 8,
-  "printedSemester": "VIII",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": null,
-    "tutorialPerWeek": 4,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - 60",
-    "moduleHoursSum": 48,
-    "openEndedHours": 12
-  },
-  "prerequisites": null,
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
   "courseSummary": "This course covers emerging trends in tourism, government initiatives, special interest tourism, and medical tourism, emphasizing their definitions, significance, and associated challenges. Students will gain insights into diverse tourism trends, understand government schemes, analyze special interest tourism types, and explore the concepts, processes, and challenges of medical tourism, particularly in India.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations/Review Questions/Quizzes/ Assignment"
+      "statement": "Understand emerging current trends in tourism.   Assignment",
+      "cognitiveLevel": "Examinations/Review trends: Identify and explain",
+      "knowledgeCategory": "U C",
+      "evaluationTools": "Questions/Quizzes/"
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Examination"
+      "statement": "Analyze special interest tourism: Evaluate different Project types, significance, and Examination challenges of special interest tourism.",
+      "cognitiveLevel": "An P",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "Ap An",
-      "knowledgeCategory": "P P",
-      "evaluationTools": "Project Case analysis"
+      "statement": "Develop tourism initiatives: Design tourism products and Project experiences tailored to   Ap P Case analysis specific interests and markets.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": null,
+      "statement": "Assess medical tourism: process, challenges, and   Assignment opportunities of medical   Project tourism, particularly in India.",
+      "cognitiveLevel": "An P Evaluate the concept,",
       "knowledgeCategory": null,
-      "evaluationTools": "Assignment Project"
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "e",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Emerging Trends in Tourism 1. Introduction-Definition of emerging trends in tourism 2. Special Thrust Areas-Overview of various emerging trends in tourism:Volunteer Tourism- Thana Tourism-Space Tourism- Impact of Climate Change on Tourism 3. Government Initiatives in Tourism-Overview of key government schemes and initiatives:Swadesh Darshan Scheme-PRASAD Scheme- UDAN Scheme-National Green Tourism Mission",
+      "title": "Emerging Trends in Tourism",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction-Definition of emerging trends in tourism",
+          "hours": null,
+          "topics": [
+            "Introduction",
+            "Definition of",
+            "emerging trends in tourism"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Special Thrust Areas-Overview of various emerging trends in tourism:Volunteer Tourism- Thana Tourism-Space Tourism- Impact of Climate Change on Tourism",
+          "hours": null,
+          "topics": [
+            "Special Thrust Areas",
+            "Overview",
+            "of various emerging trends in",
+            "tourism:Volunteer Tourism",
+            "Thana Tourism",
+            "Space Tourism",
+            "Impact of Climate Change on",
+            "Tourism"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Government Initiatives in Tourism-Overview of key government schemes and initiatives:Swadesh Darshan Scheme-PRASAD Scheme- UDAN Scheme-National Green Tourism Mission",
+          "hours": null,
+          "topics": [
+            "Government Initiatives in",
+            "Tourism",
+            "Overview of key",
+            "government schemes and",
+            "initiatives:Swadesh Darshan",
+            "Scheme",
+            "PRASAD Scheme",
+            "UDAN Scheme",
+            "National Green",
+            "Tourism Mission"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Special Interest Tourism and its Resources 4. Introduction to Special Interest Tourism-Definition and scope of special interest tourism- Importance in diversifying tourism offerings 5. Types and Features of Special Interest Tourism-Exploration of various types of special interest tourism (e.g., adventure tourism, ecotourism, cultural tourism)- Unique features and characteristics of each type 6. Significance of Special Interest Tourism-Economic, social, and environmental significance of special interest tourism- 7. Disadvantages of Special Interest Tourism",
+      "title": "I Special Interest Tourism and its Resources",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Introduction to Special Interest Tourism-Definition and scope of special interest tourism- Importance in diversifying tourism offerings",
+          "hours": null,
+          "topics": [
+            "Introduction to Special Interest",
+            "Tourism",
+            "Definition and scope of",
+            "special interest tourism",
+            "Importance in diversifying",
+            "tourism offerings"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Types and Features of Special Interest Tourism-Exploration of various types of special interest tourism (e.g., adventure tourism, ecotourism, cultural tourism)- Unique features and characteristics of each type",
+          "hours": null,
+          "topics": [
+            "Types and Features of Special",
+            "Interest Tourism",
+            "Exploration of",
+            "various types of special interest",
+            "tourism (e.g.",
+            "adventure tourism",
+            "ecotourism",
+            "cultural tourism)",
+            "Unique features and",
+            "characteristics of each type"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Significance of Special Interest Tourism-Economic, social, and environmental significance of special interest tourism-",
+          "hours": null,
+          "topics": [
+            "Significance of Special Interest",
+            "Tourism",
+            "Economic",
+            "social",
+            "and",
+            "environmental significance of",
+            "special interest tourism"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Disadvantages of Special Interest Tourism",
+          "hours": null,
+          "topics": [
+            "Disadvantages of Special",
+            "Interest Tourism"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Developing and Designing Special Interest Tourism 11. Understanding the Market- Market research techniques and methodologies 12. Analyzing the Potential- Evaluation of market demand, competition, and feasibility 13. Designing Special Interest Tourism-Conceptualization and development of special interest tourism products and experiences",
+      "title": "II Developing and Designing Special Interest",
       "hours": 13,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Tourism",
+          "hours": null,
+          "topics": [
+            "Tourism"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Understanding the Market- Market research techniques and methodologies",
+          "hours": null,
+          "topics": [
+            "Understanding the Market",
+            "Market research techniques and",
+            "methodologies"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Analyzing the Potential- Evaluation of market demand, competition, and feasibility",
+          "hours": null,
+          "topics": [
+            "Analyzing the Potential",
+            "Evaluation of market demand",
+            "competition",
+            "and feasibility"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Designing Special Interest Tourism-Conceptualization and development of special interest tourism products and experiences",
+          "hours": null,
+          "topics": [
+            "Designing Special Interest",
+            "Tourism",
+            "Conceptualization and",
+            "development of special interest",
+            "tourism products and",
+            "experiences"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Medical Tourism 18. Concept of Health, Wellness, and Medical Tourism-Definition and scope of medical tourism- Distinction between health, wellness, and medical tourism products 19. Types of Medical Tourism 20. Reasons for Medical Travel 21. Medical Tourism Products 22. Medical Tourism Process 23. Medical Tourism in India- Overview of India's medical tourism industry, including key destinations, hospitals, and specialties",
+      "title": "V Medical Tourism",
       "hours": 13,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "Concept of Health, Wellness, and Medical Tourism-Definition and scope of medical tourism- Distinction between health, wellness, and medical tourism products",
+          "hours": null,
+          "topics": [
+            "Concept of Health",
+            "Wellness",
+            "and Medical Tourism",
+            "Definition",
+            "and scope of medical tourism",
+            "Distinction between health",
+            "wellness",
+            "and medical tourism",
+            "products"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Types of Medical Tourism",
+          "hours": null,
+          "topics": [
+            "Types of Medical Tourism"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Reasons for Medical Travel",
+          "hours": null,
+          "topics": [
+            "Reasons for Medical Travel"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Medical Tourism Products",
+          "hours": null,
+          "topics": [
+            "Medical Tourism Products"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Medical Tourism Process",
+          "hours": null,
+          "topics": [
+            "Medical Tourism Process"
+          ]
+        },
+        {
+          "unitNo": "23",
+          "content": "Medical Tourism in India- Overview of India's medical tourism industry, including key destinations, hospitals, and specialties",
+          "hours": null,
+          "topics": [
+            "Medical Tourism in India",
+            "Overview of India's medical",
+            "tourism industry",
+            "including key",
+            "destinations",
+            "hospitals",
+            "and",
+            "specialties"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "Open Ended Module",
+      "title": "Open Ended Module 12",
       "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "Advanced topics in the area GROUP 12.HOSPITALITY MANAGEMENT"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Advanced topics in the area GROUP 12.HOSPITALITY MANAGEMENT",
+          "hours": null,
+          "topics": [
+            "Advanced topics in the area",
+            "GROUP 12.HOSPITALITY MANAGEMENT"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "Open Ended Module",
-      "hours": 12,
-      "content": "Advanced topics in the area GROUP 12.HOSPITALITY MANAGEMENT"
-    },
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "e",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Emerging Trends in Tourism 1. Introduction-Definition of emerging trends in tourism 2. Special Thrust Areas-Overview of various emerging trends in tourism:Volunteer Tourism- Thana Tourism-Space Tourism- Impact of Climate Change on Tourism 3. Government Initiatives in Tourism-Overview of key government schemes and initiatives:Swadesh Darshan Scheme-PRASAD Scheme- UDAN Scheme-National Green Tourism Mission",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Special Interest Tourism and its Resources 4. Introduction to Special Interest Tourism-Definition and scope of special interest tourism- Importance in diversifying tourism offerings 5. Types and Features of Special Interest Tourism-Exploration of various types of special interest tourism (e.g., adventure tourism, ecotourism, cultural tourism)- Unique features and characteristics of each type 6. Significance of Special Interest Tourism-Economic, social, and environmental significance of special interest tourism- 7. Disadvantages of Special Interest Tourism",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "Developing and Designing Special Interest Tourism 11. Understanding the Market- Market research techniques and methodologies 12. Analyzing the Potential- Evaluation of market demand, competition, and feasibility 13. Designing Special Interest Tourism-Conceptualization and development of special interest tourism products and experiences",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Medical Tourism 18. Concept of Health, Wellness, and Medical Tourism-Definition and scope of medical tourism- Distinction between health, wellness, and medical tourism products 19. Types of Medical Tourism 20. Reasons for Medical Travel 21. Medical Tourism Products 22. Medical Tourism Process 23. Medical Tourism in India- Overview of India's medical tourism industry, including key destinations, hospitals, and specialties",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations/Review Questions/Quizzes/ Assignment",
-      "Project Examination",
-      "Project Case analysis",
-      "Assignment Project"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 318,
-    "pdfPageEnd": 321,
-    "printedPageStart": 316,
-    "printedPageEnd": 319
-  },
-  "extractionQuality": {
-    "status": "partial",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "references"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [],
+  "rawTextExcerpt": "Course Code COM8VN301\nCourse Title Emerging Trends in Tourism Business\nType of Course Minor\nSemester VIII\nAcademic Level 300-399\nCourse Details Credit Lecture per Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - 60\nPre-requisites\nCourse | This course covers emerging trends in tourism, government initiatives,\nSummary | special interest tourism, and medical tourism, emphasizing their\ndefinitions, significance, and associated challenges. Students will gain\ninsights into diverse tourism trends, understand government schemes,\nanalyze special interest tourism types, and explore the concepts,\nprocesses, and challenges of medical tourism, particularly in India.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Understand emerging | Examinations/Review\n1 | trends: Identify and explain | U C | Questions/Quizzes/\ncurrent trends in tourism. | Assignment\nCO | Analyze special interest\n2 | tourism: Evaluate different | An P\nProject\ntypes, significance, and\nExamination\nchallenges of special interest\ntourism.\nCO | Develop tourism initiatives:\n3 | Design tourism products and\nProject\nexperiences tailored to | Ap P\nCase analysis\nspecific interests and\nmarkets.\nCO | Assess medical tourism: | An P\n4 | Evaluate the concept,\nprocess, challenges, and | Assignment\nopportunities of medical | Project\ntourism, particularly in\nIndia.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Unit Content Hrs Marks\ne | 70\nI Emerging Trends in Tourism 10 15\n1. Introduction-Definition of\nemerging trends in tourism\n2. Special Thrust Areas-Overview\nof various emerging trends in\ntourism:Volunteer Tourism-\nThana Tourism-Space Tourism-\nImpact of Climate Change on\nTourism\n3. Government Initiatives in\nTourism-Overview of key\ngovernment schemes and\ninitiatives:Swadesh Darshan\nScheme-PRASAD Scheme-\nUDAN Scheme-National Green\nTourism Mission\nII Special Interest Tourism and its Resources 12 20\n4. Introduction to Special Interest\nTourism-Definition and scope of\nspecial interest tourism-\nImportance in diversifying\ntourism offerings\n5. Types and Features of Special\nInterest Tourism-Exploration of\nvarious types of special interest\ntourism (e.g., adventure tourism,\necotourism, cultural tourism)-\nUnique features and\ncharacteristics of each type\n6. Significance of Special Interest\nTourism-Economic, social, and\nenvironmental significance of\nspecial interest tourism-\n7. Disadvantages of Special\nInterest Tourism\nIII Developing and Designing Special Interest | 13 20\nTourism\n11. Understanding the Market-\nMarket research techniques and\nmethodologies\n12. Analyzing the Potential-\nEvaluation of market demand,\ncompetition, and feasibility\n13. Designing Special Interest\nTourism-Conceptualization and\ndevelopment of special interest\ntourism products and\nexperiences\nIV Medical Tourism 13 15\n18. Concept of Health, Wellness,\nand Medical Tourism-Definition\nand scope of medical tourism-\nDistinction between health,\nwellness, and medical tourism\nproducts\n19. Types of Medical Tourism\n20. Reasons for Medical Travel\n21. Medical Tourism Products\n22. Medical Tourism Process\n23. Medical Tourism in India-\nOverview of India's medical\ntourism industry, including key\ndestinations, hospitals, and\nspecialties\nV Open Ended Module 12\nAdvanced topics in the area\nGROUP 12.HOSPITALITY MANAGEMENT",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 318,
+  "pdfPageEnd": 321,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

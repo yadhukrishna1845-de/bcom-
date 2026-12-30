@@ -4,217 +4,375 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM6EJ304(2)",
-  "normalizedCourseCode": "COM6EJ304(2)",
-  "printedCourseCode": "COM6EJ304 (2)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM6EJ304",
+  "printedCourseCode": "COM6EJ304(2)",
   "officialCourseTitle": "RISK MANAGEMENT IN BANKS AND INSURANCE",
-  "titleComparison": {
-    "syllabusHeaderTitle": "RISK MANAGEMENT IN BANKS AND INSURANCE",
-    "structureCatalogTitle": "Risk Management in Banks and Insurance",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Risk Management in Banks and Insurance",
   "courseCategory": "MAJOR_ELECTIVE",
-  "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major / Elective",
-  "specializationOrGroup": "BANKING AND INSURANCE",
+  "courseCategoryLabel": "Major / Elective",
+  "specializationOrGroup": "undefined: BANKING AND INSURANCE",
   "semester": 6,
-  "printedSemester": "VI",
   "academicLevel": "300 - 399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 4 - 60",
-    "moduleHoursSum": 48,
-    "openEndedHours": 12
-  },
-  "prerequisites": "An understanding of basic financial concepts, including time value of money, interest rates, and financial statements, is recommend.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "An understanding of basic financial concepts, including time value of",
   "courseSummary": "This course is designed to equip students with the knowledge and skills necessary to identify, assess, and manage various types of risks faced by financial institutions.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "banks and insurance",
-      "cognitiveLevel": "U An",
-      "knowledgeCategory": "C C",
-      "evaluationTools": "Instructor-created exams / Quiz Mini Project /"
+      "statement": "Develop a deep understanding by banks and insurance companies.",
+      "cognitiveLevel": "U C Instructor-created of various types of risks faced",
+      "knowledgeCategory": "exams / Quiz",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "in Risk the methods of",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Seminar Presentation Seminar"
+      "statement": "Analyse the types of Risk and institutions in Risk   Presentation Management",
+      "cognitiveLevel": "An C Mini Project / role of RBI and credit rating",
+      "knowledgeCategory": "Seminar",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "Risks and Risk risk management",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Presentation / Group Tutorial Work Instructor-created"
+      "statement": "Compare the methods of Financing   Group Tutorial Work",
+      "cognitiveLevel": "An C Seminar Managing Risks and Risk",
+      "knowledgeCategory": "Presentation /",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "to the insurance",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "exams / Home Assignments Instructor-created"
+      "statement": "Apply risk management industry   Assignments",
+      "cognitiveLevel": "Ap P Instructor-created principles to the insurance",
+      "knowledgeCategory": "exams / Home",
+      "evaluationTools": null
     },
     {
       "coCode": "CO5",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "exams / Quiz/ Assignment"
+      "statement": "Explain the risk management role and functions of insurers   Assignment and government regulation of Insurance sector",
+      "cognitiveLevel": "E P Instructor-created environment and recognise the",
+      "knowledgeCategory": "exams / Quiz/",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "e",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Introduction to Risk 1 Risk: Meaning of risk - Degrees of risk - Cost of risk - Various elements of cost of risk - Sources of risk - Types of risk - Pure risk and speculative risk - Acceptable and non-acceptable risks - Static and dynamic risk - 2 Risk management - Characteristics of risk management - Significance - Principles of risk management - Objectives 3 Risk and risk management process - Risk identification - Evaluation - Risk management techniques - Selecting and implementing risk management techniques 4 Organisation of risk management in business - Methods of risk management - Identification, measurement and control of risk - Evaluation, frequency and severity of losses",
+      "title": "Introduction to Risk",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Risk: Meaning of risk - Degrees of risk - Cost of risk - Various elements of cost of risk - Sources of risk - Types of risk - Pure risk and speculative risk - Acceptable and non-acceptable risks - Static and dynamic risk -",
+          "hours": 3,
+          "topics": [
+            "Risk: Meaning of risk",
+            "Degrees of risk",
+            "Cost of risk",
+            "Various elements of",
+            "cost of risk",
+            "Sources of risk",
+            "Types of risk",
+            "Pure risk and speculative risk",
+            "Acceptable and non",
+            "acceptable risks",
+            "Static and dynamic risk"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Risk management - Characteristics of risk management - Significance - Principles of risk management - Objectives",
+          "hours": 3,
+          "topics": [
+            "Risk management",
+            "Characteristics of risk management",
+            "Significance",
+            "Principles of risk management",
+            "Objectives"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Risk and risk management process - Risk identification - Evaluation - Risk management techniques - Selecting and implementing risk management techniques",
+          "hours": 3,
+          "topics": [
+            "Risk and risk management process",
+            "Risk identification",
+            "Evaluation",
+            "Risk",
+            "management techniques",
+            "Selecting and implementing risk management",
+            "techniques"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Organisation of risk management in business - Methods of risk management - Identification, measurement and control of risk - Evaluation, frequency and severity of losses",
+          "hours": 3,
+          "topics": [
+            "Organisation of risk management in business",
+            "Methods of risk",
+            "management",
+            "Identification",
+            "measurement and control of risk",
+            "Evaluation",
+            "frequency and severity of losses"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Risk Management in Banks 5 Introduction–TypesofRisk–MarketRisk–OperationalRisk–CreditRisk– Currency/ForeignExchangeRisk–SovereignRisk–Country Risk– Interest Rate Risk- Liquidity Risk 6 Assets and Liabilities Management (ALM) – Role of RBI in Risk Management by Banks - Prompt Corrective Action(PCA) 7 Credit Rating Institutions –CRISIL-ICRA–CARE–FITCH- Role of credit rating agencies- 8 Risk Management Information System (RMIS)–Value at Risk–Risk Maps- Catastrophic Modeling 9 Derivates as risk management tools–Types of Derivates–Participants in Derivatives Market- features of hedging- forwards, futures, options and swaps (awareness only)",
+      "title": "I Risk Management in Banks",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Introduction–TypesofRisk–MarketRisk–OperationalRisk–CreditRisk– Currency/ForeignExchangeRisk–SovereignRisk–Country Risk– Interest Rate Risk- Liquidity Risk",
+          "hours": 3,
+          "topics": [
+            "Introduction",
+            "TypesofRisk",
+            "MarketRisk",
+            "OperationalRisk",
+            "CreditRisk",
+            "Currency/ForeignExchangeRisk",
+            "SovereignRisk",
+            "Country Risk",
+            "Interest",
+            "Rate Risk",
+            "Liquidity Risk"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Assets and Liabilities Management (ALM) – Role of RBI in Risk Management by Banks - Prompt Corrective Action(PCA)",
+          "hours": 2,
+          "topics": [
+            "Assets and Liabilities Management (ALM)",
+            "Role of RBI in Risk",
+            "Management by Banks",
+            "Prompt Corrective Action(PCA)"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Credit Rating Institutions –CRISIL-ICRA–CARE–FITCH- Role of credit rating agencies-",
+          "hours": 2,
+          "topics": [
+            "Credit Rating Institutions",
+            "CRISIL",
+            "ICRA",
+            "CARE",
+            "FITCH",
+            "Role of credit",
+            "rating agencies"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Risk Management Information System (RMIS)–Value at Risk–Risk Maps- Catastrophic Modeling",
+          "hours": 2,
+          "topics": [
+            "Risk Management Information System (RMIS)",
+            "Value at Risk",
+            "Risk Maps",
+            "Catastrophic Modeling"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Derivates as risk management tools–Types of Derivates–Participants in Derivatives Market- features of hedging- forwards, futures, options and swaps (awareness only)",
+          "hours": 3,
+          "topics": [
+            "Derivates as risk management tools",
+            "Types of Derivates",
+            "Participants in",
+            "Derivatives Market",
+            "features of hedging",
+            "forwards",
+            "futures",
+            "options and",
+            "swaps (awareness only)"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Risk Management and Tools in Insurance 11 Introduction– Basic Concepts–Categories of Risk in Insurance–Methods of Managing Risk in Insurance–StepsinPersonalRiskManagement– RiskControlToolsandTechniquesinInsurance 12 Steps in Personal Risk Management–Risk Control Tools and Techniques in Insurance-Risk Avoidance–Risk Reduction–Loss Control–Risk Financing- Risk Retention- Non-Insurance transfer-Enterprise Risk Management 13 Risk Management Applications - Loss of life - Loss of health 14 Retirement planning and annuities - Employee benefits - Financial and estate planning",
+      "title": "II Risk Management and Tools in Insurance",
       "hours": 15,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Introduction– Basic Concepts–Categories of Risk in Insurance–Methods of Managing Risk in Insurance–StepsinPersonalRiskManagement– RiskControlToolsandTechniquesinInsurance",
+          "hours": 4,
+          "topics": [
+            "Introduction",
+            "Basic Concepts",
+            "Categories of Risk in Insurance",
+            "Methods",
+            "of Managing Risk in Insurance",
+            "StepsinPersonalRiskManagement",
+            "RiskControlToolsandTechniquesinInsurance"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Steps in Personal Risk Management–Risk Control Tools and Techniques in Insurance-Risk Avoidance–Risk Reduction–Loss Control–Risk Financing- Risk Retention- Non-Insurance transfer-Enterprise Risk Management",
+          "hours": 4,
+          "topics": [
+            "Steps in Personal Risk Management",
+            "Risk Control Tools and Techniques",
+            "in Insurance",
+            "Risk Avoidance",
+            "Risk Reduction",
+            "Loss Control",
+            "Risk",
+            "Financing",
+            "Risk Retention",
+            "Non",
+            "Insurance transfer",
+            "Enterprise Risk",
+            "Management"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Risk Management Applications - Loss of life - Loss of health 4",
+          "hours": null,
+          "topics": [
+            "Risk Management Applications",
+            "Loss of life",
+            "Loss of health 4"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Retirement planning and annuities - Employee benefits - Financial and estate planning",
+          "hours": 3,
+          "topics": [
+            "Retirement planning and annuities",
+            "Employee benefits",
+            "Financial and",
+            "estate planning"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Commercial risk management applications 15 Commercial Risk Management Applications - Property - Liability - Commercial property insurance 16 Different policies and contracts - Business liability and risk management insurance - Workers' compensation and risk financing. 17 Risk Management Environment - Industry - Functions and organisation of insurers - Government regulation of insurance sector",
+      "title": "V Commercial risk management applications",
       "hours": 9,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Commercial Risk Management Applications - Property - Liability - Commercial property insurance",
+          "hours": 3,
+          "topics": [
+            "Commercial Risk Management Applications",
+            "Property",
+            "Liability",
+            "Commercial property insurance"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Different policies and contracts - Business liability and risk management insurance - Workers' compensation and risk financing.",
+          "hours": 3,
+          "topics": [
+            "Different policies and contracts",
+            "Business liability and risk management",
+            "insurance",
+            "Workers' compensation and risk financing."
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Risk Management Environment - Industry - Functions and organisation of insurers - Government regulation of insurance sector",
+          "hours": 3,
+          "topics": [
+            "Risk Management Environment",
+            "Industry",
+            "Functions and organisation of",
+            "insurers",
+            "Government regulation of insurance sector"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "OPEN ENDED MODULE",
+      "title": "OPEN ENDED MODULE 12",
       "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "1 Emerging trends in risk management 2 Study about the role of an actuary in Insurance business 3 Visit nearest bank and study the NPA status 4 Comparative study of different annuity products of Public and Private insurance companies in India 5 Study about the market risk and BASEL Norms."
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Emerging trends in risk management",
+          "hours": null,
+          "topics": [
+            "Emerging trends in risk management"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Study about the role of an actuary in Insurance business",
+          "hours": null,
+          "topics": [
+            "Study about the role of an actuary in Insurance business"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Visit nearest bank and study the NPA status",
+          "hours": null,
+          "topics": [
+            "Visit nearest bank and study the NPA status"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Comparative study of different annuity products of Public and Private insurance companies in India",
+          "hours": null,
+          "topics": [
+            "Comparative study of different annuity products of Public and Private",
+            "insurance companies in India"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Study about the market risk and BASEL Norms.",
+          "hours": null,
+          "topics": [
+            "Study about the market risk and BASEL Norms."
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "OPEN ENDED MODULE",
-      "hours": 12,
-      "content": "1 Emerging trends in risk management 2 Study about the role of an actuary in Insurance business 3 Visit nearest bank and study the NPA status 4 Comparative study of different annuity products of Public and Private insurance companies in India 5 Study about the market risk and BASEL Norms."
-    },
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "e",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Introduction to Risk 1 Risk: Meaning of risk - Degrees of risk - Cost of risk - Various elements of cost of risk - Sources of risk - Types of risk - Pure risk and speculative risk - Acceptable and non-acceptable risks - Static and dynamic risk - 2 Risk management - Characteristics of risk management - Significance - Principles of risk management - Objectives 3 Risk and risk management process - Risk identification - Evaluation - Risk management techniques - Selecting and implementing risk management techniques 4 Organisation of risk management in business - Methods of risk management - Identification, measurement and control of risk - Evaluation, frequency and severity of losses",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Risk Management in Banks 5 Introduction–TypesofRisk–MarketRisk–OperationalRisk–CreditRisk– Currency/ForeignExchangeRisk–SovereignRisk–Country Risk– Interest Rate Risk- Liquidity Risk 6 Assets and Liabilities Management (ALM) – Role of RBI in Risk Management by Banks - Prompt Corrective Action(PCA) 7 Credit Rating Institutions –CRISIL-ICRA–CARE–FITCH- Role of credit rating agencies- 8 Risk Management Information System (RMIS)–Value at Risk–Risk Maps- Catastrophic Modeling 9 Derivates as risk management tools–Types of Derivates–Participants in Derivatives Market- features of hedging- forwards, futures, options and swaps (awareness only)",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "Risk Management and Tools in Insurance 11 Introduction– Basic Concepts–Categories of Risk in Insurance–Methods of Managing Risk in Insurance–StepsinPersonalRiskManagement– RiskControlToolsandTechniquesinInsurance 12 Steps in Personal Risk Management–Risk Control Tools and Techniques in Insurance-Risk Avoidance–Risk Reduction–Loss Control–Risk Financing- Risk Retention- Non-Insurance transfer-Enterprise Risk Management 13 Risk Management Applications - Loss of life - Loss of health 14 Retirement planning and annuities - Employee benefits - Financial and estate planning",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Commercial risk management applications 15 Commercial Risk Management Applications - Property - Liability - Commercial property insurance 16 Different policies and contracts - Business liability and risk management insurance - Workers' compensation and risk financing. 17 Risk Management Environment - Industry - Functions and organisation of insurers - Government regulation of insurance sector",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Instructor-created exams / Quiz Mini Project /",
-      "Seminar Presentation Seminar",
-      "Presentation / Group Tutorial Work Instructor-created",
-      "exams / Home Assignments Instructor-created",
-      "exams / Quiz/ Assignment"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Rejda, George E: Principles of Risk Management and Insurance, Latest Edn, Addison Wesley Longman.",
-      "2. McNamara: Principles of Risk Management and Insurance, Addison - Wesley",
-      "3. Dorfman: Introduction to Risk Management and Insurance, Prentice Hall.",
-      "4. Williams: Heins, Risk Management and Insurance, McGraw Hill Pub.",
-      "5. James S.Trieschman, Sandra G. Gustavsonh, Robert E. Hoyt: Risk management and Insurance, Thomson Asia Pvt. Ltd., Singapore.",
-      "6. G. Kotheshwar Rao , Risk Management. MAJOR ELECTIVES:3 CO-OPERATION"
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 136,
-    "pdfPageEnd": 139,
-    "printedPageStart": 134,
-    "printedPageEnd": 137
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Rejda, George E: Principles of Risk Management and Insurance, Latest Edn, Addison Wesley Longman.",
+    "McNamara: Principles of Risk Management and Insurance, Addison - Wesley",
+    "Dorfman: Introduction to Risk Management and Insurance, Prentice Hall.",
+    "Williams: Heins, Risk Management and Insurance, McGraw Hill Pub.",
+    "James S.Trieschman, Sandra G. Gustavsonh, Robert E. Hoyt: Risk management and Insurance, Thomson Asia Pvt. Ltd., Singapore.",
+    "G. Kotheshwar Rao , Risk Management. MAJOR ELECTIVES:3 CO-OPERATION"
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ304 (2)\nCourse Title RISK MANAGEMENT IN BANKS AND INSURANCE\nType of Course Major / Elective\nSemester VI\nAcademic Level 300 - 399\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 4 - 60\nPre-requisites An understanding of basic financial concepts, including time value of\nmoney, interest rates, and financial statements, is recommend.\nCourse | This course is designed to equip students with the knowledge and skills\nSummary | necessary to identify, assess, and manage various types of risks faced by\nfinancial institutions.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO | Develop a deep understanding | U C Instructor-created\n1 | of various types of risks faced | exams / Quiz\nby banks and insurance\ncompanies.\nCO | Analyse the types of Risk and | An C Mini Project /\n2 | role of RBI and credit rating | Seminar\ninstitutions in Risk | Presentation\nManagement\nCO | Compare the methods of | An C Seminar\n3 | Managing Risks and Risk | Presentation /\nFinancing | Group Tutorial\nWork\nCO | Apply risk management | Ap P Instructor-created\n4 | principles to the insurance | exams / Home\nindustry | Assignments\nCO | Explain the risk management | E P Instructor-created\n5 | environment and recognise the | exams / Quiz/\nrole and functions of insurers | Assignment\nand government regulation of\nInsurance sector\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModul Unit Content Hrs Marks\ne | 70\nI Introduction to Risk 12 15\n1 Risk: Meaning of risk - Degrees of risk - Cost of risk - Various elements of | 3\ncost of risk - Sources of risk - Types of risk - Pure risk and speculative risk\n- Acceptable and non-acceptable risks - Static and dynamic risk -\n2 Risk management - Characteristics of risk management - Significance - | 3\nPrinciples of risk management - Objectives\n3 Risk and risk management process - Risk identification - Evaluation - Risk | 3\nmanagement techniques - Selecting and implementing risk management\ntechniques\n4 Organisation of risk management in business - Methods of risk | 3\nmanagement - Identification, measurement and control of risk - Evaluation,\nfrequency and severity of losses\nII Risk Management in Banks 12 20\n5 Introduction–TypesofRisk–MarketRisk–OperationalRisk–CreditRisk– | 3\nCurrency/ForeignExchangeRisk–SovereignRisk–Country Risk– Interest\nRate Risk- Liquidity Risk\n6 Assets and Liabilities Management (ALM) – Role of RBI in Risk | 2\nManagement by Banks - Prompt Corrective Action(PCA)\n7 Credit Rating Institutions –CRISIL-ICRA–CARE–FITCH- Role of credit | 2\nrating agencies-\n8 Risk Management Information System (RMIS)–Value at Risk–Risk Maps- | 2\nCatastrophic Modeling\n9 Derivates as risk management tools–Types of Derivates–Participants in | 3\nDerivatives Market- features of hedging- forwards, futures, options and\nswaps (awareness only)\nIII Risk Management and Tools in Insurance 15 20\n11 Introduction– Basic Concepts–Categories of Risk in Insurance–Methods | 4\nof Managing Risk in Insurance–StepsinPersonalRiskManagement–\nRiskControlToolsandTechniquesinInsurance\n12 Steps in Personal Risk Management–Risk Control Tools and Techniques | 4\nin Insurance-Risk Avoidance–Risk Reduction–Loss Control–Risk\nFinancing- Risk Retention- Non-Insurance transfer-Enterprise Risk\nManagement\n13 Risk Management Applications - Loss of life - Loss of health 4\n14 Retirement planning and annuities - Employee benefits - Financial and | 3\nestate planning\nIV Commercial risk management applications 9 15\n15 Commercial Risk Management Applications - Property - Liability - | 3\nCommercial property insurance\n16 Different policies and contracts - Business liability and risk management | 3\ninsurance - Workers' compensation and risk financing.\n17 Risk Management Environment - Industry - Functions and organisation of | 3\ninsurers - Government regulation of insurance sector\nV OPEN ENDED MODULE 12\n1 Emerging trends in risk management\n2 Study about the role of an actuary in Insurance business\n3 Visit nearest bank and study the NPA status\n4 Comparative study of different annuity products of Public and Private\ninsurance companies in India\n5 Study about the market risk and BASEL Norms.\nReferences\n1. Rejda, George E: Principles of Risk Management and Insurance, Latest Edn, Addison\nWesley Longman.\n2. McNamara: Principles of Risk Management and Insurance, Addison - Wesley\n3. Dorfman: Introduction to Risk Management and Insurance, Prentice Hall.\n4. Williams: Heins, Risk Management and Insurance, McGraw Hill Pub.\n5. James S.Trieschman, Sandra G. Gustavsonh, Robert E. Hoyt: Risk management and\nInsurance, Thomson Asia Pvt. Ltd., Singapore.\n6. G. Kotheshwar Rao , Risk Management.\nMAJOR ELECTIVES:3 CO-OPERATION",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 136,
+  "pdfPageEnd": 139,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

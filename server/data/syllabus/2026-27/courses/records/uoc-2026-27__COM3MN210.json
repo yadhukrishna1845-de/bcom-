@@ -1,0 +1,224 @@
+{
+  "id": "uoc-2026-27__COM3MN210",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3MN210",
+  "normalizedCourseCode": "COM3MN210",
+  "printedCourseCode": "COM3MN210",
+  "officialCourseTitle": "DATA ANALYTICS WITH STATISTICAL SOFTWARE",
+  "catalogTitle": "Data Analytics with Statistical Software",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "E2: BUSINESS INFORMATION SYSTEM",
+  "semester": 3,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding of various tools and techniques of statistics",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "analytics in decision- U C Questions/Quizzes/ Assignment making processes. Develop proficiency in using SPSS for data Examinations manipulation, analysis, and",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Ap P visualization   Practicum Examinations Apply statistical techniques",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "and methods to analyze Ap C datasets and derive insights. Project",
+      "cognitiveLevel": "Practicum",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "I Inferential Statistics",
+      "hours": 8,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Hypothesis Analysis with SPSS-Null/Alternative Hypothesis 2 Formulation",
+          "hours": null,
+          "topics": [
+            "Hypothesis Analysis with SPSS",
+            "Null/Alternative Hypothesis 2",
+            "Formulation"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Chi Square Test 3 Correlation Analysis 8 3",
+          "hours": null,
+          "topics": [
+            "Chi Square Test 3",
+            "Correlation Analysis",
+            "8 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "II Statistical Analysis",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "T- Test Procedure- One Sample T Test 2",
+          "hours": null,
+          "topics": [
+            "Test Procedure",
+            "One Sample T Test 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Paired Sample T Test 2",
+          "hours": null,
+          "topics": [
+            "Paired Sample T Test 2"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Two Sample (Independent) T Test 2",
+          "hours": null,
+          "topics": [
+            "Two Sample (Independent) T Test 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "ANOVA Procedure- One Way Analysis of Variance 3",
+          "hours": null,
+          "topics": [
+            "ANOVA Procedure",
+            "One Way Analysis of Variance 3"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Two Way Analysis of Variance 3",
+          "hours": null,
+          "topics": [
+            "Two Way Analysis of Variance 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "V Predictive Modeling",
+      "hours": 13,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Predictive Modeling -meaning, definition, Importance of Predictive 1 Modeling",
+          "hours": null,
+          "topics": [
+            "Predictive Modeling",
+            "meaning",
+            "definition",
+            "Importance of Predictive 1",
+            "Modeling"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Types of Business Problems 2",
+          "hours": null,
+          "topics": [
+            "Types of Business Problems 2"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Mapping of Techniques 1",
+          "hours": null,
+          "topics": [
+            "Mapping of Techniques 1"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Different Phases of Predictive Modeling 2",
+          "hours": null,
+          "topics": [
+            "Different Phases of Predictive Modeling 2"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Data Preparation- Need of Data Preparation 2",
+          "hours": null,
+          "topics": [
+            "Data Preparation",
+            "Need of Data Preparation 2"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Outlier Treatment Missing Values 1",
+          "hours": null,
+          "topics": [
+            "Outlier Treatment Missing Values 1"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "An overview of Variable Reduction Techniques 2",
+          "hours": null,
+          "topics": [
+            "An overview of Variable Reduction Techniques 2"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Factor Analysis 2 V Practicum: It is recommended to conduct the following practical 30 exercises Provide students with datasets and guide them through the process of conducting analyses, interpreting results, and drawing insights using SPSS.",
+          "hours": null,
+          "topics": [
+            "Factor Analysis 2",
+            "V Practicum: It is recommended to conduct the following practical 30",
+            "exercises",
+            "Provide students with datasets and guide them through the process",
+            "of conducting analyses",
+            "interpreting results",
+            "and drawing insights",
+            "using SPSS."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Asthana Hari, Shankar. and Bhushan, Braj.(2016).Statistics for Social Sciences.PHI Learning Private Limited Second Edition.",
+    "Field, Andy.(2019). Discovering Statistics Using IBM SPSS Statistics,SAGE Publications India Pvt.Ltd Fourth Edition.",
+    "Jasrai, Lokesh.(2020).Data Analysis Using SPSS.SAGE Publications India Pvt Ltd First Edition.",
+    "George, Darren. and Mallery, Paul.(2018)IBM SPSS Statistics 23 Step ByStep,T and F India."
+  ],
+  "rawTextExcerpt": "Course Code COM3MN210\nCourse Title DATA ANALYTICS WITH STATISTICAL SOFTWARE\nType of Course Minor\nSemester III\nAcademic | 200-299\nLevel\nLecture | Tutorial | Practical\nCredit | Total Hours\nCourse Details per week per week | per week\n4 | 4 - 2 | 75\nPre-requisites A basic understanding of various tools and techniques of statistics\nData Analytics Using SPSS is a comprehensive course designed to equip\nCourse\nstudents with the knowledge and skills necessary to analyze data effectively\nSummary\nusing the SPSS\nCourse Outcome (CO):\nCO CO Statement | Evaluation Tools used\nCognitive Knowledge\nLevel* Category#\nUnderstand the role of data\nExaminations/Review\nCO1 analytics in decision- U C\nQuestions/Quizzes/ Assignment\nmaking processes.\nDevelop proficiency in\nusing SPSS for data\nExaminations\nmanipulation, analysis, and\nCO2 | Ap P\nvisualization | Practicum\nExaminations\nApply statistical techniques\nCO3 and methods to analyze Ap C | Practicum\ndatasets and derive insights.\nProject\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive\nKnowledge (M)\nModule Unit content Hours Marks\nAn introduction to SPSS\nI | 12 15\nSPSS Meaning-Application and Uses of SPSS\n1 | 2\nSPSS Features, merits and Limitations\n2 | 1\nComparison of SPSS with others Statistical Tools\n3 | 2\nDownload and Install SPSS: Step-By-Step Guide\n4 | 4\nCreating and Editing a Data File\n5 | 3\nII Inferential Statistics 08 20\n6 Hypothesis Analysis with SPSS-Null/Alternative Hypothesis 2\nFormulation\n7 Chi Square Test 3\nCorrelation Analysis\n8 | 3\nIII Statistical Analysis 12 20\n9 T- Test Procedure- One Sample T Test 2\n10 Paired Sample T Test 2\n11 Two Sample (Independent) T Test 2\n12 ANOVA Procedure- One Way Analysis of Variance 3\n13 Two Way Analysis of Variance 3\nIV Predictive Modeling 13 15\n14 Predictive Modeling -meaning, definition, Importance of Predictive 1\nModeling\n15 Types of Business Problems 2\n16 Mapping of Techniques 1\n17 Different Phases of Predictive Modeling 2\n18 Data Preparation- Need of Data Preparation 2\n19 Outlier Treatment Missing Values 1\n20 An overview of Variable Reduction Techniques 2\n21 Factor Analysis 2\nV Practicum: It is recommended to conduct the following practical 30\nexercises\nProvide students with datasets and guide them through the process\nof conducting analyses, interpreting results, and drawing insights\nusing SPSS.\nReferences\n1.Asthana Hari, Shankar. and Bhushan, Braj.(2016).Statistics for\nSocial Sciences.PHI Learning Private Limited Second Edition.\n2. Field, Andy.(2019). Discovering Statistics Using IBM SPSS\nStatistics,SAGE Publications India Pvt.Ltd Fourth Edition.\n3. Jasrai, Lokesh.(2020).Data Analysis Using SPSS.SAGE\nPublications India Pvt Ltd First Edition.\n4. George, Darren. and Mallery, Paul.(2018)IBM SPSS Statistics\n23 Step ByStep,T and F India.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 308,
+  "pdfPageEnd": 310,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

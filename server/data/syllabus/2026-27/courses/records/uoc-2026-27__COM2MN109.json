@@ -1,0 +1,265 @@
+{
+  "id": "uoc-2026-27__COM2MN109",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2MN109",
+  "normalizedCourseCode": "COM2MN109",
+  "printedCourseCode": "COM2MN109",
+  "officialCourseTitle": "DATA ANALYTICS FOR BUSINESS",
+  "catalogTitle": "Data Analytics for Business",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "E1: BUSINESS ANALYTICS",
+  "semester": 2,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding of various concepts of statistics",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "fundamentalfundamental conceptsconcepts andand U C techniquestechniques inin businessbusiness   Assignment/Seminar analytics ApplyApply businessbusiness analyticalanalytical Examinations",
+      "cognitiveLevel": "Questions/Quizzes/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "tools in different context of Ap P Assignment/Seminar business /Practicum Apply descriptive, Examinations predictive, and prescriptive",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Ap C analytics techniques to Practical assignment solve business problems Appreciate the significance   Project",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "of business analytical tools E P in business field   Exam",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "I Data Collection and Preparation",
+      "hours": 9,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Measurement Scales- Nominal- Ordinal-Interval-Ratio 3",
+          "hours": null,
+          "topics": [
+            "Measurement Scales",
+            "Nominal",
+            "Ordinal",
+            "Interval",
+            "Ratio 3"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Forms of Data- Quantitative and Qualitative- Big Data and Small 1 Data",
+          "hours": null,
+          "topics": [
+            "Forms of Data",
+            "Quantitative and Qualitative",
+            "Big Data and Small 1",
+            "Data"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Types of Data Structures 2",
+          "hours": null,
+          "topics": [
+            "Types of Data Structures 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Methods for collecting, cleaning, and pre-processing data 1",
+          "hours": null,
+          "topics": [
+            "Methods for collecting",
+            "cleaning",
+            "and pre",
+            "processing data 1"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Data quality assurance and validation techniques 2",
+          "hours": null,
+          "topics": [
+            "Data quality assurance and validation techniques 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "II Types of Analytics",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Data vs Information- Data and Decision Making 1",
+          "hours": null,
+          "topics": [
+            "Data vs Information",
+            "Data and Decision Making 1"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Types of Analytics: Descriptive-Predictive-Prescriptive-Traditional 5 Analytics",
+          "hours": null,
+          "topics": [
+            "Types of Analytics: Descriptive",
+            "Predictive",
+            "Prescriptive",
+            "Traditional 5",
+            "Analytics"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Big Data Analytics 3",
+          "hours": null,
+          "topics": [
+            "Big Data Analytics 3"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Application of Data Analytics in Business 3",
+          "hours": null,
+          "topics": [
+            "Application of Data Analytics in Business 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "V Data Analytics Process",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Data Mining- Building an Analytics Framework 2",
+          "hours": null,
+          "topics": [
+            "Data Mining",
+            "Building an Analytics Framework 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Data Analytics Lifecycle",
+          "hours": 1,
+          "topics": [
+            "Data Analytics Lifecycle"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Data Analytics Process",
+          "hours": 1,
+          "topics": [
+            "Data Analytics Process"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Data Visualization- Data Dictionary",
+          "hours": 1,
+          "topics": [
+            "Data Visualization",
+            "Data Dictionary"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Machine Learning (ML)",
+          "hours": 1,
+          "topics": [
+            "Machine Learning (ML)"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "SQL Clustering",
+          "hours": 1,
+          "topics": [
+            "SQL Clustering"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Text analysis",
+          "hours": 1,
+          "topics": [
+            "Text analysis"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Data Analytics Tools and Techniques V Practicum:Practicum:Practicum: ItItIt isisis recommendedrecommendedrecommended tototo conductconductconduct thethethe followingfollowingfollowing 30 practical exercises",
+          "hours": 4,
+          "topics": [
+            "Data Analytics Tools and Techniques",
+            "V Practicum:Practicum:Practicum: ItItIt isisis recommendedrecommendedrecommended tototo conductconductconduct thethethe followingfollowingfollowing 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Utilize real-worldworldworld case studiescasecase studiesstudies thatthatthat involveinvolveinvolve applyingapplyingapplying businessbusinessbusiness analytics techniques to solve problems in commerce",
+          "hours": null,
+          "topics": [
+            "Utilize real",
+            "worldworldworld case studiescasecase studiesstudies thatthatthat involveinvolveinvolve applyingapplyingapplying businessbusinessbusiness",
+            "analytics techniques to solve problems in commerce"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Assign hands-on projects where students work with real data sets related to commerce",
+          "hours": null,
+          "topics": [
+            "Assign hands",
+            "on projects where students work with real data sets",
+            "related to commerce"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.1.1. Joao,Joao,Joao, Mendes.Mendes.Mendes. AndreAndreAndre de,de,de, CarvalhoCarvalhoCarvalho andandand Thomas,Thomas,Thomas, Horvath(2018).A GeneralGeneralGeneral Introduction tototo DataDataData Analytics.WileyInterscience,First Edition. 2.2.2. Maheswary,Maheswary,Maheswary, AnilAnilAnil (2014).(2014).(2014). DataDataData analytics,McGraw HillHillHill Education, First Edition 3.3. Prasad,RPrasad,R N.N. andand Acharya,Seema.(2011), Fundamentals ofof Business Analytics. 4.4.4. JohnJohnJohn Wiley&Sons.Wiley&Sons.Wiley&Sons. Kumar,U,Kumar,U,Kumar,U, DineshDineshDinesh (2017),(2017),(2017), BusinessBusinessBusiness Analytics."
+  ],
+  "rawTextExcerpt": "Course Code COM2MN109\nCourse Title DATA ANALYTICS FOR BUSINESS\nType of Course Minor\nSemester II\nAcademic | 100-199\nLevel\nLecture | Tutorial | Practical\nCredit | Total Hours\nCourse Details per week per week | per week\n4 | 3 - 2 | 75\nPre-requisites A basic understanding of various concepts of statistics\nThe Business Analytics course provides students with the knowledge and skills\nCourse\nnecessary to harness the power of data and analytics for effective decision-necessary to harness the power of data and analytics for effective decision\nSummary\nmaking in a business context.\nCourse Outcome (CO):\nCognitive Knowledge\nCO CO Statement | Evaluation Tools usedEvaluation Tools\nLevel* | Category#\nDemonstrateDemonstrate aa solidsolid\nunderstanding ofof | Examinations/Review\nCO1 fundamentalfundamental conceptsconcepts andand U C | Questions/Quizzes/\ntechniquestechniques inin businessbusiness | Assignment/Seminar\nanalytics\nApplyApply businessbusiness analyticalanalytical\nExaminations\nCO2 tools in different context of Ap P\nAssignment/Seminar\nbusiness\n/Practicum\nApply descriptive,\nExaminations\npredictive, and prescriptive\nCO3 | Ap C\nanalytics techniques to\nPractical assignment\nsolve business problems\nAppreciate the significance | Project\nCO4 of business analytical tools E P\nin business field | Exam\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive\nKnowledge (M)\nModule Unit content Hours Marks\nIntroduction to Data Analytics\nI | 12 20\nIntroduction to Data Analytics- Applications of Data Analysis\n1 | 2\nBusiness Analytics-Overview of business analytics and its\n2 | 2\nimportance in decision making\nkey concepts in business analytics\n3 | 4\nConcept of Data Science-Areas of Study in Data Science\n4 | 4\nII Data Collection and Preparation 09 15\n5 Measurement Scales- Nominal- Ordinal-Interval-Ratio 3\n6 Forms of Data- Quantitative and Qualitative- Big Data and Small 1\nData\n7 Types of Data Structures 2\n8 Methods for collecting, cleaning, and pre-processing data 1\n9 Data quality assurance and validation techniques 2\nIII Types of Analytics 12 20\n10 Data vs Information- Data and Decision Making 1\n11 Types of Analytics: Descriptive-Predictive-Prescriptive-Traditional 5\nAnalytics\n12 Big Data Analytics 3\n13 Application of Data Analytics in Business 3\nIV Data Analytics Process 12 15\n14 Data Mining- Building an Analytics Framework 2\n15 Data Analytics Lifecycle | 1\n16 Data Analytics Process | 1\n17 Data Visualization- Data Dictionary | 1\n18 Machine Learning (ML) | 1\n19 SQL Clustering | 1\n20 Text analysis | 1\n21 Data Analytics Tools and Techniques | 4\nV Practicum:Practicum:Practicum: ItItIt isisis recommendedrecommendedrecommended tototo conductconductconduct thethethe followingfollowingfollowing 30\npractical exercises\n1 Utilize real-worldworldworld case studiescasecase studiesstudies thatthatthat involveinvolveinvolve applyingapplyingapplying businessbusinessbusiness\nanalytics techniques to solve problems in commerce\n2 Assign hands-on projects where students work with real data sets\nrelated to commerce\nReferences\n1.1.1. Joao,Joao,Joao, Mendes.Mendes.Mendes. AndreAndreAndre de,de,de, CarvalhoCarvalhoCarvalho andandand Thomas,Thomas,Thomas,\nHorvath(2018).A GeneralGeneralGeneral Introduction tototo DataDataData\nAnalytics.WileyInterscience,First Edition.\n2.2.2. Maheswary,Maheswary,Maheswary, AnilAnilAnil (2014).(2014).(2014). DataDataData analytics,McGraw HillHillHill\nEducation, First Edition\n3.3. Prasad,RPrasad,R N.N. andand Acharya,Seema.(2011), Fundamentals ofof\nBusiness Analytics.\n4.4.4. JohnJohnJohn Wiley&Sons.Wiley&Sons.Wiley&Sons. Kumar,U,Kumar,U,Kumar,U, DineshDineshDinesh (2017),(2017),(2017), BusinessBusinessBusiness\nAnalytics.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 296,
+  "pdfPageEnd": 298,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

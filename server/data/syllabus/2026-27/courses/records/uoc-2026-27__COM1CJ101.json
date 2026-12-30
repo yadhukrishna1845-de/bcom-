@@ -1,0 +1,349 @@
+{
+  "id": "uoc-2026-27__COM1CJ101",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM1CJ101",
+  "normalizedCourseCode": "COM1CJ101",
+  "printedCourseCode": "COM1CJ101",
+  "officialCourseTitle": "MANAGEMENT PRINCIPLES AND APPLICATION",
+  "catalogTitle": "Management Principles and Application",
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": null,
+  "semester": 1,
+  "academicLevel": "100-199",
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic foundation in subjects like business studies, economics",
+  "courseSummary": "course aims to equip students with the knowledge and skills necessary for effective management in a variety of organizational settings.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C principles and theories of   Assignment/Seminar/Pra management   cticum Examination/Assignment Apply management concepts to /",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "real-world business situations and Ap P Seminar/Practicum cases Case study Demonstrate proficiency in using relevant management tools and   Project",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Ap P techniques for decision-making and   Case study problem-solving. Recognize and address ethical challenges in management and also Examinations understand the social Seminar/Debate",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "responsibilities of organizations Project and managers Case study",
+      "cognitiveLevel": "E P",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "ntroduction to Management",
+      "hours": 11,
+      "marks": 17,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Concept of Management- Nature-Significance- Functions of Management: 2 Planning, Organizing, Leading, Controlling Evolution of Management Theories -Contributions of Henry Fayol and 2 F.W Taylor",
+          "hours": null,
+          "topics": [
+            "Concept of Management",
+            "Nature",
+            "Significance",
+            "Functions of Management: 2",
+            "Planning",
+            "Organizing",
+            "Leading",
+            "Controlling",
+            "Evolution of Management Theories",
+            "Contributions of Henry Fayol and 2",
+            "F.W Taylor"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Major Contributions of Elton Mayo, Mary Parker Follet and C.K Prahlad 2",
+          "hours": null,
+          "topics": [
+            "Major Contributions of Elton Mayo",
+            "Mary Parker Follet and C.K Prahlad 2"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Planning-Types of Plans-Planning Process-Challenges in Planning 2 Decision Making Process- M.B.O-Strategies for effective decision making 3 and problem solving",
+          "hours": null,
+          "topics": [
+            "Planning",
+            "Types of Plans",
+            "Planning Process",
+            "Challenges in Planning 2",
+            "Decision Making Process",
+            "M.B.O",
+            "Strategies for effective decision making 3",
+            "and problem solving"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Organizing",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Organizing-Steps-Organizational Structure 2 Factors affecting organisational design- An Overview of Contemporary 2 Organisational Designs-Matrix Structure, Team-Based Structure",
+          "hours": null,
+          "topics": [
+            "Organizing",
+            "Steps",
+            "Organizational Structure 2",
+            "Factors affecting organisational design",
+            "An Overview of Contemporary 2",
+            "Organisational Designs",
+            "Matrix Structure",
+            "Team",
+            "Based Structure"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Departmentalization-Authority and Responsibility 2",
+          "hours": null,
+          "topics": [
+            "Departmentalization",
+            "Authority and Responsibility 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Delegation of authority and decentralisation-Span of Management 2",
+          "hours": null,
+          "topics": [
+            "Delegation of authority and decentralisation",
+            "Span of Management 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Leadership and Motivation",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Concept of Leadership- Leadership Traits 2",
+          "hours": null,
+          "topics": [
+            "Concept of Leadership",
+            "Leadership Traits 2"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Leadership Theories- Trait Theory,Behavioral Theory,Contingency Theory 2 Leadership styles-Authoritarian Leadership,Democratic 2 Leadership,Laissez-Faire Leadership",
+          "hours": null,
+          "topics": [
+            "Leadership Theories",
+            "Trait Theory",
+            "Behavioral Theory",
+            "Contingency Theory 2",
+            "Leadership styles",
+            "Authoritarian Leadership",
+            "Democratic 2",
+            "Leadership",
+            "Laissez",
+            "Faire Leadership"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Concept of Motivation –Characteristics 1 Maslow's Hierarchy of Needs, Herzberg's Two-Factor Theory, Mc 2 Gregor's Theory X and Theory Y-Contemporary Theories of Motivation Methods of Employee Motivation-Techniques for Self-motivation and 2 Goal Persistence",
+          "hours": null,
+          "topics": [
+            "Concept of Motivation",
+            "Characteristics 1",
+            "Maslow's Hierarchy of Needs",
+            "Herzberg's Two",
+            "Factor Theory",
+            "Mc 2",
+            "Gregor's Theory X and Theory Y",
+            "Contemporary Theories of Motivation",
+            "Methods of Employee Motivation",
+            "Techniques for Self",
+            "motivation and 2",
+            "Goal Persistence"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Controlling- Control Process 1",
+          "hours": null,
+          "topics": [
+            "Controlling",
+            "Control Process 1"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Types of Control Mechanisms- Management By Exception 1",
+          "hours": null,
+          "topics": [
+            "Types of Control Mechanisms",
+            "Management By Exception 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Contemporary Themes in Management",
+      "hours": 13,
+      "marks": 18,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Conflict Management-Definition and Types of Conflict-Sources of conflict 18 4 within groups- Communication Skills for Conflict Management Conflict Resolution Strategies (e.g., negotiation, mediation, arbitration)- 19 3 Managing and Leveraging Constructive Conflict Principles and Practice of Inclusive Leadership- 20 2 Managing Diversity in Work Place",
+          "hours": null,
+          "topics": [
+            "Conflict Management",
+            "Definition and Types of Conflict",
+            "Sources of conflict",
+            "18 4",
+            "within groups",
+            "Communication Skills for Conflict Management",
+            "Conflict Resolution Strategies (e.g.",
+            "negotiation",
+            "mediation",
+            "arbitration)",
+            "19 3",
+            "Managing and Leveraging Constructive Conflict",
+            "Principles and Practice of Inclusive Leadership",
+            "20 2"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Emotional intelligence and employee well-being 2",
+          "hours": null,
+          "topics": [
+            "Emotional intelligence and employee well",
+            "being 2"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Sustainable development and environmental responsibility 2 Practicum: It is recommended to conduct the following practical exercises. Recommended to conduct the following: Case Studies: Present a hypothetical business scenario and encourage students to apply management theories to solve problems. Group project:",
+          "hours": null,
+          "topics": [
+            "Sustainable development and environmental responsibility 2",
+            "Practicum: It is recommended to conduct the following practical exercises.",
+            "Recommended to conduct the following:",
+            "Case Studies:",
+            "Present a hypothetical business scenario and encourage students to apply",
+            "management theories to solve problems.",
+            "Group project:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Design a new Business Plan",
+          "hours": null,
+          "topics": [
+            "Design a new Business Plan"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "2. Conduct interviews with managers from different industries. Students can prepare questions and gain first-hand knowledge about managerial roles and responsibilities. Management Game:",
+          "hours": null,
+          "topics": [
+            "2. Conduct interviews with managers from different industries. Students",
+            "can prepare questions and gain first",
+            "hand knowledge about managerial",
+            "roles and responsibilities.",
+            "Management Game:"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Develop a management game that allows students to make decisions in a dynamic business environment. Conduct Workshops:",
+          "hours": null,
+          "topics": [
+            "Develop a management game that allows students to make decisions in a",
+            "dynamic business environment.",
+            "Conduct Workshops:"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Implement leadership development activities such as team building exercises Group Discussion, Seminar, Debate :",
+          "hours": null,
+          "topics": [
+            "Implement leadership development activities such as team building",
+            "exercises",
+            "Group Discussion",
+            "Seminar",
+            "Debate :"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Encourage students to discuss ethical decision-making in various managerial contexts. Institutional Visits:",
+          "hours": null,
+          "topics": [
+            "Encourage students to discuss ethical decision",
+            "making in various",
+            "managerial contexts.",
+            "Institutional Visits:"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Organize visits to companies or organizations to observe management practices in action and prepare a report about it.",
+          "hours": null,
+          "topics": [
+            "Organize visits to companies or organizations to observe management",
+            "practices in action and prepare a report about it."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Boatwright. John R: Ethics and the Conduct of Business, Pearson Education, New Delhi.",
+    "Gupta.CB; Business Management, Sultan Chand & sons 3 Koontz,Hand Wechrick,H: Management, Mc Graw Hill Inc,New York. 4 Prasad.LM; Principles and Practice of Management; Sultan Chand & sons 5 Stoner.A F and Freeman RE; Management; Prentice Hall of India 6 Drucker, Peter,F., Management: Tasks, Responsibilities and Practices, Allied Publishers, New Delhi.",
+    "R.SDavar; Management Process",
+    "Rustum & Davan, Principles and Practice of Management.",
+    "Srinivasan &Chunawalla, Management Principles and Practice.",
+    "S.V.S. Murthy. Essentials of Management."
+  ],
+  "rawTextExcerpt": "Course Code COM1CJ101\nCourse Title MANAGEMENT PRINCIPLES AND APPLICATION\nType of Course Major\nSemester\nAcademic Level 100-199\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 3 2 75\nPre-requisites A basic foundation in subjects like business studies, economics\nand business related courses can be useful.\nThis course covers a broad range of topics related to planning,\norganizing, leading and controlling within organisations. The\nCourse Summary | course aims to equip students with the knowledge and skills\nnecessary for effective management in a variety of\norganizational settings.\nCourse Outcome (CO):\nCognitive Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category\nGain a comprehensive | Examinations/Review\nunderstanding of the fundamental | /Quizzes/\nCO1 | U C\nprinciples and theories of | Assignment/Seminar/Pra\nmanagement | cticum\nExamination/Assignment\nApply management concepts to\n/\nCO2 | real-world business situations and Ap P\nSeminar/Practicum\ncases\nCase study\nDemonstrate proficiency in using\nrelevant management tools and | Project\nCO3 | Ap P\ntechniques for decision-making and | Case study\nproblem-solving.\nRecognize and address ethical\nchallenges in management and also\nExaminations\nunderstand the social\nSeminar/Debate\nCO4 | responsibilities of organizations | E P\nProject\nand managers\nCase study\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive\nKnowledge (M)\nMod Unit Content Hrs Marks\nule | 70\nIntroduction to Management 11 17\nConcept of Management- Nature-Significance- Functions of Management: | 2\nPlanning, Organizing, Leading, Controlling\nEvolution of Management Theories -Contributions of Henry Fayol and | 2\nF.W Taylor\nI\n3 Major Contributions of Elton Mayo, Mary Parker Follet and C.K Prahlad 2\n4 Planning-Types of Plans-Planning Process-Challenges in Planning 2\nDecision Making Process- M.B.O-Strategies for effective decision making | 3\nand problem solving\nOrganizing 8 15\n6 Organizing-Steps-Organizational Structure 2\nFactors affecting organisational design- An Overview of Contemporary | 2\nII | 7\nOrganisational Designs-Matrix Structure, Team-Based Structure\n8 Departmentalization-Authority and Responsibility 2\n9 Delegation of authority and decentralisation-Span of Management 2\nLeadership and Motivation 13 20\n10 Concept of Leadership- Leadership Traits 2\nIII | 11 Leadership Theories- Trait Theory,Behavioral Theory,Contingency Theory 2\nLeadership styles-Authoritarian Leadership,Democratic | 2\nLeadership,Laissez-Faire Leadership\n13 Concept of Motivation –Characteristics 1\nMaslow's Hierarchy of Needs, Herzberg's Two-Factor Theory, Mc | 2\nGregor's Theory X and Theory Y-Contemporary Theories of Motivation\nMethods of Employee Motivation-Techniques for Self-motivation and | 2\nGoal Persistence\n16 Controlling- Control Process 1\n17 Types of Control Mechanisms- Management By Exception 1\nContemporary Themes in Management 13 18\nConflict Management-Definition and Types of Conflict-Sources of conflict\n18 | 4\nwithin groups- Communication Skills for Conflict Management\nConflict Resolution Strategies (e.g., negotiation, mediation, arbitration)-\n19 | 3\nManaging and Leveraging Constructive Conflict\nIV\nPrinciples and Practice of Inclusive Leadership-\n20 | 2\nManaging Diversity in Work Place\n21 Emotional intelligence and employee well-being 2\n22 Sustainable development and environmental responsibility 2\nPracticum: It is recommended to conduct the following practical exercises.\nRecommended to conduct the following:\nCase Studies:\nPresent a hypothetical business scenario and encourage students to apply\nmanagement theories to solve problems.\nGroup project:\n1. Design a new Business Plan\n2 | 2. Conduct interviews with managers from different industries. Students\ncan prepare questions and gain first-hand knowledge about managerial\nroles and responsibilities.\nV | Management Game:\n3 | Develop a management game that allows students to make decisions in a\ndynamic business environment.\nConduct Workshops:\n4 | Implement leadership development activities such as team building\nexercises\nGroup Discussion, Seminar, Debate :\n5 | Encourage students to discuss ethical decision-making in various\nmanagerial contexts.\nInstitutional Visits:\n6 | Organize visits to companies or organizations to observe management\npractices in action and prepare a report about it.\nReferences:\n1. Boatwright. John R: Ethics and the Conduct of Business, Pearson Education, New\nDelhi.\n2. Gupta.CB; Business Management, Sultan Chand & sons\n3 Koontz,Hand Wechrick,H: Management, Mc Graw Hill Inc,New York.\n4 Prasad.LM; Principles and Practice of Management; Sultan Chand & sons\n5 Stoner.A F and Freeman RE; Management; Prentice Hall of India\n6 Drucker, Peter,F., Management: Tasks, Responsibilities\nand Practices, Allied Publishers, New Delhi.\n5. R.SDavar; Management Process\n6. Rustum & Davan, Principles and Practice of Management.\n7. Srinivasan &Chunawalla, Management Principles and Practice.\n8. S.V.S. Murthy. Essentials of Management.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 54,
+  "pdfPageEnd": 57,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

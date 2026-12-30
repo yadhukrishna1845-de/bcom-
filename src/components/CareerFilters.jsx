@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 
 export const DEFAULT_CAREER_FILTERS = {
   dept: "all",
@@ -22,6 +22,10 @@ export default function CareerFilters({
   onClear
 }) {
   const [draft, setDraft] = useState(appliedFilters);
+
+  useEffect(() => {
+    setDraft(appliedFilters);
+  }, [appliedFilters]);
 
   const update = (key, val) => setDraft((prev) => ({ ...prev, [key]: val }));
 
@@ -173,24 +177,26 @@ export default function CareerFilters({
           </select>
         </div>
 
-        <div>
-          <label htmlFor="cf-interest" className="mb-1.5 block text-[12px] font-bold text-[#10122F] dark:text-white">
-            Interest Category
-          </label>
-          <select
-            id="cf-interest"
-            value={draft.interest}
-            onChange={(e) => update("interest", e.target.value)}
-            className="corp-input w-full px-3 py-2 text-[13px]"
-          >
-            <option value="all">All Categories</option>
-            {interests.map((intCat) => (
-              <option key={intCat} value={intCat}>
-                {intCat}
-              </option>
-            ))}
-          </select>
-        </div>
+        {Array.isArray(interests) && interests.length > 0 && (
+          <div>
+            <label htmlFor="cf-interest" className="mb-1.5 block text-[12px] font-bold text-[#10122F] dark:text-white">
+              Interest Category
+            </label>
+            <select
+              id="cf-interest"
+              value={draft.interest}
+              onChange={(e) => update("interest", e.target.value)}
+              className="corp-input w-full px-3 py-2 text-[13px]"
+            >
+              <option value="all">All Categories</option>
+              {interests.map((intCat) => (
+                <option key={intCat} value={intCat}>
+                  {intCat}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
 
         <div>
           <label htmlFor="cf-sort" className="mb-1.5 block text-[12px] font-bold text-[#10122F] dark:text-white">

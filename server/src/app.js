@@ -8,10 +8,13 @@ import compression from "compression";
 import { getEnvConfig } from "./config/env.js";
 import { createDatabase } from "./db/database.js";
 import { seedDatabase } from "./db/seed.js";
+import { seedSyllabusDatabase } from "./db/syllabusSeeder.js";
 import { ingestKnowledgeBase } from "./rag/ingest.js";
 import { createAuthService, hashPassword } from "./services/authService.js";
 import { createCatalogService } from "./services/catalogService.js";
 import { createStudentService } from "./services/studentService.js";
+import { createSyllabusService } from "./services/syllabusService.js";
+import { createAcademicService } from "./services/academicService.js";
 import { createAuthMiddleware } from "./middleware/authMiddleware.js";
 import { createChatRateLimiter } from "./middleware/rateLimiter.js";
 import { createChatRequestValidator } from "./middleware/requestValidation.js";
@@ -21,10 +24,12 @@ import { createChatRouter } from "./routes/chatRoutes.js";
 import { createAuthRouter } from "./routes/authRoutes.js";
 import { createCatalogRouter } from "./routes/catalogRoutes.js";
 import { createStudentRouter } from "./routes/studentRoutes.js";
+import { createSyllabusRouter } from "./routes/syllabusRoutes.js";
+import { createAcademicRouter } from "./routes/academicRoutes.js";
 import { createSantaService } from "./services/santaService.js";
 import { formatError } from "./utils/responseFormatter.js";
 
-export function createApp({ envOverrides = {}, geminiClientOverride = null, dbOverride = null } = {}) {
+export function createApp({ envOverrides = {}, geminiClientOverride = null, openAiClientOverride = null, dbOverride = null } = {}) {
   const envConfig = getEnvConfig(envOverrides);
   const app = express();
 
@@ -32,6 +37,7 @@ export function createApp({ envOverrides = {}, geminiClientOverride = null, dbOv
     dbOverride ? null : envOverrides.dbPath ?? (process.env.NODE_ENV === "test" ? ":memory:" : envConfig.dbPath);
   const db = dbOverride || createDatabase(effectiveDbPath);
   seedDatabase(db, { hashPasswordFn: hashPassword });
+  seedSyllabusDatabase(db, { hashPasswordFn: hashPassword });
   ingestKnowledgeBase(db);
 
   const authService = createAuthService({
@@ -41,6 +47,8 @@ export function createApp({ envOverrides = {}, geminiClientOverride = null, dbOv
   });
   const catalogService = createCatalogService(db);
   const studentService = createStudentService(db, authService);
+  const syllabusService = createSyllabusService(db);
+  const academicService = createAcademicService(db, syllabusService);
   const authMiddleware = createAuthMiddleware(authService);
 
   if (envConfig.nodeEnv === "production") {
@@ -84,11 +92,13 @@ export function createApp({ envOverrides = {}, geminiClientOverride = null, dbOv
 
   const rateLimiter = createChatRateLimiter(envConfig);
   const validator = createChatRequestValidator(envConfig);
-  const santaService = createSantaService({ envConfig, geminiClientOverride, db });
+  const santaService = createSantaService({ envConfig, geminiClientOverride, openAiClientOverride, db });
 
   app.use("/api", createHealthRouter({ db, envConfig }));
   app.use("/api", createAuthRouter({ authService, authMiddleware }));
   app.use("/api", createCatalogRouter({ catalogService }));
+  app.use("/api", createSyllabusRouter({ syllabusService }));
+  app.use("/api", createAcademicRouter({ academicService, syllabusService, authMiddleware }));
   app.use("/api", createStudentRouter({ studentService, authMiddleware }));
   app.use("/api", authMiddleware.optionalAuth, createChatRouter({ rateLimiter, validator, santaService, studentService }));
 

@@ -6,209 +6,319 @@
   "officialCourseCode": "COM8MN302",
   "normalizedCourseCode": "COM8MN302",
   "printedCourseCode": "COM8MN302",
-  "altMinorCode": null,
   "officialCourseTitle": "PROJECT MANAGEMENT",
-  "titleComparison": {
-    "syllabusHeaderTitle": "PROJECT MANAGEMENT",
-    "structureCatalogTitle": "Project Management",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Project Management",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group A: ENTREPRENEURSHIP / A2: ENTREPRENEURIAL LEADERSHIP",
+  "specializationOrGroup": "A2: ENTREPRENEURIAL LEADERSHIP",
   "semester": 8,
-  "printedSemester": "VIII",
   "academicLevel": "300 - 399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
-    "moduleHoursSum": 48,
-    "openEndedHours": 12
-  },
-  "prerequisites": "A basic understanding of various concepts of entrepreneurship and financial management.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "A basic understanding of various concepts of entrepreneurship and",
   "courseSummary": "This course provides a comprehensive understanding of project management concepts and practices. Learners will gain knowledge and skills necessary to successfully lead and execute projects in various industries.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U U",
-      "knowledgeCategory": "C C",
-      "evaluationTools": "Instructor-created exams / Quiz Examinations"
+      "statement": "Gain an understanding of the concepts, and methodologies of project management",
+      "cognitiveLevel": "U C Instructor-created fundamental principles,",
+      "knowledgeCategory": "exams / Quiz",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Seminar Presentation / Group Tutorial Work Practical"
+      "statement": "Gain knowledge about Management   Presentation / Group Tutorial Work",
+      "cognitiveLevel": "U C Examinations various dynamics of Project",
+      "knowledgeCategory": "Seminar",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Assignment /Project Exam Project"
+      "statement": "Equip students for applying for Project Appraisal   /Project Exam",
+      "cognitiveLevel": "Ap P Practical appropriate analytical tools",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Exam"
+      "statement": "Prepare and Communicate",
+      "cognitiveLevel": "Ap C Project Business Plan",
+      "knowledgeCategory": "Exam",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "e",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Fundamentals of Project Management 1 Meaning, Characteristics, and Importance of Project Management -Key Characteristics of Projects-Importance in Modern Business Context 2 Classification of Projects, Need, and Significance-Types of Projects: Based on Size, Nature, Complexity-Understanding the Need for Project Management 3 Project Life Cycle Stages-Phases: Initiation, Planning, Execution, Monitoring & Controlling, Closure",
+      "title": "Fundamentals of Project Management",
       "hours": 9,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning, Characteristics, and Importance of Project Management -Key Characteristics of Projects-Importance in Modern Business Context",
+          "hours": 2,
+          "topics": [
+            "Meaning",
+            "Characteristics",
+            "and Importance of Project Management",
+            "Key Characteristics of Projects",
+            "Importance in Modern Business",
+            "Context"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Classification of Projects, Need, and Significance-Types of Projects: Based on Size, Nature, Complexity-Understanding the Need for Project Management",
+          "hours": 2,
+          "topics": [
+            "Classification of Projects",
+            "Need",
+            "and Significance",
+            "Types of Projects:",
+            "Based on Size",
+            "Nature",
+            "Complexity",
+            "Understanding the Need for",
+            "Project Management"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Project Life Cycle Stages-Phases: Initiation, Planning, Execution, Monitoring & Controlling, Closure",
+          "hours": 2,
+          "topics": [
+            "Project Life Cycle Stages",
+            "Phases: Initiation",
+            "Planning",
+            "Execution",
+            "Monitoring & Controlling",
+            "Closure"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Project Appraisal 4 Appraisal of Projects – Market Feasibility-Market Analysis Techniques-Assessing Market Potential and Demand 5 Technical Feasibility, Financial Feasibility - Feasibility Report -Technical Analysis and Evaluation 6 Financial Appraisal of a Project-Financial Statement Analysis Capital Budgeting Techniques: NPV, IRR, Payback Period 7 Project Evaluation Techniques-Comparative Analysis Methods Sensitivity Analysis, Scenario Analysis 8 Project Implementation-Strategies for Effective Implementation",
+      "title": "I Project Appraisal",
       "hours": 14,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Appraisal of Projects – Market Feasibility-Market Analysis Techniques-Assessing Market Potential and Demand",
+          "hours": 2,
+          "topics": [
+            "Appraisal of Projects",
+            "Market Feasibility",
+            "Market Analysis",
+            "Techniques",
+            "Assessing Market Potential and Demand"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Technical Feasibility, Financial Feasibility - Feasibility Report -Technical Analysis and Evaluation",
+          "hours": 3,
+          "topics": [
+            "Technical Feasibility",
+            "Financial Feasibility",
+            "Feasibility Report",
+            "Technical Analysis and Evaluation"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Financial Appraisal of a Project-Financial Statement Analysis 2 Capital Budgeting Techniques: NPV, IRR, Payback Period",
+          "hours": null,
+          "topics": [
+            "Financial Appraisal of a Project",
+            "Financial Statement Analysis 2",
+            "Capital Budgeting Techniques: NPV",
+            "IRR",
+            "Payback Period"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Project Evaluation Techniques-Comparative Analysis Methods Sensitivity Analysis, Scenario Analysis",
+          "hours": 4,
+          "topics": [
+            "Project Evaluation Techniques",
+            "Comparative Analysis Methods",
+            "Sensitivity Analysis",
+            "Scenario Analysis"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Project Implementation-Strategies for Effective Implementation 3",
+          "hours": null,
+          "topics": [
+            "Project Implementation",
+            "Strategies for Effective Implementation 3"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Time, Cost and Quality Aspects 9 Time Management - Developing Project Schedules-Work Breakdown Structure (WBS)-Critical Path Method (CPM) and Program Evaluation and Review Technique (PERT) 10 Cost Management - Estimating and Budgeting for Projects-Cost Estimation Techniques-Budget Preparation and Monitoring 11 Cost Control Strategies-Cost Control Techniques and Tools -Variance Analysis and Corrective Actions 12 Quality Management - Planning for Quality Assurance 13 Quality Control Measures-Quality Control Tools and Techniques -Continuous Improvement Strategies",
+      "title": "II Time, Cost and Quality Aspects",
       "hours": 13,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Time Management - Developing Project Schedules-Work Breakdown Structure (WBS)-Critical Path Method (CPM) and Program Evaluation and Review Technique (PERT)",
+          "hours": 4,
+          "topics": [
+            "Time Management",
+            "Developing Project Schedules",
+            "Work Breakdown",
+            "Structure (WBS)",
+            "Critical Path Method (CPM) and Program Evaluation",
+            "and Review Technique (PERT)"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Cost Management - Estimating and Budgeting for Projects-Cost Estimation Techniques-Budget Preparation and Monitoring",
+          "hours": 3,
+          "topics": [
+            "Cost Management",
+            "Estimating and Budgeting for Projects",
+            "Cost",
+            "Estimation Techniques",
+            "Budget Preparation and Monitoring"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Cost Control Strategies-Cost Control Techniques and Tools -Variance Analysis and Corrective Actions",
+          "hours": 2,
+          "topics": [
+            "Cost Control Strategies",
+            "Cost Control Techniques and Tools",
+            "Variance Analysis and Corrective Actions"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Quality Management - Planning for Quality Assurance 2",
+          "hours": null,
+          "topics": [
+            "Quality Management",
+            "Planning for Quality Assurance 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Quality Control Measures-Quality Control Tools and Techniques -Continuous Improvement Strategies",
+          "hours": 2,
+          "topics": [
+            "Quality Control Measures",
+            "Quality Control Tools and Techniques",
+            "Continuous Improvement Strategies"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Project Report 14 Definition and Importance of Project Reports-Purpose and Significance 15 Types of Project Reports: Business Plans, Feasibility Studies, Progress Reports-Content and Structure 16 Methods of project reporting 17 General Principles of a Good Reporting System, Structure of a Project Report-Best Practices in Reporting-Components of a Comprehensive Project Report",
+      "title": "V Project Report",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Definition and Importance of Project Reports-Purpose and Significance",
+          "hours": 2,
+          "topics": [
+            "Definition and Importance of Project Reports",
+            "Purpose and",
+            "Significance"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Types of Project Reports: Business Plans, Feasibility Studies, Progress Reports-Content and Structure",
+          "hours": 2,
+          "topics": [
+            "Types of Project Reports: Business Plans",
+            "Feasibility Studies",
+            "Progress",
+            "Reports",
+            "Content and Structure"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Methods of project reporting 4",
+          "hours": null,
+          "topics": [
+            "Methods of project reporting 4"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "General Principles of a Good Reporting System, Structure of a Project Report-Best Practices in Reporting-Components of a Comprehensive Project Report",
+          "hours": 4,
+          "topics": [
+            "General Principles of a Good Reporting System",
+            "Structure of a Project",
+            "Report",
+            "Best Practices in Reporting",
+            "Components of a Comprehensive",
+            "Project Report"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "Open Ended Module",
+      "title": "Open Ended Module 12",
       "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "1. Advanced topics in Project Management 2.Case Studies: Design a case study of successful and unsuccessful projects, allowing students to identify key lessons from it. 3.Group project: Assign group projects where students work together to plan, execute, and review a project. For example, Prepare a funding proposal for establishing a new business venture in nearby locality."
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Advanced topics in Project Management 2.Case Studies: Design a case study of successful and unsuccessful projects, allowing students to identify key lessons from it. 3.Group project: Assign group projects where students work together to plan, execute, and review a project. For example, Prepare a funding proposal for establishing a new business venture in nearby locality.",
+          "hours": null,
+          "topics": [
+            "Advanced topics in Project Management",
+            "2.Case Studies: Design a case study of successful and unsuccessful projects",
+            "allowing students to identify key lessons from it.",
+            "3.Group project:",
+            "Assign group projects where students work together to plan",
+            "execute",
+            "and",
+            "review a project. For example",
+            "Prepare a funding proposal for establishing a new business venture in nearby",
+            "locality."
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "Open Ended Module",
-      "hours": 12,
-      "content": "1. Advanced topics in Project Management 2.Case Studies: Design a case study of successful and unsuccessful projects, allowing students to identify key lessons from it. 3.Group project: Assign group projects where students work together to plan, execute, and review a project. For example, Prepare a funding proposal for establishing a new business venture in nearby locality."
-    },
-    "practicumMentions": [],
-    "activities": [
-      "Module V (Open-Ended): 1. Advanced topics in Project Management 2.Case Studies: Design a case study of successful and unsuccessful projects, allowing students to identify key lessons from it. 3.Group project: Assign group projects where students work together to plan, execute, and review a project. For example, Prepare a funding proposal for establishing a new business venture in nearby locality."
-    ],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "e",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Fundamentals of Project Management 1 Meaning, Characteristics, and Importance of Project Management -Key Characteristics of Projects-Importance in Modern Business Context 2 Classification of Projects, Need, and Significance-Types of Projects: Based on Size, Nature, Complexity-Understanding the Need for Project Management 3 Project Life Cycle Stages-Phases: Initiation, Planning, Execution, Monitoring & Controlling, Closure",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Project Appraisal 4 Appraisal of Projects – Market Feasibility-Market Analysis Techniques-Assessing Market Potential and Demand 5 Technical Feasibility, Financial Feasibility - Feasibility Report -Technical Analysis and Evaluation 6 Financial Appraisal of a Project-Financial Statement Analysis Capital Budgeting Techniques: NPV, IRR, Payback Period 7 Project Evaluation Techniques-Comparative Analysis Methods Sensitivity Analysis, Scenario Analysis 8 Project Implementation-Strategies for Effective Implementation",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "Time, Cost and Quality Aspects 9 Time Management - Developing Project Schedules-Work Breakdown Structure (WBS)-Critical Path Method (CPM) and Program Evaluation and Review Technique (PERT) 10 Cost Management - Estimating and Budgeting for Projects-Cost Estimation Techniques-Budget Preparation and Monitoring 11 Cost Control Strategies-Cost Control Techniques and Tools -Variance Analysis and Corrective Actions 12 Quality Management - Planning for Quality Assurance 13 Quality Control Measures-Quality Control Tools and Techniques -Continuous Improvement Strategies",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Project Report 14 Definition and Importance of Project Reports-Purpose and Significance 15 Types of Project Reports: Business Plans, Feasibility Studies, Progress Reports-Content and Structure 16 Methods of project reporting 17 General Principles of a Good Reporting System, Structure of a Project Report-Best Practices in Reporting-Components of a Comprehensive Project Report",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Instructor-created exams / Quiz Examinations",
-      "Seminar Presentation / Group Tutorial Work Practical",
-      "Assignment /Project Exam Project",
-      "Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Project Planning, Analysis, Selection, Implementation and Review Chandra Prasanna: Tata McGraw Hill.",
-      "2. Entrepreneurial Development - Gupta - C.B. &. Sreenivasan N.P: Sultan Chand.",
-      "3. Dynamics of Entrepreneurial Development- Desai Vasanth: Himalaya Publishing House",
-      "4. Innovation and Entrepreneurship by Drunker F.P",
-      "5. S.Anil Kumar, Entrepreneurship Development, New Age Publishers",
-      "6. E Gordon & K Natarajan, Entrepreneurship Development, Himalaya Publishing House MINOR COURSE GROUPING: (B) PROFESSIONAL ACCOUNTING GROUP 3: FINANCIAL REPORTING"
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 225,
-    "pdfPageEnd": 228,
-    "printedPageStart": 223,
-    "printedPageEnd": 226
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Project Planning, Analysis, Selection, Implementation and Review Chandra Prasanna: Tata McGraw Hill.",
+    "Entrepreneurial Development - Gupta - C.B. &. Sreenivasan N.P: Sultan Chand.",
+    "Dynamics of Entrepreneurial Development- Desai Vasanth: Himalaya Publishing House",
+    "Innovation and Entrepreneurship by Drunker F.P",
+    "S.Anil Kumar, Entrepreneurship Development, New Age Publishers",
+    "E Gordon & K Natarajan, Entrepreneurship Development, Himalaya Publishing House MINOR COURSE GROUPING: (B) PROFESSIONAL ACCOUNTING GROUP 3: FINANCIAL REPORTING"
+  ],
+  "rawTextExcerpt": "Course Code COM8MN302\nCourse Title PROJECT MANAGEMENT\nType of Course Minor\nSemester VIII\nAcademic Level 300 - 399\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites A basic understanding of various concepts of entrepreneurship and\nfinancial management.\nCourse | This course provides a comprehensive understanding of project\nSummary | management concepts and practices. Learners will gain knowledge and\nskills necessary to successfully lead and execute projects in various\nindustries.\nCourse Outcomes (CO):\nCO CO Statement Cognitive Knowledge Evaluation Tools\nLevel* Category# used\nCO | Gain an understanding of the | U C Instructor-created\n1 | fundamental principles, | exams / Quiz\nconcepts, and methodologies\nof project management\nCO | Gain knowledge about | U C Examinations\n2 | various dynamics of Project | Seminar\nManagement | Presentation /\nGroup Tutorial\nWork\nCO | Equip students for applying | Ap P Practical\n3 | appropriate analytical tools | Assignment\nfor Project Appraisal | /Project\nExam\nCO | Prepare and Communicate | Ap C Project\n4 | Business Plan | Exam\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual\nKnowledge (C) Procedural Knowledge (P) Meta cognitive Knowledge (M)\nDetailed Syllabus:\nModul | Unit Content Hours Marks\ne | 70\nI Fundamentals of Project Management 9 15\n1 Meaning, Characteristics, and Importance of Project Management | 2\n-Key Characteristics of Projects-Importance in Modern Business\nContext\n2 Classification of Projects, Need, and Significance-Types of Projects: | 2\nBased on Size, Nature, Complexity-Understanding the Need for\nProject Management\n3 Project Life Cycle Stages-Phases: Initiation, Planning, Execution, | 2\nMonitoring & Controlling, Closure\nII Project Appraisal 14 20\n4 Appraisal of Projects – Market Feasibility-Market Analysis | 2\nTechniques-Assessing Market Potential and Demand\n5 Technical Feasibility, Financial Feasibility - Feasibility Report | 3\n-Technical Analysis and Evaluation\n6 Financial Appraisal of a Project-Financial Statement Analysis 2\nCapital Budgeting Techniques: NPV, IRR, Payback Period\n7 Project Evaluation Techniques-Comparative Analysis Methods | 4\nSensitivity Analysis, Scenario Analysis\n8 Project Implementation-Strategies for Effective Implementation 3\nIII Time, Cost and Quality Aspects 13 20\n9 Time Management - Developing Project Schedules-Work Breakdown | 4\nStructure (WBS)-Critical Path Method (CPM) and Program Evaluation\nand Review Technique (PERT)\n10 Cost Management - Estimating and Budgeting for Projects-Cost | 3\nEstimation Techniques-Budget Preparation and Monitoring\n11 Cost Control Strategies-Cost Control Techniques and Tools | 2\n-Variance Analysis and Corrective Actions\n12 Quality Management - Planning for Quality Assurance 2\n13 Quality Control Measures-Quality Control Tools and Techniques | 2\n-Continuous Improvement Strategies\nIV Project Report 12 15\n14 Definition and Importance of Project Reports-Purpose and | 2\nSignificance\n15 Types of Project Reports: Business Plans, Feasibility Studies, Progress | 2\nReports-Content and Structure\n16 Methods of project reporting 4\n17 General Principles of a Good Reporting System, Structure of a Project | 4\nReport-Best Practices in Reporting-Components of a Comprehensive\nProject Report\nV Open Ended Module 12\n1. Advanced topics in Project Management\n2.Case Studies: Design a case study of successful and unsuccessful projects,\nallowing students to identify key lessons from it.\n3.Group project:\nAssign group projects where students work together to plan, execute, and\nreview a project. For example,\nPrepare a funding proposal for establishing a new business venture in nearby\nlocality.\nReferences:\n1. Project Planning, Analysis, Selection, Implementation and Review Chandra Prasanna:\nTata McGraw Hill.\n2. Entrepreneurial Development - Gupta - C.B. &. Sreenivasan N.P: Sultan Chand.\n3. Dynamics of Entrepreneurial Development- Desai Vasanth: Himalaya Publishing\nHouse\n4. Innovation and Entrepreneurship by Drunker F.P\n5. S.Anil Kumar, Entrepreneurship Development, New Age Publishers\n6. E Gordon & K Natarajan, Entrepreneurship Development, Himalaya Publishing\nHouse\nMINOR COURSE GROUPING: (B) PROFESSIONAL ACCOUNTING\nGROUP 3: FINANCIAL REPORTING",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 225,
+  "pdfPageEnd": 228,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

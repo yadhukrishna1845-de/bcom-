@@ -147,7 +147,23 @@ export function createRagRetriever(db, { minGroundingScore = 2.1 } = {}) {
       const ctxLab = String(context.labId || "").toLowerCase();
 
       const scored = [];
+      const reqVer = String(context.syllabusVersion || "").trim();
+      const targetSylMod = reqVer.includes("2024-25")
+        ? "syllabus-2024-25"
+        : reqVer.includes("2026-27")
+        ? "syllabus-2026-27"
+        : "";
+      const blockedSylMod =
+        targetSylMod === "syllabus-2024-25"
+          ? "syllabus-2026-27"
+          : targetSylMod === "syllabus-2026-27"
+          ? "syllabus-2024-25"
+          : "";
+
       for (const doc of indexedDocs) {
+        // Strict syllabus version isolation: never leak other admission batch's syllabus
+        if (blockedSylMod && doc.module === blockedSylMod) continue;
+
         let score = 0;
         let matchedTerms = 0;
 

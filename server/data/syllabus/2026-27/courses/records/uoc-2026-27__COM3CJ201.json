@@ -1,0 +1,294 @@
+{
+  "id": "uoc-2026-27__COM3CJ201",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3CJ201",
+  "normalizedCourseCode": "COM3CJ201",
+  "printedCourseCode": "COM3CJ201",
+  "officialCourseTitle": "BUSINESS REGULATIONS",
+  "catalogTitle": "Business Regulations",
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": null,
+  "semester": 3,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "A basic understanding about various aspects of general laws and",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "framework governing U C /Assignment/Seminar business activities, including statutes, regulations Analyze the impact of legal and regulatory environments   Examinations/",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "on business operations, strategy, and decision-   Case analysis making. Evaluate the legal implications of business Project",
+      "cognitiveLevel": "An P",
+      "knowledgeCategory": "Project",
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "contracts, including Case analysis formation, interpretation, and enforcement. Critically analyses and appreciates the importance   Debates",
+      "cognitiveLevel": "E P",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "An P of various business   Project regulations",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "ntroduction to Business Regulations",
+      "hours": 15,
+      "marks": 25,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Definition and importance of Business Regulations-Business Law 1 Indian Contract Act, 1872- Contract - Definition - Essentials of valid 3 contracts- Classification of contracts Offer and Acceptance - Consideration - Capacity to contract - Free 5",
+          "hours": null,
+          "topics": [
+            "Definition and importance of Business Regulations",
+            "Business Law 1",
+            "Indian Contract Act",
+            "1872",
+            "Contract",
+            "Definition",
+            "Essentials of valid 3",
+            "contracts",
+            "Classification of contracts",
+            "Offer and Acceptance",
+            "Consideration",
+            "Capacity to contract",
+            "Free 5"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "consent - Coercion - Undue influence - Misrepresentation - Fraud - Mistake",
+          "hours": null,
+          "topics": [
+            "consent",
+            "Coercion",
+            "Undue influence",
+            "Misrepresentation",
+            "Fraud",
+            "Mistake"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Void agreements -Discharge of contract - Breach of contract and remedies 4",
+          "hours": null,
+          "topics": [
+            "Void agreements",
+            "Discharge of contract",
+            "Breach of contract and remedies 4"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Contingent contracts -Quasi contracts 2",
+          "hours": null,
+          "topics": [
+            "Contingent contracts",
+            "Quasi contracts 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "An Overview of Special Contracts",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Contract of Indemnity: Meaning – Nature-Right of indemnity holder and 2 indemnifier Contract of Guarantee: Meaning- Nature-Rights and liabilities of surety - 3 Discharge of surety from liability Contract of Bailment and Pledge-Rights and duties of bailor and bailee, 5 pledger and pledgee Contract of Agency - Creation of agency - Delegation of authority - 5",
+          "hours": null,
+          "topics": [
+            "Contract of Indemnity: Meaning",
+            "Nature",
+            "Right of indemnity holder and 2",
+            "indemnifier",
+            "Contract of Guarantee: Meaning",
+            "Rights and liabilities of surety",
+            "Discharge of surety from liability",
+            "Contract of Bailment and Pledge",
+            "Rights and duties of bailor and bailee",
+            "pledger and pledgee",
+            "Contract of Agency",
+            "Creation of agency",
+            "Delegation of authority"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Duties and liabilities of principal and agent -Termination of agency.",
+          "hours": null,
+          "topics": [
+            "Duties and liabilities of principal and agent",
+            "Termination of agency."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Sale of Goods Act and Consumer Protection Act 2019",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Contract for sale of goods 2",
+          "hours": null,
+          "topics": [
+            "Contract for sale of goods 2"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Essentials of a contract of sale 2",
+          "hours": null,
+          "topics": [
+            "Essentials of a contract of sale 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Conditions and Warranties 2",
+          "hours": null,
+          "topics": [
+            "Conditions and Warranties 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Caveat emptor- Sale by non-owners 2",
+          "hours": null,
+          "topics": [
+            "Caveat emptor",
+            "Sale by non",
+            "owners 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Consumer Protection Act 2019- (An overview only) 2",
+          "hours": null,
+          "topics": [
+            "Consumer Protection Act 2019",
+            "(An overview only) 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Cyber Law",
+      "hours": 8,
+      "marks": 10,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Introduction to Indian Cyber Law 1",
+          "hours": null,
+          "topics": [
+            "Introduction to Indian Cyber Law 1"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "E Commerce - Digital signature – Electronic Contracts 1",
+          "hours": null,
+          "topics": [
+            "E Commerce",
+            "Digital signature",
+            "Electronic Contracts 1"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Cyber Space- Cyber crime and its types. 2",
+          "hours": null,
+          "topics": [
+            "Cyber Space",
+            "Cyber crime and its types. 2"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Penalties and Offences 2",
+          "hours": null,
+          "topics": [
+            "Penalties and Offences 2"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "An overview of IPR 2",
+          "hours": null,
+          "topics": [
+            "An overview of IPR 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open-Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Note: The subject teacher has to prepare the detailed syllabus of the module Suggested topics: ● Various Cases relating to course can be discussed ● An overview of Consumer Regulations ● An overview of Environmental Regulations",
+          "hours": null,
+          "topics": [
+            "Note: The subject teacher has to prepare the detailed syllabus of the",
+            "module",
+            "Suggested topics:",
+            "● Various Cases relating to course can be discussed",
+            "● An overview of Consumer Regulations",
+            "● An overview of Environmental Regulations"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Balchandani, Business Laws 2.Chandha P.R, Business Law, Galgotia, New Delhi.",
+    "B. Sen and Mitra, Business and Commercial Laws",
+    "Desai T.R., Indian Contract Act, Sale of Goods Act and Partnership Act, S.C. Sarkar & Sons Pvt. Ltd. Kolkata",
+    "S.S. Gulshan, Business Laws",
+    "Singh Avtar, The Principles of Mercantile Law , Eastern Book Company, Lucknow.",
+    "Kuchal M.C, Business Law ,Vikas Publishing House, New Delhi",
+    "Kapoor N.D, Business Law , Sultan Chand & Sons, New Delhi. 9.https://www.indiacode.nic.in/handle/123456789/15256"
+  ],
+  "rawTextExcerpt": "Course Code COM3CJ201\nCourse Title BUSINESS REGULATIONS\nType of Course Major\nSemester III\nAcademic | 200-299\nLevel\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 4 - - 60\nPre-requisites A basic understanding about various aspects of general laws and\nbusiness practices.\nThis course aims to equip students with a strong foundation in business\nCourse\nregulations and the ability to apply legal principles in a business context.\nSummary\nProvisions relating to cyber laws are also covered.\nCourse Outcome (CO):\nCognitive | Knowledge Evaluation Tools\nCO CO Statement\nLevel* | Category# | used\nDevelop a comprehensive\nunderstanding of the legal\nExaminations/Quizzes\nCO1 framework governing U C\n/Assignment/Seminar\nbusiness activities, including\nstatutes, regulations\nAnalyze the impact of legal\nand regulatory environments | Examinations/\nCO2 on business operations, | An P | Project\nstrategy, and decision- | Case analysis\nmaking.\nEvaluate the legal\nimplications of business\nProject\nCO3 contracts, including | E P\nCase analysis\nformation, interpretation,\nand enforcement.\nCritically analyses and\nappreciates the importance | Debates\nCO4 | An P\nof various business | Project\nregulations\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge (F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nM O:Ability to get the knowledge of Contract Act 1872, and its application in life and business.\nModule Unit Content Hrs Ma\nrks\nIntroduction to Business Regulations 15 25\n1 Definition and importance of Business Regulations-Business Law 1\nIndian Contract Act, 1872- Contract - Definition - Essentials of valid | 3\ncontracts- Classification of contracts\nI | Offer and Acceptance - Consideration - Capacity to contract - Free | 5\n3 | consent - Coercion - Undue influence - Misrepresentation - Fraud -\nMistake\n4 Void agreements -Discharge of contract - Breach of contract and remedies 4\n5 Contingent contracts -Quasi contracts 2\nModule Unit Content Hrs\nAn Overview of Special Contracts 15 20\nContract of Indemnity: Meaning – Nature-Right of indemnity holder and | 2\nindemnifier\nContract of Guarantee: Meaning- Nature-Rights and liabilities of surety - | 3\nDischarge of surety from liability\nII\nContract of Bailment and Pledge-Rights and duties of bailor and bailee, | 5\npledger and pledgee\nContract of Agency - Creation of agency - Delegation of authority - 5\n9 | Duties and liabilities of principal and agent -Termination of agency.\nSale of Goods Act and Consumer Protection Act 2019 10 15\n10 Contract for sale of goods 2\nIII | 11 Essentials of a contract of sale 2\n12 Conditions and Warranties 2\n13 Caveat emptor- Sale by non-owners 2\n14 Consumer Protection Act 2019- (An overview only) 2\nCyber Law 8 10\nIV | 15 Introduction to Indian Cyber Law 1\n16 E Commerce - Digital signature – Electronic Contracts 1\n17 Cyber Space- Cyber crime and its types. 2\n18 Penalties and Offences 2\n19 An overview of IPR 2\nOpen-Ended Module 12\nNote: The subject teacher has to prepare the detailed syllabus of the\nmodule\nSuggested topics:\nV | ● Various Cases relating to course can be discussed\n● An overview of Consumer Regulations\n● An overview of Environmental Regulations\nReferences:\n1.Balchandani, Business Laws\n2.Chandha P.R, Business Law, Galgotia, New Delhi.\n3. B. Sen and Mitra, Business and Commercial Laws\n4. Desai T.R., Indian Contract Act, Sale of Goods Act and Partnership Act, S.C. Sarkar & Sons Pvt. Ltd. Kolkata\n5. S.S. Gulshan, Business Laws\n6. Singh Avtar, The Principles of Mercantile Law , Eastern Book Company, Lucknow.\n7. Kuchal M.C, Business Law ,Vikas Publishing House, New Delhi\n8. Kapoor N.D, Business Law , Sultan Chand & Sons, New Delhi.\n9.https://www.indiacode.nic.in/handle/123456789/15256",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 60,
+  "pdfPageEnd": 62,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

@@ -10,13 +10,23 @@ import syllabusData from "../data/syllabus.json";
 import { matchesSyllabusQuery } from "../utils/syllabusHelpers";
 
 const LEARNING_PATHS_QUICK = [
-  { label: "B.Com Honours Syllabus", sub: "Calicut CUFYUGP 2024 (Sem I–VIII)", to: "/syllabus", pill: "bg-[#D92BEA]" },
+  { label: "B.Com Honours Syllabus", sub: "Calicut CUFYUGP 2024-25 & 2026-27", to: "/syllabus", pill: "bg-[#D92BEA]" },
+  { label: "Subjects Catalogue", sub: "254 verified version-isolated courses", to: "/subjects", pill: "bg-[#7957F5]" },
+  { label: "Theory Learning", sub: "5 explanation modes + Malayalam support", to: "/theory", pill: "bg-[#15D4D9]" },
+  { label: "Subject Practical Labs", sub: "8 interactive B.Com calculation labs", to: "/practical-labs", pill: "bg-[#F4EC00]" },
+  { label: "Assessment Centre", sub: "Topic tests, module quizzes & mocks", to: "/assessments", pill: "bg-[#7BF2C0]" },
+  { label: "Exam Prep & Model Papers", sub: "61 official PDF model question papers", to: "/exam-prep", pill: "bg-[#C9F77B]" },
+  { label: "Assignment Centre", sub: "Submissions, rubrics & faculty feedback", to: "/assignments", pill: "bg-[#F4EC00]" },
+  { label: "My Academic Progress", sub: "Real-time theory, lab & test analytics", to: "/progress", pill: "bg-[#7957F5]" },
+  { label: "Academic Profile", sub: "Admission batch, semester & language", to: "/profile", pill: "bg-[#15D4D9]" },
   { label: "3-Tier Practical Labs", sub: "Key-locked Beginner → Advanced", to: "/syllabus/labs", pill: "bg-[#F4EC00]" },
   { label: "All 10 Departments", sub: "Accounting, Banking, Corporate, Govt & Tech", to: "/departments", pill: "bg-[#7BF2C0]" },
-  { label: "19 Practice Labs", sub: "Hands-on ledgers, GST, credit & 3-statement", to: "/labs", pill: "bg-[#15D4D9]" },
+  { label: "19 Career Practice Labs", sub: "Hands-on ledgers, GST, credit & 3-statement", to: "/labs", pill: "bg-[#15D4D9]" },
   { label: "26-Company Library", sub: "Banking vs Corporate Ind AS analysis", to: "/companies", pill: "bg-[#C9F77B]" },
   { label: "15-Q Career Finder", sub: "Weighted commerce career matcher", to: "/career-finder", pill: "bg-[#F4EC00]" },
-  { label: "Student Dashboard", sub: "Track progress, streaks, scores & badges", to: "/dashboard", pill: "bg-[#7957F5]" }
+  { label: "Faculty Dashboard", sub: "Assignments, grading & student cohort", to: "/faculty", pill: "bg-[#D92BEA]" },
+  { label: "Admin Governance", sub: "Version mapping & extraction audit", to: "/admin", pill: "bg-[#10122F]" },
+  { label: "Career Dashboard", sub: "Track progress, streaks, scores & badges", to: "/dashboard", pill: "bg-[#7957F5]" }
 ];
 
 export default function Navbar() {

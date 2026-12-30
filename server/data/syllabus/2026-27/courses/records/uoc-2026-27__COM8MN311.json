@@ -1,0 +1,78 @@
+{
+  "id": "uoc-2026-27__COM8MN311",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8MN311",
+  "normalizedCourseCode": "COM8MN311",
+  "printedCourseCode": "COM8MN311",
+  "officialCourseTitle": "ORGANISATIONAL BEHAVIOUR",
+  "catalogTitle": "Organizational Behaviour",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "F1: BUSINESS STUDIES",
+  "semester": 8,
+  "academicLevel": "300–399",
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Basic understanding of workplace behaviour.",
+  "courseSummary": "This course aims to introduce the students to the fundamentals of organisational behaviour. It focuses on understanding individual, group and organisational processes and their influence on workplace effectiveness.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop basic understanding of   Assignment organisational behaviour concepts.",
+      "cognitiveLevel": "U C Examination / Quiz /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Analyse individual and group behaviour   / Case study / Seminar in organisations.",
+      "cognitiveLevel": "An C Examination/Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Apply OB concepts Ap P Project / Presentation to workplace situations.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "V",
+      "title": "OPEN ENDED MODULE 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "The course faculty may design suitable content for the fifth module of the syllabus",
+          "hours": null,
+          "topics": [
+            "The course faculty may design suitable content for",
+            "the fifth module of the syllabus"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Robbins, S. P., Judge, T. A., & Vohra, N. Organisational Behaviour. Pearson Education.",
+    "Luthans, F. Organisational Behaviour. McGraw Hill.",
+    "Mullins, L. J. Management and Organisational Behaviour. Pearson.",
+    "Ivancevich, J. M., Konopaske, R., & Matteson, M. T. Organisational Behaviour and Management. McGraw Hill.",
+    "Aswathappa, K. Organisational Behaviour. Himalaya Publishing House. F2: ACCOUNTING AND FINANCE"
+  ],
+  "rawTextExcerpt": "Course Code COM8MN311\nCourse Title ORGANISATIONAL BEHAVIOUR\nType of Course Minor\nSemester 8\nAcademic Level 300–399\nCourse Details Credit Lecture Tutorial Practical Total\nper | per | per | Hours\nweek | week | week\n4 4 60\nPre-requisites Basic understanding of workplace behaviour.\nCourse Summary This course aims to introduce the students to the fundamentals of\norganisational behaviour. It focuses on understanding individual,\ngroup and organisational processes and their influence on workplace\neffectiveness.\nCourse Outcomes (CO)\nCO CO Statement Cognitive | Knowledge Evaluation Tools\nLevel | Category\nCO1 Develop basic | U C Examination / Quiz /\nunderstanding of | Assignment\norganisational\nbehaviour concepts.\nCO2 Analyse individual | An C Examination/Assignment\nand group behaviour | / Case study / Seminar\nin organisations.\nCO3 Apply OB concepts Ap P Project / Presentation\nto workplace\nsituations.\n*-Remember(R),Understand(U),Apply(Ap),Analyse(An),Evaluate(E),Create(C) # - Factual\nKnowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive\nKnowledge (M)\nDETAILED SYLLABUS\nMODULE UNIT CONTENT HOURS MARKS\nIntroduction to Organizational Behaviour 11\n1 Organizational Behaviour – Meaning, definition, | 2 15\nI | evolution and basic concepts of Organizational\nBehaviour.\n2 Nature and Scope of Organizational Behaviour – | 2\nCharacteristics, levels and scope of OB in modern\norganizations.\n3 Importance of Organizational Behaviour – | 2\nSignificance of OB in improving employee\nperformance, job satisfaction and organizational\neffectiveness\n4 Models of organisational behaviour 2\n5 Applications of Organizational Behaviour – | 3\nApplication of OB principles in leadership, team\nbuilding and conflict management.\nIndividual Behaviour 13\n6 Individual Behaviour and Personality 2 20\nII | 7 Perception – Concept, process and factors | 2\ninfluencing perceptual interpretation in the\nworkplace.\n8 Attitudes and Job Satisfaction – Meaning, | 2\ncomponents of attitudes and determinants of job\nsatisfaction.\n9 Motivation – Concept, importance and role of | 2\nmotivation in enhancing employee performance.\n10 Theories of Motivation – Study of major | 2\nmotivational theories including Maslow, Herzberg,\nMcGregor and McClelland.\n11 Learning and Stress Management at Workplace – | 3\nConcept of learning and strategies for managing\nstress in organizational environments.\nGroup Behaviour 14\n12 Group Behaviour – Meaning, characteristics and | 2 20\nIII | types of groups in organizational settings.\n13 Group Dynamics 2\n14 Leadership – Concept, importance and different | 2\nstyles of leadership in organizations.\n15 Leadership Theories – Study of major leadership 3\ntheories including trait, behavioural and contingency\ntheories.\n16 Communication – Process of communication and | 2\nbarriers to effective communication in organizations.\n17 Conflict Management and Negotiation 3\nOrganizational Culture and Change 10\n18 Organisational Culture – Meaning, components and | 2 15\nIV | role of organisational culture\n19 Organisational Change – Concept, types of change | 3\nand strategies for managing change\n20 Workplace Ethics, Diversity and Inclusion 3\n21 Employee Well-being 2\nV OPEN ENDED MODULE | 12\nThe course faculty may design suitable content for\nthe fifth module of the syllabus\nReferences\n1. Robbins, S. P., Judge, T. A., & Vohra, N. Organisational Behaviour. Pearson Education.\n2. Luthans, F. Organisational Behaviour. McGraw Hill.\n3. Mullins, L. J. Management and Organisational Behaviour. Pearson.\n4. Ivancevich, J. M., Konopaske, R., & Matteson, M. T. Organisational Behaviour and Management.\nMcGraw Hill.\n5. Aswathappa, K. Organisational Behaviour. Himalaya Publishing House.\nF2: ACCOUNTING AND FINANCE",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 322,
+  "pdfPageEnd": 324,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

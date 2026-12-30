@@ -1,0 +1,358 @@
+{
+  "id": "uoc-2026-27__COM1VN102",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM1VN102",
+  "normalizedCourseCode": "COM1VN102",
+  "printedCourseCode": "COM1VN102",
+  "officialCourseTitle": "FOUNDATIONS OF HOSPITALITY",
+  "catalogTitle": "Foundations of Hospitality",
+  "courseCategory": "VOCATIONAL_MINOR",
+  "courseCategoryLabel": "Vocational Minor",
+  "specializationOrGroup": "G2: HOSPITALITY MANAGEMENT",
+  "semester": 1,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "",
+  "courseSummary": "This course provides students with a comprehensive understanding of the various facets of hospitality services.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Explain the distinctive characteristics and   Quiz/Seminar/ Assignments/ evolution of hospitality   Discussion/ External industry   Examination",
+      "cognitiveLevel": "U C Instructor-created exams /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Demonstrate the various bases for   Project classification of hotels in India",
+      "cognitiveLevel": "Ap P Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Describe the various Meal Plans and tariff   External Examination in hotels",
+      "cognitiveLevel": "U C Seminar/ Assignments/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Critically analyse the recent trends in   Project hospitality industry",
+      "cognitiveLevel": "An P Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Hospitality Industry",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Overview and Historical Development 2",
+          "hours": null,
+          "topics": [
+            "Overview and Historical Development 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Distinctive Characteristics of Hospitality Industry 1",
+          "hours": null,
+          "topics": [
+            "Distinctive Characteristics of Hospitality Industry 1"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Domestic and International Hotel Chains & their brands (Brief Overview)-",
+          "hours": 2,
+          "topics": [
+            "Domestic and International Hotel Chains & their brands (Brief",
+            "Overview)"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Hotel organization- An overview of core areas of a hotel 2",
+          "hours": null,
+          "topics": [
+            "Hotel organization",
+            "An overview of core areas of a hotel 2"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Organization structure and Major departments of a hotel 4",
+          "hours": null,
+          "topics": [
+            "Organization structure and Major departments of a hotel 4"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Classification of Hotels",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Classification of Hotels: Need and Importance 1",
+          "hours": null,
+          "topics": [
+            "Classification of Hotels: Need and Importance 1"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "HRACC(Hotel & Restaurant Approval and Classification Committee) 1",
+          "hours": null,
+          "topics": [
+            "HRACC(Hotel & Restaurant Approval and Classification Committee) 1"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Various Bases for Classifying Hotels 2",
+          "hours": null,
+          "topics": [
+            "Various Bases for Classifying Hotels 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Star Classification of Hotels-Size- Location- Clientele- Level of Service- Length of Stay- Basis of Ownership",
+          "hours": 6,
+          "topics": [
+            "Star Classification of Hotels",
+            "Size",
+            "Location",
+            "Clientele",
+            "Level of",
+            "Service",
+            "Length of Stay",
+            "Basis of Ownership"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Time Share & Condominium - 1",
+          "hours": null,
+          "topics": [
+            "Time Share & Condominium"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Alternative Accommodation 1",
+          "hours": null,
+          "topics": [
+            "Alternative Accommodation 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Guest Rooms, Room Tariff and Meal Plans",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "12",
+          "content": "Types of Guest Rooms and Room sizes 2",
+          "hours": null,
+          "topics": [
+            "Types of Guest Rooms and Room sizes 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Room Tariff- Definition and factors affecting room tariff 2",
+          "hours": null,
+          "topics": [
+            "Room Tariff",
+            "Definition and factors affecting room tariff 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Bases of Charging in hotels 2",
+          "hours": null,
+          "topics": [
+            "Bases of Charging in hotels 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Different types of room rates",
+          "hours": 1,
+          "topics": [
+            "Different types of room rates"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Methods for Pricing Room Rate",
+          "hours": 2,
+          "topics": [
+            "Methods for Pricing Room Rate"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Meal Plans",
+          "hours": 1,
+          "topics": [
+            "Meal Plans"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Recent Trends in Hospitality industry",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "Renewable Energy",
+          "hours": 1,
+          "topics": [
+            "Renewable Energy"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Sustainability",
+          "hours": 1,
+          "topics": [
+            "Sustainability"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Health & Well-beingbeing",
+          "hours": 2,
+          "topics": [
+            "Health & Well",
+            "beingbeing"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Safety & Hygiene",
+          "hours": 2,
+          "topics": [
+            "Safety & Hygiene"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Digitalized Guest Experiences (Mobile Check in- Contactless Payment- Voice Control- Biometrics)",
+          "hours": 4,
+          "topics": [
+            "Digitalized Guest Experiences (Mobile Check in",
+            "Contactless",
+            "Payment",
+            "Voice Control",
+            "Biometrics)"
+          ]
+        },
+        {
+          "unitNo": "23",
+          "content": "Hyper Personalization V Practicum: It is recommended to conduct the following practical exercises 30",
+          "hours": 2,
+          "topics": [
+            "Hyper Personalization",
+            "V Practicum: It is recommended to conduct the following practical exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Recommended to implement the following: Conduct a field visit to five-star hotel nearby college and understand the functions of various departments and prepare a brief report about it.",
+          "hours": null,
+          "topics": [
+            "Recommended to implement the following:",
+            "Conduct a field visit to five",
+            "star hotel nearby college and understand",
+            "the functions of various departments and prepare a brief report about",
+            "it."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Practical assignments",
+          "hours": null,
+          "topics": [
+            "Practical assignments"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Develop scenarios that require students to handle various guest service situations.",
+          "hours": null,
+          "topics": [
+            "Develop scenarios that require students to handle various guest service",
+            "situations."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Organize practical sessions in a simulated restaurant setting",
+          "hours": null,
+          "topics": [
+            "Organize practical sessions in a simulated restaurant setting"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Arrange visits to hotels, resorts, or other hospitality establishments. Provide opportunities for students to observe operational practices, interact with professionals, and ask questions",
+          "hours": null,
+          "topics": [
+            "Arrange visits to hotels",
+            "resorts",
+            "or other hospitality establishments.",
+            "Provide opportunities for students to observe operational practices",
+            "interact with professionals",
+            "and ask questions"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Conduct guest feedback analysis.Analyze real guest reviews and discuss strategies for addressing positive and negative comments.",
+          "hours": null,
+          "topics": [
+            "Conduct guest feedback analysis.Analyze real guest reviews and",
+            "discuss strategies for addressing positive and negative comments."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Raghubalan, G. & Raghubalan, S.: Hotel Housekeeping operations and Management. 2.Introduction to Hospitality Management, John Walker, Pearson, Noida, 2011. 3.Discovering Hospitality and Tourism, Jack D. Ninemeier& Joe Perdue, Pearson, Noida,2011"
+  ],
+  "rawTextExcerpt": "Course Code COM1VN102COM1VN102\nCourse Title FOUNDATIONS OF HOSPITALITY\nType of Course Vocational Minor\nSemester I\nAcademic | 100-199\nLevel\nCourse Details CreditCredit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 | 3 - 2 | 75\nPre-requisites\nCourse | This course provides students with a comprehensive understanding of\nSummary | the various facets of hospitality services.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive Knowledge Evaluation Tools used\nLevel* Category#\nCO1 Explain the distinctive | U C Instructor-created exams /\ncharacteristics and | Quiz/Seminar/ Assignments/\nevolution of hospitality | Discussion/ External\nindustry | Examination\nCO2 Demonstrate the | Ap P Assignment\nvarious bases for | Project\nclassification of hotels\nin India\nCO3 Describe the various | U C Seminar/ Assignments/\nMeal Plans and tariff | External Examination\nin hotels\nCO4 Critically analyse the | An P Examination\nrecent trends in | Project\nhospitality industry\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Introduction to Hospitality Industry 11 15\n1 Overview and Historical Development 2\n2 Distinctive Characteristics of Hospitality Industry 1\n3 Domestic and International Hotel Chains & their brands (Brief | 2\nOverview)-\n4 Hotel organization- An overview of core areas of a hotel 2\n5 Organization structure and Major departments of a hotel 4\nII Classification of Hotels 12 20\n6 Classification of Hotels: Need and Importance 1\n7 HRACC(Hotel & Restaurant Approval and Classification Committee) 1\n8 Various Bases for Classifying Hotels 2\n9 Star Classification of Hotels-Size- Location- Clientele- Level of | 6\nService- Length of Stay- Basis of Ownership\n10 Time Share & Condominium - 1\n11 Alternative Accommodation 1\nIII Guest Rooms, Room Tariff and Meal Plans 10 15\n12 Types of Guest Rooms and Room sizes 2\n13 Room Tariff- Definition and factors affecting room tariff 2\n14 Bases of Charging in hotels 2\n15 Different types of room rates | 1\n16 Methods for Pricing Room Rate | 2\n17 Meal Plans | 1\nIV Recent Trends in Hospitality industry | 12 20\n18 Renewable Energy | 1\n19 Sustainability | 1\n20 Health & Well-beingbeing | 2\n21 Safety & Hygiene | 2\n22 Digitalized Guest Experiences (Mobile Check in- Contactless | 4\nPayment- Voice Control- Biometrics)\n23 Hyper Personalization | 2\nV Practicum: It is recommended to conduct the following practical exercises | 30\n1 Recommended to implement the following:\nConduct a field visit to five-star hotel nearby college and understand\nthe functions of various departments and prepare a brief report about\nit.\n2 Practical assignments\n3 Develop scenarios that require students to handle various guest service\nsituations.\n4 Organize practical sessions in a simulated restaurant setting\n5 Arrange visits to hotels, resorts, or other hospitality establishments.\nProvide opportunities for students to observe operational practices,\ninteract with professionals, and ask questions\n6 Conduct guest feedback analysis.Analyze real guest reviews and\ndiscuss strategies for addressing positive and negative comments.\nReferences:\n1.Raghubalan, G. & Raghubalan, S.: Hotel Housekeeping operations and Management.\n2.Introduction to Hospitality Management, John Walker, Pearson, Noida, 2011.\n3.Discovering Hospitality and Tourism, Jack D. Ninemeier& Joe Perdue, Pearson,\nNoida,2011",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 347,
+  "pdfPageEnd": 349,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

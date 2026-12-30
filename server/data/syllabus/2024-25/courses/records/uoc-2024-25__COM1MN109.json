@@ -6,99 +6,214 @@
   "officialCourseCode": "COM1MN109",
   "normalizedCourseCode": "COM1MN109",
   "printedCourseCode": "COM1MN109",
-  "altMinorCode": null,
   "officialCourseTitle": "ESSENTIAL STATISTICS FOR BUSINESS ANALYTICS",
-  "titleComparison": {
-    "syllabusHeaderTitle": "ESSENTIAL STATISTICS FOR BUSINESS ANALYTICS",
-    "structureCatalogTitle": "Essential Statistics for Business Analytics",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Essential Statistics for Business Analytics",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group E: BUSINESS ANALYTICS AND INTELLIGENCE / E1: BUSINESS ANALYTICS",
+  "specializationOrGroup": "E1: BUSINESS ANALYTICS",
   "semester": 1,
-  "printedSemester": "I",
-  "academicLevel": "100-199",
+  "academicLevel": null,
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": null,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details per week per week per week | 4 3 - 2 75",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
+  "hoursPerWeek": 5,
+  "totalHours": 75,
   "prerequisites": "Understanding of basic statistics and business mathematics",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
   "courseSummary": "This course contains fundamental statistical concepts and techniques that are crucial for analyzing and interpreting data in a business context.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "Develop an understanding of fundamental statistical concepts such as sampling, sample estimation, hypothesis testing, and regression analysis",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations"
+      "statement": "concepts such as sampling, U C sample estimation, hypothesis   Assignment/Seminar/External testing, and regression analysis   Examinations Analyze business data using   Examinations/Quizzes/",
+      "cognitiveLevel": "Questions/Quizzes/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "Analyze business data using statistical techniques",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations/Quizzes/ Assignment/Practicum"
+      "statement": "An P statistical techniques   Assignment/Practicum Critically evaluate data and Assignment",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "Critically evaluate data and make informed decisions based on statistical analysis.",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Assignment Project"
+      "statement": "make informed decisions based Ap P Project on statistical analysis.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
-  "modules": [],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [],
-    "coEvaluationTools": [
-      "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations",
-      "Examinations/Quizzes/ Assignment/Practicum",
-      "Assignment Project"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 292,
-    "pdfPageEnd": 294,
-    "printedPageStart": 290,
-    "printedPageEnd": 292
-  },
-  "extractionQuality": {
-    "status": "incomplete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "modules",
-      "references"
-    ],
-    "flags": [],
-    "needsManualReview": true
-  }
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "I Hypothesis testing",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction to Hypothesis testing -Null Hypothesis - Alternate 6 1 Hypothesis",
+          "hours": null,
+          "topics": [
+            "Introduction to Hypothesis testing",
+            "Null Hypothesis",
+            "Alternate",
+            "6 1",
+            "Hypothesis"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Testing Hypothesis for larger samples-Test for Single Proportion - 2 Test for Difference of Proportions",
+          "hours": null,
+          "topics": [
+            "Testing Hypothesis for larger samples",
+            "Test for Single Proportion",
+            "Test for Difference of Proportions"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Testing Hypothesis for Small Samples - T-test 3",
+          "hours": null,
+          "topics": [
+            "Testing Hypothesis for Small Samples",
+            "test 3"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Calculating Analysis of Variance- Two-Way Factorial ANOVA - 3 Multivariate Analysis of Variance",
+          "hours": null,
+          "topics": [
+            "Calculating Analysis of Variance",
+            "Two",
+            "Way Factorial ANOVA",
+            "Multivariate Analysis of Variance"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Performing Chi-Square Test - Testing the Goodness of Fit 3",
+          "hours": null,
+          "topics": [
+            "Performing Chi",
+            "Square Test",
+            "Testing the Goodness of Fit 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "II Correlation and Regression",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Correlation – Meaning & Types -Spearman’s Rank correlation, 4 Karl Pearson’s co efficient of correlation",
+          "hours": null,
+          "topics": [
+            "Correlation",
+            "Meaning & Types",
+            "Spearman’s Rank correlation",
+            "Karl Pearson’s co efficient of correlation"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Analysis of Bi Variate Data 2",
+          "hours": null,
+          "topics": [
+            "Analysis of Bi Variate Data 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Regression – Meaning - Regression lines - Properties of 5 Regression lines and regression coefficient",
+          "hours": null,
+          "topics": [
+            "Regression",
+            "Meaning",
+            "Regression lines",
+            "Properties of 5",
+            "Regression lines and regression coefficient"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "V Time Series Analysis",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Objectives and uses of Time series analysis 2",
+          "hours": null,
+          "topics": [
+            "Objectives and uses of Time series analysis 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Components of Time series 1",
+          "hours": null,
+          "topics": [
+            "Components of Time series 1"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Measuring trend using free hand curve method and method of semi 3 averages",
+          "hours": null,
+          "topics": [
+            "Measuring trend using free hand curve method and method of semi 3",
+            "averages"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Measurement of Trend by Moving averages method 2",
+          "hours": null,
+          "topics": [
+            "Measurement of Trend by Moving averages method 2"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Least squares method 2 V Practicum: It is recommended to conduct the 30 following practical exercises Practical problems on descriptive statistics. Case Study on Sampling Techniques Hypothesis Testing with Excel Practical problems on T test, ANNOVA, Chi-square",
+          "hours": null,
+          "topics": [
+            "Least squares method 2",
+            "V Practicum: It is recommended to conduct the 30",
+            "following practical exercises",
+            "Practical problems on descriptive statistics.",
+            "Case Study on Sampling Techniques",
+            "Hypothesis Testing with Excel",
+            "Practical problems on T test",
+            "ANNOVA",
+            "Chi",
+            "square"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1 Statistics for Big Data for Dummies; Alan Anderson, David Semmelroth; ISBN 9788126558223",
+    "Data Mining and Business Intelligence (Includes Practicals); S.K. Shinde, Uddagiri Chandrasekhar; 789351197188",
+    "Applied Business Statistics, 7ed, ISV (Author- Ken Black)",
+    "Statistical Analysis with Excel For Dummies, 4th Edition; Joseph Schmuller; ISBN: 978- 1-119- 27116-1"
+  ],
+  "rawTextExcerpt": "Course Code COM1MN109\nCourse Title ESSENTIAL STATISTICS FOR BUSINESS ANALYTICS\nType of Course Minor\nSemester I\nAcademic | 100-199\nLevel\nLecture | Tutorial | Practical\nCredit | Total Hours\nCourse Details | per week | per week | per week\n4 3 - 2 75\nPre-requisites Understanding of basic statistics and business mathematics\nCourse | This course contains fundamental statistical concepts and techniques that are\nSummary | crucial for analyzing and interpreting data in a business context.\nCourse Outcome (CO):\nCognitive Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nDevelop an understanding of | Internal\nfundamental statistical | Examinations/Review\nCO1 concepts such as sampling, U C | Questions/Quizzes/\nsample estimation, hypothesis | Assignment/Seminar/External\ntesting, and regression analysis | Examinations\nAnalyze business data using | Examinations/Quizzes/\nCO2 | An P\nstatistical techniques | Assignment/Practicum\nCritically evaluate data and\nAssignment\nCO3 make informed decisions based Ap P\nProject\non statistical analysis.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive\nKnowledge (M)\nModul | Unit content Hours Marks\ne\nIntroduction to Sampling\nI | 12 15\nIntroduction to Sampling and Sampling Theory\n1 | 1\nSampling Distribution - Using probabilistic Sampling Techniques\n2 | 2\nEstimating Sampling Errors and Confidence Intervals – Sampling\n3 | 4\nError and Non- Sampling Error\nCentral Limit Theorem\n4 | 2\nSampling Techniques\n5 | 3\nII Hypothesis testing 12 20\nIntroduction to Hypothesis testing -Null Hypothesis - Alternate\n6 | 1\nHypothesis\n7 Testing Hypothesis for larger samples-Test for Single Proportion - 2\nTest for Difference of Proportions\n8 Testing Hypothesis for Small Samples - T-test 3\n9 Calculating Analysis of Variance- Two-Way Factorial ANOVA - 3\nMultivariate Analysis of Variance\n10 Performing Chi-Square Test - Testing the Goodness of Fit 3\nIII Correlation and Regression 11 20\n11 Correlation – Meaning & Types -Spearman’s Rank correlation, 4\nKarl Pearson’s co efficient of correlation\n12 Analysis of Bi Variate Data 2\n13 Regression – Meaning - Regression lines - Properties of 5\nRegression lines and regression coefficient\nIV Time Series Analysis 10 15\n14 Objectives and uses of Time series analysis 2\n15 Components of Time series 1\n16 Measuring trend using free hand curve method and method of semi 3\naverages\n17 Measurement of Trend by Moving averages method 2\n18 Least squares method 2\nV Practicum: It is recommended to conduct the 30\nfollowing practical exercises\nPractical problems on descriptive statistics.\nCase Study on Sampling Techniques\nHypothesis Testing with Excel\nPractical problems on T test, ANNOVA, Chi-square\nReferences\n1 Statistics for Big Data for Dummies; Alan Anderson, David\nSemmelroth; ISBN 9788126558223\n2. Data Mining and Business Intelligence (Includes Practicals);\nS.K. Shinde, Uddagiri Chandrasekhar; 789351197188\n3. Applied Business Statistics, 7ed, ISV (Author- Ken Black)\n4. Statistical Analysis with Excel For Dummies, 4th Edition;\nJoseph Schmuller; ISBN: 978- 1-119- 27116-1",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 292,
+  "pdfPageEnd": 294,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

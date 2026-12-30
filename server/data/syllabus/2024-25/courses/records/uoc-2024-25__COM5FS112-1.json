@@ -4,205 +4,342 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM5FS112(1)",
-  "normalizedCourseCode": "COM5FS112(1)",
-  "printedCourseCode": "COM5FS112 (1)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM5FS112",
+  "printedCourseCode": "COM5FS112(1)",
   "officialCourseTitle": "ADVANCED SPREADSHEET APPLICATIONS IN BUSINESS",
-  "titleComparison": {
-    "syllabusHeaderTitle": "ADVANCED SPREADSHEET APPLICATIONS IN BUSINESS",
-    "structureCatalogTitle": "Advanced Spreadsheet Applications in Business",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Advanced Spreadsheet Applications in Business",
   "courseCategory": "SEC",
-  "courseCategoryLabel": "Skill Enhancement Course (SEC)",
-  "printedTypeOfCourse": "SEC",
+  "courseCategoryLabel": "SEC",
   "specializationOrGroup": null,
   "semester": 5,
-  "printedSemester": "V",
   "academicLevel": null,
   "credits": 3,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 3,
-    "totalHours": 45,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 3 3 45",
-    "moduleHoursSum": 36,
-    "openEndedHours": 9
-  },
-  "prerequisites": "Understanding of basic spreadsheet functions and familiarity with data entry, basic formulas, and common features in spreadsheet software. Basic knowledge of business concepts is recommended but not mandatory.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 3,
+  "totalHours": 45,
+  "prerequisites": "Understanding of basic spreadsheet functions and familiarity with data",
   "courseSummary": "This course explores application of spreadsheet functions, formulas, Pivot Tables and Pivot Charts, Macros and Automation, Data visualization techniques and Efficient data entry techniques.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "insight into the of data",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Instructor created exams/practical assignments"
+      "statement": "Gain insight into the analysis and management   assignments features.",
+      "cognitiveLevel": "U C Instructor created characteristics of data",
+      "knowledgeCategory": "exams/practical",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations Assignment"
+      "statement": "Apply statistical and spreadsheet to make informed business decisions.",
+      "cognitiveLevel": "Ap P Examinations financial analysis tools in",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Practical Assignment / Observation of Practical Skills"
+      "statement": "Create and implement lookup functions, and   Skills macros for streamlined data manipulation and task automation.",
+      "cognitiveLevel": "Ap P Practical Assignment / advanced formulas,",
+      "knowledgeCategory": "Observation of Practical",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Projects"
+      "statement": "Apply acquired skills in business contexts, ensuring relevance and effectiveness in various industries and scenarios.",
+      "cognitiveLevel": "Ap P Projects spreadsheet to diverse",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 50,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Introduction to Spreadsheet Applications 1 Introduction to spreadsheet applications. 2 Common Spreadsheet Applications 3 Basics of spreadsheet interface and functions. 4 Navigating the interface 5 Key features and capabilities",
+      "title": "Introduction to Spreadsheet Applications",
       "hours": 5,
       "marks": 10,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction to spreadsheet applications. 1",
+          "hours": null,
+          "topics": [
+            "Introduction to spreadsheet applications. 1"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Common Spreadsheet Applications 1",
+          "hours": null,
+          "topics": [
+            "Common Spreadsheet Applications 1"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Basics of spreadsheet interface and functions. 1",
+          "hours": null,
+          "topics": [
+            "Basics of spreadsheet interface and functions. 1"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Navigating the interface 1",
+          "hours": null,
+          "topics": [
+            "Navigating the interface 1"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Key features and capabilities 1",
+          "hours": null,
+          "topics": [
+            "Key features and capabilities 1"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Data Entry and Formatting with Spreadsheets 6 Efficient data entry techniques 7 Formatting cells, rows, and columns 8 Introduction to cell referencing and formulas 9 Creating and managing tables 10 Generating charts and graphs 11 Basic formulas and functions for business applications",
+      "title": "I Data Entry and Formatting with Spreadsheets",
       "hours": 12,
       "marks": 12,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Efficient data entry techniques 2",
+          "hours": null,
+          "topics": [
+            "Efficient data entry techniques 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Formatting cells, rows, and columns 2",
+          "hours": null,
+          "topics": [
+            "Formatting cells",
+            "rows",
+            "and columns 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Introduction to cell referencing and formulas 2",
+          "hours": null,
+          "topics": [
+            "Introduction to cell referencing and formulas 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Creating and managing tables 2",
+          "hours": null,
+          "topics": [
+            "Creating and managing tables 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Generating charts and graphs 2",
+          "hours": null,
+          "topics": [
+            "Generating charts and graphs 2"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Basic formulas and functions for business applications 2",
+          "hours": null,
+          "topics": [
+            "Basic formulas and functions for business applications 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Advanced Functions and Automation 12 Advanced Formulas - Nested functions and complex formulas 13 Logical and Lookup functions (VLOOKUP, XLOOKUP,HLOOKUP) 14 Understanding IF, AND, OR, TEXT, COUNT, COUNTIF functions 15 Pivot Tables and Pivot Charts - Data summarization 16 Dynamic reporting with Pivot Charts 17 Macros and Automation - Introduction to macros 18 Creating simple automation scripts (customers, brands, sales, credit data)",
+      "title": "II Advanced Functions and Automation",
       "hours": 11,
       "marks": 12,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "12",
+          "content": "Advanced Formulas - Nested functions and complex formulas 1",
+          "hours": null,
+          "topics": [
+            "Advanced Formulas",
+            "Nested functions and complex formulas 1"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Logical and Lookup functions (VLOOKUP, XLOOKUP,HLOOKUP) 2",
+          "hours": null,
+          "topics": [
+            "Logical and Lookup functions (VLOOKUP",
+            "XLOOKUP",
+            "HLOOKUP) 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Understanding IF, AND, OR, TEXT, COUNT, COUNTIF functions 2",
+          "hours": null,
+          "topics": [
+            "Understanding IF",
+            "AND",
+            "TEXT",
+            "COUNT",
+            "COUNTIF functions 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Pivot Tables and Pivot Charts - Data summarization 1",
+          "hours": null,
+          "topics": [
+            "Pivot Tables and Pivot Charts",
+            "Data summarization 1"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Dynamic reporting with Pivot Charts 1",
+          "hours": null,
+          "topics": [
+            "Dynamic reporting with Pivot Charts 1"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Macros and Automation - Introduction to macros 2",
+          "hours": null,
+          "topics": [
+            "Macros and Automation",
+            "Introduction to macros 2"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Creating simple automation scripts (customers, brands, sales, credit data)",
+          "hours": 2,
+          "topics": [
+            "Creating simple automation scripts (customers",
+            "brands",
+            "sales",
+            "credit",
+            "data)"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Advanced Financial with Spreadsheets 19 Statistical Analysis - Descriptive statistics: mean, median, mode 20 Performing simple inferential statistics: t-tests, correlation 21 Data visualization techniques - histograms and box plots 22 Application of Financial ratios and key performance indicators",
+      "title": "V Advanced Financial with Spreadsheets",
       "hours": 8,
       "marks": 16,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "19",
+          "content": "Statistical Analysis - Descriptive statistics: mean, median, mode 2",
+          "hours": null,
+          "topics": [
+            "Statistical Analysis",
+            "Descriptive statistics: mean",
+            "median",
+            "mode 2"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Performing simple inferential statistics: t-tests, correlation 2",
+          "hours": null,
+          "topics": [
+            "Performing simple inferential statistics: t",
+            "tests",
+            "correlation 2"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Data visualization techniques - histograms and box plots 1",
+          "hours": null,
+          "topics": [
+            "Data visualization techniques",
+            "histograms and box plots 1"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Application of Financial ratios and key performance indicators 3",
+          "hours": null,
+          "topics": [
+            "Application of Financial ratios and key performance indicators 3"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "Open Ended Module",
+      "title": "Open Ended Module 9",
       "hours": 9,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "1. Working on group projects to solve specific business problems or optimize business processes using spreadsheet tools.. 2. Calculating key financial metrics such as net present value (NPV), internal rate of return (IRR), and return on investment (ROI).. 3. Creating charts and graphs to visualize data trends, such as sales trends over time or market share comparisons. 4. Calculate financial ratios a company and make interpretation"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Working on group projects to solve specific business problems or optimize business processes using spreadsheet tools..",
+          "hours": null,
+          "topics": [
+            "Working on group projects to solve specific business problems",
+            "or optimize business processes using spreadsheet tools.."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Calculating key financial metrics such as net present value (NPV), internal rate of return (IRR), and return on investment (ROI)..",
+          "hours": null,
+          "topics": [
+            "Calculating key financial metrics such as net present value",
+            "(NPV)",
+            "internal rate of return (IRR)",
+            "and return on investment",
+            "(ROI).."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Creating charts and graphs to visualize data trends, such as sales trends over time or market share comparisons.",
+          "hours": null,
+          "topics": [
+            "Creating charts and graphs to visualize data trends",
+            "such as",
+            "sales trends over time or market share comparisons."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Calculate financial ratios a company and make interpretation",
+          "hours": null,
+          "topics": [
+            "Calculate financial ratios a company and make interpretation"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "Open Ended Module",
-      "hours": 9,
-      "content": "1. Working on group projects to solve specific business problems or optimize business processes using spreadsheet tools.. 2. Calculating key financial metrics such as net present value (NPV), internal rate of return (IRR), and return on investment (ROI).. 3. Creating charts and graphs to visualize data trends, such as sales trends over time or market share comparisons. 4. Calculate financial ratios a company and make interpretation"
-    },
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 25,
-    "externalMarks": 50,
-    "totalMarks": 75,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 50
-      },
-      {
-        "moduleNo": "I",
-        "title": "Introduction to Spreadsheet Applications 1 Introduction to spreadsheet applications. 2 Common Spreadsheet Applications 3 Basics of spreadsheet interface and functions. 4 Navigating the interface 5 Key features and capabilities",
-        "marks": 10
-      },
-      {
-        "moduleNo": "II",
-        "title": "Data Entry and Formatting with Spreadsheets 6 Efficient data entry techniques 7 Formatting cells, rows, and columns 8 Introduction to cell referencing and formulas 9 Creating and managing tables 10 Generating charts and graphs 11 Basic formulas and functions for business applications",
-        "marks": 12
-      },
-      {
-        "moduleNo": "III",
-        "title": "Advanced Functions and Automation 12 Advanced Formulas - Nested functions and complex formulas 13 Logical and Lookup functions (VLOOKUP, XLOOKUP,HLOOKUP) 14 Understanding IF, AND, OR, TEXT, COUNT, COUNTIF functions 15 Pivot Tables and Pivot Charts - Data summarization 16 Dynamic reporting with Pivot Charts 17 Macros and Automation - Introduction to macros 18 Creating simple automation scripts (customers, brands, sales, credit data)",
-        "marks": 12
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Advanced Financial with Spreadsheets 19 Statistical Analysis - Descriptive statistics: mean, median, mode 20 Performing simple inferential statistics: t-tests, correlation 21 Data visualization techniques - histograms and box plots 22 Application of Financial ratios and key performance indicators",
-        "marks": 16
-      }
-    ],
-    "coEvaluationTools": [
-      "Instructor created exams/practical assignments",
-      "Examinations Assignment",
-      "Practical Assignment / Observation of Practical Skills",
-      "Projects"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (25 internal + 50 external = 75 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1.Excel 2019 Bible Paperback– 4 December 2018 by Michael Alexander (Author), Richard Kusleika (Author), John Walkenbach (Author)",
-      "2. Excel for Beginners (Excel Essentials Book 1) Kindle Edition by M.L. Humphrey (Author)"
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 331,
-    "pdfPageEnd": 333,
-    "printedPageStart": 329,
-    "printedPageEnd": 331
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (100) != expected external marks (50)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "1.Excel 2019 Bible Paperback– 4 December 2018 by Michael Alexander (Author), Richard Kusleika (Author), John Walkenbach (Author)",
+    "Excel for Beginners (Excel Essentials Book 1) Kindle Edition by M.L. Humphrey (Author)"
+  ],
+  "rawTextExcerpt": "Course Code COM5FS112 (1)\nCourse Title ADVANCED SPREADSHEET APPLICATIONS IN BUSINESS\nType of Course SEC\nSemester V\nAcademic Level\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n3 3 45\nPre-requisites Understanding of basic spreadsheet functions and familiarity with data\nentry, basic formulas, and common features in spreadsheet software.\nBasic knowledge of business concepts is recommended but not\nmandatory.\nCourse | This course explores application of spreadsheet functions, formulas,\nSummary | Pivot Tables and Pivot Charts, Macros and Automation, Data\nvisualization techniques and Efficient data entry techniques.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Gain insight into the | U C Instructor created\n1 | characteristics of data | exams/practical\nanalysis and management | assignments\nfeatures.\nCO | Apply statistical and | Ap P Examinations\n2 | financial analysis tools in | Assignment\nspreadsheet to make\ninformed business\ndecisions.\nCO | Create and implement | Ap P Practical Assignment /\n3 | advanced formulas, | Observation of Practical\nlookup functions, and | Skills\nmacros for streamlined\ndata manipulation and\ntask automation.\nCO | Apply acquired skills in | Ap P Projects\n4 | spreadsheet to diverse\nbusiness contexts,\nensuring relevance and\neffectiveness in various\nindustries and scenarios.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni Content Hr Marks\ne | t | s | 50\nI Introduction to Spreadsheet Applications 5 10\n1 Introduction to spreadsheet applications. 1\n2 Common Spreadsheet Applications 1\n3 Basics of spreadsheet interface and functions. 1\n4 Navigating the interface 1\n5 Key features and capabilities 1\nII Data Entry and Formatting with Spreadsheets 12 12\n6 Efficient data entry techniques 2\n7 Formatting cells, rows, and columns 2\n8 Introduction to cell referencing and formulas 2\n9 Creating and managing tables 2\n10 Generating charts and graphs 2\n11 Basic formulas and functions for business applications 2\nIII Advanced Functions and Automation 11 12\n12 Advanced Formulas - Nested functions and complex formulas 1\n13 Logical and Lookup functions (VLOOKUP, XLOOKUP,HLOOKUP) 2\n14 Understanding IF, AND, OR, TEXT, COUNT, COUNTIF functions 2\n15 Pivot Tables and Pivot Charts - Data summarization 1\n16 Dynamic reporting with Pivot Charts 1\n17 Macros and Automation - Introduction to macros 2\n18 Creating simple automation scripts (customers, brands, sales, credit | 2\ndata)\nIV Advanced Financial with Spreadsheets 8 16\n19 Statistical Analysis - Descriptive statistics: mean, median, mode 2\n20 Performing simple inferential statistics: t-tests, correlation 2\n21 Data visualization techniques - histograms and box plots 1\n22 Application of Financial ratios and key performance indicators 3\nV Open Ended Module 9\n1. Working on group projects to solve specific business problems\nor optimize business processes using spreadsheet tools..\n2. Calculating key financial metrics such as net present value\n(NPV), internal rate of return (IRR), and return on investment\n(ROI)..\n3. Creating charts and graphs to visualize data trends, such as\nsales trends over time or market share comparisons.\n4. Calculate financial ratios a company and make interpretation\nReferences\n1.Excel 2019 Bible Paperback– 4 December 2018 by Michael Alexander (Author), Richard\nKusleika (Author), John Walkenbach (Author)\n2. Excel for Beginners (Excel Essentials Book 1) Kindle Edition by M.L. Humphrey (Author)",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 331,
+  "pdfPageEnd": 333,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

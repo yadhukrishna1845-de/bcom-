@@ -1,0 +1,277 @@
+{
+  "id": "uoc-2026-27__COM8EJ403",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8EJ403",
+  "normalizedCourseCode": "COM8EJ403",
+  "printedCourseCode": "COM8EJ403",
+  "officialCourseTitle": "TOTAL QUALITY MANAGEMENT",
+  "catalogTitle": "Total Quality Management",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "No Specialization",
+  "semester": 8,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": "This course provides a comprehensive overview of TQM principles, methodologies, and practices aimed at achieving continuous improvement and customer satisfaction.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gain a comprehensive understanding of the principles,   Seminar concepts, and philosophies underlying Total Quality Management and its significance in organizational excellence.",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Learn various quality management tools and   Assignment techniques used in TQM, such as statistical process control (SPC), Six Sigma, Lean management, Pareto analysis, and fishbone diagrams.",
+      "cognitiveLevel": "An C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Develop skills in identifying, analyzing, and improving   Project processes to enhance product and service quality, including methods for root cause analysis, continuous improvement, and benchmarking.",
+      "cognitiveLevel": "An C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "INTRODUCTION TO QUALITY",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Quality Management – Concept, Features, Dimensions of Quality.",
+          "hours": null,
+          "topics": [
+            "Quality Management",
+            "Concept",
+            "Features",
+            "Dimensions of Quality."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Key elements of total quality, TQM strategies, Customer satisfaction, Employee Participation.",
+          "hours": null,
+          "topics": [
+            "Key elements of total quality",
+            "TQM strategies",
+            "Customer",
+            "satisfaction",
+            "Employee Participation."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Quality Gurus – Deming’s Principles on Total Quality Management.",
+          "hours": null,
+          "topics": [
+            "Quality Gurus",
+            "Deming’s Principles on Total Quality",
+            "Management."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Juran’s Trilogy, Crosby’s principles on Quality Management",
+          "hours": null,
+          "topics": [
+            "Juran’s Trilogy",
+            "Crosby’s principles on Quality Management"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I SEVEN TOOLS OF TQM",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Statistical Quality Control (SQC) Concepts.",
+          "hours": null,
+          "topics": [
+            "Statistical Quality Control (SQC) Concepts."
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Seven Tools of Analysis –Control Chart, Pareto Diagram, Ishikawa Diagram, Histogram, Flow Charts, Scatter Diagram, and Stratification – New Seven Analysis tools",
+          "hours": null,
+          "topics": [
+            "Seven Tools of Analysis",
+            "Control Chart",
+            "Pareto Diagram",
+            "Ishikawa Diagram",
+            "Histogram",
+            "Flow Charts",
+            "Scatter Diagram",
+            "and",
+            "Stratification",
+            "New Seven Analysis tools"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II TQM PRACTICES",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Benchmarking - Types, Reasons, Process.",
+          "hours": null,
+          "topics": [
+            "Benchmarking",
+            "Types",
+            "Reasons",
+            "Process."
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Quality Function Deployment (QFD) –Benefits, QFD Process, House of Quality.",
+          "hours": null,
+          "topics": [
+            "Quality Function Deployment (QFD)",
+            "Benefits",
+            "QFD Process",
+            "House of Quality."
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Failure Mode and Effect Analysis (FMEA).",
+          "hours": null,
+          "topics": [
+            "Failure Mode and Effect Analysis (FMEA)."
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Tauguchi Quality Loss Functions.",
+          "hours": null,
+          "topics": [
+            "Tauguchi Quality Loss Functions."
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Total Productive Maintenance (TPM) – Concepts, Objectives, Fundamental Elements,Total Preventive Maintenance, Components",
+          "hours": null,
+          "topics": [
+            "Total Productive Maintenance (TPM)",
+            "Concepts",
+            "Objectives",
+            "Fundamental Elements",
+            "Total Preventive Maintenance",
+            "Components"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V SIX SIGMA AND TQM",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "12",
+          "content": "Six Sigma-Origin, Goals of six Sigma, Root cause Analysis, Need for six sigma.",
+          "hours": null,
+          "topics": [
+            "Six Sigma",
+            "Origin",
+            "Goals of six Sigma",
+            "Root cause Analysis",
+            "Need for six sigma."
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Role of Six Sigma green belts, Black belts, Master black belts, Champions in Six sigma implementation.",
+          "hours": null,
+          "topics": [
+            "Role of Six Sigma green belts",
+            "Black belts",
+            "Master black belts",
+            "Champions in Six sigma implementation."
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Six Sigma Methodology-DMAIC Approach, SIPOC concept, Voice of Customer, concept of sigma rating.",
+          "hours": null,
+          "topics": [
+            "Six Sigma Methodology",
+            "DMAIC Approach",
+            "SIPOC concept",
+            "Voice of Customer",
+            "concept of sigma rating."
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Six sigma in Service sector-Successful implementation of six sigma in global companies.",
+          "hours": null,
+          "topics": [
+            "Six sigma in Service sector",
+            "Successful implementation of six",
+            "sigma in global companies."
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Cost of Quality – Quality planning – Quality information feedback– Internal customer concept.",
+          "hours": null,
+          "topics": [
+            "Cost of Quality",
+            "Quality planning",
+            "Quality information",
+            "feedback",
+            "Internal customer concept."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "OPEN ENDED MODULE 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": []
+    }
+  ],
+  "references": [
+    "Dale H Besterfield, Total Quality Management Pearson Education, New Delhi.",
+    "Juran Joseph M, Total Quality Management, McGraw Hill.",
+    "Jain, Quality Control and Total Quality Management, Tata McGraw Hill Thomas Pyzdek, Six Sigma Handbook, McGraw Hill Education India Pvt Ltd., 2015 MINOR COURSES MINOR GROUPING: (A) ENTREPRENEURSHIP GROUP 1.ENTREPRENEURIAL FINANCE"
+  ],
+  "rawTextExcerpt": "Course Code COM8EJ403\nCourse Title TOTAL QUALITY MANAGEMENT\nType of Course Major (Elective)\nSemester VIII\nAcademic | 400-499\nLevel\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites\nCourse | This course provides a comprehensive overview of TQM principles,\nSummary | methodologies, and practices aimed at achieving continuous\nimprovement and customer satisfaction.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO1 Gain a comprehensive | U C Examinations\nunderstanding of the principles, | Seminar\nconcepts, and philosophies\nunderlying Total Quality\nManagement and its\nsignificance in organizational\nexcellence.\nCO2 Learn various quality | An C Examinations\nmanagement tools and | Assignment\ntechniques used in TQM, such\nas statistical process control\n(SPC), Six Sigma, Lean\nmanagement, Pareto analysis,\nand fishbone diagrams.\nCO3 Develop skills in identifying, | An C Examinations\nanalyzing, and improving | Project\nprocesses to enhance product\nand service quality, including\nmethods for root cause analysis,\ncontinuous improvement, and\nbenchmarking.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Content Hours Marks\nI INTRODUCTION TO QUALITY 12 15\n1 Quality Management – Concept, Features, Dimensions of Quality.\n2 Key elements of total quality, TQM strategies, Customer\nsatisfaction, Employee Participation.\n3 Quality Gurus – Deming’s Principles on Total Quality\nManagement.\n4 Juran’s Trilogy, Crosby’s principles on Quality Management\nII SEVEN TOOLS OF TQM 12 20\n5 Statistical Quality Control (SQC) Concepts.\n6 Seven Tools of Analysis –Control Chart, Pareto Diagram,\nIshikawa Diagram, Histogram, Flow Charts, Scatter Diagram, and\nStratification – New Seven Analysis tools\nIII TQM PRACTICES 12 20\n7 Benchmarking - Types, Reasons, Process.\n8 Quality Function Deployment (QFD) –Benefits, QFD Process,\nHouse of Quality.\n9 Failure Mode and Effect Analysis (FMEA).\n10 Tauguchi Quality Loss Functions.\n11. Total Productive Maintenance (TPM) – Concepts, Objectives,\nFundamental Elements,Total Preventive Maintenance,\nComponents\nIV SIX SIGMA AND TQM 12 15\n12 Six Sigma-Origin, Goals of six Sigma, Root cause Analysis,\nNeed for six sigma.\n13 Role of Six Sigma green belts, Black belts, Master black belts,\nChampions in Six sigma implementation.\n14 Six Sigma Methodology-DMAIC Approach, SIPOC concept,\nVoice of Customer, concept of sigma rating.\n15 Six sigma in Service sector-Successful implementation of six\nsigma in global companies.\n16 Cost of Quality – Quality planning – Quality information\nfeedback– Internal customer concept.\nV OPEN ENDED MODULE 12\nReferences\n1. Dale H Besterfield, Total Quality Management Pearson Education, New Delhi.\n2. Juran Joseph M, Total Quality Management, McGraw Hill.\n3. Jain, Quality Control and Total Quality Management, Tata McGraw Hill Thomas Pyzdek, Six\nSigma Handbook, McGraw Hill Education India Pvt Ltd., 2015\nMINOR COURSES\nMINOR GROUPING: (A) ENTREPRENEURSHIP\nGROUP 1.ENTREPRENEURIAL FINANCE",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 207,
+  "pdfPageEnd": 210,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

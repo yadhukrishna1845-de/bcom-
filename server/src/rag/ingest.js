@@ -6,6 +6,7 @@ import { chunkDocument } from "./chunker.js";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const KNOWLEDGE_DIR = path.resolve(__dirname, "../../data/knowledge");
 const FRONTEND_DATA_DIR = path.resolve(__dirname, "../../../src/data");
+const SYLLABUS_DIR = path.resolve(__dirname, "../../data/syllabus");
 
 function readJsonSafe(fileName) {
   const filePath = path.join(FRONTEND_DATA_DIR, fileName);
@@ -180,6 +181,52 @@ function buildPortalStructuredDocs() {
   return docs;
 }
 
+function buildVersionedSyllabusDocs() {
+  const docs = [];
+  for (const ver of ["2024-25", "2026-27"]) {
+    const recordsDir = path.join(SYLLABUS_DIR, ver, "courses", "records");
+    if (!fs.existsSync(recordsDir)) continue;
+    const files = fs.readdirSync(recordsDir).filter((f) => f.endsWith(".json")).sort();
+    for (const file of files) {
+      try {
+        const rec = JSON.parse(fs.readFileSync(path.join(recordsDir, file), "utf-8"));
+        const lines = [
+          `# [${ver}] ${rec.officialCourseCode}: ${rec.officialCourseTitle}`,
+          `Syllabus Version: ${rec.syllabusVersionCode} (${ver}) | Category: ${rec.courseCategory} | Semester: ${rec.semester || "-"} | Credits: ${rec.credits || "-"}`,
+          `Official Source: ${rec.sourcePdf} (PDF pp. ${rec.pdfPageStart}–${rec.pdfPageEnd})`,
+          rec.courseSummary ? `Course Summary: ${rec.courseSummary}` : ""
+        ].filter(Boolean);
+
+        if (rec.courseOutcomes?.length) {
+          lines.push("Course Outcomes: " + rec.courseOutcomes.slice(0, 4).map((c) => `${c.coCode}: ${c.statement}`).join(" | "));
+        }
+        for (const m of (rec.modules || []).slice(0, 6)) {
+          const uText = (m.units || []).slice(0, 5).map((u) => `U${u.unitNo}: ${u.content.slice(0, 140)}`).join("; ");
+          lines.push(`Module ${m.moduleNo} (${m.hours || "-"}h): ${m.title}${uText ? ` — ${uText}` : ""}`);
+        }
+        if (rec.references?.length) {
+          lines.push(`References: ${rec.references.slice(0, 3).join("; ")}`);
+        }
+
+        docs.push({
+          sourceId: `SYL-${ver}-${rec.officialCourseCode}`,
+          title: `[${ver}] ${rec.officialCourseCode} — ${rec.officialCourseTitle}`,
+          module: `syllabus-${ver}`,
+          topic: `${rec.officialCourseCode} ${rec.officialCourseTitle}`,
+          level: `Sem-${rec.semester || "All"}`,
+          jurisdictionOrStandard: `University of Calicut B.Com Honours (${ver}) — PDF pp. ${rec.pdfPageStart}-${rec.pdfPageEnd}`,
+          effectiveYear: ver,
+          route: `/theory?course=${encodeURIComponent(rec.officialCourseCode)}`,
+          rawText: lines.join("\n")
+        });
+      } catch {
+        // skip unreadable record
+      }
+    }
+  }
+  return docs;
+}
+
 export function buildAllKnowledgeChunks({ knowledgeDir = KNOWLEDGE_DIR } = {}) {
   const allDocs = [];
 
@@ -202,6 +249,7 @@ export function buildAllKnowledgeChunks({ knowledgeDir = KNOWLEDGE_DIR } = {}) {
   }
 
   allDocs.push(...buildPortalStructuredDocs());
+  allDocs.push(...buildVersionedSyllabusDocs());
 
   const chunks = [];
   for (const doc of allDocs) {

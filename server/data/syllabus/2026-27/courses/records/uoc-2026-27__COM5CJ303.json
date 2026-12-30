@@ -1,0 +1,326 @@
+{
+  "id": "uoc-2026-27__COM5CJ303",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5CJ303",
+  "normalizedCourseCode": "COM5CJ303",
+  "printedCourseCode": "COM5CJ303",
+  "officialCourseTitle": "PRINCIPLES OF MARKETING",
+  "catalogTitle": "Principles of Marketing",
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": null,
+  "semester": 5,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "A basic understanding of marketing activities of businesses.",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "concepts, principles, U C Assignment/Seminar tools and techniques of marketing Analyze consumer behavior and decision- Examinations making processes to Assignment",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "identify market Role play opportunities and Project develop effective marketing strategies. Apply marketing frameworks and Project models to analyze the",
+      "cognitiveLevel": "An C",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Ap P competitive landscape Examination and develop positioning strategies. Communicate marketing concepts, strategies, and   Project",
+      "cognitiveLevel": "Case study",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "recommendations effectively through   Examination written reports and oral presentations.",
+      "cognitiveLevel": "Ap P",
+      "knowledgeCategory": "Case study",
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "ntroduction to Marketing",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Definition- Features and scope of Marketing 2",
+          "hours": null,
+          "topics": [
+            "Definition",
+            "Features and scope of Marketing 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Evolution of Marketing Concepts and Philosophies 1",
+          "hours": null,
+          "topics": [
+            "Evolution of Marketing Concepts and Philosophies 1"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Significance of Marketing in Business 1",
+          "hours": null,
+          "topics": [
+            "Significance of Marketing in Business 1"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Functions of Marketing 2",
+          "hours": null,
+          "topics": [
+            "Functions of Marketing 2"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Overview of marketing Management Process 2",
+          "hours": null,
+          "topics": [
+            "Overview of marketing Management Process 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Consumer Behaviour",
+      "hours": 10,
+      "marks": 17,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Types of Consumer Buying Behaviour – Factors affecting 2 Buyer Behaviour",
+          "hours": null,
+          "topics": [
+            "Types of Consumer Buying Behaviour",
+            "Factors affecting 2",
+            "Buyer Behaviour"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Consumer Buying Decision Process 2",
+          "hours": null,
+          "topics": [
+            "Consumer Buying Decision Process 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Market Segmentation 1",
+          "hours": null,
+          "topics": [
+            "Market Segmentation 1"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Importance of Segmentation-Basis of segmentation 1",
+          "hours": null,
+          "topics": [
+            "Importance of Segmentation",
+            "Basis of segmentation 1"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Target Marketing 2",
+          "hours": null,
+          "topics": [
+            "Target Marketing 2"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Market Positioning-strategies 2",
+          "hours": null,
+          "topics": [
+            "Market Positioning",
+            "strategies 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Marketing Mix Strategies",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Concept of Marketing Mix -Product –Product Classifications – Product 12 3 and Service Differentiation – Product Levels",
+          "hours": null,
+          "topics": [
+            "Concept of Marketing Mix",
+            "Product",
+            "Product Classifications",
+            "12 3",
+            "and Service Differentiation",
+            "Product Levels"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Stages of new product development-Product life cycle strategies 3 An overview of Brand Management – Co-Branding, Ingredient 14 2 Branding-Ethical Branding",
+          "hours": null,
+          "topics": [
+            "Stages of new product development",
+            "Product life cycle strategies 3",
+            "An overview of Brand Management",
+            "Branding",
+            "Ingredient",
+            "14 2",
+            "Ethical Branding"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Packaging & Labeling Decisions – Warranties & Guarantees 2",
+          "hours": null,
+          "topics": [
+            "Packaging & Labeling Decisions",
+            "Warranties & Guarantees 2"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Pricing-Pricing strategies 3 Distribution- Role of Marketing Channels – Channel Functions-",
+          "hours": null,
+          "topics": [
+            "Pricing",
+            "Pricing strategies 3",
+            "Distribution",
+            "Role of Marketing Channels",
+            "Channel Functions"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Channel Levels – Channel Management Decisions –E-Commerce & M- Commerce",
+          "hours": 2,
+          "topics": [
+            "Channel Levels",
+            "Channel Management Decisions",
+            "Commerce & M",
+            "Commerce"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Recent Developments in Marketing",
+      "hours": 15,
+      "marks": 18,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "Applications of AI in Marketing 2",
+          "hours": null,
+          "topics": [
+            "Applications of AI in Marketing 2"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Influencer Marketing and Social Media Marketing 3",
+          "hours": null,
+          "topics": [
+            "Influencer Marketing and Social Media Marketing 3"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Data-Driven Marketing & Analytics 2",
+          "hours": null,
+          "topics": [
+            "Data",
+            "Driven Marketing & Analytics 2"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Sustainable and Green Marketing 3",
+          "hours": null,
+          "topics": [
+            "Sustainable and Green Marketing 3"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Purpose Driven Marketing 2",
+          "hours": null,
+          "topics": [
+            "Purpose Driven Marketing 2"
+          ]
+        },
+        {
+          "unitNo": "23",
+          "content": "Ethical Issues in Marketing 3",
+          "hours": null,
+          "topics": [
+            "Ethical Issues in Marketing 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open-Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Suggested topics: a) Explore current trends shaping the marketing landscape b) Discuss various pricing strategies in different industries. c) Social Media Marketing d) Case Study, Group Discussion, Marketing Game and Role Play can be conducted Note: Subject teacher has to prepare the detailed syllabus of this module",
+          "hours": null,
+          "topics": [
+            "Suggested topics:",
+            "a) Explore current trends shaping the marketing landscape",
+            "b) Discuss various pricing strategies in different industries.",
+            "c) Social Media Marketing",
+            "d) Case Study",
+            "Group Discussion",
+            "Marketing Game and Role Play can",
+            "be conducted",
+            "Note: Subject teacher has to prepare the detailed syllabus of this",
+            "module"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Philip Kotler,Kevin Lane Keller,“MarketingManagement”(15e),Pearson India Education Services Pvt Ltd 2.VS Ramaswamy & S Namakumari,“Marketing Management”(Latest Edition)-Mc Graw Hill Education (India) Private Limited, New Delhi 3.S.A.Sherlekar,“Marketing Management-Concepts and Cases”, Himalaya Publishing House Pvt Ltd 4.William J Stanton,“Fundamentals of Marketing”,Mc Graw Hill Publishing Co, New York 5.Lamb.Hair,McDaniel,“Marketing”,Cengage Learning Inc USA. 6.Rayport,Jeffrey Fand Jaworksi .BernardJ,“IntroductiontoE-Commerce”,Tata Mc Graw Hill, New Delhi"
+  ],
+  "rawTextExcerpt": "Course Code COM5CJ303\nCourse Title PRINCIPLES OF MARKETING\nType of Course Major\nSemester V\nAcademic | 300-399\nLevel\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 4 - 60\nPre-requisites A basic understanding of marketing activities of businesses.\nThis course aims to equip students with a comprehensive understanding\nof key marketing concepts, theories, and practice. It covers the key\nCourse\nprinciples of marketing, including market analysis, consumer behaviour,\nSummary\nproduct development, pricing strategies, promotion, and distribution.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nDevelop basic\nknowledge about the\nExaminations/Quizzes/\nCO1 concepts, principles, U C\nAssignment/Seminar\ntools and techniques of\nmarketing\nAnalyze consumer\nbehavior and decision-\nExaminations\nmaking processes to\nAssignment\nCO2 identify market | An C\nRole play\nopportunities and\nProject\ndevelop effective\nmarketing strategies.\nApply marketing\nframeworks and\nProject\nmodels to analyze the\nCO3 | Ap P | Case study\ncompetitive landscape\nExamination\nand develop\npositioning strategies.\nCommunicate\nmarketing concepts,\nstrategies, and | Project\nCO4 recommendations | Ap P | Case study\neffectively through | Examination\nwritten reports and oral\npresentations.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModule Unit Content Hrs Marks\nIntroduction to Marketing 8 15\n1 Definition- Features and scope of Marketing 2\n2 Evolution of Marketing Concepts and Philosophies 1\nI\n3 Significance of Marketing in Business 1\n4 Functions of Marketing 2\n5 Overview of marketing Management Process 2\nModule Unit Content Hrs\nConsumer Behaviour 10 17\nTypes of Consumer Buying Behaviour – Factors affecting | 2\nBuyer Behaviour\nII\n7 Consumer Buying Decision Process 2\n8 Market Segmentation 1\n9 Importance of Segmentation-Basis of segmentation 1\n10 Target Marketing 2\n11 Market Positioning-strategies 2\nMarketing Mix Strategies 15 20\nConcept of Marketing Mix -Product –Product Classifications – Product\n12 | 3\nand Service Differentiation – Product Levels\n13 Stages of new product development-Product life cycle strategies 3\nAn overview of Brand Management – Co-Branding, Ingredient\n14 | 2\nIII | Branding-Ethical Branding\n15 Packaging & Labeling Decisions – Warranties & Guarantees 2\n16 Pricing-Pricing strategies 3\nDistribution- Role of Marketing Channels – Channel Functions-\n17 | Channel Levels – Channel Management Decisions –E-Commerce & M- | 2\nCommerce\nRecent Developments in Marketing 15 18\n18 Applications of AI in Marketing 2\n19 Influencer Marketing and Social Media Marketing 3\nIV | 20 Data-Driven Marketing & Analytics 2\n21 Sustainable and Green Marketing 3\n22 Purpose Driven Marketing 2\n23 Ethical Issues in Marketing 3\nOpen-Ended Module 12\nSuggested topics:\na) Explore current trends shaping the marketing landscape\nb) Discuss various pricing strategies in different industries.\nc) Social Media Marketing\nV | d) Case Study, Group Discussion, Marketing Game and Role Play can\nbe conducted\nNote: Subject teacher has to prepare the detailed syllabus of this\nmodule\nReferences :\n1.Philip Kotler,Kevin Lane Keller,“MarketingManagement”(15e),Pearson India\nEducation Services Pvt Ltd\n2.VS Ramaswamy & S Namakumari,“Marketing Management”(Latest Edition)-Mc\nGraw Hill Education (India) Private Limited, New Delhi\n3.S.A.Sherlekar,“Marketing Management-Concepts and Cases”,\nHimalaya Publishing House Pvt Ltd\n4.William J Stanton,“Fundamentals of Marketing”,Mc Graw Hill Publishing Co, New York\n5.Lamb.Hair,McDaniel,“Marketing”,Cengage Learning Inc USA.\n6.Rayport,Jeffrey Fand Jaworksi .BernardJ,“IntroductiontoE-Commerce”,Tata Mc\nGraw Hill, New Delhi",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 80,
+  "pdfPageEnd": 83,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

@@ -1,6 +1,6 @@
 import React from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowRight, Download } from "lucide-react";
+import { ArrowRight, Download, ExternalLink } from "lucide-react";
 import Breadcrumbs from "../components/Breadcrumbs";
 import RoleCard from "../components/RoleCard";
 import CertificationTable from "../components/CertificationTable";

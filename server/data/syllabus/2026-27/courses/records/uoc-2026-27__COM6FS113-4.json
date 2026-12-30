@@ -1,0 +1,254 @@
+{
+  "id": "uoc-2026-27__COM6FS113-4",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6FS113(4)",
+  "normalizedCourseCode": "COM6FS113",
+  "printedCourseCode": "COM6FS113(4)",
+  "officialCourseTitle": "BASICS OF FINANCIAL ECONOMETRICS",
+  "catalogTitle": "Basics of Financial Econometrics",
+  "courseCategory": "SEC",
+  "courseCategoryLabel": "SEC",
+  "specializationOrGroup": null,
+  "semester": 6,
+  "academicLevel": null,
+  "credits": 3,
+  "hoursPerWeek": 3,
+  "totalHours": 45,
+  "prerequisites": "Basic knowledge about finance and economics.",
+  "courseSummary": "This course covers all fundamentals of financial econometrics. After the completion of the course, the student will be able to analyse time series data.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Understand the pre-requisites of U C Instructor-Instructor financial econometrics   created exams / QuizQuiz",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Develop skills to identify and analyse different types of data.   assignments to evaluateevaluate companiescompanies",
+      "cognitiveLevel": "A P PracticalPractical",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Apply the knowledge in using various models in analysing   practicalpractical time series data   assignmentassignment",
+      "cognitiveLevel": "A P Exam andExam and",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "INTRODUCTION TO FINANCIAL ECONOMETRICS",
+      "hours": 10,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Overview of Financial Econometrics",
+          "hours": 1,
+          "topics": [
+            "Overview of Financial Econometrics"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Basic Concepts in Econometrics",
+          "hours": 2,
+          "topics": [
+            "Basic Concepts in Econometrics"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Data Types -Time series, cross sectional, panel data",
+          "hours": 2,
+          "topics": [
+            "Data Types",
+            "Time series",
+            "cross sectional",
+            "panel data"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Time Series Analysis in Finance",
+          "hours": 3,
+          "topics": [
+            "Time Series Analysis in Finance"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Overview of Financial Econometrics",
+          "hours": 2,
+          "topics": [
+            "Overview of Financial Econometrics"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I STATISTICAL FOUNDATION OF FINANCIAL ECONOMETRICS",
+      "hours": 10,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Probability Distributions in Finance",
+          "hours": 2,
+          "topics": [
+            "Probability Distributions in Finance"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Statistical Inference and Hypothesis Testing",
+          "hours": 2,
+          "topics": [
+            "Statistical Inference and Hypothesis Testing"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Regression Analysis and its Applications",
+          "hours": 2,
+          "topics": [
+            "Regression Analysis and its Applications"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Multivariate Regression Analysis",
+          "hours": 2,
+          "topics": [
+            "Multivariate Regression Analysis"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Model Selection and Evaluation",
+          "hours": 2,
+          "topics": [
+            "Model Selection and Evaluation"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II TIME SERIES ANALYSIS IN FINANCE",
+      "hours": 10,
+      "marks": 14,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Stationarity and Non-stationarity in Time Series",
+          "hours": 2,
+          "topics": [
+            "Stationarity and Non",
+            "stationarity in Time Series"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Autoregressive (AR) Models",
+          "hours": 2,
+          "topics": [
+            "Autoregressive (AR) Models"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Moving Average (MA) Models",
+          "hours": 2,
+          "topics": [
+            "Moving Average (MA) Models"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Autoregressive Moving Average (ARMA) Models",
+          "hours": 2,
+          "topics": [
+            "Autoregressive Moving Average (ARMA) Models"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Autoregressive Integrated Moving Average (ARIMA) Models",
+          "hours": 2,
+          "topics": [
+            "Autoregressive Integrated Moving Average (ARIMA) Models"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V FINANCIAL VOLATILITY MODELING",
+      "hours": 6,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "Volatility Concepts and Measurement",
+          "hours": 2,
+          "topics": [
+            "Volatility Concepts and Measurement"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "ARCH and GARCH Models",
+          "hours": 2,
+          "topics": [
+            "ARCH and GARCH Models"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Volatility Forecasting Techniques",
+          "hours": 2,
+          "topics": [
+            "Volatility Forecasting Techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 9",
+      "hours": 9,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": []
+    }
+  ],
+  "references": [
+    "\"Introductory Econometrics for Finance\" by Chris Brooks",
+    "\"Financial Econometrics: Methods and Models\" by Ruey S. Tsay",
+    "\"Financial Econometrics\" by Peijie Wang",
+    "\"Basic Econometrics\" by Damodar N. Gujarati and Dawn C. Porter",
+    "\"Econometric Analysis of Cross Section and Panel Data\" by Jeffrey M. Wooldridge",
+    "\"Applied Econometrics with R\" by Christian Kleiber and Achim Zeileis",
+    "\"Financial Econometrics: Problems, Models, and Methods\" by Christian Gourieroux and Joann Jasiak VALUE ADDED COURSES (VAC) (ONLY FOR(ONLY FOR DOUBLE MAJOR PROGRAMMES)"
+  ],
+  "rawTextExcerpt": "Course Code COM6FS113 (4)\nCourse Title BASICS OF FINANCIAL ECONOMETRICS\nType of Course SEC\nSemester VI\nAcademic\nLevel\nCourse Details Credit | Lecture per | Tutorial | Practical | Total HoursTotal Hours\nweek | per week | per week\n3 | 3 | 45\nPre-requisites Basic knowledge about finance and economics.\nCourse | This course covers all fundamentals of financial econometrics. After the\nSummary | completion of the course, the student will be able to analyse time series\ndata.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO1 Understand the pre-requisites of U C Instructor-Instructor\nfinancial econometrics | created exams /\nQuizQuiz\nCO2 Develop skills to identify and | A P PracticalPractical\nanalyse different types of data. | assignments to\nevaluateevaluate\ncompaniescompanies\nCO3 Apply the knowledge in using | A P Exam andExam and\nvarious models in analysing | practicalpractical\ntime series data | assignmentassignment\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit | Content | Hrs Marks\nI INTRODUCTION TO FINANCIAL ECONOMETRICS | 10 12\n1 Overview of Financial Econometrics | 1\n2 Basic Concepts in Econometrics | 2\n3 Data Types -Time series, cross sectional, panel data | 2\n4 Time Series Analysis in Finance | 3\n6 Overview of Financial Econometrics | 2\nII STATISTICAL FOUNDATION OF FINANCIAL ECONOMETRICS | 10 12\n7 Probability Distributions in Finance | 2\n8 Statistical Inference and Hypothesis Testing | 2\n9 Regression Analysis and its Applications | 2\n10 Multivariate Regression Analysis | 2\n11 Model Selection and Evaluation | 2\nIII TIME SERIES ANALYSIS IN FINANCE | 10 14\n13 Stationarity and Non-stationarity in Time Series | 2\n14 Autoregressive (AR) Models | 2\n15 Moving Average (MA) Models | 2\n16 Autoregressive Moving Average (ARMA) Models | 2\n17 Autoregressive Integrated Moving Average (ARIMA) Models | 2\nIV FINANCIAL VOLATILITY MODELING | 6 12\n18 Volatility Concepts and Measurement | 2\n19 ARCH and GARCH Models | 2\n21 Volatility Forecasting Techniques | 2\nV Open Ended Module | 9\nReferences\n1. \"Introductory Econometrics for Finance\" by Chris Brooks\n2. \"Financial Econometrics: Methods and Models\" by Ruey S. Tsay\n3. \"Financial Econometrics\" by Peijie Wang\n4. \"Basic Econometrics\" by Damodar N. Gujarati and Dawn C. Porter\n5. \"Econometric Analysis of Cross Section and Panel Data\" by Jeffrey M. Wooldridge\n6. \"Applied Econometrics with R\" by Christian Kleiber and Achim Zeileis\n7. \"Financial Econometrics: Problems, Models, and Methods\" by Christian Gourieroux\nand Joann Jasiak\nVALUE ADDED COURSES (VAC)\n(ONLY FOR(ONLY FOR DOUBLE MAJOR PROGRAMMES)",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 372,
+  "pdfPageEnd": 374,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

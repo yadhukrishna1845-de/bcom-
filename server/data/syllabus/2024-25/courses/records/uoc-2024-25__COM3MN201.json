@@ -6,200 +6,339 @@
   "officialCourseCode": "COM3MN201",
   "normalizedCourseCode": "COM3MN201",
   "printedCourseCode": "COM3MN201",
-  "altMinorCode": null,
   "officialCourseTitle": "Financial Strategy for Start-ups",
-  "titleComparison": {
-    "syllabusHeaderTitle": "Financial Strategy for Start-ups",
-    "structureCatalogTitle": "Financial Strategy for Start-ups",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Financial Strategy for Start-ups",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group A: ENTREPRENEURSHIP / A1: ENTREPRENEURIAL FINANCE",
+  "specializationOrGroup": "A1: ENTREPRENEURIAL FINANCE",
   "semester": 3,
-  "printedSemester": "III",
   "academicLevel": "200 - 299",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
+  "hoursPerWeek": 5,
+  "totalHours": 75,
   "prerequisites": "A basic understanding of accounting concepts and financial statements.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
   "courseSummary": "This course is designed to equip students with the knowledge and skills necessary to effectively manage the financial aspects of their ventures.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U Ap",
-      "knowledgeCategory": "C P",
-      "evaluationTools": "Instructor- Created Exams / Quiz Assignment"
+      "statement": "Build a basic foundation on Management for Entrepreneurs   Quiz",
+      "cognitiveLevel": "U C Instructor- concepts and theories of Financial",
+      "knowledgeCategory": "Created Exams /",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations Examination"
+      "statement": "Apply the theories of Financial functions of Entrepreneurship",
+      "cognitiveLevel": "Ap P Assignment Management to carry out the",
+      "knowledgeCategory": "Examinations",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Case study Examination"
+      "statement": "Appreciate the importance of managing a New Business   Case study",
+      "cognitiveLevel": "Ap P Examination Financial management in",
+      "knowledgeCategory": "Project",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Project"
+      "statement": "Demonstrate analytical and critical decision making for Entrepreneurs",
+      "cognitiveLevel": "An P Examination thinking required for financial",
+      "knowledgeCategory": "Project",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Introduction to Financial Management 1 Financial Management-Definition and scope-Goals and objectives- Role in entrepreneurship 2 Time Value of Money-Present value and future value concepts Applications in financial decision-making 3 Calculating the cost of capital-Time value of money applications in financial decision-making",
+      "title": "Introduction to Financial Management",
       "hours": 9,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Financial Management-Definition and scope-Goals and objectives- Role in entrepreneurship",
+          "hours": 3,
+          "topics": [
+            "Financial Management",
+            "Definition and scope",
+            "Goals and objectives",
+            "Role in entrepreneurship"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Time Value of Money-Present value and future value concepts Applications in financial decision-making",
+          "hours": 3,
+          "topics": [
+            "Time Value of Money",
+            "Present value and future value concepts",
+            "Applications in financial decision",
+            "making"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Calculating the cost of capital-Time value of money applications in financial decision-making",
+          "hours": 3,
+          "topics": [
+            "Calculating the cost of capital",
+            "Time value of money applications in",
+            "financial decision",
+            "making"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Investment Decisions for Entrepreneurs 4 Capital Investment Evaluation Methods-Introduction to payback period method 5 Net present value method 6 Internal rate of return (simple problems only) 7 Capital Rationing and Project Selection-Allocating limited resources to projects-Criteria for project selection 8 Project cost calculation",
+      "title": "I Investment Decisions for Entrepreneurs",
       "hours": 15,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Capital Investment Evaluation Methods-Introduction to payback period method",
+          "hours": 3,
+          "topics": [
+            "Capital Investment Evaluation Methods",
+            "Introduction to payback",
+            "period method"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Net present value method 3",
+          "hours": null,
+          "topics": [
+            "Net present value method 3"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Internal rate of return (simple problems only) 3",
+          "hours": null,
+          "topics": [
+            "Internal rate of return (simple problems only) 3"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Capital Rationing and Project Selection-Allocating limited resources to projects-Criteria for project selection",
+          "hours": 3,
+          "topics": [
+            "Capital Rationing and Project Selection",
+            "Allocating limited resources",
+            "to projects",
+            "Criteria for project selection"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Project cost calculation 3",
+          "hours": null,
+          "topics": [
+            "Project cost calculation 3"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Working Capital Management for Entrepreneurs 9 Understanding Working Capital-Meaning and nature-Factors affecting working capital requirement 10 Determining Working Capital Requirement-(Simple problems only) 11 Basics of Cash Management 12 Inventory Management Techniques 13 Receivables Management",
+      "title": "II Working Capital Management for Entrepreneurs",
       "hours": 11,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Understanding Working Capital-Meaning and nature-Factors affecting working capital requirement",
+          "hours": 2,
+          "topics": [
+            "Understanding Working Capital",
+            "Meaning and nature",
+            "Factors affecting",
+            "working capital requirement"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Determining Working Capital Requirement-(Simple problems only) 3",
+          "hours": null,
+          "topics": [
+            "Determining Working Capital Requirement",
+            "(Simple problems only) 3"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Basics of Cash Management 2",
+          "hours": null,
+          "topics": [
+            "Basics of Cash Management 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Inventory Management Techniques 2",
+          "hours": null,
+          "topics": [
+            "Inventory Management Techniques 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Receivables Management 2",
+          "hours": null,
+          "topics": [
+            "Receivables Management 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Financial Strategy 14 Financial Strategy for Growth- Scaling the business: Financial considerations- Mergers, acquisitions, and strategic partnerships-Exit strategies for entrepreneurs 15 Introduction to Risk for Entrepreneurs-Types and sources of risk 16 Risk Management Strategies-Meaning, characteristics, and significance Objectives and principles 17 Practical Risk Management-Strategies for mitigating risk in entrepreneurship Practicum: It is recommended to conduct the following practical exercises 1 Case studies: Analyse real-world financial challenges faced by entrepreneurs through case studies 2 Financial Modeling: Conduct workshops on financial modeling using spreadsheet software. 3 Group projects: Assign practical exercises to create budgets and financial forecasts for business 4 Conduct hands-on workshops on financial tools and technologies. 5 Create financial games that involve financial decision-making. 6 Organize visits to financial institutions or meet with financial advisors 7 Conduct seminar, Debate, Discussion relating to the course",
+      "title": "V Financial Strategy",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Financial Strategy for Growth- Scaling the business: Financial considerations- Mergers, acquisitions, and strategic partnerships-Exit strategies for entrepreneurs",
+          "hours": 4,
+          "topics": [
+            "Financial Strategy for Growth",
+            "Scaling the business: Financial",
+            "considerations",
+            "Mergers",
+            "acquisitions",
+            "and strategic partnerships",
+            "Exit",
+            "strategies for entrepreneurs"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Introduction to Risk for Entrepreneurs-Types and sources of risk 2",
+          "hours": null,
+          "topics": [
+            "Introduction to Risk for Entrepreneurs",
+            "Types and sources of risk 2"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Risk Management Strategies-Meaning, characteristics, and significance Objectives and principles",
+          "hours": 2,
+          "topics": [
+            "Risk Management Strategies",
+            "Meaning",
+            "characteristics",
+            "and",
+            "significance",
+            "Objectives and principles"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Practical Risk Management-Strategies for mitigating risk in entrepreneurship V Practicum: It is recommended to conduct the following 30 practical exercises",
+          "hours": 2,
+          "topics": [
+            "Practical Risk Management",
+            "Strategies for mitigating risk in",
+            "entrepreneurship",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Case studies: Analyse real-world financial challenges faced by entrepreneurs through case studies",
+          "hours": null,
+          "topics": [
+            "Case studies:",
+            "Analyse real",
+            "world financial challenges faced by entrepreneurs",
+            "through case studies"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Financial Modeling: Conduct workshops on financial modeling using spreadsheet software.",
+          "hours": null,
+          "topics": [
+            "Financial Modeling:",
+            "Conduct workshops on financial modeling using spreadsheet software."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Group projects: Assign practical exercises to create budgets and financial forecasts for business",
+          "hours": null,
+          "topics": [
+            "Group projects:",
+            "Assign practical exercises to create budgets and financial forecasts for",
+            "business"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Conduct hands-on workshops on financial tools and technologies.",
+          "hours": null,
+          "topics": [
+            "Conduct hands",
+            "on workshops on financial tools and technologies."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Create financial games that involve financial decision-making.",
+          "hours": null,
+          "topics": [
+            "Create financial games that involve financial decision",
+            "making."
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Organize visits to financial institutions or meet with financial advisors",
+          "hours": null,
+          "topics": [
+            "Organize visits to financial institutions or meet with financial advisors"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Conduct seminar, Debate, Discussion relating to the course",
+          "hours": null,
+          "topics": [
+            "Conduct seminar",
+            "Debate",
+            "Discussion relating to the course"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Introduction to Financial Management 1 Financial Management-Definition and scope-Goals and objectives- Role in entrepreneurship 2 Time Value of Money-Present value and future value concepts Applications in financial decision-making 3 Calculating the cost of capital-Time value of money applications in financial decision-making",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Investment Decisions for Entrepreneurs 4 Capital Investment Evaluation Methods-Introduction to payback period method 5 Net present value method 6 Internal rate of return (simple problems only) 7 Capital Rationing and Project Selection-Allocating limited resources to projects-Criteria for project selection 8 Project cost calculation",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "Working Capital Management for Entrepreneurs 9 Understanding Working Capital-Meaning and nature-Factors affecting working capital requirement 10 Determining Working Capital Requirement-(Simple problems only) 11 Basics of Cash Management 12 Inventory Management Techniques 13 Receivables Management",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Financial Strategy 14 Financial Strategy for Growth- Scaling the business: Financial considerations- Mergers, acquisitions, and strategic partnerships-Exit strategies for entrepreneurs 15 Introduction to Risk for Entrepreneurs-Types and sources of risk 16 Risk Management Strategies-Meaning, characteristics, and significance Objectives and principles 17 Practical Risk Management-Strategies for mitigating risk in entrepreneurship Practicum: It is recommended to conduct the following practical exercises 1 Case studies: Analyse real-world financial challenges faced by entrepreneurs through case studies 2 Financial Modeling: Conduct workshops on financial modeling using spreadsheet software. 3 Group projects: Assign practical exercises to create budgets and financial forecasts for business 4 Conduct hands-on workshops on financial tools and technologies. 5 Create financial games that involve financial decision-making. 6 Organize visits to financial institutions or meet with financial advisors 7 Conduct seminar, Debate, Discussion relating to the course",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Instructor- Created Exams / Quiz Assignment",
-      "Examinations Examination",
-      "Project Case study Examination",
-      "Project"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Cornwall, “Entrepreneurial Financial Management”, Laxmi Publications",
-      "2. Home, J.C. Van: \"Financial Management and Policy\". Prentice Hall of India, New Delhi.",
-      "3. R. S. Kulshrestha: Financial Management. Sahitya Bhawan.",
-      "4. R. P. Rastogi: Fundamentals of Financial Management, Galgotia Publications. New Delhi.",
-      "5. Ravi M Kishore: Fundamentals of Financial Management. Tax man Publications.).",
-      "6. Battacharya, Hrishikas: Working Capital Management - Strategies and Techniques, Prentice Hall of India, New Delhi.",
-      "7. Jeffrey R. Cornwall David O Vang & Jean M. Hartman- Entrepreneurial Financial Management: An Applied Approach 4Th Edition - T&F India",
-      "8. Steven Rogers, Entrepreneurial Finance: Finance and Business Strategies for the Serious Entrepreneur, 4th Edition, McGraw Hill",
-      "9. W. M. Conradie, Welma Fourie, C. M. W. Fourie, Basic Financial Management for Entrepreneurs, Juta Publishers"
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 213,
-    "pdfPageEnd": 215,
-    "printedPageStart": 211,
-    "printedPageEnd": 213
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Cornwall, “Entrepreneurial Financial Management”, Laxmi Publications",
+    "Home, J.C. Van: \"Financial Management and Policy\". Prentice Hall of India, New Delhi.",
+    "R. S. Kulshrestha: Financial Management. Sahitya Bhawan.",
+    "R. P. Rastogi: Fundamentals of Financial Management, Galgotia Publications. New Delhi.",
+    "Ravi M Kishore: Fundamentals of Financial Management. Tax man Publications.).",
+    "Battacharya, Hrishikas: Working Capital Management - Strategies and Techniques, Prentice Hall of India, New Delhi.",
+    "Jeffrey R. Cornwall David O Vang & Jean M. Hartman- Entrepreneurial Financial Management: An Applied Approach 4Th Edition - T&F India",
+    "Steven Rogers, Entrepreneurial Finance: Finance and Business Strategies for the Serious Entrepreneur, 4th Edition, McGraw Hill",
+    "W. M. Conradie, Welma Fourie, C. M. W. Fourie, Basic Financial Management for Entrepreneurs, Juta Publishers"
+  ],
+  "rawTextExcerpt": "Course Code COM3MN201\nCourse Title Financial Strategy for Start-ups\nType of Course Minor\nSemester III\nAcademic Level 200 - 299\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites A basic understanding of accounting concepts and financial statements.\nCourse | This course is designed to equip students with the knowledge and skills\nSummary | necessary to effectively manage the financial aspects of their ventures.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO | Build a basic foundation on | U C Instructor-\n1 | concepts and theories of Financial | Created Exams /\nManagement for Entrepreneurs | Quiz\nCO | Apply the theories of Financial | Ap P Assignment\n2 | Management to carry out the | Examinations\nfunctions of Entrepreneurship\nCO | Appreciate the importance of | Ap P Examination\n3 | Financial management in | Project\nmanaging a New Business | Case study\nCO | Demonstrate analytical and critical | An P Examination\n4 | thinking required for financial | Project\ndecision making for Entrepreneurs\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni Content Hr Marks\ne | t | s | 70\nI Introduction to Financial Management 9 15\n1 Financial Management-Definition and scope-Goals and objectives- | 3\nRole in entrepreneurship\n2 Time Value of Money-Present value and future value concepts | 3\nApplications in financial decision-making\n3 Calculating the cost of capital-Time value of money applications in | 3\nfinancial decision-making\nII Investment Decisions for Entrepreneurs 15 20\n4 Capital Investment Evaluation Methods-Introduction to payback | 3\nperiod method\n5 Net present value method 3\n6 Internal rate of return (simple problems only) 3\n7 Capital Rationing and Project Selection-Allocating limited resources | 3\nto projects-Criteria for project selection\n8 Project cost calculation 3\nIII Working Capital Management for Entrepreneurs 11 20\n9 Understanding Working Capital-Meaning and nature-Factors affecting | 2\nworking capital requirement\n10 Determining Working Capital Requirement-(Simple problems only) 3\n11 Basics of Cash Management 2\n12 Inventory Management Techniques 2\n13 Receivables Management 2\nIV Financial Strategy 10 15\n14 Financial Strategy for Growth- Scaling the business: Financial | 4\nconsiderations- Mergers, acquisitions, and strategic partnerships-Exit\nstrategies for entrepreneurs\n15 Introduction to Risk for Entrepreneurs-Types and sources of risk 2\n16 Risk Management Strategies-Meaning, characteristics, and | 2\nsignificance\nObjectives and principles\n17 Practical Risk Management-Strategies for mitigating risk in | 2\nentrepreneurship\nV Practicum: It is recommended to conduct the following | 30\npractical exercises\n1 Case studies:\nAnalyse real-world financial challenges faced by entrepreneurs\nthrough case studies\n2 Financial Modeling:\nConduct workshops on financial modeling using spreadsheet software.\n3 Group projects:\nAssign practical exercises to create budgets and financial forecasts for\nbusiness\n4 Conduct hands-on workshops on financial tools and technologies.\n5 Create financial games that involve financial decision-making.\n6 Organize visits to financial institutions or meet with financial advisors\n7 Conduct seminar, Debate, Discussion relating to the course\nReferences\n1. Cornwall, “Entrepreneurial Financial Management”, Laxmi Publications\n2. Home, J.C. Van: \"Financial Management and Policy\". Prentice Hall of India, New\nDelhi.\n3. R. S. Kulshrestha: Financial Management. Sahitya Bhawan.\n4. R. P. Rastogi: Fundamentals of Financial Management, Galgotia Publications. New\nDelhi.\n5. Ravi M Kishore: Fundamentals of Financial Management. Tax man Publications.).\n6. Battacharya, Hrishikas: Working Capital Management - Strategies and Techniques,\nPrentice Hall of India, New Delhi.\n7. Jeffrey R. Cornwall David O Vang & Jean M. Hartman- Entrepreneurial Financial\nManagement: An Applied Approach 4Th Edition - T&F India\n8. Steven Rogers, Entrepreneurial Finance: Finance and Business Strategies for the\nSerious Entrepreneur, 4th Edition, McGraw Hill\n9. W. M. Conradie, Welma Fourie, C. M. W. Fourie, Basic Financial Management for\nEntrepreneurs, Juta Publishers",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 213,
+  "pdfPageEnd": 215,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

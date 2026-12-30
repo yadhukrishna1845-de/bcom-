@@ -1,0 +1,405 @@
+{
+  "id": "uoc-2026-27__COM6EJ316",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ316",
+  "normalizedCourseCode": "COM6EJ316",
+  "printedCourseCode": "COM6EJ316",
+  "officialCourseTitle": "FINANCIAL ADVISORY SERVICES IN INVESTMENT BANKING",
+  "catalogTitle": "Financial Advisory Services in Investment Banking",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "undefined: INVESTMENT BANKING",
+  "semester": 6,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop a comprehensive understandingU C Written examination of financial advisory services provided   Assignment by investment banks, including mergers and acquisitions",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Acquire knowledge of various advisoryU C Written examination methods and strategies used by   Assignment investment banks to assist clients   Project making strategic financial decisions",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Develop skills in building Ap P Written examination and managing client   Assignment relationships, including   Project Case analysis effective communication, client needs assessment, and providing tailored financial advice and solutions.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Private Equity Advisory",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction, Venture Capital and Private Equity, PIPE, Buyout and Distressed Assets Funds",
+          "hours": 2,
+          "topics": [
+            "Introduction",
+            "Venture Capital and Private Equity",
+            "PIPE",
+            "Buyout and",
+            "Distressed Assets Funds"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Investment Banking Services in Private Equity 2",
+          "hours": null,
+          "topics": [
+            "Investment Banking Services in Private Equity 2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Venture Capital, Venture Capital Attributes, Valuation in Venture Capital 2 Transactions, Valuation versus Pricing",
+          "hours": null,
+          "topics": [
+            "Venture Capital",
+            "Venture Capital Attributes",
+            "Valuation in Venture Capital 2",
+            "Transactions",
+            "Valuation versus Pricing"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Valuation in Private Equity Transaction, Valuation Considerations, Valuation Approaches, Process Flow in VC/PE Transactions",
+          "hours": 2,
+          "topics": [
+            "Valuation in Private Equity Transaction",
+            "Valuation Considerations",
+            "Valuation Approaches",
+            "Process Flow in VC/PE Transactions"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Offer Literature and Financial Model , Transaction Structuring, Valuation and Deal Structuring – Term Sheet",
+          "hours": 2,
+          "topics": [
+            "Offer Literature and Financial Model",
+            "Transaction Structuring",
+            "Valuation and Deal Structuring",
+            "Term Sheet"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Regulatory Requirements in Private Equity Investments – Exit Mechanisms for PE Investors",
+          "hours": 2,
+          "topics": [
+            "Regulatory Requirements in Private Equity Investments",
+            "Exit",
+            "Mechanisms for PE Investors"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Private Placements",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Private Placements Concept and, Definitions, Private Placements within the Purview of Investment Banking",
+          "hours": 1,
+          "topics": [
+            "Private Placements Concept and",
+            "Definitions",
+            "Private",
+            "Placements within the Purview of Investment Banking"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Categories of Private Placement 1",
+          "hours": null,
+          "topics": [
+            "Categories of Private Placement 1"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Market Segments for Privately Placed Debt, PSU Bonds, Municipal Bonds, Institutional Bonds – Corporate Bonds, Securitized Debt Instrument, Bank Debts",
+          "hours": 3,
+          "topics": [
+            "Market Segments for Privately Placed Debt",
+            "PSU Bonds",
+            "Municipal",
+            "Bonds",
+            "Institutional Bonds",
+            "Corporate Bonds",
+            "Securitized Debt",
+            "Instrument",
+            "Bank Debts"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Market Segments for Privately Placement of Equity, Structuring Options, Private Investment in Public Equity, Rationale for PIPEs",
+          "hours": 2,
+          "topics": [
+            "Market Segments for Privately Placement of Equity",
+            "Structuring",
+            "Options",
+            "Private Investment in Public Equity",
+            "Rationale for PIPEs"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Qualified Institutional Placements – Rationale for a QIP- Institutional Private Placements",
+          "hours": 1,
+          "topics": [
+            "Qualified Institutional Placements",
+            "Rationale for a QIP",
+            "Institutional",
+            "Private Placements"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Regulatory Overview of Private Placements by Listed Companies, Regulatory Pricing for PIPEs, Regulatory Framework for QIPs, Regulatory Pricing for QIPs",
+          "hours": 2,
+          "topics": [
+            "Regulatory Overview of Private Placements by Listed Companies",
+            "Regulatory Pricing for PIPEs",
+            "Regulatory Framework for QIPs",
+            "Regulatory Pricing for QIPs"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Regulatory Framework for IPPs – Regulatory Pricing for IPPs - International Private Placements - Rule144ATransactions- Non-Rule 144ATransactions",
+          "hours": 2,
+          "topics": [
+            "Regulatory Framework for IPPs",
+            "Regulatory Pricing for IPPs",
+            "International Private Placements",
+            "Rule144ATransactions",
+            "Non",
+            "Rule",
+            "144ATransactions"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Corporate Re-Organisations",
+      "hours": 9,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Rationale for Corporate Re-organisations, Overview of Corporate Restructuring, Split-up through Transfer of Assets",
+          "hours": 1,
+          "topics": [
+            "Rationale for Corporate Re",
+            "organisations",
+            "Overview of Corporate",
+            "Restructuring",
+            "Split",
+            "up through Transfer of Assets"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Demerger of a Company, Definition of Demerger, Working of a Demerger and Other Business Hive-Offs",
+          "hours": 2,
+          "topics": [
+            "Demerger of a Company",
+            "Definition of Demerger",
+            "Working of a",
+            "Demerger and Other Business Hive",
+            "Offs"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Comparative Analysis of Split-up through Transfer of Assets, Split- upthrough Transferor Dilution of Ownership/Control",
+          "hours": 2,
+          "topics": [
+            "Comparative Analysis of Split",
+            "up through Transfer of Assets",
+            "Split",
+            "upthrough Transferor Dilution of Ownership/Control"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Considerations for Subsidiarisation, De-Subsidiarisation through Spin- off, N o t a b l e Features of a Spin-off, De-subsidiarisation through Equity Carve-out – Statutory Framework for Split-upthroughTransfer of Equity",
+          "hours": 2,
+          "topics": [
+            "Considerations for Subsidiarisation",
+            "Subsidiarisation through Spin",
+            "off",
+            "N o t a b l e Features of a Spin",
+            "subsidiarisation through",
+            "Equity Carve",
+            "out",
+            "Statutory Framework for Split",
+            "upthroughTransfer of",
+            "Equity"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Introduction to the M&A Market, Global Industry Perspective. Indian M&A Industry",
+          "hours": 2,
+          "topics": [
+            "Introduction to the M&A Market",
+            "Global Industry Perspective. Indian",
+            "M&A Industry"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Introduction to Mergers and Amalgamation",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "19",
+          "content": "Strategic Rationale for Mergers and Acquisitions, Strategic Deal Drivers 2 for M&A, Overview of Corporate Re-organisation through Integration of Companies",
+          "hours": null,
+          "topics": [
+            "Strategic Rationale for Mergers and Acquisitions",
+            "Strategic Deal Drivers 2",
+            "for M&A",
+            "Overview of Corporate Re",
+            "organisation through Integration",
+            "of Companies"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Structure of an Amalgamation, Amalgamation under Law 1",
+          "hours": null,
+          "topics": [
+            "Structure of an Amalgamation",
+            "Amalgamation under Law 1"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Mergers, Types of Mergers, Valuation in M&A, Valuation Contextin Mergers, M&A Valuation Approaches and Methodologies",
+          "hours": 2,
+          "topics": [
+            "Mergers",
+            "Types of Mergers",
+            "Valuation in M&A",
+            "Valuation Contextin",
+            "M&A Valuation Approaches and Methodologies"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Transaction Process in Mergers and Amalgamations - Transaction Process in a Scheme of Arrangement",
+          "hours": 1,
+          "topics": [
+            "Transaction Process in Mergers and Amalgamations",
+            "Transaction",
+            "Process in a Scheme of Arrangement"
+          ]
+        },
+        {
+          "unitNo": "23",
+          "content": "Arriving at the Transaction Structure – Other Regulatory – Aspectsin Merger and Amalgamations",
+          "hours": 1,
+          "topics": [
+            "Arriving at the Transaction Structure",
+            "Other Regulatory",
+            "Aspectsin",
+            "Merger and Amalgamations"
+          ]
+        },
+        {
+          "unitNo": "24",
+          "content": "Introduction to Acquisitions and Takeovers, Acquisition, Takeover, Buy- 3 out, Strategic Acquisitions, Strategic Minority Stakes, Joint Ventures, Techno-Financial Collaborations - Negotiated and Hostile Takeovers, Global Regulation of Substantial, 2 Acquisitions and Takeovers, Indian Regulation of Substantial Acquisitions and Takeovers, The Takeover Code Role of Investment Banks in Substantial Acquisitions and Takeovers 1 Leveraged Buy-Out, Stagesin a Leveraged Buy Out, LBO Structure, 2",
+          "hours": null,
+          "topics": [
+            "Introduction to Acquisitions and Takeovers",
+            "Acquisition",
+            "Takeover",
+            "Buy",
+            "out",
+            "Strategic Acquisitions",
+            "Strategic Minority Stakes",
+            "Joint Ventures",
+            "Techno",
+            "Financial Collaborations",
+            "Negotiated and Hostile Takeovers",
+            "Global Regulation of Substantial",
+            "Acquisitions and Takeovers",
+            "Indian Regulation of Substantial"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open-Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "This module aims to promote critical examination and analysis of emerging developments in investment banking for financial advisory services. Through the analysis of real-world cases and recent trends, students will get a more profound understanding of the constantly evolving nature of investment banking industry. Suggested topics:  Identify and discuss successful Private Equity Transactions & Case Studies in PE Valuation  Identify and discuss latest cases in Corporate Restructuring",
+          "hours": null,
+          "topics": [
+            "This module aims to promote critical examination and analysis of",
+            "emerging developments in investment banking for financial",
+            "advisory services. Through the analysis of real",
+            "world cases and recent",
+            "trends",
+            "students will get a more profound understanding of the",
+            "constantly evolving nature of investment banking industry.",
+            "Suggested topics:",
+            " Identify and discuss successful Private Equity Transactions &",
+            "Case Studies in PE Valuation",
+            " Identify and discuss latest cases in Corporate Restructuring"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    " Joshua Rosenbaum & Joshua Pearl, Investment Banking, Valuation, Leveraged Buyouts and Mergers and Acquisitions, John Wiley & Sons, Inc., Hoboken, New Jersey, 2013.  PrathapGiri S, Investment Banking-Concept, Analysis and Cases, Tata McGraw Hill.  Punithavathy Pandiyan, Financial Services and Markets, Vikas Publishing House Ltd.  Giuliano Iannotta, Investment Banking: A Guide to Underwriting and Advisory Services, Springer- Verlag Berlin Heidelberg, 2010  Michel Fleuriet, Investment Banking Explained: An Insider's Guide to the Industry, McGraw Hill Publishing, 2008  Matthew Krantz; Robert R. Johnson, Investment Banking for Dummies, Wiley, 2020  Alex K Mathews & K Sasidharan, Financial Services and Systems, McGraw Hill Education  I.M. Pandey, Financial Management, Vikas Publishing HouseLtd.  James C Van Horne & John Martin Wachowicz, Fundamentals ofFinancial Management, Financial Times prenticeHall.  SEBI guidelines and latest amendments relevant to Investment Banking  Khan, M.Y. (2018). Financial Services, 9/e; New Delhi: McGraw Hill Education  Machiraju, H.R (2011). Merchant Banking, 4/e; New Delhi: New Age International ELECTIVE COURSE IN COMMERCE WITH NO SPECIALISATION"
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ316COM6EJ316 (8)\nCourse Title FINANCIAL ADVISORY SERVICES IN INVESTMENT BANKING\nType of Course Major (Elective)\nSemester VI\nAcademic | 300-399\nLevel\nCourse Details Credit | Lecture per Tutorial | Practical | Total Hours\nweek\nper week | per week\n4 | 4 - - | 60\nPre-requisites\nCourse | The aim of this course is to equip students with a fundamental\nSummary\nunderstanding of the essential financial advisory services offered by\ninvestmentinvestment banks. The course helps students to understand the intricate\nworkings of financial advisory, gaining insight into the diverse range of\nservices provided by investment banks. From facilitating mergers and\nacquisitions to advising on capital restructuring and strategicd strategic\ninvestments, students will explore a broad spectrum of advisory services\noffered by investment banks.\nCourse Outcomes (CO):\nCO CO Statement CognitiveCognitive | Knowledge | Evaluation Tools\nLevel*Level* | Category# | used\nCO1 Develop a comprehensive understandingU C Written examination\nof financial advisory services provided | Assignment\nby investment banks, including mergers\nand acquisitions\nCO2 Acquire knowledge of various advisoryU C Written examination\nmethods and strategies used by | Assignment\ninvestment banks to assist clients | Project\nmaking strategic financial decisions\nCO3 Develop skills in building Ap P Written examination\nand managing client | Assignment\nrelationships, including | Project\nCase analysis\neffective communication,\nclient needs assessment,\nand providing tailored\nfinancial advice and\nsolutions.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModule Unit Content Hrs Marks\nI Private Equity Advisory 12 15\n1 Introduction, Venture Capital and Private Equity, PIPE, Buyout and | 2\nDistressed Assets Funds\n2 Investment Banking Services in Private Equity 2\n3 Venture Capital, Venture Capital Attributes, Valuation in Venture Capital 2\nTransactions, Valuation versus Pricing\n4 Valuation in Private Equity Transaction, Valuation Considerations, | 2\nValuation Approaches, Process Flow in VC/PE Transactions\n5 Offer Literature and Financial Model , Transaction Structuring, | 2\nValuation and Deal Structuring – Term Sheet\n6 Regulatory Requirements in Private Equity Investments – Exit | 2\nMechanisms for PE Investors\nII Private Placements 12 20\n7 Private Placements Concept and, Definitions, Private | 1\nPlacements within the Purview of Investment Banking\n8 Categories of Private Placement 1\n9 Market Segments for Privately Placed Debt, PSU Bonds, Municipal | 3\nBonds, Institutional Bonds – Corporate Bonds, Securitized Debt\nInstrument, Bank Debts\n10 Market Segments for Privately Placement of Equity, Structuring | 2\nOptions, Private Investment in Public Equity, Rationale for PIPEs\n11 Qualified Institutional Placements – Rationale for a QIP- Institutional | 1\nPrivate Placements\n12 Regulatory Overview of Private Placements by Listed Companies, | 2\nRegulatory Pricing for PIPEs, Regulatory Framework for QIPs,\nRegulatory Pricing for QIPs\n13 Regulatory Framework for IPPs – Regulatory Pricing for IPPs - | 2\nInternational Private Placements - Rule144ATransactions- Non-Rule\n144ATransactions\nIII Corporate Re-Organisations 9 15\n14 Rationale for Corporate Re-organisations, Overview of Corporate | 1\nRestructuring, Split-up through Transfer of Assets\n15 Demerger of a Company, Definition of Demerger, Working of a | 2\nDemerger and Other Business Hive-Offs\n16 Comparative Analysis of Split-up through Transfer of Assets, Split- | 2\nupthrough Transferor Dilution of Ownership/Control\n17 Considerations for Subsidiarisation, De-Subsidiarisation through Spin- | 2\noff, N o t a b l e Features of a Spin-off, De-subsidiarisation through\nEquity Carve-out – Statutory Framework for Split-upthroughTransfer of\nEquity\n18 Introduction to the M&A Market, Global Industry Perspective. Indian | 2\nM&A Industry\nIV Introduction to Mergers and Amalgamation 15 20\n19 Strategic Rationale for Mergers and Acquisitions, Strategic Deal Drivers 2\nfor M&A, Overview of Corporate Re-organisation through Integration\nof Companies\n20 Structure of an Amalgamation, Amalgamation under Law 1\n21 Mergers, Types of Mergers, Valuation in M&A, Valuation Contextin | 2\nMergers, M&A Valuation Approaches and Methodologies\n22 Transaction Process in Mergers and Amalgamations - Transaction | 1\nProcess in a Scheme of Arrangement\n23 Arriving at the Transaction Structure – Other Regulatory – Aspectsin | 1\nMerger and Amalgamations\n24 Introduction to Acquisitions and Takeovers, Acquisition, Takeover, Buy- 3\nout, Strategic Acquisitions, Strategic Minority Stakes, Joint Ventures,\nTechno-Financial Collaborations -\nNegotiated and Hostile Takeovers, Global Regulation of Substantial, | 2\nAcquisitions and Takeovers, Indian Regulation of Substantial\nAcquisitions and Takeovers, The Takeover Code\nRole of Investment Banks in Substantial Acquisitions and Takeovers 1\nLeveraged Buy-Out, Stagesin a Leveraged Buy Out, LBO Structure, | 2\nGeneral Framework of Structured Acquisitions ,LBO Financial Analysis\nV Open-Ended Module 12\nThis module aims to promote critical examination and analysis of\nemerging developments in investment banking for financial\nadvisory services. Through the analysis of real-world cases and recent\ntrends, students will get a more profound understanding of the\nconstantly evolving nature of investment banking industry.\nSuggested topics:\n Identify and discuss successful Private Equity Transactions &\nCase Studies in PE Valuation\n Identify and discuss latest cases in Corporate Restructuring\n Identify and discuss latest Case studies in Mergers and\nAcquisitions in India\n Identify and discuss latest Case studies in Acquisitions and\nTakeovers\n Identify and discuss latest Case studies in share buybacks and\ndelisting\n Identify and discuss latest cases in Private Placements in India\n Any other relevant c",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 198,
+  "pdfPageEnd": 203,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

@@ -1,0 +1,139 @@
+{
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "stage": "2C-COMPLETE",
+  "generatedAt": "2026-12-29",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "totalPdfPages": 459,
+  "summary": {
+    "totalRecordsExtracted": 131,
+    "taughtCourses": 128,
+    "guidelineComponents": 3,
+    "complete": 104,
+    "partial": 27,
+    "incomplete": 0,
+    "missingFromCatalogCount": 0,
+    "duplicateCourseCodesCount": 0,
+    "countsByCategory": {
+      "major": 22,
+      "major_elective": 35,
+      "minor": 48,
+      "vocational_minor": 8,
+      "sec": 7,
+      "vac": 2,
+      "mdc": 6,
+      "internship_project": 3
+    },
+    "countsBySemester": {
+      "1": 18,
+      "2": 17,
+      "3": 19,
+      "4": 4,
+      "5": 22,
+      "6": 24,
+      "7": 5,
+      "8": 22
+    },
+    "poCount": 7,
+    "psoCount": 6,
+    "onlineCoursesCount": 13,
+    "modelQuestionPapersCount": 30,
+    "appendicesCount": 8
+  },
+  "missingFromCatalog": [],
+  "duplicateCourseCodes": [],
+  "flaggedForReview": [
+    {
+      "code": "COM4CJ205",
+      "pages": "70-73",
+      "flags": [
+        "DUPLICATE_HEADER_IN_PDF: Identical Course Code header block printed twice consecutively in official PDF; merged cleanly."
+      ]
+    },
+    {
+      "code": "COM7CJ405",
+      "pages": "104-108",
+      "flags": [
+        "NO_CO_PARSED"
+      ]
+    },
+    {
+      "code": "COM5EJ311(6)",
+      "pages": "168-170",
+      "flags": [
+        "NO_CO_PARSED"
+      ]
+    },
+    {
+      "code": "COM5EJ312(6)",
+      "pages": "170-172",
+      "flags": [
+        "NO_CO_PARSED"
+      ]
+    },
+    {
+      "code": "COM6EJ311(6)",
+      "pages": "172-174",
+      "flags": [
+        "NO_CO_PARSED"
+      ]
+    },
+    {
+      "code": "COM6EJ312(6)",
+      "pages": "174-176",
+      "flags": [
+        "NO_CO_PARSED"
+      ]
+    },
+    {
+      "code": "COM5EJ314(7)",
+      "pages": "178-180",
+      "flags": [
+        "NO_CO_PARSED"
+      ]
+    },
+    {
+      "code": "COM5EJ316(8)",
+      "pages": "190-194",
+      "flags": [
+        "NO_MODULES_PARSED"
+      ]
+    },
+    {
+      "code": "COM3MN203",
+      "pages": "235-237",
+      "flags": [
+        "NO_CO_PARSED"
+      ]
+    },
+    {
+      "code": "COM2MN111",
+      "pages": "316-319",
+      "flags": [
+        "NO_CO_PARSED"
+      ]
+    },
+    {
+      "code": "COM3MN211",
+      "pages": "319-322",
+      "flags": [
+        "NO_CO_PARSED"
+      ]
+    },
+    {
+      "code": "COM6FS113(2)",
+      "pages": "367-369",
+      "flags": [
+        "SWAPPED_HEADER_IN_PDF: Official PDF swapped 'Course Code' and 'Course Title' labels for COM6FS113(2).",
+        "NO_CO_PARSED"
+      ]
+    },
+    {
+      "code": "COM2FM106(3)",
+      "pages": "390-392",
+      "flags": [
+        "NO_CO_PARSED"
+      ]
+    }
+  ]
+}

@@ -4,196 +4,382 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM6EJ315(8)",
-  "normalizedCourseCode": "COM6EJ315(8)",
-  "printedCourseCode": "COM6EJ315 (8)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM6EJ315",
+  "printedCourseCode": "COM6EJ315(8)",
   "officialCourseTitle": "FUNDRAISING SERVICES IN INVESTMENT BANKING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "FUNDRAISING SERVICES IN INVESTMENT BANKING",
-    "structureCatalogTitle": "Fundraising Services in Investment Banking",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Fundraising Services in Investment Banking",
   "courseCategory": "MAJOR_ELECTIVE",
-  "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major (Elective)",
-  "specializationOrGroup": "INVESTMENT BANKING",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "undefined: INVESTMENT BANKING",
   "semester": 6,
-  "printedSemester": "VI",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week | per week per week | 4 4 - - 60",
-    "moduleHoursSum": 48,
-    "openEndedHours": 12
-  },
-  "prerequisites": null,
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
-  "courseSummary": "The aim of this course is to provide students with a foundational understanding of the core fund-raising services that investment banks provide. Its purpose is to provide a basic understanding of the different methods deployed for securing funds. Through this course, students will explore an extensive range of avenues for raising funds, including both traditional and innovative",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": null,
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "Develop a comprehensive understanding of the various fund-raising services offered by investment banks, including equity offerings, debt issuances, and",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Written examination Assignment"
+      "statement": "Develop a comprehensive understandingU C Written examination of the various fund-raising services offered by investment banks, including equity offerings, debt issuances, and structured financing.",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "structured financing. Develop a comprehensive understanding of the process and principles involved in issue management.",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Written examination Assignment Project"
+      "statement": "Develop a comprehensive understandingU C Written examination of the process and principles involved in issue management.   Project",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "Acquire knowledge of various underwriting methods and strategies used by investment banks to manage risk and ensure",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Written examination Assignment Project Case analysis"
+      "statement": "Acquire knowledge of methods and strategies   Project Case analysis used by investment banks to manage risk and ensure the successful issuance of securities.",
+      "cognitiveLevel": "An P Written examination various underwriting",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "the successful issuance of securities. Develop a comprehensive understanding of global capital markets, including their structure, participants, and key instruments traded.",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Written examination Assignment Project"
+      "statement": "Develop a comprehensive understandingAn P Written examination of global capital markets, including their structure, participants, and key   Project instruments traded.",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Issue Management 1 Introduction, Eligibility for Issue Management, Types of Issues Requiring Issue Manager, Going Public, Conceptual Framework, Considerations for an IPO 2 Strategic Considerations for FPO - Strategic Considerations for a Rights Issue, Regulatory Framework for Public Offers 3 Overview of Important Stages in an IPO, Process Overview of Public Offers in India, Post-issue Process, IPO Listing Day Volatility Regulation 4 Role of Investment Banker as Issue Manager, Appointment, Agreement and Allocation of Responsibilities, Issue Structuring and Pricing 5 Due Diligence, Preparation and Filing of Offer Document, Underwriting and Pre-issue Compliance, Issue Marketing, Functions during the Issue - Post-issue Compliance 6 Pricing of IPOs - Key Regulatory Perspectives in Issue Management - Pre-issue and post-issue regulatory framework.",
+      "title": "Issue Management",
       "hours": 15,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction, Eligibility for Issue Management, Types of Issues Requiring Issue Manager, Going Public, Conceptual Framework, Considerations for an IPO",
+          "hours": 2,
+          "topics": [
+            "Introduction",
+            "Eligibility for Issue Management",
+            "Types of Issues",
+            "Requiring Issue Manager",
+            "Going Public",
+            "Conceptual Framework",
+            "Considerations for an IPO"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Strategic Considerations for FPO - Strategic Considerations for a Rights 3 Issue, Regulatory Framework for Public Offers",
+          "hours": null,
+          "topics": [
+            "Strategic Considerations for FPO",
+            "Strategic Considerations for a Rights 3",
+            "Issue",
+            "Regulatory Framework for Public Offers"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Overview of Important Stages in an IPO, Process Overview of Public Offers in India, Post-issue Process, IPO Listing Day Volatility Regulation",
+          "hours": 3,
+          "topics": [
+            "Overview of Important Stages in an IPO",
+            "Process Overview of Public",
+            "Offers in India",
+            "Post",
+            "issue Process",
+            "IPO Listing Day Volatility",
+            "Regulation"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Role of Investment Banker as Issue Manager, Appointment, Agreement and Allocation of Responsibilities, Issue Structuring and Pricing",
+          "hours": 2,
+          "topics": [
+            "Role of Investment Banker as Issue Manager",
+            "Appointment",
+            "Agreement",
+            "and Allocation of Responsibilities",
+            "Issue Structuring and Pricing"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Due Diligence, Preparation and Filing of Offer Document, Underwriting and Pre-issue Compliance, Issue Marketing, Functions during the Issue - Post-issue Compliance",
+          "hours": 3,
+          "topics": [
+            "Due Diligence",
+            "Preparation and Filing of Offer Document",
+            "Underwriting and Pre",
+            "issue Compliance",
+            "Issue Marketing",
+            "Functions",
+            "during the Issue",
+            "Post"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Pricing of IPOs - Key Regulatory Perspectives in Issue Management - Pre-issue and post-issue regulatory framework.",
+          "hours": 2,
+          "topics": [
+            "Pricing of IPOs",
+            "Key Regulatory Perspectives in Issue Management",
+            "Pre",
+            "issue and post",
+            "issue regulatory framework."
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Introduction to Underwriting 7 Concept and Definition,Sub-underwriting, Underwriting Commission- Underwriting Agreement, Regulatory Framework, Devolvement, Devolvement Notice - - Underwriting Documentation- 8 Business Model – Underwriting in Fixed Price Offers- Underwriting in Book-built Offers 9 Assessment of an Issue for Underwriting, Safety Net- Underwriting, US Model Definition, Types of Underwriting 10 Underwriting Compensation, Underwriter’s Risks in Firm Underwriting, Green Shoe Option",
+      "title": "I Introduction to Underwriting",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Concept and Definition,Sub-underwriting, Underwriting Commission- Underwriting Agreement, Regulatory Framework, Devolvement, Devolvement Notice - - Underwriting Documentation-",
+          "hours": 3,
+          "topics": [
+            "Concept and Definition",
+            "Sub",
+            "underwriting",
+            "Underwriting Commission",
+            "Underwriting Agreement",
+            "Regulatory Framework",
+            "Devolvement",
+            "Devolvement Notice",
+            "Underwriting Documentation"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Business Model – Underwriting in Fixed Price Offers- Underwriting in Book-built Offers",
+          "hours": 2,
+          "topics": [
+            "Business Model",
+            "Underwriting in Fixed Price Offers",
+            "Underwriting in",
+            "Book",
+            "built Offers"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Assessment of an Issue for Underwriting, Safety Net- Underwriting, US 2 Model Definition, Types of Underwriting",
+          "hours": null,
+          "topics": [
+            "Assessment of an Issue for Underwriting",
+            "Safety Net",
+            "Underwriting",
+            "US 2",
+            "Model Definition",
+            "Types of Underwriting"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Underwriting Compensation, Underwriter’s Risks in Firm Underwriting, Green Shoe Option",
+          "hours": 3,
+          "topics": [
+            "Underwriting Compensation",
+            "Underwriter’s Risks in Firm",
+            "Underwriting",
+            "Green Shoe Option"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Global Capital Markets 11 International Listing Centres, The International Bond Market 12 Domestic Bonds, Foreign Bonds, Euro Bonds, Masala Bonds 13 Exchange Traded Product TLC & OTC Product TLC Simulation 14 Bond Structures, Medium Term Notes Depository Receipts, Depository Receipt Mechanism 15 Issues through Depository Receipts, Types of Depository Receipts, Depository Receipts vis-a-vis Direct Investment Status of Depository Receipts in India 16 Fungibility of Depository Receipts Limited Two-way Fungibility of Depository Receipts, Re-issue of ADRs/GDRs Sponsored ADRs/GDRs Issues – Convertible Bonds- 17 Issue of FCCBs, Indian Scenario in GDRs/ADRs/Convertible Bonds",
+      "title": "II Global Capital Markets",
       "hours": 11,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "International Listing Centres, The International Bond Market 1",
+          "hours": null,
+          "topics": [
+            "International Listing Centres",
+            "The International Bond Market 1"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Domestic Bonds, Foreign Bonds, Euro Bonds, Masala Bonds 1",
+          "hours": null,
+          "topics": [
+            "Domestic Bonds",
+            "Foreign Bonds",
+            "Euro Bonds",
+            "Masala Bonds 1"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Exchange Traded Product TLC & OTC Product TLC Simulation 1",
+          "hours": null,
+          "topics": [
+            "Exchange Traded Product TLC & OTC Product TLC Simulation 1"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Bond Structures, Medium Term Notes Depository Receipts, Depository Receipt Mechanism",
+          "hours": 2,
+          "topics": [
+            "Bond Structures",
+            "Medium Term Notes Depository Receipts",
+            "Depository",
+            "Receipt Mechanism"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Issues through Depository Receipts, Types of Depository Receipts, Depository Receipts vis-a-vis Direct Investment Status of Depository Receipts in India",
+          "hours": 2,
+          "topics": [
+            "Issues through Depository Receipts",
+            "Types of Depository Receipts",
+            "Depository Receipts vis",
+            "vis Direct Investment Status of Depository",
+            "Receipts in India"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Fungibility of Depository Receipts Limited Two-way Fungibility of Depository Receipts, Re-issue of ADRs/GDRs Sponsored ADRs/GDRs Issues – Convertible Bonds-",
+          "hours": 2,
+          "topics": [
+            "Fungibility of Depository Receipts Limited Two",
+            "way Fungibility of",
+            "Depository Receipts",
+            "issue of ADRs/GDRs Sponsored ADRs/GDRs",
+            "Issues",
+            "Convertible Bonds"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Issue of FCCBs, Indian Scenario in GDRs/ADRs/Convertible Bonds 2",
+          "hours": null,
+          "topics": [
+            "Issue of FCCBs",
+            "Indian Scenario in GDRs/ADRs/Convertible Bonds 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Buybacks and Delisting 18 Introduction to Share Repurchase or Share Buyback, Conceptual Justification for Share Repurchase 19 Implications of Share Repurchase, Equity Repurchases in India, Regulatory Framework for Equity Re-purchase 20 Investment Banking Perspectives in Share Buybacks 21 Evolution of De-listing in India, De-listings in India, Voluntary De- listing Regulatory Requirements for Voluntary De-listing 22 Main Provisions- Process for Voluntary De-listing- Pricing a Voluntary De-listing- Minority Squeeze Out, Compulsory De-listing",
+      "title": "V Buybacks and Delisting",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "Introduction to Share Repurchase or Share Buyback, Conceptual Justification for Share Repurchase",
+          "hours": 2,
+          "topics": [
+            "Introduction to Share Repurchase or Share Buyback",
+            "Conceptual",
+            "Justification for Share Repurchase"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Implications of Share Repurchase, Equity Repurchases in India, Regulatory Framework for Equity Re-purchase",
+          "hours": 2,
+          "topics": [
+            "Implications of Share Repurchase",
+            "Equity Repurchases in India",
+            "Regulatory Framework for Equity Re",
+            "purchase"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Investment Banking Perspectives in Share Buybacks 2",
+          "hours": null,
+          "topics": [
+            "Investment Banking Perspectives in Share Buybacks 2"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Evolution of De-listing in India, De-listings in India, Voluntary De- listing Regulatory Requirements for Voluntary De-listing",
+          "hours": 3,
+          "topics": [
+            "Evolution of De",
+            "listing in India",
+            "listings in India",
+            "Voluntary De",
+            "listing Regulatory Requirements for Voluntary De",
+            "listing"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Main Provisions- Process for Voluntary De-listing- Pricing a Voluntary De-listing- Minority Squeeze Out, Compulsory De-listing",
+          "hours": 3,
+          "topics": [
+            "Main Provisions",
+            "Process for Voluntary De",
+            "listing",
+            "Pricing a Voluntary",
+            "Minority Squeeze Out",
+            "Compulsory De"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "Open-Ended Module",
+      "title": "Open-Ended Module 12",
       "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "This module aims to promote critical examination and analysis of emerging developments in investment banking for fund raising services. Through the analysis of real-world cases and recent trends, students will get a more profound understanding of the constantly evolving nature of investment banking industry. Suggested topics:  Identify and discuss latest successful IPOs and FPOs in the Stock market  Identify and discuss role of underwriting companies in fund raising process  Identify and discuss latest Case studies in international listing of Indian companies/ADRs/GDRs  Identify and discuss latest Case studies in Buybacks  Identify and discuss latest Case studies in De-listings  Any other relevant cases seem fit to be discussed in the subject domain"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "This module aims to promote critical examination and analysis of emerging developments in investment banking for fund raising services. Through the analysis of real-world cases and recent trends, students will get a more profound understanding of the constantly evolving nature of investment banking industry. Suggested topics:  Identify and discuss latest successful IPOs and FPOs in the Stock market  Identify and discuss role of underwriting companies in fund raising process",
+          "hours": null,
+          "topics": [
+            "This module aims to promote critical examination and analysis of",
+            "emerging developments in investment banking for fund",
+            "raising services. Through the analysis of real",
+            "world cases and recent",
+            "trends",
+            "students will get a more profound understanding of the",
+            "constantly evolving nature of investment banking industry.",
+            "Suggested topics:",
+            " Identify and discuss latest successful IPOs and FPOs in the",
+            "Stock market",
+            " Identify and discuss role of underwriting companies in fund",
+            "raising process"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "Open-Ended Module",
-      "hours": 12,
-      "content": "This module aims to promote critical examination and analysis of emerging developments in investment banking for fund raising services. Through the analysis of real-world cases and recent trends, students will get a more profound understanding of the constantly evolving nature of investment banking industry. Suggested topics:  Identify and discuss latest successful IPOs and FPOs in the Stock market  Identify and discuss role of underwriting companies in fund raising process  Identify and discuss latest Case studies in international listing of Indian companies/ADRs/GDRs  Identify and discuss latest Case studies in Buybacks  Identify and discuss latest Case studies in De-listings  Any other relevant cases seem fit to be discussed in the subject domain"
-    },
-    "practicumMentions": [],
-    "activities": [
-      "Module V (Open-Ended): This module aims to promote critical examination and analysis of emerging developments in investment banking for fund raising services. Through the analysis of real-world cases and recent trends, students will get a more profound understanding of the constantly evolving nature of investment banking industry. Suggested topics:  Identify and discuss latest successful IPOs and FPOs in the Stock market  Identify and discuss role of underwriting companies in fund raising process  Identify and discuss latest Case studies in international listing of Indian companies/ADRs/GDRs  Identify and discuss latest Case studies in Buybacks  Identify and discuss latest Case studies in De-listings  Any other relevant cases seem fit to be discussed in the subject domain"
-    ],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Issue Management 1 Introduction, Eligibility for Issue Management, Types of Issues Requiring Issue Manager, Going Public, Conceptual Framework, Considerations for an IPO 2 Strategic Considerations for FPO - Strategic Considerations for a Rights Issue, Regulatory Framework for Public Offers 3 Overview of Important Stages in an IPO, Process Overview of Public Offers in India, Post-issue Process, IPO Listing Day Volatility Regulation 4 Role of Investment Banker as Issue Manager, Appointment, Agreement and Allocation of Responsibilities, Issue Structuring and Pricing 5 Due Diligence, Preparation and Filing of Offer Document, Underwriting and Pre-issue Compliance, Issue Marketing, Functions during the Issue - Post-issue Compliance 6 Pricing of IPOs - Key Regulatory Perspectives in Issue Management - Pre-issue and post-issue regulatory framework.",
-        "marks": 20
-      },
-      {
-        "moduleNo": "II",
-        "title": "Introduction to Underwriting 7 Concept and Definition,Sub-underwriting, Underwriting Commission- Underwriting Agreement, Regulatory Framework, Devolvement, Devolvement Notice - - Underwriting Documentation- 8 Business Model – Underwriting in Fixed Price Offers- Underwriting in Book-built Offers 9 Assessment of an Issue for Underwriting, Safety Net- Underwriting, US Model Definition, Types of Underwriting 10 Underwriting Compensation, Underwriter’s Risks in Firm Underwriting, Green Shoe Option",
-        "marks": 15
-      },
-      {
-        "moduleNo": "III",
-        "title": "Global Capital Markets 11 International Listing Centres, The International Bond Market 12 Domestic Bonds, Foreign Bonds, Euro Bonds, Masala Bonds 13 Exchange Traded Product TLC & OTC Product TLC Simulation 14 Bond Structures, Medium Term Notes Depository Receipts, Depository Receipt Mechanism 15 Issues through Depository Receipts, Types of Depository Receipts, Depository Receipts vis-a-vis Direct Investment Status of Depository Receipts in India 16 Fungibility of Depository Receipts Limited Two-way Fungibility of Depository Receipts, Re-issue of ADRs/GDRs Sponsored ADRs/GDRs Issues – Convertible Bonds- 17 Issue of FCCBs, Indian Scenario in GDRs/ADRs/Convertible Bonds",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Buybacks and Delisting 18 Introduction to Share Repurchase or Share Buyback, Conceptual Justification for Share Repurchase 19 Implications of Share Repurchase, Equity Repurchases in India, Regulatory Framework for Equity Re-purchase 20 Investment Banking Perspectives in Share Buybacks 21 Evolution of De-listing in India, De-listings in India, Voluntary De- listing Regulatory Requirements for Voluntary De-listing 22 Main Provisions- Process for Voluntary De-listing- Pricing a Voluntary De-listing- Minority Squeeze Out, Compulsory De-listing",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Written examination Assignment",
-      "Written examination Assignment Project",
-      "Written examination Assignment Project Case analysis"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      " Joshua Rosenbaum & Joshua Pearl, Investment Banking, Valuation, Leveraged Buyouts and Mergers and Acquisitions, John Wiley & Sons, Inc., Hoboken, New Jersey, 2013.",
-      " Prathap Giri S, Investment Banking-Concept, Analysis and Cases, Tata McGraw Hill.",
-      " Punithavathy Pandiyan, Financial Services and Markets, Vikas Publishing HouseLtd.",
-      " Giuliano Iannotta, Investment Banking: A Guide to Underwriting and Advisory Services, Springer-Verlag Berlin Heidelberg, 2010",
-      " Michel Fleuriet, Investment Banking Explained: An Insider's Guide to the Industry, McGraw Hill Publishing, 2008",
-      " Matthew Krantz; Robert R. Johnson, Investment Banking for Dummies, Wiley, 2020",
-      " Alex K Mathews & K Sasidharan, Financial Services and Systems, McGraw Hill Education",
-      " I.M. Pandey, Financial Management, Vikas Publishing HouseLtd.",
-      " James C Van Horne & John Martin Wachowicz, Fundamentals ofFinancial Management, Financial Times prenticeHall.",
-      " S.K. Yadav, Investment Banking and Financial Services, Laxmi Publications, 2022."
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 191,
-    "pdfPageEnd": 195,
-    "printedPageStart": 189,
-    "printedPageEnd": 193
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    " Joshua Rosenbaum & Joshua Pearl, Investment Banking, Valuation, Leveraged Buyouts and Mergers and Acquisitions, John Wiley & Sons, Inc., Hoboken, New Jersey, 2013.  Prathap Giri S, Investment Banking-Concept, Analysis and Cases, Tata McGraw Hill.  Punithavathy Pandiyan, Financial Services and Markets, Vikas Publishing HouseLtd.  Giuliano Iannotta, Investment Banking: A Guide to Underwriting and Advisory Services, Springer-Verlag Berlin Heidelberg, 2010  Michel Fleuriet, Investment Banking Explained: An Insider's Guide to the Industry, McGraw Hill Publishing, 2008  Matthew Krantz; Robert R. Johnson, Investment Banking for Dummies, Wiley, 2020  Alex K Mathews & K Sasidharan, Financial Services and Systems, McGraw Hill Education  I.M. Pandey, Financial Management, Vikas Publishing HouseLtd.  James C Van Horne & John Martin Wachowicz, Fundamentals ofFinancial Management, Financial Times prenticeHall.  S.K. Yadav, Investment Banking and Financial Services, Laxmi Publications, 2022."
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ315 (8)\nCourse Title FUNDRAISING SERVICES IN INVESTMENT BANKING\nType of Course Major (Elective)\nSemester VI\nAcademic Level 300-399\nCourse Details Credit Lecture per Tutorial | Practical | Total Hours\nweek\nper week | per week\n4 4 - - 60\nPre-requisites\nCourse | The aim of this course is to provide students with a foundational\nSummary | understanding of the core fund-raising services that investment banks\nprovide. Its purpose is to provide a basic understanding of the different\nmethods deployed for securing funds. Through this course, students will\nexplore an extensive range of avenues for raising funds, including both\ntraditional and innovative\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Develop a comprehensive understandingU C Written examination\n1 | of the various fund-raising services | Assignment\noffered by investment banks, including\nequity offerings, debt issuances, and\nstructured financing.\nCO | Develop a comprehensive understandingU C Written examination\n2 | of the process and principles involved in | Assignment\nissue management. | Project\nCO | Acquire knowledge of | An P Written examination\n3 | various underwriting | Assignment\nmethods and strategies | Project\nCase analysis\nused by investment banks\nto manage risk and ensure\nthe successful issuance of\nsecurities.\nCO | Develop a comprehensive understandingAn P Written examination\n4 | of global capital markets, including their | Assignment\nstructure, participants, and key | Project\ninstruments traded.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModule Unit Content Hrs Marks\nI Issue Management 15 20\n1 Introduction, Eligibility for Issue Management, Types of Issues | 2\nRequiring Issue Manager, Going Public, Conceptual Framework,\nConsiderations for an IPO\n2 Strategic Considerations for FPO - Strategic Considerations for a Rights 3\nIssue, Regulatory Framework for Public Offers\n3 Overview of Important Stages in an IPO, Process Overview of Public | 3\nOffers in India, Post-issue Process, IPO Listing Day Volatility\nRegulation\n4 Role of Investment Banker as Issue Manager, Appointment, Agreement | 2\nand Allocation of Responsibilities, Issue Structuring and Pricing\n5 Due Diligence, Preparation and Filing of Offer Document, | 3\nUnderwriting and Pre-issue Compliance, Issue Marketing, Functions\nduring the Issue - Post-issue Compliance\n6 Pricing of IPOs - Key Regulatory Perspectives in Issue Management - | 2\nPre-issue and post-issue regulatory framework.\nII Introduction to Underwriting 10 15\n7 Concept and Definition,Sub-underwriting, Underwriting Commission- | 3\nUnderwriting Agreement, Regulatory Framework, Devolvement,\nDevolvement Notice - - Underwriting Documentation-\n8 Business Model – Underwriting in Fixed Price Offers- Underwriting in | 2\nBook-built Offers\n9 Assessment of an Issue for Underwriting, Safety Net- Underwriting, US 2\nModel Definition, Types of Underwriting\n10 Underwriting Compensation, Underwriter’s Risks in Firm | 3\nUnderwriting, Green Shoe Option\nIII Global Capital Markets 11 20\n11 International Listing Centres, The International Bond Market 1\n12 Domestic Bonds, Foreign Bonds, Euro Bonds, Masala Bonds 1\n13 Exchange Traded Product TLC & OTC Product TLC Simulation 1\n14 Bond Structures, Medium Term Notes Depository Receipts, Depository | 2\nReceipt Mechanism\n15 Issues through Depository Receipts, Types of Depository Receipts, | 2\nDepository Receipts vis-a-vis Direct Investment Status of Depository\nReceipts in India\n16 Fungibility of Depository Receipts Limited Two-way Fungibility of | 2\nDepository Receipts, Re-issue of ADRs/GDRs Sponsored ADRs/GDRs\nIssues – Convertible Bonds-\n17 Issue of FCCBs, Indian Scenario in GDRs/ADRs/Convertible Bonds 2\nIV Buybacks and Delisting 12 15\n18 Introduction to Share Repurchase or Share Buyback, Conceptual | 2\nJustification for Share Repurchase\n19 Implications of Share Repurchase, Equity Repurchases in India, | 2\nRegulatory Framework for Equity Re-purchase\n20 Investment Banking Perspectives in Share Buybacks 2\n21 Evolution of De-listing in India, De-listings in India, Voluntary De- | 3\nlisting Regulatory Requirements for Voluntary De-listing\n22 Main Provisions- Process for Voluntary De-listing- Pricing a Voluntary | 3\nDe-listing- Minority Squeeze Out, Compulsory De-listing\nV Open-Ended Module 12\nThis module aims to promote critical examination and analysis of\nemerging developments in investment banking for fund\nraising services. Through the analysis of real-world cases and recent\ntrends, students will get a more profound understanding of the\nconstantly evolving nature of investment banking industry.\nSuggested topics:\n Identify and discuss latest successful IPOs and FPOs in the\nStock market\n Identify and discuss role of underwriting companies in fund\nraising process\n Identify and discuss latest Case studies in international listing of\nIndian companies/ADRs/GDRs\n Identify and discuss latest Case studies in Buybacks\n Identify and discuss latest Case studies in De-listings\n Any other relevant cases seem fit to be discussed in the\nsubject domain\nReferences\n Joshua Rosenbaum & Joshua Pearl, Investment Banking, Valuation, Leveraged\nBuyouts and Mergers and Acquisitions, John Wiley & Sons, Inc., Hoboken, New\nJersey, 2013.\n Prathap Giri S, Investment Banking-Concept, Analysis and Cases, Tata McGraw\nHill.\n Punithavathy Pandiyan, Financial Services and Markets, Vikas Publishing HouseLtd.\n Giuliano Iannotta, Investment Banking: A Guide to Underwriting and Advisory\nServices, Springer-Verlag Berlin Heidelberg, 2010\n Michel Fleuriet, Investment Banking Explained: An Insider's Guide to the Industry,\nMcGraw Hill Publishing, 2008\n Matthew Krantz; Robert R. Johnson, Investment Banking for Dummies, Wiley, 2020\n Alex K Mathews & K Sasidharan, Financial Services and Systems, McGraw Hill\nEd",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 191,
+  "pdfPageEnd": 195,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

@@ -1,0 +1,210 @@
+{
+  "id": "uoc-2026-27__COM8MN309",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8MN309",
+  "normalizedCourseCode": "COM8MN309",
+  "printedCourseCode": "COM8MN309",
+  "officialCourseTitle": "MARKETING ANALYTICS",
+  "catalogTitle": "Marketing Analytics",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "E1: BUSINESS ANALYTICS",
+  "semester": 8,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": "This course on Marketing Analytics provides a comprehensive overview of the analytical processes and methods used in the field of marketing.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gain a deep understanding of the analytical processes   U C   Questions/Quizzes/ involved in marketing   AssignmentAssignment",
+      "cognitiveLevel": "Examinations/Review",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Learn how to use analytical models to forecast sales of An P Project new products, predict   ExaminationExamination customer behavior",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Develop practical skills in collecting, cleaning, and Project analyzing marketing data   Ap P Exam using analytical tools and software",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "INTRODUCTION TO MARKETING ANALYTICS",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Marketing database analytical process, Data Collection, Coding, Screening and Purification, Digital Marketing Measurement Metrics.",
+          "hours": null,
+          "topics": [
+            "Marketing database analytical process",
+            "Data",
+            "Collection",
+            "Coding",
+            "Screening and Purification",
+            "Digital Marketing",
+            "Measurement Metrics."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Market/Product Analysis Methods; Market Entry and Exit Decisions; Product Portfolio Models.",
+          "hours": null,
+          "topics": [
+            "Market/Product Analysis Methods",
+            "Market Entry and Exit Decisions",
+            "Product Portfolio Models."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I NEW PRODUCT DECISION MODELS, MARKETING DECISIONS",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "3.1Product Design Ratings Based Conjoint models, forecasting the salesof New Products. Measurement of association ,Covariance and Correlation , Regression Analysis : Simple and Multiple Regression, Logistic regression, 4.Cluster analysis ,Conjoint Design, Multidimensional Scaling , Multiple Discriminant Analysis",
+          "hours": null,
+          "topics": [
+            "3.1Product Design Ratings Based Conjoint models",
+            "forecasting the",
+            "salesof New Products. Measurement of association",
+            "Covariance and",
+            "Correlation",
+            "Regression Analysis : Simple and Multiple Regression",
+            "Logistic regression",
+            "4.Cluster analysis",
+            "Conjoint Design",
+            "Multidimensional Scaling",
+            "Multiple Discriminant Analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II DATA VISUALIZATION, CUSTOMER PROFILING",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Data mining, Behavioral predictions & predictive analytics,",
+          "hours": null,
+          "topics": [
+            "Data mining",
+            "Behavioral predictions & predictive analytics"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Factor analysis and perceptual mapping , Customer Lifetime Value",
+          "hours": null,
+          "topics": [
+            "Factor analysis and perceptual mapping",
+            "Customer Lifetime Value"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Loyalty data and customer Value model and techniques.",
+          "hours": null,
+          "topics": [
+            "Loyalty data and customer Value model and techniques."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V ANALYTICS IN MARKETING",
+      "hours": 13,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "8",
+          "content": "Text analytics, Search Engine Optimization Campaigns, Google Analytics, Display 9.Advertising Analytics. Customer Retention, Cross-Selling, Up- Selling and optimization.",
+          "hours": null,
+          "topics": [
+            "Text analytics",
+            "Search Engine Optimization Campaigns",
+            "Google",
+            "Analytics",
+            "Display",
+            "9.Advertising Analytics. Customer Retention",
+            "Cross",
+            "Selling",
+            "Selling and optimization."
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Social Media Measurement, Social Media Analytics, Retargeting, Content Marketing. Trust, Privacy, and Ethics in Marketing Analytics",
+          "hours": null,
+          "topics": [
+            "Social Media Measurement",
+            "Social Media Analytics",
+            "Retargeting",
+            "Content Marketing. Trust",
+            "Privacy",
+            "and Ethics in Marketing Analytics"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Practical Exercises",
+          "hours": null,
+          "topics": [
+            "Practical Exercises"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Field, Andy (AF) (2012), Discovering Statistics Using R,1st ed., London et al.: Sage",
+    "Hair, Joseph F. Jr.; Black, William C.; Babin, Barry J. & Anderson, Rolph E. (HBBA) (2010), Multivariate Data Analysis. A Global Perspective, 7th ed., Upper Saddle River et al.:Pearson.",
+    "Stock, James H, Watson, Mark W (2007), Introduction to Econometrics, 2nd ed., Boston:Pearson.",
+    "Banasiewicz, Andrew D., Marketing Database Analytics: Transforming Data for Competitive Advantage. 2013, Routledge, New York, NY and London, UK",
+    "Dawn Iacobucci, Marketing Models: Multivariate Statistics and Marketing Analytics, GROUP 10: BUSINESS INFORMATION SYSTEM"
+  ],
+  "rawTextExcerpt": "Course Code COM8MN309COM8MN309\nCourse Title MARKETING ANALYTICS\nType of Course Minor\nSemester VIII\nAcademic | 300-399\nLevel\nCourse Details Credit | Lecture | Tutorial | Practical | Total HoursTotal Hours\nper week\nper week | per week\n4 | 4 - | 60\nPre-requisites\nCourse | This course on Marketing Analytics provides a comprehensive overview\nSummary | of the analytical processes and methods used in the field of marketing.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Gain a deep understanding of | Examinations/Review\nthe analytical processes | U C | Questions/Quizzes/\ninvolved in marketing | AssignmentAssignment\nCO2 Learn how to use analytical\nmodels to forecast sales of An P Project\nnew products, predict | ExaminationExamination\ncustomer behavior\nCO3 Develop practical skills in\ncollecting, cleaning, and\nProject\nanalyzing marketing data | Ap P\nExam\nusing analytical tools and\nsoftware\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI INTRODUCTION TO MARKETING ANALYTICS 10 15\n1 Marketing database analytical process, Data\nCollection, Coding, Screening and Purification, Digital Marketing\nMeasurement Metrics.\n2 Market/Product Analysis Methods; Market Entry and Exit Decisions;\nProduct Portfolio Models.\nII NEW PRODUCT DECISION MODELS, MARKETING DECISIONS 12 20\n3.1Product Design Ratings Based Conjoint models, forecasting the\nsalesof New Products. Measurement of association ,Covariance and\nCorrelation , Regression Analysis : Simple and Multiple Regression,\nLogistic regression,\n4.Cluster analysis ,Conjoint Design, Multidimensional Scaling ,\nMultiple Discriminant Analysis\nIII DATA VISUALIZATION, CUSTOMER PROFILING 13 20\n5. Data mining, Behavioral predictions & predictive analytics,\n6. Factor analysis and perceptual mapping , Customer Lifetime Value\nAssessment\n7. Loyalty data and customer Value model and techniques.\nIV ANALYTICS IN MARKETING 13 15\n8. Text analytics, Search Engine Optimization Campaigns, Google\nAnalytics, Display\n9.Advertising Analytics. Customer Retention, Cross-Selling, Up-\nSelling and optimization.\n10. Social Media Measurement, Social Media Analytics, Retargeting,\nContent Marketing. Trust, Privacy, and Ethics in Marketing Analytics\nV Open Ended Module 12\nPractical Exercises\nReference book:\n1. Field, Andy (AF) (2012), Discovering Statistics Using R,1st ed., London et al.: Sage\n2. Hair, Joseph F. Jr.; Black, William C.; Babin, Barry J. & Anderson, Rolph E. (HBBA)\n(2010), Multivariate Data Analysis. A Global Perspective, 7th ed., Upper Saddle River et\nal.:Pearson.\n3. Stock, James H, Watson, Mark W (2007), Introduction to Econometrics, 2nd ed.,\nBoston:Pearson.\n4. Banasiewicz, Andrew D., Marketing Database Analytics: Transforming Data for\nCompetitive Advantage. 2013, Routledge, New York, NY and London, UK\n5. Dawn Iacobucci, Marketing Models: Multivariate Statistics and Marketing Analytics,\nGROUP 10: BUSINESS INFORMATION SYSTEM",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 301,
+  "pdfPageEnd": 303,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

@@ -6,107 +6,292 @@
   "officialCourseCode": "COM8MN303",
   "normalizedCourseCode": "COM8MN303",
   "printedCourseCode": "COM8MN303",
-  "altMinorCode": null,
   "officialCourseTitle": "ADVANCED FINANCIAL MANAGEMENT",
-  "titleComparison": {
-    "syllabusHeaderTitle": "ADVANCED FINANCIAL MANAGEMENT",
-    "structureCatalogTitle": "Advanced Financial Management",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Advanced Financial Management",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group B: PROFESSIONAL ACCOUNTING / B1: FINANCIAL REPORTING",
+  "specializationOrGroup": "B1: FINANCIAL REPORTING",
   "semester": 8,
-  "printedSemester": "VIII",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": null,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details per week per week | 4 4 - 60",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": "Studying Advanced financial management requires a theoretical foundation in finance, accounting, economics, and business management",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Studying Advanced financial management requires a theoretical",
   "courseSummary": "This course covers advanced topics in finance with a focus on the strategic aspects of financial decision-making, financial risk management and international financial management",
-  "courseOutcomes": [
+  "courseOutcomes": [],
+  "modules": [
     {
-      "coCode": "CO1",
-      "statement": "Understand the role of financial management in achieving the strategic objectives of the organization..",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations Assignment"
+      "moduleNo": "I",
+      "title": "Investment Decision, Project planning and Control",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Capital Budgeting-Measuring Cash flow, Discounted Cash flow technique for Project evaluation NPV and IRR, Conflict and resolution, Modified IRR(MIRR), 3",
+          "hours": null,
+          "topics": [
+            "Capital Budgeting",
+            "Measuring Cash flow",
+            "Discounted Cash flow",
+            "technique for Project evaluation",
+            "NPV and IRR",
+            "Conflict and resolution",
+            "Modified IRR(MIRR)"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Comparing Projects with unequal lives, Concept of abandonment value",
+          "hours": null,
+          "topics": [
+            "Comparing Projects with unequal lives",
+            "Concept of abandonment",
+            "value"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Inflation adjusted cash flow forecasting in Capital Budgeting 2",
+          "hours": null,
+          "topics": [
+            "Inflation adjusted cash flow forecasting in Capital Budgeting 2"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Capital rationing for divisible and non-divisible Projects (with 2 application of Integer Programming)",
+          "hours": null,
+          "topics": [
+            "Capital rationing for divisible and non",
+            "divisible Projects (with 2",
+            "application of Integer Programming)"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Social Cost-benefit analysis 2",
+          "hours": null,
+          "topics": [
+            "Social Cost",
+            "benefit analysis 2"
+          ]
+        }
+      ]
     },
     {
-      "coCode": "CO2",
-      "statement": "Develop strong analytical skills to assess financial risk, evaluate investment opportunities, and make informed decisions.",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations Project Assignment"
+      "moduleNo": "II",
+      "title": "Evaluation of risky proposal for Investment decisions",
+      "hours": 6,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Risk analysis in capital Budgeting, Certainty Equivalent approach, 3 Risk adjusted discount rate, Expected NPV, Standard Deviation of NPV and use of normal distribution, Decision tree analysis, Options in Capital Budgeting",
+          "hours": null,
+          "topics": [
+            "Risk analysis in capital Budgeting",
+            "Certainty Equivalent approach",
+            "Risk adjusted discount rate",
+            "Expected NPV",
+            "Standard Deviation of",
+            "NPV and use of normal distribution",
+            "Decision tree analysis",
+            "Options in",
+            "Capital Budgeting"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Sensitivity Analysis- Scenario Analysis, Montecarlo Simulation 3",
+          "hours": null,
+          "topics": [
+            "Sensitivity Analysis",
+            "Scenario Analysis",
+            "Montecarlo Simulation 3"
+          ]
+        }
+      ]
     },
     {
-      "coCode": "CO3",
-      "statement": "Expose students to the latest trends in International Financial Management Analyse International",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Examinations Case study"
+      "moduleNo": "III",
+      "title": "Financial Derivatives- Instruments for Financial Risk Management",
+      "hours": 14,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction to Financial Risk, Financial derivatives- Forward, Future-",
+          "hours": null,
+          "topics": [
+            "Introduction to Financial Risk",
+            "Financial derivatives",
+            "Forward",
+            "Future"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Meaning and difference, pricing, stock futures, Index based futures, hedging through futures Options- Meaning, features and types of options, Option Vs Forward",
+          "hours": 3,
+          "topics": [
+            "Meaning and difference",
+            "pricing",
+            "stock futures",
+            "Index based futures",
+            "hedging through futures",
+            "Options",
+            "Meaning",
+            "features and types of options",
+            "Option Vs Forward"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "and Futures, Profitability of Option, Profit Profile of Buyer and Seller, Value of Option, Determination of Option Premium Option Strategies- Put, Call, Parity in relationship, Valuation of 9 3 Options using binomial tree approach and Black-Scholes Model Swap-Meaning, features, types, benefits of Swaps ,Interest rates 10 2 swaps, Credit default swap",
+          "hours": 3,
+          "topics": [
+            "and Futures",
+            "Profitability of Option",
+            "Profit Profile of Buyer and Seller",
+            "Value of Option",
+            "Determination of Option Premium",
+            "Option Strategies",
+            "Put",
+            "Call",
+            "Parity in relationship",
+            "Valuation of",
+            "9 3",
+            "Options using binomial tree approach and Black",
+            "Scholes Model",
+            "Swap"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Interest rate derivatives- forward rate agreement, Interest rates 3 futures and Options, CAPS, flows and collars",
+          "hours": null,
+          "topics": [
+            "Interest rate derivatives",
+            "forward rate agreement",
+            "Interest rates 3",
+            "futures and Options",
+            "CAPS",
+            "flows and collars"
+          ]
+        }
+      ]
     },
     {
-      "coCode": "CO4",
-      "statement": "environment and exchange rate risk management techniques to support strategic decision-making.",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Case study, Assignment, Examinations"
+      "moduleNo": "IV",
+      "title": "nternational Financial Management",
+      "hours": 16,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "International financial institutions and markets, sources of foreign 12 3 currency Foreign exchange market- introduction, structure of foreign exchange 13 3 market Foreign exchange rate- meaning, determinants, equilibrium exchange",
+          "hours": null,
+          "topics": [
+            "International financial institutions and markets",
+            "sources of foreign",
+            "12 3",
+            "currency",
+            "Foreign exchange market",
+            "introduction",
+            "structure of foreign exchange",
+            "13 3",
+            "market",
+            "Foreign exchange rate",
+            "meaning",
+            "determinants",
+            "equilibrium exchange"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "rate, exchange rate quotations, meaning, direct Vs indirect quote, American Vs European quote, Bid- Ask rate in spread, Cross rates",
+          "hours": 3,
+          "topics": [
+            "rate",
+            "exchange rate quotations",
+            "meaning",
+            "direct Vs indirect quote",
+            "American Vs European quote",
+            "Bid",
+            "Ask rate in spread",
+            "Cross rates"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Segments of Foreign exchange market- Spot market, forward market 3 Foreign Currency derivatives- Currency forwards, futures, Options, 16 3 Swaps, Parity in relationships",
+          "hours": null,
+          "topics": [
+            "Segments of Foreign exchange market",
+            "Spot market",
+            "forward market 3",
+            "Foreign Currency derivatives",
+            "Currency forwards",
+            "futures",
+            "Options",
+            "16 3",
+            "Swaps",
+            "Parity in relationships"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Foreign exchange risk management- transaction exposure, translation 3 exposure, Operating exposure",
+          "hours": null,
+          "topics": [
+            "Foreign exchange risk management",
+            "transaction exposure",
+            "translation 3",
+            "exposure",
+            "Operating exposure"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open-ended module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "V Suggested topics: Contemporary issues in International financial management Technological innovations and their impact in financial management Financial Modelling Financial Engineering",
+          "hours": null,
+          "topics": [
+            "V Suggested topics:",
+            "Contemporary issues in International financial management",
+            "Technological innovations and their impact in financial management",
+            "Financial Modelling",
+            "Financial Engineering"
+          ]
+        }
+      ]
     }
   ],
-  "modules": [],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [],
-    "coEvaluationTools": [
-      "Examinations Assignment",
-      "Examinations Project Assignment",
-      "Project Examinations Case study",
-      "Case study, Assignment, Examinations"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 235,
-    "pdfPageEnd": 238,
-    "printedPageStart": 233,
-    "printedPageEnd": 236
-  },
-  "extractionQuality": {
-    "status": "incomplete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "modules",
-      "references"
-    ],
-    "flags": [],
-    "needsManualReview": true
-  }
+  "references": [
+    "Strategic Financial Management: Theory and Practice\" by Prasanna Chandra ,Mc Graw Hill Education",
+    "Strategic Financial Management: Application of Corporate Finance\" by Rajesh Makkar, Pearson Education Ind",
+    "Strategic Financial Management: Exercises\" by Robert Alan Hill GROUP 4: COST AND MANAGEMENT ACCOUNTING"
+  ],
+  "rawTextExcerpt": "Course Code COM8MN303\nCourse Title ADVANCED FINANCIAL MANAGEMENT\nType of Course Minor\nSemester VIII\nAcademic Level 300-399\nTutorial | Practical\nLecture | Total\nCredit\nper week | Hours\nCourse Details | per week | per week\n4 4 - 60\nPre-requisites Studying Advanced financial management requires a theoretical\nfoundation in finance, accounting, economics, and business management\nCourse | This course covers advanced topics in finance with a focus on the\nSummary | strategic aspects of financial decision-making, financial risk\nmanagement and international financial management\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nUnderstand the role of\nExaminations\nfinancial management in\nCO\nachieving the strategic | U C | Assignment\nobjectives of the\norganization..\nDevelop strong analytical\nExaminations\nskills to assess financial\nCO\nrisk, evaluate investment | An P | Project\nopportunities, and make\nAssignment\ninformed decisions.\nExpose students to the | Project\nCO | latest trends in\nAn P | Examinations\n3 | International Financial\nManagement | Case study\nAnalyse International\nenvironment and\nCO | exchange rate risk | Case study, Assignment,\nAp P\n4 | management techniques | Examinations\nto support strategic\ndecision-making.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nModule Uni | Content Hr | Marks\nt | s\nI Investment Decision, Project planning and Control 12 20\n1 Capital Budgeting-Measuring Cash flow, Discounted Cash flow\ntechnique for Project evaluation\nNPV and IRR, Conflict and resolution, Modified IRR(MIRR), | 3\n2 | Comparing Projects with unequal lives, Concept of abandonment\nvalue\n3 Inflation adjusted cash flow forecasting in Capital Budgeting 2\n4 Capital rationing for divisible and non-divisible Projects (with 2\napplication of Integer Programming)\n5 Social Cost-benefit analysis 2\nEvaluation of risky proposal for Investment decisions 6 15\nRisk analysis in capital Budgeting, Certainty Equivalent approach, | 3\nRisk adjusted discount rate, Expected NPV, Standard Deviation of\nII | 5\nNPV and use of normal distribution, Decision tree analysis, Options in\nCapital Budgeting\n6 Sensitivity Analysis- Scenario Analysis, Montecarlo Simulation 3\nFinancial Derivatives- Instruments for Financial Risk Management 14 20\nIntroduction to Financial Risk, Financial derivatives- Forward, Future-\n7 | Meaning and difference, pricing, stock futures, Index based futures, | 3\nhedging through futures\nOptions- Meaning, features and types of options, Option Vs Forward\n8 | and Futures, Profitability of Option, Profit Profile of Buyer and Seller, | 3\nIII | Value of Option, Determination of Option Premium\nOption Strategies- Put, Call, Parity in relationship, Valuation of\n9 | 3\nOptions using binomial tree approach and Black-Scholes Model\nSwap-Meaning, features, types, benefits of Swaps ,Interest rates\n10 | 2\nswaps, Credit default swap\n11 Interest rate derivatives- forward rate agreement, Interest rates 3\nfutures and Options, CAPS, flows and collars\nInternational Financial Management 16 15\nInternational financial institutions and markets, sources of foreign\n12 | 3\ncurrency\nForeign exchange market- introduction, structure of foreign exchange\n13 | 3\nmarket\nForeign exchange rate- meaning, determinants, equilibrium exchange\nIV\n14 | rate, exchange rate quotations, meaning, direct Vs indirect quote, | 3\nAmerican Vs European quote, Bid- Ask rate in spread, Cross rates\n15 Segments of Foreign exchange market- Spot market, forward market 3\nForeign Currency derivatives- Currency forwards, futures, Options,\n16 | 3\nSwaps, Parity in relationships\n17 Foreign exchange risk management- transaction exposure, translation 3\nexposure, Operating exposure\nOpen-ended module 12\nV Suggested topics:\nContemporary issues in International financial management\nTechnological innovations and their impact in financial management\nFinancial Modelling\nFinancial Engineering\nReferences:\n1. Strategic Financial Management: Theory and Practice\" by Prasanna Chandra ,Mc Graw\nHill Education\n2. Strategic Financial Management: Application of Corporate Finance\" by Rajesh Makkar,\nPearson Education Ind\n3. Strategic Financial Management: Exercises\" by Robert Alan Hill\nGROUP 4: COST AND MANAGEMENT ACCOUNTING",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 235,
+  "pdfPageEnd": 238,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
 }

@@ -4,202 +4,251 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM6EJ313(7)",
-  "normalizedCourseCode": "COM6EJ313(7)",
-  "printedCourseCode": "COM6EJ313 (7)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM6EJ313",
+  "printedCourseCode": "COM6EJ313(7)",
   "officialCourseTitle": "CORPORATE TAXATION AND TAX PLANNING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "CORPORATE TAXATION AND TAX PLANNING",
-    "structureCatalogTitle": "Corporate Taxation and Tax Planning",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Corporate Taxation and Tax Planning",
   "courseCategory": "MAJOR_ELECTIVE",
-  "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major",
-  "specializationOrGroup": "TAXATION",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": "undefined: TAXATION",
   "semester": 6,
-  "printedSemester": "VI",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
-    "moduleHoursSum": 48,
-    "openEndedHours": 12
-  },
-  "prerequisites": "Studying corporate taxation and tax planning involves an understanding of tax laws, financial principles, and business structures.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Studying corporate taxation and tax planning involves an understanding",
   "courseSummary": "This course gives an overview of corporate taxation and tax treatment of different business entities.",
-  "courseOutcomes": [
-    {
-      "coCode": "CO1",
-      "statement": "Develop a comprehensive understanding of corporate taxation principles, regulations, and compliance requirements. Apply analytical and critical",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations Assignment"
-    },
-    {
-      "coCode": "CO2",
-      "statement": "thinking skills to analyze corporate tax structures and evaluate their implications on financial performance.",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations Assignment"
-    },
-    {
-      "coCode": "CO3",
-      "statement": "Calculate corporate tax liabilities accurately, considering applicable deductions, credits, exemptions, and tax rates.",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations Assignment Project"
-    },
-    {
-      "coCode": "CO4",
-      "statement": "Evaluate the impact of tax planning strategies on corporate financial decision-making and overall tax efficiency",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Case study"
-    }
-  ],
+  "courseOutcomes": [],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Assessment of Companies 1 Introduction to corporate taxation-Definition of Company- types of companies 2 Residential status of companies and Incidence of tax 3 Carry forward and set off of losses in the case of companies 4 Deduction available to Corporate Assesse",
+      "title": "Assessment of Companies",
       "hours": 8,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction to corporate taxation-Definition of Company- types of companies",
+          "hours": 1,
+          "topics": [
+            "Introduction to corporate taxation",
+            "Definition of Company",
+            "types of",
+            "companies"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Residential status of companies and Incidence of tax 2",
+          "hours": null,
+          "topics": [
+            "Residential status of companies and Incidence of tax 2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Carry forward and set off of losses in the case of companies 3",
+          "hours": null,
+          "topics": [
+            "Carry forward and set off of losses in the case of companies 3"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Deduction available to Corporate Assesse 2",
+          "hours": null,
+          "topics": [
+            "Deduction available to Corporate Assesse 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Computation of Taxable Income and Tax liability",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Introduction-Computation of GTI of company 2",
+          "hours": null,
+          "topics": [
+            "Introduction",
+            "Computation of GTI of company 2"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Special provisions applicable to assessment of Total Income of companies",
+          "hours": 2,
+          "topics": [
+            "Special provisions applicable to assessment of Total Income of",
+            "companies"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Computation of total Income of Companies 5",
+          "hours": null,
+          "topics": [
+            "Computation of total Income of Companies 5"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Determination of amount of Corporate Tax liability- Minimum Alternate Tax",
+          "hours": 3,
+          "topics": [
+            "Determination of amount of Corporate Tax liability",
+            "Minimum",
+            "Alternate Tax"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Tax on distributed profits of domestic companies – Tax on amount distributed to unit holders",
+          "hours": 3,
+          "topics": [
+            "Tax on distributed profits of domestic companies",
+            "Tax on amount",
+            "distributed to unit holders"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Computation of Taxable Income and Tax liability 5 Introduction-Computation of GTI of company 6 Special provisions applicable to assessment of Total Income of companies 7 Computation of total Income of Companies 8 Determination of amount of Corporate Tax liability- Minimum Alternate Tax 9 Tax on distributed profits of domestic companies – Tax on amount distributed to unit holders",
-      "hours": 15,
-      "marks": 20,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "IV",
-      "title": "Tax Planning 10 Introduction to Tax Planning-Tax Planning and Management 11 Tax evasion and Tax avoidance 12 Nature and scope of tax planning and management in the corporate sector 13 Justification of Corporate Tax Planning and Management",
+      "title": "Tax Planning",
       "hours": 10,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Introduction to Tax Planning-Tax Planning and Management 3",
+          "hours": null,
+          "topics": [
+            "Introduction to Tax Planning",
+            "Tax Planning and Management 3"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Tax evasion and Tax avoidance 2",
+          "hours": null,
+          "topics": [
+            "Tax evasion and Tax avoidance 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Nature and scope of tax planning and management in the corporate sector",
+          "hours": 2,
+          "topics": [
+            "Nature and scope of tax planning and management in the corporate",
+            "sector"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Justification of Corporate Tax Planning and Management 3",
+          "hours": null,
+          "topics": [
+            "Justification of Corporate Tax Planning and Management 3"
+          ]
+        }
+      ]
     },
     {
-      "moduleNo": "V",
-      "title": "Corporate Tax Planning 14 Tax Planning for Specific Management Decisions 15 Tax planning with capital structure decisions- 16 dividend policy – bonus shares 17 investments and Capital Gains 18 Owning or Leasing of an asset- make or buy, repair/replace. 19 Export or domestic sales, shut down or continue.",
+      "moduleNo": "IV",
+      "title": "Corporate Tax Planning",
       "hours": 15,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Tax Planning for Specific Management Decisions 2",
+          "hours": null,
+          "topics": [
+            "Tax Planning for Specific Management Decisions 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Tax planning with capital structure decisions- 3",
+          "hours": null,
+          "topics": [
+            "Tax planning with capital structure decisions"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "dividend policy – bonus shares 2",
+          "hours": null,
+          "topics": [
+            "dividend policy",
+            "bonus shares 2"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "investments and Capital Gains 3",
+          "hours": null,
+          "topics": [
+            "investments and Capital Gains 3"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Owning or Leasing of an asset- make or buy, repair/replace. 3",
+          "hours": null,
+          "topics": [
+            "Owning or Leasing of an asset",
+            "make or buy",
+            "repair/replace. 3"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Export or domestic sales, shut down or continue. 2",
+          "hours": null,
+          "topics": [
+            "Export or domestic sales",
+            "shut down or continue. 2"
+          ]
+        }
+      ]
     },
     {
-      "moduleNo": "VI",
-      "title": "Open Ended Module",
+      "moduleNo": "V",
+      "title": "Open Ended Module 12",
       "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "Emerging topics in corporate taxation"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Emerging topics in corporate taxation",
+          "hours": null,
+          "topics": [
+            "Emerging topics in corporate taxation"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "VI",
-      "title": "Open Ended Module",
-      "hours": 12,
-      "content": "Emerging topics in corporate taxation"
-    },
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Assessment of Companies 1 Introduction to corporate taxation-Definition of Company- types of companies 2 Residential status of companies and Incidence of tax 3 Carry forward and set off of losses in the case of companies 4 Deduction available to Corporate Assesse",
-        "marks": 15
-      },
-      {
-        "moduleNo": "III",
-        "title": "Computation of Taxable Income and Tax liability 5 Introduction-Computation of GTI of company 6 Special provisions applicable to assessment of Total Income of companies 7 Computation of total Income of Companies 8 Determination of amount of Corporate Tax liability- Minimum Alternate Tax 9 Tax on distributed profits of domestic companies – Tax on amount distributed to unit holders",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Tax Planning 10 Introduction to Tax Planning-Tax Planning and Management 11 Tax evasion and Tax avoidance 12 Nature and scope of tax planning and management in the corporate sector 13 Justification of Corporate Tax Planning and Management",
-        "marks": 20
-      },
-      {
-        "moduleNo": "V",
-        "title": "Corporate Tax Planning 14 Tax Planning for Specific Management Decisions 15 Tax planning with capital structure decisions- 16 dividend policy – bonus shares 17 investments and Capital Gains 18 Owning or Leasing of an asset- make or buy, repair/replace. 19 Export or domestic sales, shut down or continue.",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations Assignment",
-      "Examinations Assignment Project",
-      "Project Case study"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 177,
-    "pdfPageEnd": 179,
-    "printedPageStart": 175,
-    "printedPageEnd": 177
-  },
-  "extractionQuality": {
-    "status": "partial",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "references"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [],
+  "rawTextExcerpt": "Course Code COM6EJ313 (7)\nCourse Title CORPORATE TAXATION AND TAX PLANNING\nType of Course Major\nSemester VI\nAcademic Level 300-399\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites Studying corporate taxation and tax planning involves an understanding\nof tax laws, financial principles, and business structures.\nCourse | This course gives an overview of corporate taxation and tax treatment of\nSummary | different business entities.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nDevelop a comprehensive\nExaminations\nCO | understanding of corporate\nAssignment\n1 | taxation principles, regulations, | U C\nand compliance requirements.\nApply analytical and critical\nthinking skills to analyze | Examinations\nCO\ncorporate tax structures and | Ap P | Assignment\nevaluate their implications on\nfinancial performance.\nCalculate corporate tax liabilities\nExaminations\nCO | accurately, considering applicable\nAp P | Assignment\n3 | deductions, credits, exemptions,\nProject\nand tax rates.\nEvaluate the impact of tax\nCO | planning strategies on corporate | Project\nE P\n4 | financial decision-making and | Case study\noverall tax efficiency\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni Content Hr Marks\ne | t | s | 70\nI Assessment of Companies 8 15\n1 Introduction to corporate taxation-Definition of Company- types of | 1\ncompanies\n2 Residential status of companies and Incidence of tax 2\n3 Carry forward and set off of losses in the case of companies 3\n4 Deduction available to Corporate Assesse 2\nComputation of Taxable Income and Tax liability 15 20\n5 Introduction-Computation of GTI of company 2\n6 Special provisions applicable to assessment of Total Income of | 2\ncompanies\nII | 7 Computation of total Income of Companies 5\n8 Determination of amount of Corporate Tax liability- Minimum | 3\nAlternate Tax\n9 Tax on distributed profits of domestic companies – Tax on amount | 3\ndistributed to unit holders\nTax Planning 10 20\n10 Introduction to Tax Planning-Tax Planning and Management 3\n11 Tax evasion and Tax avoidance 2\nIII\n12 Nature and scope of tax planning and management in the corporate | 2\nsector\n13 Justification of Corporate Tax Planning and Management 3\nCorporate Tax Planning 15 15\n14 Tax Planning for Specific Management Decisions 2\n15 Tax planning with capital structure decisions- 3\nIV | 16 dividend policy – bonus shares 2\n17 investments and Capital Gains 3\n18 Owning or Leasing of an asset- make or buy, repair/replace. 3\n19 Export or domestic sales, shut down or continue. 2\nOpen Ended Module 12\nV | Emerging topics in corporate taxation",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 177,
+  "pdfPageEnd": 179,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
 }

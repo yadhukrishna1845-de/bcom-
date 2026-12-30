@@ -1,0 +1,253 @@
+{
+  "id": "uoc-2026-27__COM5EJ307-4",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ307(4)",
+  "normalizedCourseCode": "COM5EJ307",
+  "printedCourseCode": "COM5EJ307(4)",
+  "officialCourseTitle": "COMPUTER APPLICATIONS IN BUSINESS",
+  "catalogTitle": "Computer Applications in Business",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major elective",
+  "specializationOrGroup": "undefined: COMPUTER APPLICATIONS",
+  "semester": 5,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Students should have a fundamental understanding of how to operate a",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C Computer Applications in   Seminar Business Shows the skill to create   Project",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Ap P web sites using HTML Critically analyses and appreciates the concepts Examinations of e-commerce and",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "E P digital payment systems Project and the need for digital security",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Computer systems",
+      "hours": 15,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Computer Systems and web sites: Computer Network-Types of networks, LAN, WAN, MAN, PAN, BAN, SAN & CAN.",
+          "hours": 5,
+          "topics": [
+            "Computer Systems and web sites: Computer Network",
+            "Types of",
+            "networks",
+            "LAN",
+            "WAN",
+            "MAN",
+            "PAN",
+            "BAN",
+            "SAN & CAN."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Business and web sites – introduction to web design – concepts – 10 principles involved in developing a website - golden rules of web designing-page design-home page-web standards-Role of websites in a business",
+          "hours": null,
+          "topics": [
+            "Business and web sites",
+            "introduction to web design",
+            "concepts",
+            "principles involved in developing a website",
+            "golden rules of web",
+            "designing",
+            "page design",
+            "home page",
+            "web standards",
+            "Role of websites in a",
+            "business"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I HTML",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "3",
+          "content": "Elements of HTML- Basic structure of an HTML Document-creating an HTML Document-HTMLTags-working with text-working with Lists, Tables, Hyperlinks, images and multimedia- Cascading Style Sheet",
+          "hours": 10,
+          "topics": [
+            "Elements of HTML",
+            "Basic structure of an HTML Document",
+            "creating",
+            "an HTML Document",
+            "HTMLTags",
+            "working with text",
+            "working with",
+            "Lists",
+            "Tables",
+            "Hyperlinks",
+            "images and multimedia",
+            "Cascading Style",
+            "Sheet"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Web publishing or hosting-creating the website-saving the site- working on the web site-themes-website for business growth",
+          "hours": 5,
+          "topics": [
+            "Web publishing or hosting",
+            "creating the website",
+            "saving the site",
+            "working on the web site",
+            "themes",
+            "website for business growth"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II E-Commerce & Digital payments",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "E-Commerce, Business Models - B2B, B2C, B2G, C2C &B2E– Requirements of e-commerce website – Modes of delivery",
+          "hours": 5,
+          "topics": [
+            "Commerce",
+            "Business Models",
+            "B2B",
+            "B2C",
+            "B2G",
+            "C2C &B2E",
+            "Requirements of e",
+            "commerce website",
+            "Modes of delivery"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Digital payments: USSD,NUUP,AEPS,UPI,Debitcard,Creditcard,pre- paidcards,InternetBanking,Mobilebanking,e-wallets– POSTerminals,M-POS,V-POS.",
+          "hours": 5,
+          "topics": [
+            "Digital payments: USSD",
+            "NUUP",
+            "AEPS",
+            "UPI",
+            "Debitcard",
+            "Creditcard",
+            "pre",
+            "paidcards",
+            "InternetBanking",
+            "Mobilebanking",
+            "wallets",
+            "POSTerminals",
+            "POS",
+            "POS."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Digital Security",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "SecuritythreatsinInternet&e-Commerce,Virus&Trojanhorses,Phishing, Hacking, Spyware-Security Measures, Antivirus, Firewall, Encryption",
+          "hours": 4,
+          "topics": [
+            "SecuritythreatsinInternet&e",
+            "Commerce",
+            "Virus&Trojanhorses",
+            "Phishing",
+            "Hacking",
+            "Spyware",
+            "Security Measures",
+            "Antivirus",
+            "Firewall",
+            "Encryption"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Bio-metrics–Precautions while using Internet & e-payments – IT Act, Major Provisions of IT Act.",
+          "hours": 4,
+          "topics": [
+            "Bio",
+            "metrics",
+            "Precautions while using Internet & e",
+            "payments",
+            "IT Act",
+            "Major Provisions of IT Act."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module – Practical with HTML 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Practical applications using HTML - Web designing – Developing business websites using HTML 12",
+          "hours": null,
+          "topics": [
+            "Practical applications using HTML",
+            "Web designing",
+            "Developing business",
+            "websites using HTML 12"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Rajaraman , Introduction to Information Technology, PHI",
+    "Jennifer Niederst Robbins, ―Learning web design:Abeginner‘s Guide to HTML,CSS,Javascript.and web Graphics‖ ,O‘ ReillyMedia,Inc",
+    "John Duckett, ―HTML and CSS Design and build websites‖,JohnWiley&Sons",
+    "Rajaraman , Fundamentals of Computers 4/E, PHI",
+    "PTSJ Joseph, E-Commerce: An Indian perspective, PHI",
+    "Ananya Misra, E-Commerce, B.K Publications Pvt.Ltd.",
+    "P. Mohan , Fundamentals of Computers, Himalaya Publishing House",
+    "Dennis P. Curtin , Information Technology, McGraw Hill Internationa"
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ307(4)\nCourse Title COMPUTER APPLICATIONS IN BUSINESS\nType of Course Major elective\nSemester V\nAcademic | 300-399\nLevel\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 4 - 60\nPre-requisites Students should have a fundamental understanding of how to operate a\ncomputer, navigate through different operating systems\nComputer Applications in Business is a comprehensive course designed\nCourse\nto equip students with the necessary skills and knowledge to effectively\nSummary\nutilize computer technology in various business settings.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nExaminations\nDemonstrate a basic\nunderstanding regarding | Assignment\nCO1 | U C\nComputer Applications in | Seminar\nBusiness\nShows the skill to create | Project\nCO2 | Ap P\nweb sites using HTML\nCritically analyses and\nappreciates the concepts\nExaminations\nof e-commerce and\nCO3 | E P | Assignment\ndigital payment systems\nProject\nand the need for digital\nsecurity\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus\nModule Unit Content Hrs Marks\nI Computer systems 15 15\n1 Computer Systems and web sites: Computer Network-Types of | 5\nnetworks, LAN, WAN, MAN, PAN, BAN, SAN & CAN.\n2 Business and web sites – introduction to web design – concepts – 10\nprinciples involved in developing a website - golden rules of web\ndesigning-page design-home page-web standards-Role of websites in a\nbusiness\nII HTML 15 20\n3 Elements of HTML- Basic structure of an HTML Document-creating | 10\nan HTML Document-HTMLTags-working with text-working with\nLists, Tables, Hyperlinks, images and multimedia- Cascading Style\nSheet\n4 Web publishing or hosting-creating the website-saving the site- | 5\nworking on the web site-themes-website for business growth\nIII E-Commerce & Digital payments 10 20\n5 E-Commerce, Business Models - B2B, B2C, B2G, C2C &B2E– | 5\nRequirements of e-commerce website – Modes of delivery\n6 Digital payments: USSD,NUUP,AEPS,UPI,Debitcard,Creditcard,pre- | 5\npaidcards,InternetBanking,Mobilebanking,e-wallets–\nPOSTerminals,M-POS,V-POS.\nIV Digital Security 8 15\n7 SecuritythreatsinInternet&e-Commerce,Virus&Trojanhorses,Phishing, | 4\nHacking, Spyware-Security Measures, Antivirus, Firewall, Encryption\n8 Bio-metrics–Precautions while using Internet & e-payments – IT Act, | 4\nMajor Provisions of IT Act.\nV Open Ended Module – Practical with HTML 12\nPractical applications using HTML - Web designing – Developing business\nwebsites using HTML 12\nReferences\n1. Rajaraman , Introduction to Information Technology, PHI\n2. Jennifer Niederst Robbins, ―Learning web design:Abeginner‘s Guide\nto HTML,CSS,Javascript.and web Graphics‖ ,O‘ ReillyMedia,Inc\n3. John Duckett, ―HTML and CSS Design and build websites‖,JohnWiley&Sons\n4. Rajaraman , Fundamentals of Computers 4/E, PHI\n5. PTSJ Joseph, E-Commerce: An Indian perspective, PHI\n6. Ananya Misra, E-Commerce, B.K Publications Pvt.Ltd.\n7. P. Mohan , Fundamentals of Computers, Himalaya Publishing House\n8. Dennis P. Curtin , Information Technology, McGraw Hill Internationa",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 153,
+  "pdfPageEnd": 154,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

@@ -5,192 +5,348 @@
   "recordType": "taught_course",
   "officialCourseCode": "COM6CJ306",
   "normalizedCourseCode": "COM6CJ306",
-  "printedCourseCode": "COM6CJ306/COM8MN322",
-  "altMinorCode": "COM8MN322",
+  "printedCourseCode": "COM6CJ306",
   "officialCourseTitle": "METHODOLOGY FOR BUSINESS RESEARCH",
-  "titleComparison": {
-    "syllabusHeaderTitle": "METHODOLOGY FOR BUSINESS RESEARCH",
-    "structureCatalogTitle": "Methodology for Business Research",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Methodology for Business Research",
   "courseCategory": "MAJOR",
   "courseCategoryLabel": "Major",
-  "printedTypeOfCourse": "Major",
   "specializationOrGroup": null,
   "semester": 6,
-  "printedSemester": "VI",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": "A basic understanding of various business concepts and statistical tools is essential.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
-  "courseSummary": "The Course is intended to provide an understanding and insight into the basic concepts of research, the tools and techniques, stages in the research process and preparation of research report",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding of various business concepts and statistical tools",
+  "courseSummary": null,
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "Understand the principles and processes of research methodology, including research design, data",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examination Assignment Project"
+      "statement": "Understand the principles methodology, including Project research design, data collection, and data analysis.",
+      "cognitiveLevel": "U C Examination and processes of research",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "collection, and data analysis. Identify and define research problems, questions, and objectives in business settings, and formulate appropriate research",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Seminar Project Examinations"
+      "statement": "Identify and define research objectives in business Examinations settings, and formulate appropriate research hypotheses",
+      "cognitiveLevel": "An C Seminar problems, questions, and",
+      "knowledgeCategory": "Project",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "hypotheses Evaluate different research methodologies and approaches, including quantitative, qualitative, and",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examination Project"
+      "statement": "Evaluate different research approaches, including quantitative, qualitative, and mixed methods research.",
+      "cognitiveLevel": "An P Examination methodologies and",
+      "knowledgeCategory": "Project",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "mixed methods research. Critically evaluate the Research Problem",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Assignment Exam"
+      "statement": "Critically evaluate the Exam",
+      "cognitiveLevel": "E P Project Research Problem",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO5",
-      "statement": "Apply research findings to address business challenges, inform decision-making, and contribute to organizational success.",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Case study Project Exam"
+      "statement": "Apply research findings to inform decision-making, and Exam contribute to organizational success.",
+      "cognitiveLevel": "Ap P Case study address business challenges,",
+      "knowledgeCategory": "Project",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Introduction to Research 1 Introduction to Research-Features-Objectives-Importance-Scope-Types of Research 2 Approaches in Research- Induction and Deduction 3 Research Ethics-Practices- Plagiarism 4 Phases of Research",
+      "title": "Introduction to Research",
       "hours": 8,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction to Research-Features-Objectives-Importance-Scope-Types of Research",
+          "hours": 3,
+          "topics": [
+            "Introduction to Research",
+            "Features",
+            "Objectives",
+            "Importance",
+            "Scope",
+            "Types",
+            "of Research"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Approaches in Research- Induction and Deduction 1",
+          "hours": null,
+          "topics": [
+            "Approaches in Research",
+            "Induction and Deduction 1"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Research Ethics-Practices- Plagiarism 1",
+          "hours": null,
+          "topics": [
+            "Research Ethics",
+            "Practices",
+            "Plagiarism 1"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Phases of Research 3",
+          "hours": null,
+          "topics": [
+            "Phases of Research 3"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Research Design 5 Identification of Research Problem - Framing of Objectives 6 Literature Review-Sources- Methods- Research Gap 7 Research Design-Sample Design- Sampling techniques- Sample Size, Sampling Error 8 Variables in Research 9 Measurement and Scaling (Nominal, Ordinal, Interval and Ratio Scale)",
+      "title": "I Research Design",
       "hours": 15,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Identification of Research Problem - Framing of Objectives 2",
+          "hours": null,
+          "topics": [
+            "Identification of Research Problem",
+            "Framing of Objectives 2"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Literature Review-Sources- Methods- Research Gap 2",
+          "hours": null,
+          "topics": [
+            "Literature Review",
+            "Sources",
+            "Methods",
+            "Research Gap 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Research Design-Sample Design- Sampling techniques- Sample Size, Sampling Error",
+          "hours": 5,
+          "topics": [
+            "Research Design",
+            "Sample Design",
+            "Sampling techniques",
+            "Sample Size",
+            "Sampling Error"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Variables in Research 2",
+          "hours": null,
+          "topics": [
+            "Variables in Research 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Measurement and Scaling (Nominal, Ordinal, Interval and Ratio Scale) 4",
+          "hours": null,
+          "topics": [
+            "Measurement and Scaling (Nominal",
+            "Ordinal",
+            "Interval and Ratio Scale) 4"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Data Collection Methods 10 Data Collection - Primary and Secondary Data- Methods of Collecting Primary Data- Observation-Interview-Survey-Experimentation- Secondary Data Sources 11 Tools of Data Collection-Questionnaire-Essentials of Questionnaire, Interview Schedule 12 Pre-testing- Pilot Study",
+      "title": "II Data Collection Methods",
       "hours": 10,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Data Collection - Primary and Secondary Data- Methods of Collecting Primary Data- Observation-Interview-Survey-Experimentation- Secondary Data Sources",
+          "hours": 5,
+          "topics": [
+            "Data Collection",
+            "Primary and Secondary Data",
+            "Methods of Collecting",
+            "Primary Data",
+            "Observation",
+            "Interview",
+            "Survey",
+            "Experimentation",
+            "Secondary Data Sources"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Tools of Data Collection-Questionnaire-Essentials of Questionnaire, Interview Schedule",
+          "hours": 3,
+          "topics": [
+            "Tools of Data Collection",
+            "Questionnaire",
+            "Essentials of Questionnaire",
+            "Interview Schedule"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Pre-testing- Pilot Study 2",
+          "hours": null,
+          "topics": [
+            "Pre",
+            "testing",
+            "Pilot Study 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Data Processing and Analysis 13 Editing-Coding-Classification-Tabulation 14 Analysis of Data-An Overview of Descriptive and Inferential Analysis Techniques (theory only) 15 Research Report- Types- Stages - Contents 16 Reference and Bibliography-Styles Practical Exercises 1 Organize field trips to businesses or research organizations where students can observe research practices in action 2 Organize research presentations where students can present their research findings to their peers and faculty members 3 Design suitable case Studies to identify the Research Problem 4 Conduct practical session on data analysis using Excel 5 Project on writing a synopsis 6 Design a sample Questionnaire 7 Assign research articles to critically appraise it 8 Hands-on training on Academic Writing and Publication",
+      "title": "V Data Processing and Analysis",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Editing-Coding-Classification-Tabulation 3",
+          "hours": null,
+          "topics": [
+            "Editing",
+            "Coding",
+            "Classification",
+            "Tabulation 3"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Analysis of Data-An Overview of Descriptive and Inferential Analysis Techniques (theory only)",
+          "hours": 4,
+          "topics": [
+            "Analysis of Data",
+            "An Overview of Descriptive and Inferential Analysis",
+            "Techniques (theory only)"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Research Report- Types- Stages - Contents 4",
+          "hours": null,
+          "topics": [
+            "Research Report",
+            "Types",
+            "Stages",
+            "Contents 4"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Reference and Bibliography-Styles 1 V Practical Exercises 30",
+          "hours": null,
+          "topics": [
+            "Reference and Bibliography",
+            "Styles 1",
+            "V Practical Exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Organize field trips to businesses or research organizations where students can observe research practices in action",
+          "hours": null,
+          "topics": [
+            "Organize field trips to businesses or research organizations where",
+            "students can observe research practices in action"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Organize research presentations where students can present their research findings to their peers and faculty members",
+          "hours": null,
+          "topics": [
+            "Organize research presentations where students can present their research",
+            "findings to their peers and faculty members"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Design suitable case Studies to identify the Research Problem",
+          "hours": null,
+          "topics": [
+            "Design suitable case Studies to identify the Research Problem"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Conduct practical session on data analysis using Excel",
+          "hours": null,
+          "topics": [
+            "Conduct practical session on data analysis using Excel"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Project on writing a synopsis",
+          "hours": null,
+          "topics": [
+            "Project on writing a synopsis"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Design a sample Questionnaire",
+          "hours": null,
+          "topics": [
+            "Design a sample Questionnaire"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Assign research articles to critically appraise it",
+          "hours": null,
+          "topics": [
+            "Assign research articles to critically appraise it"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Hands-on training on Academic Writing and Publication",
+          "hours": null,
+          "topics": [
+            "Hands",
+            "on training on Academic Writing and Publication"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Introduction to Research 1 Introduction to Research-Features-Objectives-Importance-Scope-Types of Research 2 Approaches in Research- Induction and Deduction 3 Research Ethics-Practices- Plagiarism 4 Phases of Research",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Research Design 5 Identification of Research Problem - Framing of Objectives 6 Literature Review-Sources- Methods- Research Gap 7 Research Design-Sample Design- Sampling techniques- Sample Size, Sampling Error 8 Variables in Research 9 Measurement and Scaling (Nominal, Ordinal, Interval and Ratio Scale)",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "Data Collection Methods 10 Data Collection - Primary and Secondary Data- Methods of Collecting Primary Data- Observation-Interview-Survey-Experimentation- Secondary Data Sources 11 Tools of Data Collection-Questionnaire-Essentials of Questionnaire, Interview Schedule 12 Pre-testing- Pilot Study",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Data Processing and Analysis 13 Editing-Coding-Classification-Tabulation 14 Analysis of Data-An Overview of Descriptive and Inferential Analysis Techniques (theory only) 15 Research Report- Types- Stages - Contents 16 Reference and Bibliography-Styles Practical Exercises 1 Organize field trips to businesses or research organizations where students can observe research practices in action 2 Organize research presentations where students can present their research findings to their peers and faculty members 3 Design suitable case Studies to identify the Research Problem 4 Conduct practical session on data analysis using Excel 5 Project on writing a synopsis 6 Design a sample Questionnaire 7 Assign research articles to critically appraise it 8 Hands-on training on Academic Writing and Publication",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examination Assignment Project",
-      "Seminar Project Examinations",
-      "Examination Project",
-      "Project Assignment Exam",
-      "Case study Project Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Bajpai, Naval. Business Research Methods, Pearson Publications, 2017",
-      "2. Cooper, Donald R., and Pamela S. Schindler. Business research methods. McGraw Hill Publication. 2003",
-      "3. Jan Brace: Questionnaire Design, Kogan Page India, 2022",
-      "4. Krishnaswami, O.R., &Ranganatham, M. Methodology of Research in Social Sciences, Himalaya Publishing House, 2018.",
-      "5. Kothari C R, Research Methodology, New Age International Publishers, 2023",
-      "6. Michael V.P. Research Methodology in Management, Himalaya, 2019",
-      "7. Ranjith Kumar, Research Methodology: A step by step guide for beginners, Sage Publication, 2023",
-      "8. UpendraPratap Singh, Research & Publication Ethics, Sultan Chand & Sons, 2023.",
-      "9. Wilkinson T.S. and Bhandarkar P.L.: Methodology and Techniques of Social Research, Himalaya, 2016",
-      "10. Zikmund, William, et al. Business research methods. Cengage Learning, 2012."
-    ],
-    "sectionHeading": "Reference Books"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 90,
-    "pdfPageEnd": 93,
-    "printedPageStart": 88,
-    "printedPageEnd": 91
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Bajpai, Naval. Business Research Methods, Pearson Publications, 2017",
+    "Cooper, Donald R., and Pamela S. Schindler. Business research methods. McGraw Hill Publication. 2003",
+    "Jan Brace: Questionnaire Design, Kogan Page India, 2022",
+    "Krishnaswami, O.R., &Ranganatham, M. Methodology of Research in Social Sciences, Himalaya Publishing House, 2018.",
+    "Kothari C R, Research Methodology, New Age International Publishers, 2023",
+    "Michael V.P. Research Methodology in Management, Himalaya, 2019",
+    "Ranjith Kumar, Research Methodology: A step by step guide for beginners, Sage Publication, 2023",
+    "UpendraPratap Singh, Research & Publication Ethics, Sultan Chand & Sons, 2023.",
+    "Wilkinson T.S. and Bhandarkar P.L.: Methodology and Techniques of Social Research, Himalaya, 2016",
+    "Zikmund, William, et al. Business research methods. Cengage Learning, 2012."
+  ],
+  "rawTextExcerpt": "Course Code COM6CJ306/COM8MN322\nCourse Title METHODOLOGY FOR BUSINESS RESEARCH\nType of Course Major\nSemester VI\nAcademic Level 300-399\nCourse Details Credit Lecture per Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites A basic understanding of various business concepts and statistical tools\nis essential.\nCourse The Course is intended to provide an understanding and insight into the\nSummary basic concepts of research, the tools and techniques, stages in the\nresearch process and preparation of research report\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Understand the principles | U C Examination\n1 | and processes of research | Assignment\nmethodology, including\nProject\nresearch design, data\ncollection, and data analysis.\nCO | Identify and define research | An C Seminar\n2 | problems, questions, and | Project\nobjectives in business\nExaminations\nsettings, and formulate\nappropriate research\nhypotheses\nCO | Evaluate different research | An P Examination\n3 | methodologies and | Project\napproaches, including\nquantitative, qualitative, and\nmixed methods research.\nCO | Critically evaluate the | E P Project\n4 | Research Problem | Assignment\nExam\nCO | Apply research findings to | Ap P Case study\n5 | address business challenges, | Project\ninform decision-making, and\nExam\ncontribute to organizational\nsuccess.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Ma\nrks\nI Introduction to Research 8 15\n1 Introduction to Research-Features-Objectives-Importance-Scope-Types | 3\nof Research\n2 Approaches in Research- Induction and Deduction 1\n3 Research Ethics-Practices- Plagiarism 1\n4 Phases of Research 3\nII Research Design 15 20\n5 Identification of Research Problem - Framing of Objectives 2\n6 Literature Review-Sources- Methods- Research Gap 2\n7 Research Design-Sample Design- Sampling techniques- Sample Size, | 5\nSampling Error\n8 Variables in Research 2\n9 Measurement and Scaling (Nominal, Ordinal, Interval and Ratio Scale) 4\nIII Data Collection Methods 10 20\n10 Data Collection - Primary and Secondary Data- Methods of Collecting | 5\nPrimary Data- Observation-Interview-Survey-Experimentation-\nSecondary Data Sources\n11 Tools of Data Collection-Questionnaire-Essentials of Questionnaire, | 3\nInterview Schedule\n12 Pre-testing- Pilot Study 2\nIV Data Processing and Analysis 12 15\n13 Editing-Coding-Classification-Tabulation 3\n14 Analysis of Data-An Overview of Descriptive and Inferential Analysis | 4\nTechniques (theory only)\n15 Research Report- Types- Stages - Contents 4\n16 Reference and Bibliography-Styles 1\nV Practical Exercises 30\n1 Organize field trips to businesses or research organizations where\nstudents can observe research practices in action\n2 Organize research presentations where students can present their research\nfindings to their peers and faculty members\n3 Design suitable case Studies to identify the Research Problem\n4 Conduct practical session on data analysis using Excel\n5 Project on writing a synopsis\n6 Design a sample Questionnaire\n7 Assign research articles to critically appraise it\n8 Hands-on training on Academic Writing and Publication\nReference Books\n1. Bajpai, Naval. Business Research Methods, Pearson Publications, 2017\n2. Cooper, Donald R., and Pamela S. Schindler. Business research\nmethods. McGraw Hill Publication. 2003\n3. Jan Brace: Questionnaire Design, Kogan Page India, 2022\n4. Krishnaswami, O.R., &Ranganatham, M. Methodology of Research in\nSocial Sciences, Himalaya Publishing House, 2018.\n5. Kothari C R, Research Methodology, New Age International Publishers,\n2023\n6. Michael V.P. Research Methodology in Management, Himalaya, 2019\n7. Ranjith Kumar, Research Methodology: A step by step guide for\nbeginners, Sage Publication, 2023\n8. UpendraPratap Singh, Research & Publication Ethics, Sultan Chand &\nSons, 2023.\n9. Wilkinson T.S. and Bhandarkar P.L.: Methodology and Techniques of\nSocial Research, Himalaya, 2016\n10. Zikmund, William, et al. Business research methods. Cengage Learning,\n2012.",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 90,
+  "pdfPageEnd": 93,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

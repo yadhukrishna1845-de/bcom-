@@ -1,0 +1,277 @@
+{
+  "id": "uoc-2026-27__COM5EJ308-4",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ308(4)",
+  "normalizedCourseCode": "COM5EJ308",
+  "printedCourseCode": "COM5EJ308(4)",
+  "officialCourseTitle": "BUSINESS INFORMATION SYSTEM",
+  "catalogTitle": "Business Information Systems",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major-elective",
+  "specializationOrGroup": "undefined: COMPUTER APPLICATIONS",
+  "semester": 5,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Students should have a fundamental understanding of how to operate a",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "regarding the concepts Assignment of Management Information System Assignment Shows the skill to design the database   Project",
+      "cognitiveLevel": "U C",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Ap P for Accounting and   Exam Management Critically analyses   Assignment",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "and appreciates the concepts of ERP   Practical examinations",
+      "cognitiveLevel": "E P",
+      "knowledgeCategory": "Exam",
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Management Information System",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Management Information System: Data, Information & Knowledge Role of Information & Communication technology in Business",
+          "hours": 3,
+          "topics": [
+            "Management Information System: Data",
+            "Information & Knowledge",
+            "Role of Information & Communication technology in Business"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Management Information System, Meaning, Concepts, Purpose and features",
+          "hours": 2,
+          "topics": [
+            "Management Information System",
+            "Meaning",
+            "Concepts",
+            "Purpose and",
+            "features"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Basic structural concepts of MIS 3",
+          "hours": null,
+          "topics": [
+            "Basic structural concepts of MIS 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Types of Management Information Systems",
+      "hours": 7,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Transaction Processing System 2",
+          "hours": null,
+          "topics": [
+            "Transaction Processing System 2"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Decision Support Systems (DSS) - Characteristics and capabilities of DSS – Components of DSS, GDSS – Techniques of group decision- making",
+          "hours": 3,
+          "topics": [
+            "Decision Support Systems (DSS)",
+            "Characteristics and capabilities of",
+            "DSS",
+            "Components of DSS",
+            "GDSS",
+            "Techniques of group decision",
+            "making"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Executive Information System - Expert System 1",
+          "hours": null,
+          "topics": [
+            "Executive Information System",
+            "Expert System 1"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Management Reporting System. 1",
+          "hours": null,
+          "topics": [
+            "Management Reporting System. 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Data Base Management Systems",
+      "hours": 25,
+      "marks": 25,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "8",
+          "content": "Database, Database Management System, Database System- Characteristics of database and Database management systems",
+          "hours": 4,
+          "topics": [
+            "Database",
+            "Database Management System",
+            "Database System",
+            "Characteristics of database and Database management systems"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Entity Relationship Model (ER-Model); Relational Database Model: Creating Relationship between Tables, Concept of Keys.",
+          "hours": 6,
+          "topics": [
+            "Entity Relationship Model (ER",
+            "Model)",
+            "Relational Database Model:",
+            "Creating Relationship between Tables",
+            "Concept of Keys."
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Database Designs for Accounting and Business Applications 5",
+          "hours": null,
+          "topics": [
+            "Database Designs for Accounting and Business Applications 5"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Normalization, first form, Second Normal Form. 3",
+          "hours": null,
+          "topics": [
+            "Normalization",
+            "first form",
+            "Second Normal Form. 3"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "DBMS Software-Microsoft Access-features of MS Access – Creating Tables, Queries, Forms and Reports",
+          "hours": 7,
+          "topics": [
+            "DBMS Software",
+            "Microsoft Access",
+            "features of MS Access",
+            "Creating",
+            "Tables",
+            "Queries",
+            "Forms and Reports"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Enterprise Resource Planning (ERP)",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Meaning - Need for ERP - Benefits of an ERP system 2",
+          "hours": null,
+          "topics": [
+            "Meaning",
+            "Need for ERP",
+            "Benefits of an ERP system 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "ERP software – Phases in ERP implementation - Issues and challenges in the implementation of ERP",
+          "hours": 6,
+          "topics": [
+            "ERP software",
+            "Phases in ERP implementation",
+            "Issues and challenges",
+            "in the implementation of ERP"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Suggested topics",
+          "hours": null,
+          "topics": [
+            "Suggested topics"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Group projects on developing innovative MIS solutions for real- world challenges",
+          "hours": null,
+          "topics": [
+            "Group projects on developing innovative MIS solutions for real",
+            "world challenges"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Cybersecurity and Risk Management 4.Practical exercise",
+          "hours": null,
+          "topics": [
+            "Cybersecurity and Risk Management",
+            "4.Practical exercise"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "James A O‘brien, George.M.Marakas& Ramesh Behl, Management Information Systems, McGraw Hill Education, 2013",
+    "D.P Goyal, Management Information Systems: Managerial Perspectives, Vikas Publishing House, 2014",
+    "A.K Gupta, Management Information System, S.Chand& Company 2010",
+    "Alexis Leon, Enterprise Resource Plannning, McGraw Hill Education 2007",
+    "Uma G Gupta, Management Information Systems, Galgotia Publications Pvt Ltd, New Delhi, 1993",
+    "Jyotindra Zaveri, Enterprise Resource Planning, Himalaya Publishing House 2012"
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ308 (4)\nCourse Title BUSINESS INFORMATION SYSTEM\nType of Course Major-elective\nSemester V\nAcademic | 300-399\nLevel\nCourse Details Credit Lecture Tutorial Practical Total\nper week per week per week Hours\n4 4 - 60\nPre-requisites Students should have a fundamental understanding of how to operate a\ncomputer, use common software applications, navigate the internet, and\nmanage files and folders.\nThe course explores the strategic role of information systems in\nCourse\norganizations, focusing on the integration of technology, people, and\nSummary\nprocesses to achieve business goals and gain competitive advantage.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nDemonstrate a\ndetailed understanding\nExaminations\nCO1 regarding the concepts | U C\nAssignment\nof Management\nInformation System\nAssignment\nShows the skill to\ndesign the database | Project\nCO2 | Ap P\nfor Accounting and | Exam\nManagement\nCritically analyses | Assignment\nCO3 and appreciates the | E P | Exam\nconcepts of ERP | Practical examinations\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus: Business Information system\nModule Unit Content Hrs Marks\nI Management Information System 8 15\n1 Management Information System: Data, Information & Knowledge | 3\nRole of Information & Communication technology in Business\n2 Management Information System, Meaning, Concepts, Purpose and | 2\nfeatures\n3 Basic structural concepts of MIS 3\nII Types of Management Information Systems 7 15\n4 Transaction Processing System 2\n5 Decision Support Systems (DSS) - Characteristics and capabilities of | 3\nDSS – Components of DSS, GDSS – Techniques of group decision-\nmaking\n6 Executive Information System - Expert System 1\n7 Management Reporting System. 1\nIII Data Base Management Systems 25 25\n8 Database, Database Management System, Database System- | 4\nCharacteristics of database and Database management systems\n9 Entity Relationship Model (ER-Model); Relational Database Model: | 6\nCreating Relationship between Tables, Concept of Keys.\n10 Database Designs for Accounting and Business Applications 5\n11 Normalization, first form, Second Normal Form. 3\n12 DBMS Software-Microsoft Access-features of MS Access – Creating | 7\nTables, Queries, Forms and Reports\nIV Enterprise Resource Planning (ERP) 8 15\n13 Meaning - Need for ERP - Benefits of an ERP system 2\n14 ERP software – Phases in ERP implementation - Issues and challenges | 6\nin the implementation of ERP\nV Open Ended Module 12\nSuggested topics\n1. Group projects on developing innovative MIS solutions for real-\nworld challenges\n3. Cybersecurity and Risk Management\n4.Practical exercise\nReferences\n1. James A O‘brien, George.M.Marakas& Ramesh Behl, Management\nInformation Systems, McGraw Hill Education, 2013\n2. D.P Goyal, Management Information Systems: Managerial Perspectives, Vikas\nPublishing House, 2014\n3. A.K Gupta, Management Information System, S.Chand& Company 2010\n4. Alexis Leon, Enterprise Resource Plannning, McGraw Hill Education 2007\n5. Uma G Gupta, Management Information Systems, Galgotia Publications Pvt Ltd,\nNew Delhi, 1993\n6. Jyotindra Zaveri, Enterprise Resource Planning, Himalaya Publishing House 2012",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 154,
+  "pdfPageEnd": 156,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

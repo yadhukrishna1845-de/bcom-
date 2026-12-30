@@ -1,0 +1,372 @@
+{
+  "id": "uoc-2026-27__COM1MN105",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM1MN105",
+  "normalizedCourseCode": "COM1MN105",
+  "printedCourseCode": "COM1MN105",
+  "officialCourseTitle": "BASICS OF FINANCIAL MARKETS",
+  "catalogTitle": "Basics of Financial Markets",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "C1: FINANCIAL STUDIES",
+  "semester": 1,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Some familiarity with accounting principles and financial statements can",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Establishing a robust understanding of the concept and constituents of   Examinations the financial system, while   Assignment cultivating knowledge and comprehension of financial markets and their constituents",
+      "cognitiveLevel": "U F ,C",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Analytical and critical evaluation of the risk return characteristics of   Project financial market instruments Examination",
+      "cognitiveLevel": "A P Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Inculcate a positive attitude and appreciation towards stock market   Exam investment Case analysis",
+      "cognitiveLevel": "A P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Indian Financial System",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction to the Indian Financial System: Definition, scope, and structure-Importance in the economy",
+          "hours": 2,
+          "topics": [
+            "Introduction to the Indian Financial System: Definition",
+            "scope",
+            "and structure",
+            "Importance in the economy"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Features of the Indian Financial System-Functions of the Financial System",
+          "hours": 2,
+          "topics": [
+            "Features of the Indian Financial System",
+            "Functions of the",
+            "Financial System"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Elements of the Financial System: Institutions: Banks, Non-Banking Financial Companies (NBFCs), Insurance Companies, Mutual Funds, etc.- Instruments: Loans, Deposits, Securities, Derivatives, etc.",
+          "hours": 2,
+          "topics": [
+            "Elements of the Financial System:",
+            "Institutions: Banks",
+            "Non",
+            "Banking Financial Companies",
+            "(NBFCs)",
+            "Insurance Companies",
+            "Mutual Funds",
+            "etc.",
+            "Instruments: Loans",
+            "Deposits",
+            "Securities",
+            "Derivatives"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Overview of Regulators and Authorities: Ministry of Finance Securities and Exchange Board of India (SEBI) Reserve Bank of India (RBI) Insurance Regulatory and Development Authority (IRDAI) Telecom Regulatory Authority of India (TRAI) Pension Fund Regulatory and Development Authority (PFRDA) Functions, roles, and significance in regulating the financial sector",
+          "hours": 5,
+          "topics": [
+            "Overview of Regulators and Authorities:",
+            "Ministry of Finance",
+            "Securities and Exchange Board of India (SEBI)",
+            "Reserve Bank of India (RBI)",
+            "Insurance Regulatory and Development Authority (IRDAI)",
+            "Telecom Regulatory Authority of India (TRAI)",
+            "Pension Fund Regulatory and Development Authority",
+            "(PFRDA)",
+            "Functions",
+            "roles",
+            "and significance in regulating the financial",
+            "sector"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Financial Market",
+      "hours": 8,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Types of Financial Markets: Money Market: Definition, significance, and characteristics-Capital Market: Definition, significance, and types (primary and secondary)",
+          "hours": 2,
+          "topics": [
+            "Types of Financial Markets: Money Market: Definition",
+            "significance",
+            "and characteristics",
+            "Capital Market: Definition",
+            "and types (primary and secondary)"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Money Market: Meaning, features, and importance- 2",
+          "hours": null,
+          "topics": [
+            "Money Market: Meaning",
+            "features",
+            "and importance"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Money market instruments in India: Treasury bills, Commercial Paper, Certificate of Deposit, etc.",
+          "hours": 2,
+          "topics": [
+            "Money market instruments in India: Treasury bills",
+            "Commercial Paper",
+            "Certificate of Deposit",
+            "etc."
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Risk-Return analysis - Defects of Indian money market. 2",
+          "hours": null,
+          "topics": [
+            "Risk",
+            "Return analysis",
+            "Defects of Indian money market. 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Capital Market",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Types of Capital Market: Primary and Secondary-Primary Market: Functions, significance, and process of new securities issuance",
+          "hours": 2,
+          "topics": [
+            "Types of Capital Market: Primary and Secondary",
+            "Primary",
+            "Market: Functions",
+            "significance",
+            "and process of new securities",
+            "issuance"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Secondary Market: Functions, role in liquidity provision, and market efficiency",
+          "hours": 2,
+          "topics": [
+            "Secondary Market: Functions",
+            "role in liquidity provision",
+            "and",
+            "market efficiency"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Intermediaries in the Primary Market: Investment bankers, Underwriters, Registrars, etc.",
+          "hours": 2,
+          "topics": [
+            "Intermediaries in the Primary Market:",
+            "Investment bankers",
+            "Underwriters",
+            "Registrars",
+            "etc."
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Methods of Floating New Issues: Public Issue: Initial Public Offering (IPO) and Follow-on Public Offering (FPO)-Private Placement",
+          "hours": 2,
+          "topics": [
+            "Methods of Floating New Issues: Public Issue: Initial Public",
+            "Offering (IPO) and Follow",
+            "on Public Offering (FPO)",
+            "Private",
+            "Placement"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Additional Capital Market Offerings: Rights Issue, Bonus Issue, Private Placement,",
+          "hours": 3,
+          "topics": [
+            "Additional Capital Market Offerings: Rights Issue",
+            "Bonus",
+            "Issue",
+            "Private Placement"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Bonus issue, Private placement 2",
+          "hours": null,
+          "topics": [
+            "Bonus issue",
+            "Private placement 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Application Supported by Blocked Amount (ASBA) 2",
+          "hours": null,
+          "topics": [
+            "Application Supported by Blocked Amount (ASBA) 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Secondary Market",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "16",
+          "content": "Intermediaries in the Secondary Market: Brokers, Dealers, Depositories, etc.",
+          "hours": 2,
+          "topics": [
+            "Intermediaries in the Secondary Market:",
+            "Brokers",
+            "Dealers",
+            "Depositories",
+            "etc."
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Functions of Stock Exchanges: Overview of Bombay Stock Exchange (BSE) and National Stock Exchange (NSE)",
+          "hours": 3,
+          "topics": [
+            "Functions of Stock Exchanges:",
+            "Overview of Bombay Stock Exchange (BSE) and National",
+            "Stock Exchange (NSE)"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Stock Indices:Explanation and significance of Sensex and Nifty as market indicators",
+          "hours": 2,
+          "topics": [
+            "Stock Indices:Explanation and significance of Sensex and",
+            "Nifty as market indicators"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Listing of Securities: Advantages for issuers and investors",
+          "hours": 2,
+          "topics": [
+            "Listing of Securities: Advantages for issuers and",
+            "investors"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Listing procedure and legal requirements 2 V Practicum: It is recommended to conduct the following practical 30 exercises",
+          "hours": null,
+          "topics": [
+            "Listing procedure and legal requirements 2",
+            "V Practicum: It is recommended to conduct the following practical 30",
+            "exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "1.Market study on Present and upcoming IPOs, Sensex and Nifty, Major shares traded in Indian stock exchanges and price trends",
+          "hours": null,
+          "topics": [
+            "1.Market study on Present and upcoming IPOs",
+            "Sensex and",
+            "Nifty",
+            "Major shares traded in Indian stock exchanges and",
+            "price trends"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Conduct trading games (mock trading) or investment competitions where students manage virtual portfolios and make trading decisions based on market information and economic indicators.",
+          "hours": null,
+          "topics": [
+            "Conduct trading games (mock trading) or investment",
+            "competitions where students manage virtual portfolios and",
+            "make trading decisions based on market information and",
+            "economic indicators."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Present case studies of historical financial events or market phenomena and ask students to analyze the causes, impacts, and lessons learned",
+          "hours": null,
+          "topics": [
+            "Present case studies of historical financial events or market",
+            "phenomena and ask students to analyze the causes",
+            "impacts",
+            "and lessons learned"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Organize debates or discussions on controversial topics in finance. Assign group projects where students research and analyze specific financial markets, investment products, or regulatory issues",
+          "hours": null,
+          "topics": [
+            "Organize debates or discussions on controversial topics in",
+            "finance.",
+            "Assign group projects where students research and analyze",
+            "specific financial markets",
+            "investment products",
+            "or regulatory",
+            "issues"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Jeff Madura,Financial Institutions And Markets.",
+    "Dr Paramjeet Kaur, Financial Markets and Institutions.",
+    "Bharati V. Pathak, The Indian Financial System: Markets, Institutions And Services",
+    "L M Bhole, Jitendra Mahakud,Financial Institutions And Markets: Structure, Growth And Innovations.",
+    "Vinod Kumar and Atul Gupta and Manmeet Kaur Bawa, Financial Markets & Institutions."
+  ],
+  "rawTextExcerpt": "Course Code COM1MN105\nCourse Title BASICS OF FINANCIAL MARKETS\nType of Course Minor\nSemester I\nAcademic | 100-199\nLevel\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites Some familiarity with accounting principles and financial statements can\nbe beneficial.\nCourse | Introduction to Financial Markets is a foundational course designed to\nSummary | provide students with a comprehensive understanding of the structure,\nfunction, and operation of financial markets.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO1 Establishing a robust understanding | U F ,C\nof the concept and constituents of | Examinations\nthe financial system, while | Assignment\ncultivating knowledge and\ncomprehension of financial markets\nand their constituents\nCO2 Analytical and critical evaluation of | A P Assignment\nthe risk return characteristics of | Project\nfinancial market instruments\nExamination\nCO3 Inculcate a positive attitude and | A P Project\nappreciation towards stock market | Exam\ninvestment\nCase analysis\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Indian Financial System 11 15\n1 Introduction to the Indian Financial System: Definition, | 2\nscope, and structure-Importance in the economy\n2 Features of the Indian Financial System-Functions of the | 2\nFinancial System\n3 Elements of the Financial System: | 2\nInstitutions: Banks, Non-Banking Financial Companies\n(NBFCs), Insurance Companies, Mutual Funds, etc.-\nInstruments: Loans, Deposits, Securities, Derivatives, etc.\n4 Overview of Regulators and Authorities: | 5\nMinistry of Finance\nSecurities and Exchange Board of India (SEBI)\nReserve Bank of India (RBI)\nInsurance Regulatory and Development Authority (IRDAI)\nTelecom Regulatory Authority of India (TRAI)\nPension Fund Regulatory and Development Authority\n(PFRDA)\nFunctions, roles, and significance in regulating the financial\nsector\nII Financial Market 8 20\n5 Types of Financial Markets: Money Market: Definition, | 2\nsignificance, and characteristics-Capital Market: Definition,\nsignificance, and types (primary and secondary)\n6 Money Market: Meaning, features, and importance- 2\n7 Money market instruments in India: Treasury bills, | 2\nCommercial Paper, Certificate of Deposit, etc.\n8 Risk-Return analysis - Defects of Indian money market. 2\nIII Capital Market 15 20\n9 Types of Capital Market: Primary and Secondary-Primary | 2\nMarket: Functions, significance, and process of new securities\nissuance\n10 Secondary Market: Functions, role in liquidity provision, and | 2\nmarket efficiency\n11 Intermediaries in the Primary Market: | 2\nInvestment bankers, Underwriters, Registrars, etc.\n12 Methods of Floating New Issues: Public Issue: Initial Public | 2\nOffering (IPO) and Follow-on Public Offering (FPO)-Private\nPlacement\n13 Additional Capital Market Offerings: Rights Issue, Bonus | 3\nIssue, Private Placement,\n14 Bonus issue, Private placement 2\n15 Application Supported by Blocked Amount (ASBA) 2\nIV Secondary Market 11 15\n16 Intermediaries in the Secondary Market: | 2\nBrokers, Dealers, Depositories, etc.\n17 Functions of Stock Exchanges: | 3\nOverview of Bombay Stock Exchange (BSE) and National\nStock Exchange (NSE)\n18 Stock Indices:Explanation and significance of Sensex and | 2\nNifty as market indicators\n19 Listing of Securities: Advantages for issuers and | 2\ninvestors\n20 Listing procedure and legal requirements 2\nV Practicum: It is recommended to conduct the following practical | 30\nexercises\n1 1.Market study on Present and upcoming IPOs, Sensex and\nNifty, Major shares traded in Indian stock exchanges and\nprice trends\n2. Conduct trading games (mock trading) or investment\ncompetitions where students manage virtual portfolios and\nmake trading decisions based on market information and\neconomic indicators.\n3. Present case studies of historical financial events or market\nphenomena and ask students to analyze the causes, impacts,\nand lessons learned\n4. Organize debates or discussions on controversial topics in\nfinance.\nAssign group projects where students research and analyze\nspecific financial markets, investment products, or regulatory\nissues\nReferences :\n1. Jeff Madura,Financial Institutions And Markets.\n2. Dr Paramjeet Kaur, Financial Markets and Institutions.\n3. Bharati V. Pathak, The Indian Financial System: Markets, Institutions And Services\n4. L M Bhole, Jitendra Mahakud,Financial Institutions And Markets: Structure, Growth And Innovations.\n5. Vinod Kumar and Atul Gupta and Manmeet Kaur Bawa, Financial Markets & Institutions.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 250,
+  "pdfPageEnd": 253,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

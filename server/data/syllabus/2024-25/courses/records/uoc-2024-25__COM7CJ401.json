@@ -6,179 +6,265 @@
   "officialCourseCode": "COM7CJ401",
   "normalizedCourseCode": "COM7CJ401",
   "printedCourseCode": "COM7CJ401",
-  "altMinorCode": null,
   "officialCourseTitle": "ECONOMIC ENVIRONMENT OF BUSINESS",
-  "titleComparison": {
-    "syllabusHeaderTitle": "ECONOMIC ENVIRONMENT OF BUSINESS",
-    "structureCatalogTitle": "Economic Environment of Business",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Economic Environment of Business",
   "courseCategory": "MAJOR",
   "courseCategoryLabel": "Major",
-  "printedTypeOfCourse": "Major",
   "specializationOrGroup": null,
   "semester": 7,
-  "printedSemester": "VII",
   "academicLevel": "400-499",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": "Studying the economic environment of business requires a foundational understanding of economics and its principles",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Studying the economic environment of business requires a foundational",
   "courseSummary": "This course introduces students to the basics of Macroeconomic theory and International Economics. The objective of this course is to familiarize students with the fundamentals of macroeconomics and to emphasize the importance of assessing the external macro environment by businesses in order to survive and prosper.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations Seminar"
+      "statement": "Enable the incumbents to understand comprehensively   Seminar the concepts delivered at the   U C remembrance level to make them cognitively fit for application.",
+      "cognitiveLevel": "Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Case analysis Examination"
+      "statement": "Develop skills in business environment analysis based   Project on the understanding of the   An P   Case analysis different contents delivered   Examination to apply them with illustrations and cases",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Assignment Exam"
+      "statement": "Impart skills to analyse the real time data   Assignment (economic/social/legal) to   An P Exam explore and undertake business decisions.",
+      "cognitiveLevel": "Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Case analysis Exam"
+      "statement": "Make the students capable to evaluate the impact of   Project political, economic, social,   E P   Case analysis technological, legal,   Exam ecological environment on business decisions taken by firms",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Business Environment 1 Business Environment -Meaning, Nature, Types of Business Environment—Internal, External, Micro and Macro Environment— 2 Environmental Analysis- Stages, Approaches and Benefits. 3 Environmental Awareness and Scanning for Business Planning- SWOT- PEST Model- Porters' Five Forces Model - Balance Scorecard",
+      "title": "Business Environment",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Business Environment -Meaning, Nature, Types of Business Environment—Internal, External, Micro and Macro Environment—",
+          "hours": 4,
+          "topics": [
+            "Business Environment",
+            "Meaning",
+            "Nature",
+            "Types of",
+            "Internal",
+            "External",
+            "Micro and",
+            "Macro Environment"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Environmental Analysis- Stages, Approaches and Benefits.",
+          "hours": 3,
+          "topics": [
+            "Environmental Analysis",
+            "Stages",
+            "Approaches and",
+            "Benefits."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Environmental Awareness and Scanning for Business Planning- SWOT- PEST Model- Porters' Five Forces Model - Balance Scorecard",
+          "hours": 3,
+          "topics": [
+            "Environmental Awareness and Scanning for Business",
+            "Planning",
+            "SWOT",
+            "PEST Model",
+            "Porters' Five Forces",
+            "Model",
+            "Balance Scorecard"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Economic Environment Economic Environment: Structural Changes in the Economy since Independence Agriculture, Industry, 4 Service Sectors - Performance of various sectors. 5 Economic Reforms- Liberalisation, Globalization & Privatisation and its Impact in the economy. Overview of the Indian Financial System- Money market & Capital Market: Social Environment - 6 Demographic Trend and Analysis of Social Structure in India - Significance of growing Middle Class - Social & Cultural Factor – Social Change",
+      "title": "Economic Environment",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Economic Environment: Structural Changes in the 4 Economy since Independence Agriculture, Industry, Service Sectors - Performance of various sectors.",
+          "hours": null,
+          "topics": [
+            "Economic Environment: Structural Changes in the 4",
+            "Economy since Independence Agriculture",
+            "Industry",
+            "Service Sectors",
+            "Performance of various sectors."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Economic Reforms- Liberalisation, Globalization & Privatisation and its Impact in the economy. Overview of the Indian Financial System- Money market & Capital Market: Social Environment - 6 4 Demographic Trend and Analysis of Social Structure in India - Significance of growing Middle Class - Social & Cultural Factor – Social Change",
+          "hours": 4,
+          "topics": [
+            "Economic Reforms",
+            "Liberalisation",
+            "Globalization &",
+            "Privatisation and its Impact in the economy.",
+            "Overview of the Indian Financial System",
+            "Money",
+            "market & Capital Market: Social Environment",
+            "6 4",
+            "Demographic Trend and Analysis of Social Structure in",
+            "India",
+            "Significance of growing Middle Class",
+            "Social &",
+            "Cultural Factor",
+            "Social Change"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Industrial Policy 7 An Overview of Industrial Policies during the Post Liberalization Period. Policy towards MSME -- 8 Industry– The growth and development of public sector enterprises - Trends in foreign participation in Indian business 9 Industrial Policy, Export - Import Policy Competition Commission, -FEMA--Regulation & Licensing-IDRA - Government policy towards Foreign Collaborations – FDI& FII.",
+      "title": "ndustrial Policy",
       "hours": 13,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "An Overview of Industrial Policies during the Post Liberalization Period. Policy towards MSME --",
+          "hours": 4,
+          "topics": [
+            "An Overview of Industrial Policies during the Post",
+            "Liberalization Period. Policy towards MSME"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Industry– The growth and development of public sector enterprises - Trends in foreign participation in Indian business",
+          "hours": 4,
+          "topics": [
+            "Industry",
+            "The growth and development of public sector",
+            "enterprises",
+            "Trends in foreign participation in Indian",
+            "business"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Industrial Policy, Export - Import Policy Competition Commission, -FEMA--Regulation & Licensing-IDRA - Government policy towards Foreign Collaborations – FDI& FII.",
+          "hours": null,
+          "topics": [
+            "Industrial Policy",
+            "Export",
+            "Import Policy Competition",
+            "Commission",
+            "FEMA",
+            "Regulation & Licensing",
+            "IDRA",
+            "Government policy towards Foreign Collaborations",
+            "FDI& FII."
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "International Economic Institutions and Agreements 10 International Economic Institutions and Agreements — IMF, World Bank, ADB, UNCTAD, WTO. 11 Cross National Co-operation and Agreements— SAARC, SAPTA, BRICS, ASEAN 12 Regional Economic Integration-Trade Blocs. –Customs Unions Practicum: It is recommended to conduct the following practical exercises 1 Conduct debates and discussions on current economic issues and controversies that affect businesses. Encourage students to research different perspectives, 2 critically evaluate arguments, and articulate their own viewpoints on complex economic topics. Hold talks on Government Policies and impacts on 3 various sectors",
+      "title": "nternational Economic Institutions and Agreements",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "International Economic Institutions and Agreements — IMF, World Bank, ADB, UNCTAD, WTO.",
+          "hours": 4,
+          "topics": [
+            "International Economic Institutions and Agreements",
+            "IMF",
+            "World Bank",
+            "ADB",
+            "UNCTAD",
+            "WTO."
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Cross National Co-operation and Agreements— SAARC, SAPTA, BRICS, ASEAN",
+          "hours": 3,
+          "topics": [
+            "Cross National Co",
+            "operation and Agreements",
+            "SAARC",
+            "SAPTA",
+            "BRICS",
+            "ASEAN"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Regional Economic Integration-Trade Blocs. –Customs Unions Practicum: It is recommended to conduct the 30 following practical exercises",
+          "hours": 3,
+          "topics": [
+            "Regional Economic Integration",
+            "Trade Blocs.",
+            "Customs",
+            "Unions",
+            "Practicum: It is recommended to conduct the 30",
+            "following practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Conduct debates and discussions on current economic issues and controversies that affect businesses. Encourage students to research different perspectives, 2 10 critically evaluate arguments, and articulate their own viewpoints on complex economic topics. Hold talks on Government Policies and impacts on 3 10 various sectors",
+          "hours": 10,
+          "topics": [
+            "Conduct debates and discussions on current economic",
+            "issues and controversies that affect businesses.",
+            "Encourage students to research different perspectives",
+            "2 10",
+            "critically evaluate arguments",
+            "and articulate their own",
+            "viewpoints on complex economic topics.",
+            "Hold talks on Government Policies and impacts on",
+            "3 10",
+            "various sectors"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Business Environment 1 Business Environment -Meaning, Nature, Types of Business Environment—Internal, External, Micro and Macro Environment— 2 Environmental Analysis- Stages, Approaches and Benefits. 3 Environmental Awareness and Scanning for Business Planning- SWOT- PEST Model- Porters' Five Forces Model - Balance Scorecard",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Economic Environment Economic Environment: Structural Changes in the Economy since Independence Agriculture, Industry, 4 Service Sectors - Performance of various sectors. 5 Economic Reforms- Liberalisation, Globalization & Privatisation and its Impact in the economy. Overview of the Indian Financial System- Money market & Capital Market: Social Environment - 6 Demographic Trend and Analysis of Social Structure in India - Significance of growing Middle Class - Social & Cultural Factor – Social Change",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "Industrial Policy 7 An Overview of Industrial Policies during the Post Liberalization Period. Policy towards MSME -- 8 Industry– The growth and development of public sector enterprises - Trends in foreign participation in Indian business 9 Industrial Policy, Export - Import Policy Competition Commission, -FEMA--Regulation & Licensing-IDRA - Government policy towards Foreign Collaborations – FDI& FII.",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "International Economic Institutions and Agreements 10 International Economic Institutions and Agreements — IMF, World Bank, ADB, UNCTAD, WTO. 11 Cross National Co-operation and Agreements— SAARC, SAPTA, BRICS, ASEAN 12 Regional Economic Integration-Trade Blocs. –Customs Unions Practicum: It is recommended to conduct the following practical exercises 1 Conduct debates and discussions on current economic issues and controversies that affect businesses. Encourage students to research different perspectives, 2 critically evaluate arguments, and articulate their own viewpoints on complex economic topics. Hold talks on Government Policies and impacts on 3 various sectors",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations Seminar",
-      "Project Case analysis Examination",
-      "Project Assignment Exam",
-      "Project Case analysis Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Sengupta, N.K. Government and Business in India, Vikas Publications, New Delhi.",
-      "2. Cherunilam, Francis: Business Environment, Himalaya Publishing House, New Delhi.",
-      "3. Bhalla, V.K. and S. Shivaramu: International Business Environment and Business, Anmol, New Delhi.",
-      "4. Sivayya and Das, Indian Industrial Economy, S.Chand & Co Ltd, New Delhi.",
-      "5. Cherunilam, Francis: International Business, Prentice-Hall of India, New Delhi.",
-      "6. Dutt and Sundharam, Indian Economy, S.Chand & Co Ltd, New Delhi."
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 93,
-    "pdfPageEnd": 95,
-    "printedPageStart": 91,
-    "printedPageEnd": 93
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Sengupta, N.K. Government and Business in India, Vikas Publications, New Delhi.",
+    "Cherunilam, Francis: Business Environment, Himalaya Publishing House, New Delhi.",
+    "Bhalla, V.K. and S. Shivaramu: International Business Environment and Business, Anmol, New Delhi.",
+    "Sivayya and Das, Indian Industrial Economy, S.Chand & Co Ltd, New Delhi.",
+    "Cherunilam, Francis: International Business, Prentice-Hall of India, New Delhi.",
+    "Dutt and Sundharam, Indian Economy, S.Chand & Co Ltd, New Delhi. Course Name MERGERS, ACQUISITIONS AND CORPORATE RESTRUCTURING"
+  ],
+  "rawTextExcerpt": "Course Code COM7CJ401\nCourse Title ECONOMIC ENVIRONMENT OF BUSINESS\nType of Course Major\nSemester VII\nAcademic Level 400-499\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites Studying the economic environment of business requires a foundational\nunderstanding of economics and its principles\nCourse | This course introduces students to the basics of Macroeconomic theory\nSummary | and International Economics. The objective of this course is to\nfamiliarize students with the fundamentals of macroeconomics and to\nemphasize the importance of assessing the external macro environment\nby businesses in order to survive and prosper.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Enable the incumbents to | Examinations\nunderstand comprehensively | Seminar\nthe concepts delivered at the | U C\nremembrance level to make\nthem cognitively fit for\napplication.\nCO2 Develop skills in business\nenvironment analysis based | Project\non the understanding of the | An P | Case analysis\ndifferent contents delivered | Examination\nto apply them with\nillustrations and cases\nCO3 Impart skills to analyse the | Project\nreal time data | Assignment\n(economic/social/legal) to | An P Exam\nexplore and undertake\nbusiness decisions.\nCO4 Make the students capable to\nevaluate the impact of | Project\npolitical, economic, social, | E P | Case analysis\ntechnological, legal, | Exam\necological environment on\nbusiness decisions taken by\nfirms\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Unit Content Hours Marks\ne\nBusiness Environment 10 15\n1 Business Environment -Meaning, Nature, Types of | 4\nBusiness Environment—Internal, External, Micro and\nI\nMacro Environment—\n2 Environmental Analysis- Stages, Approaches and | 3\nBenefits.\n3 Environmental Awareness and Scanning for Business | 3\nPlanning- SWOT- PEST Model- Porters' Five Forces\nModel - Balance Scorecard\nEconomic Environment 12 20\nEconomic Environment: Structural Changes in the | 4\nEconomy since Independence Agriculture, Industry,\nService Sectors - Performance of various sectors.\nII\n5 Economic Reforms- Liberalisation, Globalization & | 4\nPrivatisation and its Impact in the economy.\nOverview of the Indian Financial System- Money\nmarket & Capital Market: Social Environment -\n6 | 4\nDemographic Trend and Analysis of Social Structure in\nIndia - Significance of growing Middle Class - Social &\nCultural Factor – Social Change\nIndustrial Policy 13 20\n7 An Overview of Industrial Policies during the Post | 4\nLiberalization Period. Policy towards MSME --\nIII\n8 Industry– The growth and development of public sector | 4\nenterprises - Trends in foreign participation in Indian\nbusiness\n9 Industrial Policy, Export - Import Policy Competition\nCommission, -FEMA--Regulation & Licensing-IDRA -\nGovernment policy towards Foreign Collaborations –\nFDI& FII.\nInternational Economic Institutions and Agreements 10 15\n10 International Economic Institutions and Agreements | 4\n— IMF, World Bank, ADB, UNCTAD, WTO.\nIV\n11 Cross National Co-operation and Agreements— | 3\nSAARC, SAPTA, BRICS, ASEAN\n12 Regional Economic Integration-Trade Blocs. –Customs | 3\nUnions\nPracticum: It is recommended to conduct the | 30\nfollowing practical exercises\n1 | Conduct debates and discussions on current economic | 10\nissues and controversies that affect businesses.\nV\nEncourage students to research different perspectives,\n2 | 10\ncritically evaluate arguments, and articulate their own\nviewpoints on complex economic topics.\nHold talks on Government Policies and impacts on\n3 | 10\nvarious sectors\nReferences\n1. Sengupta, N.K. Government and Business in India, Vikas Publications, New Delhi.\n2. Cherunilam, Francis: Business Environment, Himalaya Publishing House, New Delhi.\n3. Bhalla, V.K. and S. Shivaramu: International Business Environment and Business, Anmol,\nNew Delhi.\n4. Sivayya and Das, Indian Industrial Economy, S.Chand & Co Ltd, New Delhi.\n5. Cherunilam, Francis: International Business, Prentice-Hall of India, New Delhi.\n6. Dutt and Sundharam, Indian Economy, S.Chand & Co Ltd, New Delhi.\nCourse Name MERGERS, ACQUISITIONS AND CORPORATE\nRESTRUCTURING",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 93,
+  "pdfPageEnd": 96,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

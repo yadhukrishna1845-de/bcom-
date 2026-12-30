@@ -1,0 +1,357 @@
+{
+  "id": "uoc-2026-27__COM3VN201",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3VN201",
+  "normalizedCourseCode": "COM3VN201",
+  "printedCourseCode": "COM3VN201",
+  "officialCourseTitle": "TRAVEL FORMALITIES AND DOCUMENTATION",
+  "catalogTitle": "Travel Formalities and Documentation",
+  "courseCategory": "VOCATIONAL_MINOR",
+  "courseCategoryLabel": "Vocational Minor",
+  "specializationOrGroup": "G1: TRAVEL AND TOURISM MANAGEMENT",
+  "semester": 3,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic idea about various concepts of travel and tourism",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gain a comprehensive understanding of   Quiz/Seminar/Assignment various travel documents such as passports, visas, health certificates, and other necessary paperwork required for international travel.",
+      "cognitiveLevel": "U C Instructor-created exams /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Describe the process and role of travel   Discussion/Debate/ External facilitation   examination",
+      "cognitiveLevel": "E P Assuagement /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "List the various travel documents for   Assignment International Travel &   Examinations demonstrate the application procedure",
+      "cognitiveLevel": "Ap P Seminar Presentation",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Able to guide travelers through the application   Project process for obtaining different types of travel documents, including passport applications, visa applications, and other necessary permits..",
+      "cognitiveLevel": "Ap P Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Travel Documentation and Formalities",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction-Travel Documents for International travel -Passport, Visa, Other Travel Documents, Health travel documents, Travel itinerary details- Travel and Medical insurance- Proof of medical and Travel insurance",
+          "hours": 6,
+          "topics": [
+            "Introduction",
+            "Travel Documents for International travel",
+            "Passport",
+            "Visa",
+            "Other Travel Documents",
+            "Health travel documents",
+            "Travel itinerary",
+            "details",
+            "Travel and Medical insurance",
+            "Proof of medical and Travel",
+            "insurance"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Air Ticket - Types, Reading & Interpreting an Air Ticket 3",
+          "hours": null,
+          "topics": [
+            "Air Ticket",
+            "Types",
+            "Reading & Interpreting an Air Ticket 3"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Familiarization with Travel Information Manual Automatic (TIMATIC)",
+          "hours": 3,
+          "topics": [
+            "Familiarization with Travel Information Manual Automatic",
+            "(TIMATIC)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Travel Facilitation",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Introduction- Role and importance of travel facilitation- 2",
+          "hours": null,
+          "topics": [
+            "Introduction",
+            "Role and importance of travel facilitation"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Visa Facilitation 2",
+          "hours": null,
+          "topics": [
+            "Visa Facilitation 2"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Facilitation by travel agents, tour operators and tour escort 2",
+          "hours": null,
+          "topics": [
+            "Facilitation by travel agents",
+            "tour operators and tour escort 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Airport Facilitation 4",
+          "hours": null,
+          "topics": [
+            "Airport Facilitation 4"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Tourist Information Centre-Tourist Police 1",
+          "hours": null,
+          "topics": [
+            "Tourist Information Centre",
+            "Tourist Police 1"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Medical Travel Value Facilitator-Role and Accreditation procedure 2",
+          "hours": null,
+          "topics": [
+            "Medical Travel Value Facilitator",
+            "Role and Accreditation procedure 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Regulations Applicable to Foreigners in India",
+      "hours": 9,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Passports-types-Documents required and procedure for application 3",
+          "hours": null,
+          "topics": [
+            "Passports",
+            "types",
+            "Documents required and procedure for application 3"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Types of Visas granted- Documents required and Extension of Visa 3",
+          "hours": null,
+          "topics": [
+            "Types of Visas granted",
+            "Documents required and Extension of Visa 3"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Reasons for rejection of Visas-Procedure for application 2",
+          "hours": null,
+          "topics": [
+            "Reasons for rejection of Visas",
+            "Procedure for application 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Registration of Foreigners at FRRO 1",
+          "hours": null,
+          "topics": [
+            "Registration of Foreigners at FRRO 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Air Customs and Related Regulations",
+      "hours": 14,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Customs declaration-ATITHI mobile app-Channels of clearance-Green and Red Channel",
+          "hours": 3,
+          "topics": [
+            "Customs declaration",
+            "ATITHI mobile app",
+            "Channels of clearance",
+            "Green",
+            "and Red Channel"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Duty free allowances and entitlements - 2",
+          "hours": null,
+          "topics": [
+            "Duty free allowances and entitlements"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Dutiable goods-Import of alcohol and cigarette as baggage- 2",
+          "hours": null,
+          "topics": [
+            "Dutiable goods",
+            "Import of alcohol and cigarette as baggage"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Import of Foreign Exchange/Currency 1",
+          "hours": null,
+          "topics": [
+            "Import of Foreign Exchange/Currency 1"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Prohibited and Restricted Goods- 2",
+          "hours": null,
+          "topics": [
+            "Prohibited and Restricted Goods"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Penal Provisions 2",
+          "hours": null,
+          "topics": [
+            "Penal Provisions 2"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Immigration and Emigration Procedures 2 V Practicum: It is recommended to conduct the following practical exercises 30",
+          "hours": null,
+          "topics": [
+            "Immigration and Emigration Procedures 2",
+            "V Practicum: It is recommended to conduct the following practical exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Recommended to implement the following",
+          "hours": null,
+          "topics": [
+            "Recommended to implement the following"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Try to handle requests for fresh application, renewal for passports",
+          "hours": null,
+          "topics": [
+            "Try to handle requests for fresh application",
+            "renewal for",
+            "passports"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Demonstrate the online passport application procedure",
+          "hours": null,
+          "topics": [
+            "Demonstrate the online passport application procedure"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Demonstrate the use of ATITHI mobile app with the help of YouTube Video",
+          "hours": null,
+          "topics": [
+            "Demonstrate the use of ATITHI mobile app with the help of YouTube",
+            "Video"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Conduct workshops that focus on different types of travel documents, including passports, visas, travel insurance, and vaccination records. Provide hands-on experience in checking, verifying, and processing these documents.",
+          "hours": null,
+          "topics": [
+            "Conduct workshops that focus on different types of travel documents",
+            "including passports",
+            "visas",
+            "travel insurance",
+            "and vaccination records.",
+            "Provide hands",
+            "on experience in checking",
+            "verifying",
+            "and processing",
+            "these documents."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Develop scenarios that mimic real-life situations where students need to verify the authenticity of travel documents.",
+          "hours": null,
+          "topics": [
+            "Develop scenarios that mimic real",
+            "life situations where students need",
+            "to verify the authenticity of travel documents."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Familiarize students with online systems and tools used for passport and visa processing",
+          "hours": null,
+          "topics": [
+            "Familiarize students with online systems and tools used for passport",
+            "and visa processing"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.https://fdocuments.in/document/travel-formalities-and-regulation.html 2.Venu Vasudevan, Vijayakumar B, Saroop Roy BR (2017), An Introduction to the Business of Tourism, Sage Publications 3.https://old.cbic.gov.in/resources//htdocs-cbec/customs/guide-to-travellers.pdf 4.https://www.indembassyuae.gov.in/pdf/trvler-guide_ason05feb2015.pdf"
+  ],
+  "rawTextExcerpt": "Course Code COM3VN201COM3VN201\nCourse Title TRAVEL FORMALITIES AND DOCUMENTATION\nType of Course Vocational Minor\nSemester III\nAcademic | 200-299\nLevel\nCourse Details CreditCredit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 | 3 - 2 | 75\nPre-requisites A basic idea about various concepts of travel and tourism\nCourse | Students will gain in-depth knowledge about various travel formalities\nSummary | and other regulations for international travel\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools usedEvaluation Tools\nLevel* | Category#\nCO1 Gain a comprehensive | U C Instructor-created exams /\nunderstanding of | Quiz/Seminar/Assignment\nvarious travel\ndocuments such as\npassports, visas, health\ncertificates, and other\nnecessary paperwork\nrequired for\ninternational travel.\nCO2 Describe the process | E P Assuagement /\nand role of travel | Discussion/Debate/ External\nfacilitation | examination\nCO3 List the various travel | Ap P Seminar Presentation\ndocuments for | Assignment\nInternational Travel & | Examinations\ndemonstrate the\napplication procedure\nCO4 Able to guide travelers | Ap P Examination\nthrough the application | Project\nprocess for obtaining\ndifferent types of travel\ndocuments, including\npassport applications,\nvisa applications, and\nother necessary\npermits..\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Travel Documentation and Formalities 10 15\n1 Introduction-Travel Documents for International travel -Passport, Visa, | 6\nOther Travel Documents, Health travel documents, Travel itinerary\ndetails- Travel and Medical insurance- Proof of medical and Travel\ninsurance\n2 Air Ticket - Types, Reading & Interpreting an Air Ticket 3\n3 Familiarization with Travel Information Manual Automatic | 3\n(TIMATIC)\nII Travel Facilitation 12 20\n4 Introduction- Role and importance of travel facilitation- 2\n5 Visa Facilitation 2\n6 Facilitation by travel agents, tour operators and tour escort 2\n7 Airport Facilitation 4\n8 Tourist Information Centre-Tourist Police 1\n9 Medical Travel Value Facilitator-Role and Accreditation procedure 2\nIII Regulations Applicable to Foreigners in India 9 15\n10 Passports-types-Documents required and procedure for application 3\n11 Types of Visas granted- Documents required and Extension of Visa 3\n12 Reasons for rejection of Visas-Procedure for application 2\n13 Registration of Foreigners at FRRO 1\nIV Air Customs and Related Regulations 14 20\n14 Customs declaration-ATITHI mobile app-Channels of clearance-Green | 3\nand Red Channel\n15 Duty free allowances and entitlements - 2\n16 Dutiable goods-Import of alcohol and cigarette as baggage- 2\n17 Import of Foreign Exchange/Currency 1\n18 Prohibited and Restricted Goods- 2\n19 Penal Provisions 2\n20 Immigration and Emigration Procedures 2\nV Practicum: It is recommended to conduct the following practical exercises 30\n1 Recommended to implement the following\n1. Try to handle requests for fresh application, renewal for\npassports\n2. Demonstrate the online passport application procedure\n2 Demonstrate the use of ATITHI mobile app with the help of YouTube\nVideo\n3 Conduct workshops that focus on different types of travel documents,\nincluding passports, visas, travel insurance, and vaccination records.\nProvide hands-on experience in checking, verifying, and processing\nthese documents.\n4 Develop scenarios that mimic real-life situations where students need\nto verify the authenticity of travel documents.\n5 Familiarize students with online systems and tools used for passport\nand visa processing\nReferences:\n1.https://fdocuments.in/document/travel-formalities-and-regulation.html\n2.Venu Vasudevan, Vijayakumar B, Saroop Roy BR (2017), An Introduction to the Business\nof Tourism, Sage Publications\n3.https://old.cbic.gov.in/resources//htdocs-cbec/customs/guide-to-travellers.pdf\n4.https://www.indembassyuae.gov.in/pdf/trvler-guide_ason05feb2015.pdf",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 342,
+  "pdfPageEnd": 344,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

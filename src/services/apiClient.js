@@ -116,6 +116,74 @@ export const studentApi = {
   reset: (mode) => apiRequest("/api/student/reset", { method: "POST", body: { mode } })
 };
 
+export const syllabusApi = {
+  getVersions: () => apiRequest("/api/syllabus/versions", { auth: false }),
+  getMappings: () => apiRequest("/api/syllabus/admission-mappings", { auth: false }),
+  getDiff: () => apiRequest("/api/syllabus/diff", { auth: false }),
+  getVersion: (ver) => apiRequest(`/api/syllabus/${encodeURIComponent(ver)}`, { auth: false }),
+  getSemesters: (ver) => apiRequest(`/api/syllabus/${encodeURIComponent(ver)}/semesters`, { auth: false }),
+  getCourses: (ver, params = {}) => {
+    const qs = new URLSearchParams();
+    Object.entries(params).forEach(([k, v]) => {
+      if (v !== undefined && v !== null && v !== "" && v !== "all") qs.set(k, String(v));
+    });
+    const suffix = qs.toString() ? `?${qs.toString()}` : "";
+    return apiRequest(`/api/syllabus/${encodeURIComponent(ver)}/courses${suffix}`, { auth: false });
+  },
+  getCourse: (ver, code) =>
+    apiRequest(`/api/syllabus/${encodeURIComponent(ver)}/courses/${encodeURIComponent(code)}`, { auth: false }),
+  getModelPapers: (ver, params = {}) => {
+    const qs = new URLSearchParams();
+    Object.entries(params).forEach(([k, v]) => {
+      if (v !== undefined && v !== null && v !== "" && v !== "all") qs.set(k, String(v));
+    });
+    const suffix = qs.toString() ? `?${qs.toString()}` : "";
+    return apiRequest(`/api/syllabus/${encodeURIComponent(ver)}/model-papers${suffix}`, { auth: false });
+  }
+};
+
+export const academicApi = {
+  getProfile: () => apiRequest("/api/academic/profile"),
+  updateProfile: (payload) => apiRequest("/api/academic/profile", { method: "PATCH", body: payload }),
+  getSummary: () => apiRequest("/api/academic/summary"),
+  getLessons: (version, courseCode) => {
+    const qs = new URLSearchParams();
+    if (version) qs.set("version", version);
+    if (courseCode) qs.set("courseCode", courseCode);
+    return apiRequest(`/api/academic/lessons${qs.toString() ? `?${qs.toString()}` : ""}`);
+  },
+  saveLessonProgress: (payload) => apiRequest("/api/academic/lessons/progress", { method: "POST", body: payload }),
+  getLabHistory: (version) =>
+    apiRequest(`/api/academic/labs/history${version ? `?version=${encodeURIComponent(version)}` : ""}`),
+  saveLabAttempt: (payload) => apiRequest("/api/academic/labs/attempts", { method: "POST", body: payload }),
+  getAssessments: (version) =>
+    apiRequest(`/api/academic/assessments${version ? `?version=${encodeURIComponent(version)}` : ""}`),
+  saveAssessment: (payload) => apiRequest("/api/academic/assessments", { method: "POST", body: payload })
+};
+
+export const assignmentsApi = {
+  list: (version, courseCode) => {
+    const qs = new URLSearchParams();
+    if (version) qs.set("version", version);
+    if (courseCode) qs.set("courseCode", courseCode);
+    return apiRequest(`/api/assignments${qs.toString() ? `?${qs.toString()}` : ""}`);
+  },
+  submit: (id, payload) => apiRequest(`/api/assignments/${encodeURIComponent(id)}/submit`, { method: "POST", body: payload })
+};
+
+export const facultyApi = {
+  getOverview: () => apiRequest("/api/faculty/overview"),
+  createAssignment: (payload) => apiRequest("/api/faculty/assignments", { method: "POST", body: payload }),
+  reviewSubmission: (id, payload) =>
+    apiRequest(`/api/faculty/submissions/${encodeURIComponent(id)}/review`, { method: "POST", body: payload }),
+  addSupplementary: (payload) => apiRequest("/api/faculty/supplementary", { method: "POST", body: payload })
+};
+
+export const adminApi = {
+  getOverview: () => apiRequest("/api/admin/overview"),
+  updateMapping: (payload) => apiRequest("/api/admin/admission-mappings", { method: "PUT", body: payload })
+};
+
 export function emitStorageSynced() {
   if (typeof window !== "undefined") {
     window.dispatchEvent(new CustomEvent("commercia:storage-synced"));

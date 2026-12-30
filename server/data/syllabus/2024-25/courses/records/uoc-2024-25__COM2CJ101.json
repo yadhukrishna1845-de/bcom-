@@ -6,197 +6,291 @@
   "officialCourseCode": "COM2CJ101",
   "normalizedCourseCode": "COM2CJ101",
   "printedCourseCode": "COM2CJ101",
-  "altMinorCode": "COM2MN100",
   "officialCourseTitle": "FINANCIAL ACCOUNTING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "FINANCIAL ACCOUNTING",
-    "structureCatalogTitle": "Financial Accounting",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Financial Accounting",
   "courseCategory": "MAJOR",
   "courseCategoryLabel": "Major",
-  "printedTypeOfCourse": "Major",
   "specializationOrGroup": null,
   "semester": 2,
-  "printedSemester": "II",
   "academicLevel": "100-199",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": "A basic understanding about various concepts, principles and conventions about financial accounting",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding about various concepts, principles and",
   "courseSummary": "This course provides an introduction to the principles and concepts of financial accounting. Students will learn how to prepare branch accounts, and statement of non-profit organisation and joint stock companies.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "Build a strong foundation on theories, principles, practices and regulatory framework of accounting",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations / Quiz/ Assignment"
+      "statement": "Build a strong foundation on and regulatory framework of accounting",
+      "cognitiveLevel": "U C Examinations / Quiz/ theories, principles, practices",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "Prepare and analyze financial statements, including the income statement and balance sheet",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examinations/ Mini Project / Practical Exercises"
+      "statement": "Prepare and analyze financial An P Examinations/ statements, including the income statement and balance Practical Exercises sheet",
+      "cognitiveLevel": "Mini Project /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "Effectively communicate and present accounting data, issues, plans and decisions",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examination Presentation / Group Work Case analysis"
+      "statement": "Effectively communicate and issues, plans and decisions   Work Case analysis",
+      "cognitiveLevel": "Ap P Examination present accounting data,",
+      "knowledgeCategory": "Presentation / Group",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "Demonstrate analytical and critical thinking required for the preparation of final accounts and business decision-making",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examination Assignments/projects"
+      "statement": "Demonstrate analytical and the preparation of final accounts and business decision-making",
+      "cognitiveLevel": "Ap P Examination critical thinking required for",
+      "knowledgeCategory": "Assignments/projects",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "e",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Introduction to the Single entry system 1 Single Entry System of Accounting: Definition – Objectives - Advantages- Limitations 2 Distinction between Double entry and Single entry- Types of Single entry 3 Determination of Profit or Loss under single entry- Statement of Affairs/ Capital comparison method (with Practical Problems) 4 Distinction between Balance Sheet and Statement of Affairs- Distinction between Profit and loss account and Statement of Profit and Loss- Conversion method",
+      "title": "Introduction to the Single entry system",
       "hours": 11,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Single Entry System of Accounting: Definition – Objectives - Advantages- Limitations",
+          "hours": 2,
+          "topics": [
+            "Single Entry System of Accounting: Definition",
+            "Objectives",
+            "Advantages",
+            "Limitations"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Distinction between Double entry and Single entry- Types of Single entry 2",
+          "hours": null,
+          "topics": [
+            "Distinction between Double entry and Single entry",
+            "Types of Single entry 2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Determination of Profit or Loss under single entry- Statement of Affairs/ Capital comparison method (with Practical Problems)",
+          "hours": 3,
+          "topics": [
+            "Determination of Profit or Loss under single entry",
+            "Statement of Affairs/",
+            "Capital comparison method (with Practical Problems)"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Distinction between Balance Sheet and Statement of Affairs- Distinction between Profit and loss account and Statement of Profit and Loss- Conversion method",
+          "hours": 4,
+          "topics": [
+            "Distinction between Balance Sheet and Statement of Affairs",
+            "Distinction",
+            "between Profit and loss account and Statement of Profit and Loss",
+            "Conversion method"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Accounting for Branches 5 Branch Accounts-Objectives-features and types 6 Accounting for branches keeping full system of accounting-Debtor system, Stock and debtor system. 7 Independent branches- Cash in transit and Goods in transit",
+      "title": "I Accounting for Branches",
       "hours": 11,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Branch Accounts-Objectives-features and types 3",
+          "hours": null,
+          "topics": [
+            "Branch Accounts",
+            "Objectives",
+            "features and types 3"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Accounting for branches keeping full system of accounting-Debtor system, 4 Stock and debtor system.",
+          "hours": null,
+          "topics": [
+            "Accounting for branches keeping full system of accounting",
+            "Debtor system",
+            "Stock and debtor system."
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Independent branches- Cash in transit and Goods in transit 4",
+          "hours": null,
+          "topics": [
+            "Independent branches",
+            "Cash in transit and Goods in transit 4"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Preparation of Financial statements of Not for Profit Organisation 8 Preparation of Receipts and Payments account 9 Preparation of Income and Expenditure account 10 Preparation of Balance Sheet",
+      "title": "II Preparation of Financial statements of Not for Profit Organisation",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "8",
+          "content": "Preparation of Receipts and Payments account 4",
+          "hours": null,
+          "topics": [
+            "Preparation of Receipts and Payments account 4"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Preparation of Income and Expenditure account 4",
+          "hours": null,
+          "topics": [
+            "Preparation of Income and Expenditure account 4"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Preparation of Balance Sheet 4",
+          "hours": null,
+          "topics": [
+            "Preparation of Balance Sheet 4"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Preparation of Final Accounts of Joint stock companies (As per Schedule III of Companies Act) 11 Ind. AS / IFRS complied Financial Statements of Companies (Ind AS1): 12 Preparation of final accounts under new format (SOPL, SOFP, SOCE,Notes – excluding SOCF) Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following: Assign problem solving exercises that require students to apply accounting principles to analyse transactions and prepare financial statements 2 Utilize accounting software to facilitate learning and provide students with practical experience using industry-standard tools 3 Arrange visits to business or accounting firms to discuss how financial accounting principles are applied in real business settings and prepare a report about it. 3 Conduct at least two Case Studies relating to the Course Example: The students may be directed to analyse recent news scandals related to financial reporting and ask them to prepare a report about it. 4 Course Project Example: 1. Collect data from any nearby non-profit organisation including clubs and prepare a receipt and payment account. 2. Collect and examine the balance sheets of business organisation to learn how these are prepared.",
+      "title": "V Preparation of Final Accounts of Joint stock companies (As per Schedule III",
       "hours": 11,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "of Companies Act)",
+          "hours": null,
+          "topics": [
+            "of Companies Act)"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Ind. AS / IFRS complied Financial Statements of Companies (Ind AS1): 5",
+          "hours": null,
+          "topics": [
+            "Ind. AS / IFRS complied Financial Statements of Companies (Ind AS1): 5"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Preparation of final accounts under new format (SOPL, SOFP, SOCE,Notes – excluding SOCF) V Practicum: It is recommended to conduct the following 30 practical exercises",
+          "hours": 6,
+          "topics": [
+            "Preparation of final accounts under new format (SOPL",
+            "SOFP",
+            "SOCE",
+            "Notes",
+            "excluding SOCF)",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Recommended to implement the following: Assign problem solving exercises that require students to apply accounting principles to analyse transactions and prepare financial statements",
+          "hours": null,
+          "topics": [
+            "Recommended to implement the following:",
+            "Assign problem solving exercises that require students to apply accounting",
+            "principles to analyse transactions and prepare financial statements"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Utilize accounting software to facilitate learning and provide students with practical experience using industry-standard tools",
+          "hours": null,
+          "topics": [
+            "Utilize accounting software to facilitate learning and provide students with",
+            "practical experience using industry",
+            "standard tools"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Arrange visits to business or accounting firms to discuss how financial accounting principles are applied in real business settings and prepare a report about it.",
+          "hours": null,
+          "topics": [
+            "Arrange visits to business or accounting firms to discuss how financial",
+            "accounting principles are applied in real business settings and prepare a",
+            "report about it."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Conduct at least two Case Studies relating to the Course Example: The students may be directed to analyse recent news scandals related to financial reporting and ask them to prepare a report about it.",
+          "hours": null,
+          "topics": [
+            "Conduct at least two Case Studies relating to the Course",
+            "Example: The students may be directed to analyse recent news scandals",
+            "related to financial reporting and ask them to prepare a report about it."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Course Project Example:",
+          "hours": null,
+          "topics": [
+            "Course Project",
+            "Example:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Collect data from any nearby non-profit organisation including clubs and prepare a receipt and payment account.",
+          "hours": null,
+          "topics": [
+            "Collect data from any nearby non",
+            "profit organisation including clubs",
+            "and prepare a receipt and payment account."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Collect and examine the balance sheets of business organisation to learn how these are prepared.",
+          "hours": null,
+          "topics": [
+            "Collect and examine the balance sheets of business organisation to learn",
+            "how these are prepared."
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "e",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Introduction to the Single entry system 1 Single Entry System of Accounting: Definition – Objectives - Advantages- Limitations 2 Distinction between Double entry and Single entry- Types of Single entry 3 Determination of Profit or Loss under single entry- Statement of Affairs/ Capital comparison method (with Practical Problems) 4 Distinction between Balance Sheet and Statement of Affairs- Distinction between Profit and loss account and Statement of Profit and Loss- Conversion method",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Accounting for Branches 5 Branch Accounts-Objectives-features and types 6 Accounting for branches keeping full system of accounting-Debtor system, Stock and debtor system. 7 Independent branches- Cash in transit and Goods in transit",
-        "marks": 15
-      },
-      {
-        "moduleNo": "III",
-        "title": "Preparation of Financial statements of Not for Profit Organisation 8 Preparation of Receipts and Payments account 9 Preparation of Income and Expenditure account 10 Preparation of Balance Sheet",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Preparation of Final Accounts of Joint stock companies (As per Schedule III of Companies Act) 11 Ind. AS / IFRS complied Financial Statements of Companies (Ind AS1): 12 Preparation of final accounts under new format (SOPL, SOFP, SOCE,Notes – excluding SOCF) Practicum: It is recommended to conduct the following practical exercises 1 Recommended to implement the following: Assign problem solving exercises that require students to apply accounting principles to analyse transactions and prepare financial statements 2 Utilize accounting software to facilitate learning and provide students with practical experience using industry-standard tools 3 Arrange visits to business or accounting firms to discuss how financial accounting principles are applied in real business settings and prepare a report about it. 3 Conduct at least two Case Studies relating to the Course Example: The students may be directed to analyse recent news scandals related to financial reporting and ask them to prepare a report about it. 4 Course Project Example: 1. Collect data from any nearby non-profit organisation including clubs and prepare a receipt and payment account. 2. Collect and examine the balance sheets of business organisation to learn how these are prepared.",
-        "marks": 20
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations / Quiz/ Assignment",
-      "Examinations/ Mini Project / Practical Exercises",
-      "Examination Presentation / Group Work Case analysis",
-      "Examination Assignments/projects"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. M.C. Shukla, T.S.Grewal& S.C .Gupta, Advanced Accounting, Sulthan Chand & Sons, New Delhi.",
-      "2. Reddy,T.S& Murthy ,Financial Accounting, Margham Publications.",
-      "3. Gupta,R.L&Gupta,V.K, Advanced Accounting, Sulthan Chand & Sons, New Delhi",
-      "4. Arulanandam& Raman, Advanced Accounting, Himalaya Publishing House ,Mumbai",
-      "5. Jain S.P Narang K.L, Financial Accounting, Kalyani Publishers.",
-      "6. Parthasarathy,S.&Jaffarulla, A Financial Accounting, Kalyani Publishers, New Delhi"
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 57,
-    "pdfPageEnd": 60,
-    "printedPageStart": 55,
-    "printedPageEnd": 58
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "M.C. Shukla, T.S.Grewal& S.C .Gupta, Advanced Accounting, Sulthan Chand & Sons, New Delhi.",
+    "Reddy,T.S& Murthy ,Financial Accounting, Margham Publications.",
+    "Gupta,R.L&Gupta,V.K, Advanced Accounting, Sulthan Chand & Sons, New Delhi",
+    "Arulanandam& Raman, Advanced Accounting, Himalaya Publishing House ,Mumbai",
+    "Jain S.P Narang K.L, Financial Accounting, Kalyani Publishers.",
+    "Parthasarathy,S.&Jaffarulla, A Financial Accounting, Kalyani Publishers, New Delhi"
+  ],
+  "rawTextExcerpt": "Course Code COM2CJ101\nCourse title FINANCIAL ACCOUNTING\nType of Course Major\nSemester II\nAcademic Level 100-199\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites A basic understanding about various concepts, principles and\nconventions about financial accounting\nCourse | This course provides an introduction to the principles and concepts of\nSummary | financial accounting. Students will learn how to prepare branch\naccounts, and statement of non-profit organisation and joint stock\ncompanies.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Build a strong foundation on | U C Examinations / Quiz/\n1 | theories, principles, practices | Assignment\nand regulatory framework of\naccounting\nCO | Prepare and analyze financial An P Examinations/\n2 | statements, including the | Mini Project /\nincome statement and balance\nPractical Exercises\nsheet\nCO | Effectively communicate and | Ap P Examination\n3 | present accounting data, | Presentation / Group\nissues, plans and decisions | Work\nCase analysis\nCO | Demonstrate analytical and | Ap P Examination\n4 | critical thinking required for | Assignments/projects\nthe preparation of final\naccounts and business\ndecision-making\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Unit Content Hrs Marks\ne | 70\nI Introduction to the Single entry system 11 15\n1 Single Entry System of Accounting: Definition – Objectives - Advantages- | 2\nLimitations\n2 Distinction between Double entry and Single entry- Types of Single entry 2\n3 Determination of Profit or Loss under single entry- Statement of Affairs/ | 3\nCapital comparison method (with Practical Problems)\n4 Distinction between Balance Sheet and Statement of Affairs- Distinction | 4\nbetween Profit and loss account and Statement of Profit and Loss-\nConversion method\nII Accounting for Branches 11 15\n5 Branch Accounts-Objectives-features and types 3\n6 Accounting for branches keeping full system of accounting-Debtor system, 4\nStock and debtor system.\n7 Independent branches- Cash in transit and Goods in transit 4\nIII Preparation of Financial statements of Not for Profit Organisation 12 20\n8 Preparation of Receipts and Payments account 4\n9 Preparation of Income and Expenditure account 4\n10 Preparation of Balance Sheet 4\nIV Preparation of Final Accounts of Joint stock companies (As per Schedule III | 11 20\nof Companies Act)\n11 Ind. AS / IFRS complied Financial Statements of Companies (Ind AS1): 5\n12 Preparation of final accounts under new format (SOPL, SOFP, | 6\nSOCE,Notes – excluding SOCF)\nV Practicum: It is recommended to conduct the following | 30\npractical exercises\n1 Recommended to implement the following:\nAssign problem solving exercises that require students to apply accounting\nprinciples to analyse transactions and prepare financial statements\n2 Utilize accounting software to facilitate learning and provide students with\npractical experience using industry-standard tools\n3 Arrange visits to business or accounting firms to discuss how financial\naccounting principles are applied in real business settings and prepare a\nreport about it.\n3 Conduct at least two Case Studies relating to the Course\nExample: The students may be directed to analyse recent news scandals\nrelated to financial reporting and ask them to prepare a report about it.\n4 Course Project\nExample:\n1. Collect data from any nearby non-profit organisation including clubs\nand prepare a receipt and payment account.\n2. Collect and examine the balance sheets of business organisation to learn\nhow these are prepared.\nReferences\n1. M.C. Shukla, T.S.Grewal& S.C .Gupta, Advanced Accounting, Sulthan Chand & Sons, New\nDelhi.\n2. Reddy,T.S& Murthy ,Financial Accounting, Margham Publications.\n3. Gupta,R.L&Gupta,V.K, Advanced Accounting, Sulthan Chand & Sons, New Delhi\n4. Arulanandam& Raman, Advanced Accounting, Himalaya Publishing House ,Mumbai\n5. Jain S.P Narang K.L, Financial Accounting, Kalyani Publishers.\n6. Parthasarathy,S.&Jaffarulla, A Financial Accounting, Kalyani Publishers, New Delhi",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 57,
+  "pdfPageEnd": 60,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

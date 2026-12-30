@@ -6,180 +6,268 @@
   "officialCourseCode": "COM3MN202",
   "normalizedCourseCode": "COM3MN202",
   "printedCourseCode": "COM3MN202",
-  "altMinorCode": null,
   "officialCourseTitle": "SOCIAL ENTREPRENEURSHIP",
-  "titleComparison": {
-    "syllabusHeaderTitle": "SOCIAL ENTREPRENEURSHIP",
-    "structureCatalogTitle": "Social Entrepreneurship",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Social Entrepreneurship",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group A: ENTREPRENEURSHIP / A2: ENTREPRENEURIAL LEADERSHIP",
+  "specializationOrGroup": "A2: ENTREPRENEURIAL LEADERSHIP",
   "semester": 3,
-  "printedSemester": "III",
-  "academicLevel": "200-299",
+  "academicLevel": null,
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total Hours | per week | per week per week | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": null,
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "",
   "courseSummary": "This course equips students with the knowledge, skills, and mindset necessary to tackle pressing social and environmental challenges through entrepreneurial solutions. Through a blend of theoretical concepts, practical applications, case studies, and interactive exercises, students will develop a deep understanding of the principles and practices of social entrepreneurship.",
   "courseOutcomes": [
     {
-      "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "Internal Examinations/Review C Assignment/Seminar/External",
-      "evaluationTools": "Questions/Quizzes/ Examinations"
-    },
-    {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P Examination Case studies Project",
+      "statement": "Identify and analyze various models and approaches to social Examination entrepreneurship, Case studies including business Project models, innovative strategies, and ethical considerations.",
+      "cognitiveLevel": "An P",
+      "knowledgeCategory": null,
       "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "Project P Exam",
+      "statement": "Develop practical skills in project management, Project marketing, and   Ap P Exam communication for social ventures.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
       "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": null,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Introduction to Social Entrepreneurship 1. Defining Social Entrepreneurship 2. Difference between Social and Business Entrepreneurship 3. Evolution of Social Entrepreneurship in India 4. Process and Types of Social Entrepreneurship 5. Challenges in Social Entrepreneurship 6. Strategies for Overcoming Challenges 7. Future Trends in Social Entrepreneurship",
+      "title": "Introduction to Social Entrepreneurship",
       "hours": 10,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Defining Social Entrepreneurship",
+          "hours": null,
+          "topics": [
+            "Defining Social Entrepreneurship"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Difference between Social and Business Entrepreneurship",
+          "hours": null,
+          "topics": [
+            "Difference between Social and Business Entrepreneurship"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Evolution of Social Entrepreneurship in India",
+          "hours": null,
+          "topics": [
+            "Evolution of Social Entrepreneurship in India"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Process and Types of Social Entrepreneurship",
+          "hours": null,
+          "topics": [
+            "Process and Types of Social Entrepreneurship"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Challenges in Social Entrepreneurship",
+          "hours": null,
+          "topics": [
+            "Challenges in Social Entrepreneurship"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Strategies for Overcoming Challenges",
+          "hours": null,
+          "topics": [
+            "Strategies for Overcoming Challenges"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Future Trends in Social Entrepreneurship II 2. Building Blocks of Social Enterprise 12 15",
+          "hours": null,
+          "topics": [
+            "Future Trends in Social Entrepreneurship",
+            "II 2. Building Blocks of Social Enterprise 12 15"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Social Enterprise as a Business Model",
+          "hours": null,
+          "topics": [
+            "Social Enterprise as a Business Model"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Types of Business Models in Social Enterprise",
+          "hours": null,
+          "topics": [
+            "Types of Business Models in Social Enterprise"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Understanding Pricing Models for Social Enterprises",
+          "hours": null,
+          "topics": [
+            "Understanding Pricing Models for Social Enterprises"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Creating Delivery Channels for Social Enterprises",
+          "hours": null,
+          "topics": [
+            "Creating Delivery Channels for Social Enterprises"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Financing Social Enterprises",
+          "hours": null,
+          "topics": [
+            "Financing Social Enterprises"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Strategies for Competitiveness in Social Enterprises",
+          "hours": null,
+          "topics": [
+            "Strategies for Competitiveness in Social Enterprises"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Communication Strategies for Social Enterprises III Social Entrepreneurship and its Linkage with NGO’s, Microfinance, et 13 20",
+          "hours": null,
+          "topics": [
+            "Communication Strategies for Social Enterprises",
+            "III Social Entrepreneurship and its Linkage with NGO’s",
+            "Microfinance",
+            "et 13 20"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Role of NGOs in Social Entrepreneurship",
+          "hours": null,
+          "topics": [
+            "Role of NGOs in Social Entrepreneurship"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Impact of Microfinance on Social Entrepreneurship",
+          "hours": null,
+          "topics": [
+            "Impact of Microfinance on Social Entrepreneurship"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Integration of ICT in Social Entrepreneurship",
+          "hours": null,
+          "topics": [
+            "Integration of ICT in Social Entrepreneurship"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Empowerment through Self-Help Groups (SHGs)",
+          "hours": null,
+          "topics": [
+            "Empowerment through Self",
+            "Help Groups (SHGs)"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Case Studies on Successful Social Entrepreneurship Models",
+          "hours": null,
+          "topics": [
+            "Case Studies on Successful Social Entrepreneurship Models"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "2. Building Blocks of Social Enterprise 8. Social Enterprise as a Business Model 9. Types of Business Models in Social Enterprise 10. Understanding Pricing Models for Social Enterprises 11. Creating Delivery Channels for Social Enterprises 12. Financing Social Enterprises 13. Strategies for Competitiveness in Social Enterprises 14. Communication Strategies for Social Enterprises",
-      "hours": 12,
-      "marks": 15,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "III",
-      "title": "Social Entrepreneurship and its Linkage with NGO’s, Microfinance, et 15. Role of NGOs in Social Entrepreneurship 16. Impact of Microfinance on Social Entrepreneurship 17. Integration of ICT in Social Entrepreneurship 18. Empowerment through Self-Help Groups (SHGs) 19. Case Studies on Successful Social Entrepreneurship Models",
-      "hours": 13,
-      "marks": 20,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "IV",
-      "title": "Future Trends and Innovations in Social Entrepreneurship 20 Emerging Technologies in Social Impact 21. Globalization and Cross-cultural Perspectives 22. Collaborations and Partnerships in Social Innovation 23.Role of Government and Policy in Fostering Innovation Ecosystems Practicum: It is recommended to conduct the following practical exercises 1. Study real social businesses to see how they work. 2. Visit local communities and talk to people. Students will find out what problems they have and think of ways to help. Prepare a report about it.",
+      "title": "V Future Trends and Innovations in Social Entrepreneurship",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "20",
+          "content": "Emerging Technologies in Social Impact",
+          "hours": null,
+          "topics": [
+            "Emerging Technologies in Social Impact"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Globalization and Cross-cultural Perspectives",
+          "hours": null,
+          "topics": [
+            "Globalization and Cross",
+            "cultural Perspectives"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Collaborations and Partnerships in Social Innovation 23.Role of Government and Policy in Fostering Innovation Ecosystems V Practicum: It is recommended to conduct the following 30 practical exercises",
+          "hours": null,
+          "topics": [
+            "Collaborations and Partnerships in Social Innovation",
+            "23.Role of Government and Policy in Fostering Innovation",
+            "Ecosystems",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Study real social businesses to see how they work.",
+          "hours": null,
+          "topics": [
+            "Study real social businesses to see how they work."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Visit local communities and talk to people. Students will find out what problems they have and think of ways to help. Prepare a report about it.",
+          "hours": null,
+          "topics": [
+            "Visit local communities and talk to people. Students will find",
+            "out what problems they have and think of ways to help.",
+            "Prepare a report about it."
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": null
-      },
-      {
-        "moduleNo": "I",
-        "title": "Introduction to Social Entrepreneurship 1. Defining Social Entrepreneurship 2. Difference between Social and Business Entrepreneurship 3. Evolution of Social Entrepreneurship in India 4. Process and Types of Social Entrepreneurship 5. Challenges in Social Entrepreneurship 6. Strategies for Overcoming Challenges 7. Future Trends in Social Entrepreneurship",
-        "marks": 20
-      },
-      {
-        "moduleNo": "II",
-        "title": "2. Building Blocks of Social Enterprise 8. Social Enterprise as a Business Model 9. Types of Business Models in Social Enterprise 10. Understanding Pricing Models for Social Enterprises 11. Creating Delivery Channels for Social Enterprises 12. Financing Social Enterprises 13. Strategies for Competitiveness in Social Enterprises 14. Communication Strategies for Social Enterprises",
-        "marks": 15
-      },
-      {
-        "moduleNo": "III",
-        "title": "Social Entrepreneurship and its Linkage with NGO’s, Microfinance, et 15. Role of NGOs in Social Entrepreneurship 16. Impact of Microfinance on Social Entrepreneurship 17. Integration of ICT in Social Entrepreneurship 18. Empowerment through Self-Help Groups (SHGs) 19. Case Studies on Successful Social Entrepreneurship Models",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Future Trends and Innovations in Social Entrepreneurship 20 Emerging Technologies in Social Impact 21. Globalization and Cross-cultural Perspectives 22. Collaborations and Partnerships in Social Innovation 23.Role of Government and Policy in Fostering Innovation Ecosystems Practicum: It is recommended to conduct the following practical exercises 1. Study real social businesses to see how they work. 2. Visit local communities and talk to people. Students will find out what problems they have and think of ways to help. Prepare a report about it.",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Questions/Quizzes/ Examinations"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Doherty B., George Foster, Chris Mason (2009); Management for Social Enterprise; Sage Publication; U.K.",
-      "2. Nicholls Alex (2008);Social Entrepreneurship: A New Model of Sustainable Social Change; Oxford University Press; New York.",
-      "3. Agarwal A., Kumar P. (2018); Social Entrepreneurship and Sustainable Business Models: The Case of India; Palgrave Mac Millian."
-    ],
-    "sectionHeading": "Reference book:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 223,
-    "pdfPageEnd": 225,
-    "printedPageStart": 221,
-    "printedPageEnd": 223
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Doherty B., George Foster, Chris Mason (2009); Management for Social Enterprise; Sage Publication; U.K.",
+    "Nicholls Alex (2008);Social Entrepreneurship: A New Model of Sustainable Social Change; Oxford University Press; New York.",
+    "Agarwal A., Kumar P. (2018); Social Entrepreneurship and Sustainable Business Models: The Case of India; Palgrave Mac Millian."
+  ],
+  "rawTextExcerpt": "Course Code COM3MN202\nCourse Title SOCIAL ENTREPRENEURSHIP\nType of Course Minor\nSemester III\nAcademic | 200-299\nLevel\nCourse Details Credit Lecture | Tutorial | Practical | Total Hours\nper week\nper week | per week\n4 3 - 2 75\nPre-requisites\nCourse | This course equips students with the knowledge, skills, and mindset\nSummary | necessary to tackle pressing social and environmental challenges\nthrough entrepreneurial solutions. Through a blend of theoretical\nconcepts, practical applications, case studies, and interactive exercises,\nstudents will develop a deep understanding of the principles and\npractices of social entrepreneurship.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Understand the concept of\nInternal Examinations/Review\n1 | social entrepreneurship | U C\nQuestions/Quizzes/\nand its role in addressing\nAssignment/Seminar/External\nsocial and environmental\nExaminations\nchallenges.\nCO | Identify and analyze\n2 | various models and | An P\napproaches to social\nExamination\nentrepreneurship,\nCase studies\nincluding business\nProject\nmodels, innovative\nstrategies, and ethical\nconsiderations.\nCO | Develop practical skills in\n3 | project management,\nProject\nmarketing, and | Ap P\nExam\ncommunication for social\nventures.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni | Content Hr | Marks\ne | t | s\nI Introduction to Social Entrepreneurship 10 20\n1. Defining Social Entrepreneurship\n2. Difference between Social and Business Entrepreneurship\n3. Evolution of Social Entrepreneurship in India\n4. Process and Types of Social Entrepreneurship\n5. Challenges in Social Entrepreneurship\n6. Strategies for Overcoming Challenges\n7. Future Trends in Social Entrepreneurship\nII 2. Building Blocks of Social Enterprise 12 15\n8. Social Enterprise as a Business Model\n9. Types of Business Models in Social Enterprise\n10. Understanding Pricing Models for Social Enterprises\n11. Creating Delivery Channels for Social Enterprises\n12. Financing Social Enterprises\n13. Strategies for Competitiveness in Social Enterprises\n14. Communication Strategies for Social Enterprises\nIII Social Entrepreneurship and its Linkage with NGO’s, Microfinance, et 13 20\n15. Role of NGOs in Social Entrepreneurship\n16. Impact of Microfinance on Social Entrepreneurship\n17. Integration of ICT in Social Entrepreneurship\n18. Empowerment through Self-Help Groups (SHGs)\n19. Case Studies on Successful Social Entrepreneurship Models\nIV Future Trends and Innovations in Social Entrepreneurship 10 15\n20 Emerging Technologies in Social Impact\n21. Globalization and Cross-cultural Perspectives\n22. Collaborations and Partnerships in Social Innovation\n23.Role of Government and Policy in Fostering Innovation\nEcosystems\nV Practicum: It is recommended to conduct the following 30\npractical exercises\n1. Study real social businesses to see how they work.\n2. Visit local communities and talk to people. Students will find\nout what problems they have and think of ways to help.\nPrepare a report about it.\nReference book:\n1. Doherty B., George Foster, Chris Mason (2009); Management for Social Enterprise;\nSage Publication; U.K.\n2. Nicholls Alex (2008);Social Entrepreneurship: A New Model of Sustainable Social\nChange; Oxford University Press; New York.\n3. Agarwal A., Kumar P. (2018); Social Entrepreneurship and Sustainable Business\nModels: The Case of India; Palgrave Mac Millian.",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 223,
+  "pdfPageEnd": 225,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

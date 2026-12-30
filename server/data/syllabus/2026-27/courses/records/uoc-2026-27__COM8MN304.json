@@ -1,0 +1,282 @@
+{
+  "id": "uoc-2026-27__COM8MN304",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8MN304",
+  "normalizedCourseCode": "COM8MN304",
+  "printedCourseCode": "COM8MN304",
+  "officialCourseTitle": "STRATEGIC COST ACCOUNTING",
+  "catalogTitle": "Strategic Cost Accounting",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "MINOR",
+  "specializationOrGroup": "B2: COST AND MANAGEMENT ACCOUNTING",
+  "semester": 8,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "A basic understanding about the concept of cost accounting.",
+  "courseSummary": "This course aims to equip students with practical skills in applying cost accounting concepts to real-world business situations. Various methods like quality cost management, Just in Time, Activity Based Costing etc are introduced which will help in strategic decision making as well as performance evaluation",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Develop a comprehensive understanding of cost   Practical exercises concepts and strategic cost control techniques",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Demonstrate proficiency in quality costing methods   Assignment Examination Project",
+      "cognitiveLevel": "Ap P Seminar",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Evaluate the effectiveness of cost control measures and   Assignment identify opportunities for cost Examinations reduction and process improvement.",
+      "cognitiveLevel": "E P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Communicate and present various statements related to   Examinations cost and enhancing the Project strategic decision-making skills.",
+      "cognitiveLevel": "Ap P Assignments",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Demonstrate the analytical and critical thinking ability to   Case study evaluate the Performance Examinations",
+      "cognitiveLevel": "An P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to strategic cost management",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Concepts of strategic cost management in different stages of value chain, cost control and cost reduction- contemporary techniques",
+          "hours": 5,
+          "topics": [
+            "Concepts of strategic cost management in different stages of value chain",
+            "cost control and cost reduction",
+            "contemporary techniques"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Value chain analysis- value engineering- business process reengineering- supply chain management",
+          "hours": 5,
+          "topics": [
+            "Value chain analysis",
+            "value engineering",
+            "business process reengineering",
+            "supply chain management"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Quality Cost Management",
+      "hours": 7,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "3",
+          "content": "Managing quality in competitive environment- cost of quality 4",
+          "hours": null,
+          "topics": [
+            "Managing quality in competitive environment",
+            "cost of quality 4"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Lean Accounting, TQM, Six Sigma 3",
+          "hours": null,
+          "topics": [
+            "Lean Accounting",
+            "TQM",
+            "Six Sigma 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Decision making techniques",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Decision involving alternative choices- Pricing decisions and strategies, transfer pricing, relevant cost analysis, target costing",
+          "hours": 3,
+          "topics": [
+            "Decision involving alternative choices",
+            "Pricing decisions and strategies",
+            "transfer pricing",
+            "relevant cost analysis",
+            "target costing"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Product life cycle costing, Asset life cycle costing 3",
+          "hours": null,
+          "topics": [
+            "Product life cycle costing",
+            "Asset life cycle costing 3"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Decision-making using Probability 3",
+          "hours": null,
+          "topics": [
+            "Decision",
+            "making using Probability 3"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Activity-based management- concept, purpose, benefits, stages, relevance 3 in decision making and its application in budgeting, responsibility accounting, Traditional Vs ABC system- comparative analysis",
+          "hours": null,
+          "topics": [
+            "Activity",
+            "based management",
+            "concept",
+            "purpose",
+            "benefits",
+            "stages",
+            "relevance 3",
+            "in decision making and its application in budgeting",
+            "responsibility",
+            "accounting",
+            "Traditional Vs ABC system",
+            "comparative analysis"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "JIT- introduction, benefits, use of JIT in measuring the performance 3",
+          "hours": null,
+          "topics": [
+            "JIT",
+            "introduction",
+            "benefits",
+            "use of JIT in measuring the performance 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Evaluation of Performance",
+      "hours": 16,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Variance Analyses- Investigation of Variance, Planning and Operating variances, Controllable and Non Controllable Variances",
+          "hours": 4,
+          "topics": [
+            "Variance Analyses",
+            "Investigation of Variance",
+            "Planning and Operating",
+            "variances",
+            "Controllable and Non Controllable Variances"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Relevant Cost approach to variance analysis, variance analysis under Marginal Costing and Absorption costing",
+          "hours": 4,
+          "topics": [
+            "Relevant Cost approach to variance analysis",
+            "variance analysis under",
+            "Marginal Costing and Absorption costing"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Activity ratios 4",
+          "hours": null,
+          "topics": [
+            "Activity ratios 4"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Application of budgetary Control and Standard costing in profit planning, 4 Standard costing Vs Budgetary Control",
+          "hours": null,
+          "topics": [
+            "Application of budgetary Control and Standard costing in profit planning",
+            "Standard costing Vs Budgetary Control"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Reconciliation of Actual profit with standard profit and/or budgeted profit",
+          "hours": null,
+          "topics": [
+            "Reconciliation of Actual profit with standard profit and/or budgeted profit"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Uniform Costing and Inter firm comparison",
+          "hours": null,
+          "topics": [
+            "Uniform Costing and Inter firm comparison"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Through Put Accounting, Black Flush Accounting, Benchmarking",
+          "hours": null,
+          "topics": [
+            "Through Put Accounting",
+            "Black Flush Accounting",
+            "Benchmarking"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Advanced Management Accounting\" by S.N. Maheshwari and S.N. Mittal",
+    "Strategic Cost Management: The New Tool for Competitive Advantage\" by Shank and Govindarajan",
+    "Cost Management: A Strategic Emphasis\" by Edward Blocher, David Stout, Gary Cokins, and Paul Juras MINOR COURSE GROUPING: (C) FINANCIAL MASTERY GROUP 5. FINANCIAL STUDIES"
+  ],
+  "rawTextExcerpt": "Course Code COM8MN304\nCourse Title STRATEGIC COST ACCOUNTING\nType of Course MINOR\nSemester VIII\nAcademic | 300-399\nLevel\nCourse Details Credit Lecture per Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites A basic understanding about the concept of cost accounting.\nCourse | This course aims to equip students with practical skills in applying cost\nSummary | accounting concepts to real-world business situations. Various methods\nlike quality cost management, Just in Time, Activity Based Costing etc\nare introduced which will help in strategic decision making as well as\nperformance evaluation\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Develop a comprehensive | U C Examinations\nunderstanding of cost | Practical exercises\nconcepts and strategic cost\ncontrol techniques\nCO2 Demonstrate proficiency in | Ap P Seminar\nquality costing methods | Assignment\nExamination\nProject\nCO3 Evaluate the effectiveness of | E P Project\ncost control measures and | Assignment\nidentify opportunities for cost\nExaminations\nreduction and process\nimprovement.\nCO3 Communicate and present | Ap P Assignments\nvarious statements related to | Examinations\ncost and enhancing the\nProject\nstrategic decision-making\nskills.\nCO4 Demonstrate the analytical | An P Project\nand critical thinking ability to | Case study\nevaluate the Performance\nExaminations\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModule Unit Content Hrs Ma\nrks\nI Introduction to strategic cost management 10 15\n1 Concepts of strategic cost management in different stages of value chain, | 5\ncost control and cost reduction- contemporary techniques\n2 Value chain analysis- value engineering- business process reengineering- | 5\nsupply chain management\nII Quality Cost Management 7 15\n3 Managing quality in competitive environment- cost of quality 4\n4 Lean Accounting, TQM, Six Sigma 3\nIII Decision making techniques 15 20\n5 Decision involving alternative choices- Pricing decisions and strategies, | 3\ntransfer pricing, relevant cost analysis, target costing\n6 Product life cycle costing, Asset life cycle costing 3\n7 Decision-making using Probability 3\n8 Activity-based management- concept, purpose, benefits, stages, relevance 3\nin decision making and its application in budgeting, responsibility\naccounting, Traditional Vs ABC system- comparative analysis\n9 JIT- introduction, benefits, use of JIT in measuring the performance 3\nIV Evaluation of Performance 16 20\n10 Variance Analyses- Investigation of Variance, Planning and Operating | 4\nvariances, Controllable and Non Controllable Variances\n11 Relevant Cost approach to variance analysis, variance analysis under | 4\nMarginal Costing and Absorption costing\n12 Activity ratios 4\n13 Application of budgetary Control and Standard costing in profit planning, 4\nStandard costing Vs Budgetary Control\nV Open Ended Module 12\n14 Reconciliation of Actual profit with standard profit and/or budgeted profit\n15 Uniform Costing and Inter firm comparison\n16 Through Put Accounting, Black Flush Accounting, Benchmarking\nReferences:\n1. Advanced Management Accounting\" by S.N. Maheshwari and S.N. Mittal\n2. Strategic Cost Management: The New Tool for Competitive Advantage\" by Shank and Govindarajan\n3. Cost Management: A Strategic Emphasis\" by Edward Blocher, David Stout, Gary Cokins, and Paul\nJuras\nMINOR COURSE GROUPING: (C) FINANCIAL MASTERY\nGROUP 5. FINANCIAL STUDIES",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 248,
+  "pdfPageEnd": 250,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

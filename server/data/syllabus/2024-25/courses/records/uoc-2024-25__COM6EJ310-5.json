@@ -4,211 +4,305 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM6EJ310(5)",
-  "normalizedCourseCode": "COM6EJ310(5)",
+  "normalizedCourseCode": "COM6EJ310",
   "printedCourseCode": "COM6EJ310(5)",
-  "altMinorCode": null,
   "officialCourseTitle": "Itinerary Planning and Packaging",
-  "titleComparison": {
-    "syllabusHeaderTitle": "Itinerary Planning and Packaging",
-    "structureCatalogTitle": "Itinerary Planning and Packaging",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Itinerary Planning and Packaging",
   "courseCategory": "MAJOR_ELECTIVE",
   "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major Elective",
-  "specializationOrGroup": "TRAVEL AND TOURISM",
+  "specializationOrGroup": "undefined: TRAVEL AND TOURISM",
   "semester": 6,
-  "printedSemester": "VI",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week | per week per week | 4 4 - - 60",
-    "moduleHoursSum": 48,
-    "openEndedHours": 12
-  },
-  "prerequisites": null,
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
   "courseSummary": "This course will help students to gain an understanding of the process of planning a tour itinerary and it’s pricing strategies",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U U",
-      "knowledgeCategory": "C C",
-      "evaluationTools": "Examinations Assignment Role play"
+      "statement": "Gain a comprehensive industry, including its structure, trends, and key stakeholders involved in tour planning and packaging.",
+      "cognitiveLevel": "U C Examinations understanding of the tourism",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Assignment Exam Project"
+      "statement": "Develop skills in tourism potential, for tour packages. Exam",
+      "cognitiveLevel": "U C Role play to identify attractive destinations",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Exam Project"
+      "statement": "Demonstrate various tour pricing",
+      "cognitiveLevel": "Ap P Project strategies",
+      "knowledgeCategory": "Exam",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Case analysis Exam"
+      "statement": "Develop skills in tour packaging services, creating value-added Exam packages",
+      "cognitiveLevel": "Ap P Project and pricing, including bundling of",
+      "knowledgeCategory": "Case analysis",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Basics Of Itinerary Planning 1 Concept, definition, and importance of Itinerary Planning 2 Importance of Travel itinerary 3 Types of tour itinerary 4 Pre-requisites for itinerary preparation 5 Points to be considered while planning itinerary 6 Resources and steps of itinerary planning 7 Do's and don'ts of itinerary preparation 8 GIT & FIT Itineraries",
+      "title": "Basics Of Itinerary Planning",
       "hours": 15,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Concept, definition, and importance of Itinerary Planning 1",
+          "hours": null,
+          "topics": [
+            "Concept",
+            "definition",
+            "and importance of Itinerary Planning 1"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Importance of Travel itinerary 1",
+          "hours": null,
+          "topics": [
+            "Importance of Travel itinerary 1"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Types of tour itinerary 3",
+          "hours": null,
+          "topics": [
+            "Types of tour itinerary 3"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Pre-requisites for itinerary preparation 3",
+          "hours": null,
+          "topics": [
+            "Pre",
+            "requisites for itinerary preparation 3"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Points to be considered while planning itinerary 1",
+          "hours": null,
+          "topics": [
+            "Points to be considered while planning itinerary 1"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Resources and steps of itinerary planning 2",
+          "hours": null,
+          "topics": [
+            "Resources and steps of itinerary planning 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Do's and don'ts of itinerary preparation 2",
+          "hours": null,
+          "topics": [
+            "Do's and don'ts of itinerary preparation 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "GIT & FIT Itineraries 2",
+          "hours": null,
+          "topics": [
+            "GIT & FIT Itineraries 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Tour Packaging 9 Concept, definition, and importance of tour packaging 10 History of tour package 11 Factors affecting tour package formulation 12 Stages of developing and planning a tour package 13 Tour brochure designing",
+      "title": "I Tour Packaging",
       "hours": 15,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Concept, definition, and importance of tour packaging 3",
+          "hours": null,
+          "topics": [
+            "Concept",
+            "definition",
+            "and importance of tour packaging 3"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "History of tour package 3",
+          "hours": null,
+          "topics": [
+            "History of tour package 3"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Factors affecting tour package formulation 3",
+          "hours": null,
+          "topics": [
+            "Factors affecting tour package formulation 3"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Stages of developing and planning a tour package 3",
+          "hours": null,
+          "topics": [
+            "Stages of developing and planning a tour package 3"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Tour brochure designing 3",
+          "hours": null,
+          "topics": [
+            "Tour brochure designing 3"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Package Tour costing 14 Cost-Concept and definition& Various types of cost 15 Tour package- concept and classification- Package Tour formulation process 16 Cost components of tour package- Preparation of cost sheet- Single Room Supplement, Triple Room Reduction & other cost supplements 17 Costing various types of tour packages-similarities and differences- FIT and GIT packages- Controllable and non-controllable costs in tour packages 18 Pricing package tour- Tour package pricing strategies",
+      "title": "II Package Tour costing",
       "hours": 15,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Cost-Concept and definition& Various types of cost 2",
+          "hours": null,
+          "topics": [
+            "Cost",
+            "Concept and definition& Various types of cost 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Tour package- concept and classification- Package Tour formulation process",
+          "hours": 4,
+          "topics": [
+            "Tour package",
+            "concept and classification",
+            "Package Tour formulation",
+            "process"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Cost components of tour package- Preparation of cost sheet- Single Room Supplement, Triple Room Reduction & other cost supplements",
+          "hours": 3,
+          "topics": [
+            "Cost components of tour package",
+            "Preparation of cost sheet",
+            "Single",
+            "Room Supplement",
+            "Triple Room Reduction & other cost supplements"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Costing various types of tour packages-similarities and differences- FIT and GIT packages- Controllable and non-controllable costs in tour packages",
+          "hours": 3,
+          "topics": [
+            "Costing various types of tour packages",
+            "similarities and differences",
+            "FIT and GIT packages",
+            "Controllable and non",
+            "controllable costs in tour",
+            "packages"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Pricing package tour- Tour package pricing strategies 3",
+          "hours": null,
+          "topics": [
+            "Pricing package tour",
+            "Tour package pricing strategies 3"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Tour packaging and Itinerary Planning 19 Costing a tour package for GIT 20 Creating theme based packages and pricing them 21 Developing tour brochures for select destinations and select themes",
+      "title": "V Tour packaging and Itinerary Planning",
       "hours": 3,
       "marks": 10,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "19",
+          "content": "Costing a tour package for GIT 1",
+          "hours": null,
+          "topics": [
+            "Costing a tour package for GIT 1"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Creating theme based packages and pricing them 1",
+          "hours": null,
+          "topics": [
+            "Creating theme based packages and pricing them 1"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Developing tour brochures for select destinations and select themes 1",
+          "hours": null,
+          "topics": [
+            "Developing tour brochures for select destinations and select themes 1"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "Open Ended Module",
+      "title": "Open Ended Module 12",
       "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "Suggested Topics: 1.Compare and contrast the tour packages of five major tour companies 2.Compare the cost of accommodation offered by various travel portals and apps 3.Practical exercises on booking tickets for flights and trains"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Suggested Topics: 1.Compare and contrast the tour packages of five major tour companies 2.Compare the cost of accommodation offered by various travel portals and apps 3.Practical exercises on booking tickets for flights and trains",
+          "hours": null,
+          "topics": [
+            "Suggested Topics:",
+            "1.Compare and contrast the tour packages of five major tour",
+            "companies",
+            "2.Compare the cost of accommodation offered by various travel",
+            "portals and apps",
+            "3.Practical exercises on booking tickets for flights and trains"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "Open Ended Module",
-      "hours": 12,
-      "content": "Suggested Topics: 1.Compare and contrast the tour packages of five major tour companies 2.Compare the cost of accommodation offered by various travel portals and apps 3.Practical exercises on booking tickets for flights and trains"
-    },
-    "practicumMentions": [],
-    "activities": [
-      "Module V (Open-Ended): Suggested Topics: 1.Compare and contrast the tour packages of five major tour companies 2.Compare the cost of accommodation offered by various travel portals and apps 3.Practical exercises on booking tickets for flights and trains"
-    ],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Basics Of Itinerary Planning 1 Concept, definition, and importance of Itinerary Planning 2 Importance of Travel itinerary 3 Types of tour itinerary 4 Pre-requisites for itinerary preparation 5 Points to be considered while planning itinerary 6 Resources and steps of itinerary planning 7 Do's and don'ts of itinerary preparation 8 GIT & FIT Itineraries",
-        "marks": 20
-      },
-      {
-        "moduleNo": "II",
-        "title": "Tour Packaging 9 Concept, definition, and importance of tour packaging 10 History of tour package 11 Factors affecting tour package formulation 12 Stages of developing and planning a tour package 13 Tour brochure designing",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "Package Tour costing 14 Cost-Concept and definition& Various types of cost 15 Tour package- concept and classification- Package Tour formulation process 16 Cost components of tour package- Preparation of cost sheet- Single Room Supplement, Triple Room Reduction & other cost supplements 17 Costing various types of tour packages-similarities and differences- FIT and GIT packages- Controllable and non-controllable costs in tour packages 18 Pricing package tour- Tour package pricing strategies",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Tour packaging and Itinerary Planning 19 Costing a tour package for GIT 20 Creating theme based packages and pricing them 21 Developing tour brochures for select destinations and select themes",
-        "marks": 10
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations Assignment Role play",
-      "Assignment Exam Project",
-      "Exam Project",
-      "Case analysis Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1.Swain, S.K. & Mishra, J.M.(2012). Tourism Principles & Practices, Oxford University Press, New Delhi.",
-      "2.Chand, M. (2002), Travel Agency Management: An Introductory Text, Anmol Publications Pvt.Ltd .New Delhi.",
-      "3.Negi. J (2005), Travel Agency Operations: Concepts and Principles, Kanishka, New Delhi.",
-      "4.Holloway, J.C. (2002), The Business of Tourism, Prentice Hall, London, pp.220-279.",
-      "5.Roday S., Biwal A.& Joshi. V. (2009), Tourism Operations and Management, Oxford University Press,New Delhi, pp-164-296.",
-      "6.Goeldner, R & Ritchie. B (2010), Tourism, Principles, Practices and Philosophies, John Wiley & Sons, London MAJOR ELECTIVE COURSE:6 ISLAMIC FINANCE"
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 162,
-    "pdfPageEnd": 165,
-    "printedPageStart": 160,
-    "printedPageEnd": 163
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "1.Swain, S.K. & Mishra, J.M.(2012). Tourism Principles & Practices, Oxford University Press, New Delhi. 2.Chand, M. (2002), Travel Agency Management: An Introductory Text, Anmol Publications Pvt.Ltd .New Delhi. 3.Negi. J (2005), Travel Agency Operations: Concepts and Principles, Kanishka, New Delhi. 4.Holloway, J.C. (2002), The Business of Tourism, Prentice Hall, London, pp.220-279. 5.Roday S., Biwal A.& Joshi. V. (2009), Tourism Operations and Management, Oxford University Press,New Delhi, pp-164-296. 6.Goeldner, R & Ritchie. B (2010), Tourism, Principles, Practices and Philosophies, John Wiley & Sons, London MAJOR ELECTIVE COURSE:6 ISLAMIC FINANCE"
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ310(5)\nCourse Title Itinerary Planning and Packaging\nType of Course Major Elective\nSemester VI\nAcademic Level 300-399\nCourse Details Credit Lecture per | Tutorial Practical Total Hours\nweek\nper week per week\n4 4 - - 60\nPre-requisites\nCourse | This course will help students to gain an understanding of the process of\nSummary | planning a tour itinerary and it’s pricing strategies\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO | Gain a comprehensive | U C Examinations\n1 | understanding of the tourism | Assignment\nindustry, including its structure,\ntrends, and key stakeholders\ninvolved in tour planning and\npackaging.\nCO | Develop skills in tourism potential, | U C Role play\n2 | to identify attractive destinations | Assignment\nfor tour packages.\nExam\nCO | Demonstrate various tour pricing | Ap P Project\n3 | strategies | Exam\nCO | Develop skills in tour packaging | Ap P Project\n4 | and pricing, including bundling of | Case analysis\nservices, creating value-added\nExam\npackages\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni Content Hr Marks\ne | t | s | 70\nI Basics Of Itinerary Planning 15 20\n1 Concept, definition, and importance of Itinerary Planning 1\n2 Importance of Travel itinerary 1\n3 Types of tour itinerary 3\n4 Pre-requisites for itinerary preparation 3\n5 Points to be considered while planning itinerary 1\n6 Resources and steps of itinerary planning 2\n7 Do's and don'ts of itinerary preparation 2\n8 GIT & FIT Itineraries 2\nII Tour Packaging 15 20\n9 Concept, definition, and importance of tour packaging 3\n10 History of tour package 3\n11 Factors affecting tour package formulation 3\n12 Stages of developing and planning a tour package 3\n13 Tour brochure designing 3\nIII Package Tour costing 15 20\n14 Cost-Concept and definition& Various types of cost 2\n15 Tour package- concept and classification- Package Tour formulation | 4\nprocess\n16 Cost components of tour package- Preparation of cost sheet- Single | 3\nRoom Supplement, Triple Room Reduction & other cost supplements\n17 Costing various types of tour packages-similarities and differences- | 3\nFIT and GIT packages- Controllable and non-controllable costs in tour\npackages\n18 Pricing package tour- Tour package pricing strategies 3\nIV Tour packaging and Itinerary Planning 3 10\n19 Costing a tour package for GIT 1\n20 Creating theme based packages and pricing them 1\n21 Developing tour brochures for select destinations and select themes 1\nV Open Ended Module 12\nSuggested Topics:\n1.Compare and contrast the tour packages of five major tour\ncompanies\n2.Compare the cost of accommodation offered by various travel\nportals and apps\n3.Practical exercises on booking tickets for flights and trains\nReferences\n1.Swain, S.K. & Mishra, J.M.(2012). Tourism Principles & Practices, Oxford University\nPress, New Delhi.\n2.Chand, M. (2002), Travel Agency Management: An Introductory Text, Anmol Publications\nPvt.Ltd .New Delhi.\n3.Negi. J (2005), Travel Agency Operations: Concepts and Principles, Kanishka, New Delhi.\n4.Holloway, J.C. (2002), The Business of Tourism, Prentice Hall, London, pp.220-279.\n5.Roday S., Biwal A.& Joshi. V. (2009), Tourism Operations and Management, Oxford\nUniversity Press,New Delhi, pp-164-296.\n6.Goeldner, R & Ritchie. B (2010), Tourism, Principles, Practices and Philosophies, John\nWiley & Sons, London\nMAJOR ELECTIVE COURSE:6 ISLAMIC FINANCE",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 162,
+  "pdfPageEnd": 165,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

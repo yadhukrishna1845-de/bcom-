@@ -1,0 +1,344 @@
+{
+  "id": "uoc-2026-27__COM1MN112",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM1MN112",
+  "normalizedCourseCode": "COM1MN112",
+  "printedCourseCode": "COM1MN112",
+  "officialCourseTitle": "BASICS OF FINANCE",
+  "catalogTitle": "Basics of Finance",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "F2: ACCOUNTING AND FINANCE",
+  "semester": 1,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Some familiarity with accounting principles and financial statements can",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Establishing a robust understanding of the concept and constituents of   Assignment the financial system, while cultivating knowledge and comprehension of financial markets and their constituents",
+      "cognitiveLevel": "U F ,C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Analytical and critical evaluation of the risk return characteristics of   Project financial market instruments Examination",
+      "cognitiveLevel": "A P Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Inculcate a positive attitude and appreciation towards stock market   Exam investment Case analysis",
+      "cognitiveLevel": "A P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Finance",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning, nature, scope and importance of finance in business. 2",
+          "hours": null,
+          "topics": [
+            "Meaning",
+            "nature",
+            "scope and importance of finance in business. 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Goals and objectives of financial management-profit maximization and wealth maximization",
+          "hours": 2,
+          "topics": [
+            "Goals and objectives of financial management",
+            "profit",
+            "maximization and wealth maximization"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Functions of finance including investment decisions, financing decisions, and dividend decisions",
+          "hours": 3,
+          "topics": [
+            "Functions of finance including investment decisions",
+            "financing decisions",
+            "and dividend decisions"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Relationship between finance and other business functions 2",
+          "hours": null,
+          "topics": [
+            "Relationship between finance and other business functions 2"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Personal finance versus corporate finance and the role and responsibilities of a financial manager",
+          "hours": 2,
+          "topics": [
+            "Personal finance versus corporate finance and the role and",
+            "responsibilities of a financial manager"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Financial System and Markets",
+      "hours": 11,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Financial system: Components and functions 2",
+          "hours": null,
+          "topics": [
+            "Financial system: Components and functions 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Types of Financial Markets: Money Market and Capital Market",
+          "hours": 3,
+          "topics": [
+            "Types of Financial Markets: Money Market and Capital",
+            "Market"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Money Market: Meaning, features, and importance of money 2 market",
+          "hours": null,
+          "topics": [
+            "Money Market: Meaning",
+            "features",
+            "and importance of money 2",
+            "market"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Money market instruments in India: Treasury bills, Commercial Paper, Certificate of Deposit, etc.",
+          "hours": 2,
+          "topics": [
+            "Money market instruments in India: Treasury bills",
+            "Commercial Paper",
+            "Certificate of Deposit",
+            "etc."
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Defects of Indian Money Market. 2",
+          "hours": null,
+          "topics": [
+            "Defects of Indian Money Market. 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Capital Market",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Capital Market-Types of Capital Market: Primary and Secondary-Primary Market: Functions, significance, and process of new securities issuance",
+          "hours": 3,
+          "topics": [
+            "Capital Market",
+            "Types of Capital Market: Primary and",
+            "Secondary",
+            "Primary Market: Functions",
+            "significance",
+            "and",
+            "process of new securities issuance"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Secondary Market: Functions 2",
+          "hours": null,
+          "topics": [
+            "Secondary Market: Functions 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Intermediaries in the Primary Market: Investment bankers, Underwriters, Registrars, etc.",
+          "hours": 2,
+          "topics": [
+            "Intermediaries in the Primary Market:",
+            "Investment bankers",
+            "Underwriters",
+            "Registrars",
+            "etc."
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Methods of Floating New Issues: Public Issue: Initial Public Offering (IPO) and Follow-on Public Offering (FPO)-Private Placement",
+          "hours": 3,
+          "topics": [
+            "Methods of Floating New Issues: Public Issue: Initial Public",
+            "Offering (IPO) and Follow",
+            "on Public Offering (FPO)",
+            "Private",
+            "Placement"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Additional Capital Market Offerings: Rights Issue, Bonus Issue, Private Placement",
+          "hours": 2,
+          "topics": [
+            "Additional Capital Market Offerings: Rights Issue",
+            "Bonus",
+            "Issue",
+            "Private Placement"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Secondary Market",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "16",
+          "content": "Intermediaries in the Secondary Market: Brokers, Dealers, Depositories, etc.",
+          "hours": 2,
+          "topics": [
+            "Intermediaries in the Secondary Market:",
+            "Brokers",
+            "Dealers",
+            "Depositories",
+            "etc."
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Functions of Stock Exchanges: Overview of Bombay Stock Exchange (BSE) and National Stock Exchange (NSE)",
+          "hours": 3,
+          "topics": [
+            "Functions of Stock Exchanges: Overview of Bombay Stock",
+            "Exchange (BSE) and National Stock Exchange (NSE)"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Stock Indices: Explanation and significance of Sensex and Nifty as market indicators",
+          "hours": 2,
+          "topics": [
+            "Stock Indices: Explanation and significance of Sensex and",
+            "Nifty as market indicators"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Listing of Securities: Advantages for issuers and investors",
+          "hours": 2,
+          "topics": [
+            "Listing of Securities: Advantages for issuers and",
+            "investors"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Listing Procedure and Legal Requirements 2 V Practicum: It is recommended to conduct the following practical 30 exercises",
+          "hours": null,
+          "topics": [
+            "Listing Procedure and Legal Requirements 2",
+            "V Practicum: It is recommended to conduct the following practical 30",
+            "exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "1.Market study on Present and upcoming IPOs, Sensex and Nifty, Major shares traded in Indian stock exchanges and price trends",
+          "hours": null,
+          "topics": [
+            "1.Market study on Present and upcoming IPOs",
+            "Sensex and",
+            "Nifty",
+            "Major shares traded in Indian stock exchanges and",
+            "price trends"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Conduct trading games (mock trading) or investment competitions where students manage virtual portfolios and make trading decisions based on market information and economic indicators.",
+          "hours": null,
+          "topics": [
+            "Conduct trading games (mock trading) or investment",
+            "competitions where students manage virtual portfolios and",
+            "make trading decisions based on market information and",
+            "economic indicators."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Present case studies of historical financial events or market phenomena and ask students to analyze the causes, impacts, and lessons learned",
+          "hours": null,
+          "topics": [
+            "Present case studies of historical financial events or market",
+            "phenomena and ask students to analyze the causes",
+            "impacts",
+            "and lessons learned"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Organize debates or discussions on controversial topics in finance. Assign group projects where students research and analyze specific financial markets, investment products, or regulatory issues",
+          "hours": null,
+          "topics": [
+            "Organize debates or discussions on controversial topics in",
+            "finance.",
+            "Assign group projects where students research and analyze",
+            "specific financial markets",
+            "investment products",
+            "or regulatory",
+            "issues"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Jeff Madura,Financial Institutions And Markets.",
+    "Dr Paramjeet Kaur, Financial Markets and Institutions.",
+    "Bharati V. Pathak, The Indian Financial System: Markets, Institutions And Services",
+    "L M Bhole, Jitendra Mahakud,Financial Institutions And Markets: Structure, Growth And Innovations.",
+    "Vinod Kumar and Atul Gupta and Manmeet Kaur Bawa, Financial Markets & Institutions."
+  ],
+  "rawTextExcerpt": "Course Code COM1MN112\nCourse Title BASICS OF FINANCE\nType of Course Minor\nSemester I\nAcademic | 100-199\nLevel\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites Some familiarity with accounting principles and financial statements can\nbe beneficial.\nCourse | Introduction to Financial Markets is a foundational course designed to\nSummary | provide students with a comprehensive understanding of the structure,\nfunction, and operation of financial markets.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge Evaluation Tools used\nLevel* | Category#\nCO1 Establishing a robust understanding | U F ,C Examinations\nof the concept and constituents of | Assignment\nthe financial system, while\ncultivating knowledge and\ncomprehension of financial markets\nand their constituents\nCO2 Analytical and critical evaluation of | A P Assignment\nthe risk return characteristics of | Project\nfinancial market instruments\nExamination\nCO3 Inculcate a positive attitude and | A P Project\nappreciation towards stock market | Exam\ninvestment\nCase analysis\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive\nKnowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Introduction to Finance 11 15\n1 Meaning, nature, scope and importance of finance in business. 2\n2 Goals and objectives of financial management-profit | 2\nmaximization and wealth maximization\n3 Functions of finance including investment decisions, | 3\nfinancing decisions, and dividend decisions\n4 Relationship between finance and other business functions 2\n5 Personal finance versus corporate finance and the role and | 2\nresponsibilities of a financial manager\nII Financial System and Markets 11 20\n6 Financial system: Components and functions 2\n7 Types of Financial Markets: Money Market and Capital | 3\nMarket\n8 Money Market: Meaning, features, and importance of money 2\nmarket\n9 Money market instruments in India: Treasury bills, | 2\nCommercial Paper, Certificate of Deposit, etc.\n10 Defects of Indian Money Market. 2\nIII Capital Market 12 20\n11 Capital Market-Types of Capital Market: Primary and | 3\nSecondary-Primary Market: Functions, significance, and\nprocess of new securities issuance\n12 Secondary Market: Functions 2\n13 Intermediaries in the Primary Market: | 2\nInvestment bankers, Underwriters, Registrars, etc.\n14 Methods of Floating New Issues: Public Issue: Initial Public | 3\nOffering (IPO) and Follow-on Public Offering (FPO)-Private\nPlacement\n15 Additional Capital Market Offerings: Rights Issue, Bonus | 2\nIssue, Private Placement\nIV Secondary Market 11 15\n16 Intermediaries in the Secondary Market: | 2\nBrokers, Dealers, Depositories, etc.\n17 Functions of Stock Exchanges: Overview of Bombay Stock | 3\nExchange (BSE) and National Stock Exchange (NSE)\n18 Stock Indices: Explanation and significance of Sensex and | 2\nNifty as market indicators\n19 Listing of Securities: Advantages for issuers and | 2\ninvestors\n20 Listing Procedure and Legal Requirements 2\nV Practicum: It is recommended to conduct the following practical | 30\nexercises\n1 1.Market study on Present and upcoming IPOs, Sensex and\nNifty, Major shares traded in Indian stock exchanges and\nprice trends\n2. Conduct trading games (mock trading) or investment\ncompetitions where students manage virtual portfolios and\nmake trading decisions based on market information and\neconomic indicators.\n3. Present case studies of historical financial events or market\nphenomena and ask students to analyze the causes, impacts,\nand lessons learned\n4. Organize debates or discussions on controversial topics in\nfinance.\nAssign group projects where students research and analyze\nspecific financial markets, investment products, or regulatory\nissues\nReferences :\n6. Jeff Madura,Financial Institutions And Markets.\n7. Dr Paramjeet Kaur, Financial Markets and Institutions.\n8. Bharati V. Pathak, The Indian Financial System: Markets, Institutions And Services\n9. L M Bhole, Jitendra Mahakud,Financial Institutions And Markets: Structure, Growth And\nInnovations.\n10. Vinod Kumar and Atul Gupta and Manmeet Kaur Bawa, Financial Markets & Institutions.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 324,
+  "pdfPageEnd": 327,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

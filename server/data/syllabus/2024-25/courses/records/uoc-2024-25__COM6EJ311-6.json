@@ -4,167 +4,287 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM6EJ311(6)",
-  "normalizedCourseCode": "COM6EJ311(6)",
-  "printedCourseCode": "COM6EJ311 (6)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM6EJ311",
+  "printedCourseCode": "COM6EJ311(6)",
   "officialCourseTitle": "ACCOUNTING FOR ISLAMIC FINANCIAL INSTITUTIONS",
-  "titleComparison": {
-    "syllabusHeaderTitle": "ACCOUNTING FOR ISLAMIC FINANCIAL INSTITUTIONS",
-    "structureCatalogTitle": "Accounting for Islamic Financial Institutions",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Accounting for Islamic Financial Institutions",
   "courseCategory": "MAJOR_ELECTIVE",
-  "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major",
-  "specializationOrGroup": "ISLAMIC FINANCE",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": "undefined: ISLAMIC FINANCE",
   "semester": 6,
-  "printedSemester": "VI",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
-    "moduleHoursSum": 39,
-    "openEndedHours": 12
-  },
-  "prerequisites": "1. Basic knowledge about Conventional and Islamic finance 2. Basic knowledge about Islamic banking and Commercial law",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
-  "courseSummary": "This course Provide basic theoretical and practical knowledge about accounting for Islamic financial Institutions CO CO Statement Cognitive Knowledge Evaluation Level* Category# Tools used CO Develop a comprehensive U C Examinations 1 understanding about the Assignment fundamentals of Islamic accounting. CO Understand the legal and U C Examinations 2 regulatory framework governing Assignment Islamic financial institutions. CO Acquire expertise in accounting An P Group 3 for various Islamic financing assignment models, including Murabahah Examinations Financing, Ijarah Financing, and securities financing. CO Develop expertise in accounting E P Project 4 for various Islamic financial Exam institutions and Zakat accounting Case study * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive Knowledge (M) Modul Uni Content(Theory : Problem- 30:70) Hr Marks e t s 70 I Fundamentals of Islamic Accounting(Theory) 10 15 1 Accounting objectives and Islamic world view 2 2 Islamic perspective of accounting 2 3 Elements of financial statements 1 4 Users of Islamic accounting 1",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "1. Basic knowledge about Conventional and Islamic finance",
+  "courseSummary": "This course Provide basic theoretical and practical knowledge about accounting for Islamic financial Institutions CO CO Statement Cognitive | Knowledge | Evaluation Level* | Category# | Tools used CO | Develop a comprehensive | U C Examinations 1 | understanding about the | Assignment fundamentals of Islamic accounting. CO | Understand the legal and | U C Examinations 2 | regulatory framework governing | Assignment Islamic financial institutions. CO | Acquire expertise in accounting | An P Group 3 | for various Islamic financing | assignment models, including Murabahah | Examinations Financing, Ijarah Financing, and securities financing. CO | Develop expertise in accounting | E P Project 4 | for various Islamic financial | Exam institutions and Zakat accounting Case study * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive Knowledge (M) Modul | Uni Content(Theory : Problem- 30:70) Hr Marks e | t | s | 70 I Fundamentals of Islamic Accounting(Theory) 10 15 1 Accounting objectives and Islamic world view 2 2 Islamic perspective of accounting 2 3 Elements of financial statements 1 4 Users of Islamic accounting 1 5 Accounting concepts: An Islamic perspective 1 6 Accounting recognition 1 7 Accounting measurement 1 8 Accounting Disclosure 1 II Islamic Accounting Standards (Theory) 10 15 9 The Need for Islamic Accounting Standards 2 10 AAOIFI Standards in Islamic Financial Institutions 2 11 Accounting standards, Codes of ethics 2 12 Statements of financial position 2 13 Corporate Governance in Islamic Financial Institutions 2 III Financial reporting in Islamic financial institutions(Theory & Simple | 14 20 Problem) 14 Accounting for Islamic Deposit and Investment Account 2 15 Accounting for Mudarabah Financing 4 16 Accounting for Musharakah Financing 4 17 Accounting for Murabahah Financing 4 IV Ijarah Financing and Zakat Accounting (Theory & Simple Problem) 14 20 18 Accounting for Ijarah Financing 2 19 Ijarawaiqthinah 2 20 Accounting for securities financing 2",
   "courseOutcomes": [],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "5 Accounting concepts: An Islamic perspective 6 Accounting recognition 7 Accounting measurement 8 Accounting Disclosure",
-      "hours": 1,
-      "marks": null,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "II",
-      "title": "Islamic Accounting Standards (Theory) 9 The Need for Islamic Accounting Standards 10 AAOIFI Standards in Islamic Financial Institutions 11 Accounting standards, Codes of ethics 12 Statements of financial position 13 Corporate Governance in Islamic Financial Institutions",
+      "title": "Fundamentals of Islamic Accounting(Theory)",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Accounting objectives and Islamic world view 2",
+          "hours": null,
+          "topics": [
+            "Accounting objectives and Islamic world view 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Islamic perspective of accounting 2",
+          "hours": null,
+          "topics": [
+            "Islamic perspective of accounting 2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Elements of financial statements 1",
+          "hours": null,
+          "topics": [
+            "Elements of financial statements 1"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Users of Islamic accounting 1",
+          "hours": null,
+          "topics": [
+            "Users of Islamic accounting 1"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Accounting concepts: An Islamic perspective 1",
+          "hours": null,
+          "topics": [
+            "Accounting concepts: An Islamic perspective 1"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Accounting recognition 1",
+          "hours": null,
+          "topics": [
+            "Accounting recognition 1"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Accounting measurement 1",
+          "hours": null,
+          "topics": [
+            "Accounting measurement 1"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Accounting Disclosure 1",
+          "hours": null,
+          "topics": [
+            "Accounting Disclosure 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Islamic Accounting Standards (Theory)",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "The Need for Islamic Accounting Standards 2",
+          "hours": null,
+          "topics": [
+            "The Need for Islamic Accounting Standards 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "AAOIFI Standards in Islamic Financial Institutions 2",
+          "hours": null,
+          "topics": [
+            "AAOIFI Standards in Islamic Financial Institutions 2"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Accounting standards, Codes of ethics 2",
+          "hours": null,
+          "topics": [
+            "Accounting standards",
+            "Codes of ethics 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Statements of financial position 2",
+          "hours": null,
+          "topics": [
+            "Statements of financial position 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Corporate Governance in Islamic Financial Institutions 2",
+          "hours": null,
+          "topics": [
+            "Corporate Governance in Islamic Financial Institutions 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Financial reporting in Islamic financial institutions(Theory & Simple Problem) 14 Accounting for Islamic Deposit and Investment Account 15 Accounting for Mudarabah Financing 16 Accounting for Musharakah Financing 17 Accounting for Murabahah Financing",
+      "title": "II Financial reporting in Islamic financial institutions(Theory & Simple",
       "hours": 14,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Problem)",
+          "hours": null,
+          "topics": [
+            "Problem)"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Accounting for Islamic Deposit and Investment Account 2",
+          "hours": null,
+          "topics": [
+            "Accounting for Islamic Deposit and Investment Account 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Accounting for Mudarabah Financing 4",
+          "hours": null,
+          "topics": [
+            "Accounting for Mudarabah Financing 4"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Accounting for Musharakah Financing 4",
+          "hours": null,
+          "topics": [
+            "Accounting for Musharakah Financing 4"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Accounting for Murabahah Financing 4",
+          "hours": null,
+          "topics": [
+            "Accounting for Murabahah Financing 4"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Ijarah Financing and Zakat Accounting (Theory & Simple Problem) 18 Accounting for Ijarah Financing 19 Ijarawaiqthinah 20 Accounting for securities financing 21 Accounting measurement issues 22 Accounting disclosure requirements 23 Principles of Zakat and Zakat accounting on business wealth and financial assets.",
+      "title": "V Ijarah Financing and Zakat Accounting (Theory & Simple Problem)",
       "hours": 14,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "Accounting for Ijarah Financing 2",
+          "hours": null,
+          "topics": [
+            "Accounting for Ijarah Financing 2"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Ijarawaiqthinah 2",
+          "hours": null,
+          "topics": [
+            "Ijarawaiqthinah 2"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Accounting for securities financing 2",
+          "hours": null,
+          "topics": [
+            "Accounting for securities financing 2"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Accounting measurement issues 2",
+          "hours": null,
+          "topics": [
+            "Accounting measurement issues 2"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Accounting disclosure requirements 2",
+          "hours": null,
+          "topics": [
+            "Accounting disclosure requirements 2"
+          ]
+        },
+        {
+          "unitNo": "23",
+          "content": "Principles of Zakat and Zakat accounting on business wealth and financial assets.",
+          "hours": 4,
+          "topics": [
+            "Principles of Zakat and Zakat accounting on business wealth and",
+            "financial assets."
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "Open Ended Module: Case studies, Practical",
+      "title": "Open Ended Module: Case studies, Practical 12",
       "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "Practical calculations/case study of Islamic finance products of individuals and financial institutions Practical calculations/case study of Zakat of individuals and financial institutions"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Practical calculations/case study of Islamic finance products of individuals and financial institutions Practical calculations/case study of Zakat of individuals and financial institutions",
+          "hours": null,
+          "topics": [
+            "Practical calculations/case study of Islamic finance products of",
+            "individuals and financial institutions",
+            "Practical calculations/case study of Zakat of individuals and financial",
+            "institutions"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "Open Ended Module: Case studies, Practical",
-      "hours": 12,
-      "content": "Practical calculations/case study of Islamic finance products of individuals and financial institutions Practical calculations/case study of Zakat of individuals and financial institutions"
-    },
-    "practicumMentions": [],
-    "activities": [
-      "Module V (Open-Ended): Practical calculations/case study of Islamic finance products of individuals and financial institutions Practical calculations/case study of Zakat of individuals and financial institutions"
-    ],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "5 Accounting concepts: An Islamic perspective 6 Accounting recognition 7 Accounting measurement 8 Accounting Disclosure",
-        "marks": null
-      },
-      {
-        "moduleNo": "II",
-        "title": "Islamic Accounting Standards (Theory) 9 The Need for Islamic Accounting Standards 10 AAOIFI Standards in Islamic Financial Institutions 11 Accounting standards, Codes of ethics 12 Statements of financial position 13 Corporate Governance in Islamic Financial Institutions",
-        "marks": 15
-      },
-      {
-        "moduleNo": "III",
-        "title": "Financial reporting in Islamic financial institutions(Theory & Simple Problem) 14 Accounting for Islamic Deposit and Investment Account 15 Accounting for Mudarabah Financing 16 Accounting for Musharakah Financing 17 Accounting for Murabahah Financing",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Ijarah Financing and Zakat Accounting (Theory & Simple Problem) 18 Accounting for Ijarah Financing 19 Ijarawaiqthinah 20 Accounting for securities financing 21 Accounting measurement issues 22 Accounting disclosure requirements 23 Principles of Zakat and Zakat accounting on business wealth and financial assets.",
-        "marks": 20
-      }
-    ],
-    "coEvaluationTools": [],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1) Dr. Abdul Rahim Abdul Rahman, The introduction to Islamic accounting theory and practice; IIUM Malaysia.",
-      "2) Mohd Ma’Sum Billah (2022) Accounting and Auditing standards for Islamic Financial Institutions. Routledge",
-      "3) Baydoun, N., Sulaiman, M., Willett, R. J., & Ibrahim, S. (2018). Principles of Islamic Accounting. John Wiley & Sons.",
-      "4) Alamad, S. (2019). Financial and accounting principles in Islamic finance. Springer International Publishing.",
-      "5) Napier, C., &Haniffa, R. (Eds.). (2011). Islamic accounting. Edward Elgar Pub."
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 169,
-    "pdfPageEnd": 171,
-    "printedPageStart": 167,
-    "printedPageEnd": 169
-  },
-  "extractionQuality": {
-    "status": "partial",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "courseOutcomes"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (55) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (39) + Open-ended hrs (12) = 51 != totalHours (60)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Dr. Abdul Rahim Abdul Rahman, The introduction to Islamic accounting theory and practice; IIUM Malaysia.",
+    "Mohd Ma’Sum Billah (2022) Accounting and Auditing standards for Islamic Financial Institutions. Routledge",
+    "Baydoun, N., Sulaiman, M., Willett, R. J., & Ibrahim, S. (2018). Principles of Islamic Accounting. John Wiley & Sons.",
+    "Alamad, S. (2019). Financial and accounting principles in Islamic finance. Springer International Publishing.",
+    "Napier, C., &Haniffa, R. (Eds.). (2011). Islamic accounting. Edward Elgar Pub."
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ311 (6)\nCourse Title ACCOUNTING FOR ISLAMIC FINANCIAL INSTITUTIONS\nType of Course Major\nSemester VI\nAcademic Level 300-399\nCourse Details Credit Lecture per Tutorial Practical Total Hours\nweek per week per week\n4 4 - - 60\nPre-requisites 1. Basic knowledge about Conventional and Islamic finance\n2. Basic knowledge about Islamic banking and Commercial law\nCourse | This course Provide basic theoretical and practical knowledge about\nSummary | accounting for Islamic financial Institutions\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO | Develop a comprehensive | U C Examinations\n1 | understanding about the | Assignment\nfundamentals of Islamic\naccounting.\nCO | Understand the legal and | U C Examinations\n2 | regulatory framework governing | Assignment\nIslamic financial institutions.\nCO | Acquire expertise in accounting | An P Group\n3 | for various Islamic financing | assignment\nmodels, including Murabahah | Examinations\nFinancing, Ijarah Financing, and\nsecurities financing.\nCO | Develop expertise in accounting | E P Project\n4 | for various Islamic financial | Exam\ninstitutions and Zakat accounting\nCase study\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nModul | Uni Content(Theory : Problem- 30:70) Hr Marks\ne | t | s | 70\nI Fundamentals of Islamic Accounting(Theory) 10 15\n1 Accounting objectives and Islamic world view 2\n2 Islamic perspective of accounting 2\n3 Elements of financial statements 1\n4 Users of Islamic accounting 1\n5 Accounting concepts: An Islamic perspective 1\n6 Accounting recognition 1\n7 Accounting measurement 1\n8 Accounting Disclosure 1\nII Islamic Accounting Standards (Theory) 10 15\n9 The Need for Islamic Accounting Standards 2\n10 AAOIFI Standards in Islamic Financial Institutions 2\n11 Accounting standards, Codes of ethics 2\n12 Statements of financial position 2\n13 Corporate Governance in Islamic Financial Institutions 2\nIII Financial reporting in Islamic financial institutions(Theory & Simple | 14 20\nProblem)\n14 Accounting for Islamic Deposit and Investment Account 2\n15 Accounting for Mudarabah Financing 4\n16 Accounting for Musharakah Financing 4\n17 Accounting for Murabahah Financing 4\nIV Ijarah Financing and Zakat Accounting (Theory & Simple Problem) 14 20\n18 Accounting for Ijarah Financing 2\n19 Ijarawaiqthinah 2\n20 Accounting for securities financing 2\n21 Accounting measurement issues 2\n22 Accounting disclosure requirements 2\n23 Principles of Zakat and Zakat accounting on business wealth and | 4\nfinancial assets.\nV Open Ended Module: Case studies, Practical 12\nPractical calculations/case study of Islamic finance products of\nindividuals and financial institutions\nPractical calculations/case study of Zakat of individuals and financial\ninstitutions\nReferences:\n1) Dr. Abdul Rahim Abdul Rahman, The introduction to Islamic accounting theory and\npractice;\nIIUM Malaysia.\n2) Mohd Ma’Sum Billah (2022) Accounting and Auditing standards for Islamic Financial\nInstitutions. Routledge\n3) Baydoun, N., Sulaiman, M., Willett, R. J., & Ibrahim, S. (2018). Principles of Islamic\nAccounting. John Wiley & Sons.\n4) Alamad, S. (2019). Financial and accounting principles in Islamic finance. Springer\nInternational Publishing.\n5) Napier, C., &Haniffa, R. (Eds.). (2011). Islamic accounting. Edward Elgar Pub.",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 169,
+  "pdfPageEnd": 171,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
 }

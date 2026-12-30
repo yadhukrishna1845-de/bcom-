@@ -1,0 +1,242 @@
+{
+  "id": "uoc-2026-27__COM6EJ309-5",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ309(5)",
+  "normalizedCourseCode": "COM6EJ309",
+  "printedCourseCode": "COM6EJ309(5)",
+  "officialCourseTitle": "TOUR GUIDING AND LEADERSHIP",
+  "catalogTitle": "Tour Guiding and Leadership",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "undefined: TRAVEL AND TOURISM",
+  "semester": 6,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": "This course will familiarize the students about the roles and responsibilities and challenges of a tour escort during a tour",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Understand the knowledge and skills required for a tour   /Quiz/Assignment/ guide   Seminar",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Analyse the tour guiding techniques   Assignment",
+      "cognitiveLevel": "An C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Demonstrate the skills to handle unexpected   Project situations Exam",
+      "cognitiveLevel": "Ap P Case study",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Develop leadership skills to effectively manage and lead   Exam tour groups, including organization, delegation, motivation, and decision- making.",
+      "cognitiveLevel": "Ap P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Tour Guiding and Leadership",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction - Concept, definition, and importance of Tour Guiding 3",
+          "hours": null,
+          "topics": [
+            "Introduction",
+            "Concept",
+            "definition",
+            "and importance of Tour Guiding 3"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Differences between tour guide and tour escort-Benefits of hiring a tour guide",
+          "hours": 2,
+          "topics": [
+            "Differences between tour guide and tour escort",
+            "Benefits of hiring a",
+            "tour guide"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Types of Tour guides-Roles and responsibilities of tour guide 5",
+          "hours": null,
+          "topics": [
+            "Types of Tour guides",
+            "Roles and responsibilities of tour guide 5"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Basics of Tour Guiding",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Do’s and don’ts of tour guiding-Heritage walk-Guiding on a walking tour",
+          "hours": 4,
+          "topics": [
+            "Do’s and don’ts of tour guiding",
+            "Heritage walk",
+            "Guiding on a walking",
+            "tour"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Leading on a moving vehicle-Tools of the trade-Things to avoid 4",
+          "hours": null,
+          "topics": [
+            "Leading on a moving vehicle",
+            "Tools of the trade",
+            "Things to avoid 4"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Techniques of tour commentary 2",
+          "hours": null,
+          "topics": [
+            "Techniques of tour commentary 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Practical Guiding scenarios and professional challenges",
+      "hours": 18,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Cultural tourism-A place of worship-An archaeological site-Natural attraction",
+          "hours": 6,
+          "topics": [
+            "Cultural tourism",
+            "A place of worship",
+            "An archaeological site",
+            "Natural",
+            "attraction"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Nature tours-An overview of professional challenges of a tour guide 4",
+          "hours": null,
+          "topics": [
+            "Nature tours",
+            "An overview of professional challenges of a tour guide 4"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Demanding tourists and handling them-Handling questions 4",
+          "hours": null,
+          "topics": [
+            "Demanding tourists and handling them",
+            "Handling questions 4"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "General tactics adopted by a tour guide-Leading tourists with responsibility",
+          "hours": 4,
+          "topics": [
+            "General tactics adopted by a tour guide",
+            "Leading tourists with",
+            "responsibility"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Situation Handling (Practical cases)",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Handling various types of awkward guests",
+          "hours": 3,
+          "topics": [
+            "Handling various types of awkward guests"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Sources and kinds of tourist grievances",
+          "hours": 3,
+          "topics": [
+            "Sources and kinds of tourist grievances"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Dealing with grievances-Dealing with emergencies",
+          "hours": 4,
+          "topics": [
+            "Dealing with grievances",
+            "Dealing with emergencies"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Suggested Topics: Training of tour guide-Challenges of tour guide profession",
+          "hours": 12,
+          "topics": [
+            "Suggested Topics:",
+            "Training of tour guide",
+            "Challenges of tour guide profession"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Chowdhary, Nimit (2013). Handbook for Tour Guides. New Delhi: Matrix Publishers. 2.Mitchell, G.E. (2005). How to Start a Tour Guiding Business. Charleston: The GEM Group Ltd. 3.Pond, K.L. (1993). The Professional Guide. New York: Van Nostrand Reinhold."
+  ],
+  "rawTextExcerpt": "Course Code COM6EJ309 (5)\nCourse Title TOUR GUIDING AND LEADERSHIP\nType of Course Major (Elective)\nSemester VI\nAcademic | 300-399\nLevel\nCourse Details CreditCredit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 | 4 - - | 60\nPre-requisites\nCourse This course will familiarize the students about the roles and\nSummary responsibilities and challenges of a tour escort during a tour\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Understand the knowledge | U C Examinations\nand skills required for a tour | /Quiz/Assignment/\nguide | Seminar\nCO2 Analyse the tour guiding | An C Examinations\ntechniques | Assignment\nCO3 Demonstrate the skills to | Ap P Case study\nhandle unexpected | Project\nsituations\nExam\nCO4 Develop leadership skills to | Ap P Project\neffectively manage and lead | Exam\ntour groups, including\norganization, delegation,\nmotivation, and decision-\nmaking.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Tour Guiding and Leadership 10 20\n1 Introduction - Concept, definition, and importance of Tour Guiding 3\n2 Differences between tour guide and tour escort-Benefits of hiring a | 2\ntour guide\n3 Types of Tour guides-Roles and responsibilities of tour guide 5\nII Basics of Tour Guiding 10 15\n4 Do’s and don’ts of tour guiding-Heritage walk-Guiding on a walking | 4\ntour\n5 Leading on a moving vehicle-Tools of the trade-Things to avoid 4\n6 Techniques of tour commentary 2\nIII Practical Guiding scenarios and professional challenges 18 20\n7 Cultural tourism-A place of worship-An archaeological site-Natural | 6\nattraction\n8 Nature tours-An overview of professional challenges of a tour guide 4\n9 Demanding tourists and handling them-Handling questions 4\n10 General tactics adopted by a tour guide-Leading tourists with | 4\nresponsibility\nIV Situation Handling (Practical cases) | 10 15\n11 Handling various types of awkward guests | 3\n12 Sources and kinds of tourist grievances | 3\n13 Dealing with grievances-Dealing with emergencies | 4\nV Open Ended Module | 12\n14 Suggested Topics: | 12\nTraining of tour guide-Challenges of tour guide profession\nReferences:\n1.Chowdhary, Nimit (2013). Handbook for Tour Guides. New Delhi: Matrix Publishers.\n2.Mitchell, G.E. (2005). How to Start a Tour Guiding Business. Charleston: The GEM Group Ltd.\n3.Pond, K.L. (1993). The Professional Guide. New York: Van Nostrand Reinhold.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 164,
+  "pdfPageEnd": 166,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

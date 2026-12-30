@@ -1,0 +1,374 @@
+{
+  "id": "uoc-2026-27__COM6CJ305",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6CJ305",
+  "normalizedCourseCode": "COM6CJ305",
+  "printedCourseCode": "COM6CJ305",
+  "officialCourseTitle": "INCOME TAX AND GST",
+  "catalogTitle": "Income Tax and GST",
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": null,
+  "semester": 6,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding of financial concepts, such as income, expenses,",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C GST, including taxable Project income, deductions, exemptions, input tax credit, and tax rates. Analyze the structure and administration of   Assignment",
+      "cognitiveLevel": "Assignment/Seminar",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "income tax laws and An P GST regulations at the   Project national and state levels Apply income tax laws and regulations to Examination calculate individuals'",
+      "cognitiveLevel": "Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Ap P and businesses' taxable Assignment income and determine their tax liabilities Evaluate tax planning strategies to minimize Project income tax liabilities",
+      "cognitiveLevel": "Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "E P and optimize GST Examination compliance within legal boundaries.",
+      "cognitiveLevel": "Case study",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Capital Gains and Income from Other Sources",
+      "hours": 12,
+      "marks": 18,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Capital Gains -Capital Asset – Transfer – Long-term Capital Gain and 1 2 Short-term Capital gain",
+          "hours": null,
+          "topics": [
+            "Capital Gains",
+            "Capital Asset",
+            "Transfer",
+            "Long",
+            "term Capital Gain and",
+            "1 2",
+            "Short",
+            "term Capital gain"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Cost of Acquisition and Cost of Improvement 2",
+          "hours": null,
+          "topics": [
+            "Cost of Acquisition and Cost of Improvement 2"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Calculation of Capital Gain 2",
+          "hours": null,
+          "topics": [
+            "Calculation of Capital Gain 2"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Exempted Capital Gain 1",
+          "hours": null,
+          "topics": [
+            "Exempted Capital Gain 1"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Income from Other Sources 1",
+          "hours": null,
+          "topics": [
+            "Income from Other Sources 1"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Deductions available from Income from other sources 1",
+          "hours": null,
+          "topics": [
+            "Deductions available from Income from other sources 1"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Gift - Interest on Securities – Bond-washing Transaction 2",
+          "hours": null,
+          "topics": [
+            "Gift",
+            "Interest on Securities",
+            "Bond",
+            "washing Transaction 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Calculation of Income from Other Sources 1",
+          "hours": null,
+          "topics": [
+            "Calculation of Income from Other Sources 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Assessment of Individuals",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Deemed Income and Clubbing of Incomes-Important provisions 2",
+          "hours": null,
+          "topics": [
+            "Deemed Income and Clubbing of Incomes",
+            "Important provisions 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Set-off and carry forward of losses 2",
+          "hours": null,
+          "topics": [
+            "Set",
+            "off and carry forward of losses 2"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Deductions in Computing Total Income 2",
+          "hours": null,
+          "topics": [
+            "Deductions in Computing Total Income 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Computation of Total Income 2 Computation of Tax Liability of Individual under Old Regime and New 13 2 Regime-AMT",
+          "hours": null,
+          "topics": [
+            "Computation of Total Income 2",
+            "Computation of Tax Liability of Individual under Old Regime and New",
+            "13 2",
+            "Regime",
+            "AMT"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Rebate and Relief of Tax-Advance Payment of tax-TDC-TCS 1",
+          "hours": null,
+          "topics": [
+            "Rebate and Relief of Tax",
+            "Advance Payment of tax",
+            "TDC",
+            "TCS 1"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "An overview of assessment procedure and Income Tax returns 2",
+          "hours": null,
+          "topics": [
+            "An overview of assessment procedure and Income Tax returns 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "ntroduction to Goods and Service Tax",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "History and Relevance of GST -Basic Concepts related to GST – 16 2 CGST, SGST, IGST-Principles of GST - Taxes Subsumed under GST",
+          "hours": null,
+          "topics": [
+            "History and Relevance of GST",
+            "Basic Concepts related to GST",
+            "16 2",
+            "CGST",
+            "SGST",
+            "IGST",
+            "Principles of GST",
+            "Taxes Subsumed under GST"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Important concepts and definitions under GST Act 1 Registration - Persons Liable for Registration - Compulsory",
+          "hours": null,
+          "topics": [
+            "Important concepts and definitions under GST Act 1",
+            "Registration",
+            "Persons Liable for Registration",
+            "Compulsory"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Registration - Deemed Registration- Procedure for Registration - GSTIN - Cancellation of Registration Levy and Collection of GST-Taxable event - Procedure relating to levy",
+          "hours": 2,
+          "topics": [
+            "Registration",
+            "Deemed Registration",
+            "Procedure for Registration",
+            "GSTIN",
+            "Cancellation of Registration",
+            "Levy and Collection of GST",
+            "Taxable event",
+            "Procedure relating to levy"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "and collection of CGST & SGST - Place of supply-Exemption from GST Classification of goods and services - Composite and mixed supplies - 20 2 Concept of time and place of supply Payment of GST - Rates of GST - Tax 21 1 Deduction at Source - Collection of Tax at Source – Refunds",
+          "hours": 2,
+          "topics": [
+            "and collection of CGST & SGST",
+            "Place of supply",
+            "Exemption from",
+            "GST",
+            "Classification of goods and services",
+            "Composite and mixed supplies",
+            "20 2",
+            "Concept of time and place of supply",
+            "Payment of GST",
+            "Rates of GST",
+            "Tax",
+            "21 1",
+            "Deduction at Source",
+            "Collection of Tax at Source"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "nput Tax Credit",
+      "hours": 10,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Cascading Effect of Taxation- Benefits of Input Tax Credit- Manner of 22 2 claiming input tax credit in different situations Recovery of Credit - Reversal of credit - Utilization of Input tax credit - 23 2 Cases in which input tax credit is not available",
+          "hours": null,
+          "topics": [
+            "Cascading Effect of Taxation",
+            "Benefits of Input Tax Credit",
+            "Manner of",
+            "22 2",
+            "claiming input tax credit in different situations",
+            "Recovery of Credit",
+            "Reversal of credit",
+            "Utilization of Input tax credit",
+            "23 2",
+            "Cases in which input tax credit is not available"
+          ]
+        },
+        {
+          "unitNo": "24",
+          "content": "GST Invoice, Debit and Credit Notes, E-Way Bills 2",
+          "hours": null,
+          "topics": [
+            "GST Invoice",
+            "Debit and Credit Notes",
+            "Way Bills 2"
+          ]
+        },
+        {
+          "unitNo": "25",
+          "content": "GST council - GST authorities 2",
+          "hours": null,
+          "topics": [
+            "GST council",
+            "GST authorities 2"
+          ]
+        },
+        {
+          "unitNo": "26",
+          "content": "An overview of various types of GST assessment 2 Practicum: It is recommended to conduct the following practical exercises 30 Recommended to conduct the following: Seminar / Group discussions / Assignments A) Conduct debate on controversial GST issues. B) Provide sample transactions and ask participants to create invoices, considering different GST rates and categories Demonstrating: Guide students through the online GST registration process. Case study: Provide students with real-life case studies that involve computation of",
+          "hours": null,
+          "topics": [
+            "An overview of various types of GST assessment 2",
+            "Practicum: It is recommended to conduct the following practical exercises 30",
+            "Recommended to conduct the following:",
+            "Seminar / Group discussions / Assignments",
+            "A) Conduct debate on controversial GST issues.",
+            "B) Provide sample transactions and ask participants to create",
+            "invoices",
+            "considering different GST rates and categories",
+            "Demonstrating:",
+            "Guide students through the online GST registration process.",
+            "Case study:",
+            "Provide students with real",
+            "life case studies that involve computation of"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Assign projects that involve tax planning for individuals",
+          "hours": null,
+          "topics": [
+            "Assign projects that involve tax planning for individuals"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Visit any near-by business units and examine the GST filing process 3.Provide scenarios for businesses with varying turnovers and discuss the registration thresholds.",
+          "hours": null,
+          "topics": [
+            "Visit any near",
+            "by business units and examine the GST filing process",
+            "3.Provide scenarios for businesses with varying turnovers and discuss",
+            "the registration thresholds."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Dr.Vinod K. Singhania : Direct Taxes - Law and Practice, Taxman publication.",
+    "Dr.Mehrotra and Dr.Goyal: Direct Taxes - Law and Practice, Sahitya Bhavan Publication.",
+    "B.B. Lai: Direct Taxes, Konark Publisher (P) ltd.",
+    "BhagwathiPrasad : Direct Taxes - Law and Practice. WishwaPrakashana.",
+    "Dinakar Pagare : Law and Practice of Income Tax. Sultan Chand and sons",
+    "Gaur &Narang : Income Tax.",
+    "Raj K Agarwal, A Handbook on GST, Bharat Publications",
+    "Aditya Singhania, GST Practice Manual, Taxmann’s Publications st 9.TAXMAMM’S INCOME TAX ACT 2025,71 Edition 2025"
+  ],
+  "rawTextExcerpt": "Course Code COM6CJ305/COM8MN321\nCourse Title INCOME TAX AND GST\nType of Course Major\nSemester VI\nAcademic | 300-399\nLevel\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites A basic understanding of financial concepts, such as income, expenses,\nassets, liabilities, and equity, is important.\nThis course gives the basic knowledge and understanding regarding the\nCourse\ntheory and practice of Income Tax & GST and intends to develop\nSummary\nnecessary skills to calculate tax liability of individual.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nUnderstand the\nfundamental concepts\nand terminology of\nExaminations /Quizzes/\nincome taxation and\nCO1 | U C | Assignment/Seminar\nGST, including taxable\nProject\nincome, deductions,\nexemptions, input tax\ncredit, and tax rates.\nAnalyze the structure\nand administration of | Assignment\nCO2 income tax laws and An P | Examination\nGST regulations at the | Project\nnational and state levels\nApply income tax laws\nand regulations to\nExamination\ncalculate individuals'\nCO3 | Ap P | Project\nand businesses' taxable\nAssignment\nincome and determine\ntheir tax liabilities\nEvaluate tax planning\nstrategies to minimize\nProject\nincome tax liabilities\nCO4 | E P | Case study\nand optimize GST\nExamination\ncompliance within legal\nboundaries.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModule Unit Content Hrs Marks\nCapital Gains and Income from Other Sources 12 18\nCapital Gains -Capital Asset – Transfer – Long-term Capital Gain and\n1 | 2\nShort-term Capital gain\n2 Cost of Acquisition and Cost of Improvement 2\n3 Calculation of Capital Gain 2\nI\n4 Exempted Capital Gain 1\n5 Income from Other Sources 1\n6 Deductions available from Income from other sources 1\n7 Gift - Interest on Securities – Bond-washing Transaction 2\n8 Calculation of Income from Other Sources 1\nAssessment of Individuals 13 20\n9 Deemed Income and Clubbing of Incomes-Important provisions 2\n10 Set-off and carry forward of losses 2\n11 Deductions in Computing Total Income 2\nII\n12 Computation of Total Income 2\nComputation of Tax Liability of Individual under Old Regime and New\n13 | 2\nRegime-AMT\n14 Rebate and Relief of Tax-Advance Payment of tax-TDC-TCS 1\n15 An overview of assessment procedure and Income Tax returns 2\nIntroduction to Goods and Service Tax 10 20\nHistory and Relevance of GST -Basic Concepts related to GST –\n16 | 2\nCGST, SGST, IGST-Principles of GST - Taxes Subsumed under GST\n17 Important concepts and definitions under GST Act 1\nRegistration - Persons Liable for Registration - Compulsory\n18 | Registration - Deemed Registration- Procedure for Registration - | 2\nGSTIN - Cancellation of Registration\nIII\nLevy and Collection of GST-Taxable event - Procedure relating to levy\n19 | and collection of CGST & SGST - Place of supply-Exemption from | 2\nGST\nClassification of goods and services - Composite and mixed supplies -\n20 | 2\nConcept of time and place of supply\nPayment of GST - Rates of GST - Tax\n21 | 1\nDeduction at Source - Collection of Tax at Source – Refunds\nInput Tax Credit 10 12\nCascading Effect of Taxation- Benefits of Input Tax Credit- Manner of\n22 | 2\nIV | claiming input tax credit in different situations\nRecovery of Credit - Reversal of credit - Utilization of Input tax credit -\n23 | 2\nCases in which input tax credit is not available\n24 GST Invoice, Debit and Credit Notes, E-Way Bills 2\n25 GST council - GST authorities 2\n26 An overview of various types of GST assessment 2\nPracticum: It is recommended to conduct the following practical exercises 30\nRecommended to conduct the following:\nSeminar / Group discussions / Assignments\nA) Conduct debate on controversial GST issues.\nB) Provide sample transactions and ask participants to create\ninvoices, considering different GST rates and categories\nDemonstrating:\nGuide students through the online GST registration process.\nV\nCase study:\nProvide students with real-life case studies that involve computation of\nincome tax under new and old tax regimes.\nCourse Projects:\n1. Assign projects that involve tax planning for individuals\n2. Visit any near-by business units and examine the GST filing process\n3.Provide scenarios for businesses with varying turnovers and discuss\nthe registration thresholds.\nReferences :\n1. Dr.Vinod K. Singhania : Direct Taxes - Law and Practice, Taxman publication.\n2. Dr.Mehrotra and Dr.Goyal: Direct Taxes - Law and Practice, Sahitya Bhavan Publication.\n3. B.B. Lai: Direct Taxes, Konark Publisher (P) ltd.\n4. BhagwathiPrasad : Direct Taxes - Law and Practice. WishwaPrakashana.\n5. Dinakar Pagare : Law and Practice of Income Tax. Sultan Chand and sons\n6. Gaur &Narang : Income Tax.\n7. Raj K Agarwal, A Handbook on GST, Bharat Publications\n8. Aditya Singhania, GST Practice Manual, Taxmann’s Publications\nst\n9.TAXMAMM’S INCOME TAX ACT 2025,71 Edition 2025",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 87,
+  "pdfPageEnd": 90,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

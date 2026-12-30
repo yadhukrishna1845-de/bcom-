@@ -1,0 +1,313 @@
+{
+  "id": "uoc-2026-27__COM3MN212",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3MN212",
+  "normalizedCourseCode": "COM3MN212",
+  "printedCourseCode": "COM3MN212",
+  "officialCourseTitle": "Personal Finance",
+  "catalogTitle": "Personal Finance",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "F2: ACCOUNTING AND FINANCE",
+  "semester": 3,
+  "academicLevel": "200-299",
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "No prior knowledge of commerce or finance is required.",
+  "courseSummary": "This course introduces non-commerce students to the fundamentals of personal financial management, including budgeting, banking, investment, credit, and insurance, with a strong practical focus on preparing a simple personal financial plan.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C Demonstrate understanding of banking services, digital Examinations/ payment systems, and",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Assignment/Seminar financial safety practices. An C,P Identify suitable saving and investment options based on risk and return   Project",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "An P considerations.   Exam Case study",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Prepare a simple personal financial plan incorporating   Examinations/ budgeting, investment, credit,   Assignment/Seminar and insurance decisions.",
+      "cognitiveLevel": "Ap P",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Foundations of Personal Finance",
+      "hours": 12,
+      "marks": 19,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Understanding Money and Financial Goals - Meaning of personal finance - Importance of financial planning - Short-term and long- term goals",
+          "hours": 3,
+          "topics": [
+            "Understanding Money and Financial Goals",
+            "Meaning of personal",
+            "finance",
+            "Importance of financial planning",
+            "Short",
+            "term and long",
+            "term goals"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Income, Needs and Wants - Types of income - Needs vs wants - Lifestyle spending",
+          "hours": 3,
+          "topics": [
+            "Income",
+            "Needs and Wants",
+            "Types of income",
+            "Needs vs wants",
+            "Lifestyle spending"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Budgeting - Meaning of budget - Simple monthly budget - 50-30-20 rule (concept only)",
+          "hours": 3,
+          "topics": [
+            "Budgeting",
+            "Meaning of budget",
+            "Simple monthly budget",
+            "rule (concept only)"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Saving and Emergency Fund - Importance of saving - Emergency fund concept - Impact of inflation (basic idea only)",
+          "hours": 3,
+          "topics": [
+            "Saving and Emergency Fund",
+            "Importance of saving",
+            "Emergency",
+            "fund concept",
+            "Impact of inflation (basic idea only)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Banking and Digital Payments",
+      "hours": 11,
+      "marks": 19,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Basics of Banking - Role of banks - Types of bank accounts - KYC and nomination",
+          "hours": 3,
+          "topics": [
+            "Basics of Banking",
+            "Role of banks",
+            "Types of bank accounts",
+            "KYC",
+            "and nomination"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Deposits and Interest - Savings account - Fixed deposit - Recurring deposit - Simple vs compound interest (concept only, no problems)",
+          "hours": 3,
+          "topics": [
+            "Deposits and Interest",
+            "Savings account",
+            "Fixed deposit",
+            "Recurring",
+            "deposit",
+            "Simple vs compound interest (concept only",
+            "no problems)"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Digital Payments - UPI, ATM, debit card - Internet banking - Basic precautions",
+          "hours": 3,
+          "topics": [
+            "Digital Payments",
+            "UPI",
+            "ATM",
+            "debit card",
+            "Internet banking",
+            "Basic",
+            "precautions"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Financial Safety - Cyber fraud awareness - Password safety - Grievance redressal",
+          "hours": 2,
+          "topics": [
+            "Financial Safety",
+            "Cyber fraud awareness",
+            "Password safety",
+            "Grievance redressal"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Introduction to Investment",
+      "hours": 12,
+      "marks": 19,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Why Invest? - Saving vs investing - Risk and return (simple explanation) - Diversification (basic idea)",
+          "hours": 3,
+          "topics": [
+            "Why Invest?",
+            "Saving vs investing",
+            "Risk and return (simple",
+            "explanation)",
+            "Diversification (basic idea)"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Safe Investment Options - Bank deposits - Post office schemes (overview only) - Public Provident Fund (basic idea)",
+          "hours": 3,
+          "topics": [
+            "Safe Investment Options",
+            "Bank deposits",
+            "Post office schemes",
+            "(overview only)",
+            "Public Provident Fund (basic idea)"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Market-Linked Investments - Basic idea of stock market - Mutual funds - SIP concept",
+          "hours": 3,
+          "topics": [
+            "Market",
+            "Linked Investments",
+            "Basic idea of stock market",
+            "Mutual",
+            "funds",
+            "SIP concept"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Basics of Tax Awareness - Why tax matters - Simple idea of income tax - Tax saving investments",
+          "hours": 3,
+          "topics": [
+            "Basics of Tax Awareness",
+            "Why tax matters",
+            "Simple idea of income",
+            "tax",
+            "Tax saving investments"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Credit and Insurance",
+      "hours": 10,
+      "marks": 13,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Understanding Loans - Good debt vs bad debt - Types of loans - EMI concept",
+          "hours": 3,
+          "topics": [
+            "Understanding Loans",
+            "Good debt vs bad debt",
+            "Types of loans",
+            "EMI concept"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Responsible Borrowing - Credit score (basic idea) - Over-borrowing 2 risks - Financial discipline",
+          "hours": null,
+          "topics": [
+            "Responsible Borrowing",
+            "Credit score (basic idea)",
+            "Over",
+            "borrowing 2",
+            "risks",
+            "Financial discipline"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Insurance Basics - Risk and uncertainty - Life insurance - Health insurance - Term policy",
+          "hours": 3,
+          "topics": [
+            "Insurance Basics",
+            "Risk and uncertainty",
+            "Life insurance",
+            "Health",
+            "insurance",
+            "Term policy"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Consumer Awareness in Finance - Rights of financial consumers - Complaint mechanisms - Safe financial behaviour V Practicum: 30 Personal Finance Workbook - Students shall prepare:  Monthly budget  Savings plan  Emergency fund calculation  Simple investment comparison  EMI calculation (basic format) Personal Financial Plan Project Preparation of a Basic Personal Financial Plan including:  Financial goals  Income–expense statement  Savings strategy  Investment choice  Risk protection plan",
+          "hours": 2,
+          "topics": [
+            "Consumer Awareness in Finance",
+            "Rights of financial consumers",
+            "Complaint mechanisms",
+            "Safe financial behaviour",
+            "V Practicum: 30",
+            "Personal Finance Workbook",
+            "Students shall prepare:",
+            " Monthly budget",
+            " Savings plan",
+            " Emergency fund calculation",
+            " Simple investment comparison",
+            " EMI calculation (basic format)",
+            "Personal Financial Plan Project",
+            "Preparation of a Basic Personal Financial Plan including:"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Bodie, Z., Kane, A., & Marcus, A. J. (2021). Investments (12th ed.). McGraw-Hill Education.",
+    "Gitman, L. J., Joehnk, M. D., & Billingsley, R. S. (2019). Personal financial planning (14th ed.). Cengage Learning.",
+    "Kapoor, J. R., Dlabay, L. R., & Hughes, R. J. (2022). Personal finance (14th ed.). McGraw-Hill Education.",
+    "Madura, J. (2020). Personal finance (6th ed.). Pearson.",
+    "Reserve Bank of India. (2023). Financial education handbook. RBI. https://www.rbi.org.in",
+    "Securities and Exchange Board of India. (2023). Investor awareness and financial education material. SEBI. https://www.sebi.gov.in",
+    "Ministry of Finance, Government of India. (2023). Financial inclusion initiatives in India. https://www.finmin.nic.in",
+    "OECD. (2020). OECD/INFE 2020 international survey of adult financial literacy. OECD Publishing. https://www.oecd.org"
+  ],
+  "rawTextExcerpt": "Course Code COM3MN212\nCourse Title Personal Finance\nType of Course Minor\nSemester III\nAcademic Level 200-299\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek\nper week | per week\n4 3 - 2 75\nPre-requisites No prior knowledge of commerce or finance is required.\nCourse | This course introduces non-commerce students to the fundamentals of\nSummary | personal financial management, including budgeting, banking,\ninvestment, credit, and insurance, with a strong practical focus on\npreparing a simple personal financial plan.\nCourse Outcomes (CO):\nCO CO Statement Cogniti | Knowle | Evaluation Tools used\nve | dge\nLevel | Catego\n* | ry\nExplain the basic concepts of\npersonal finance, budgeting,\nand savings required for\nExaminations/Quizzes/\neffective money\nAssignment/Seminar\nmanagement.\nCO 1 | U C\nDemonstrate understanding of\nbanking services, digital\nExaminations/\npayment systems, and\nCO 2 | Assignment/Seminar\nfinancial safety practices.\nAn C,P\nIdentify suitable saving and\ninvestment options based on\nrisk and return | Project\nCO 3 | An P\nconsiderations. | Exam\nCase study\nCO 4 Prepare a simple personal | Ap P\nfinancial plan incorporating | Examinations/\nbudgeting, investment, credit, | Assignment/Seminar\nand insurance decisions.\n*-Remember(R),Understand(U),Apply(Ap),Analyse(An),Evaluate(E),Create(C) # -\nFactual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hr Marks\ns\nI Foundations of Personal Finance 12 19\n1 Understanding Money and Financial Goals - Meaning of personal | 3\nfinance - Importance of financial planning - Short-term and long-\nterm goals\n2 Income, Needs and Wants - Types of income - Needs vs wants - | 3\nLifestyle spending\n3 Budgeting - Meaning of budget - Simple monthly budget - 50-30-20 | 3\nrule (concept only)\n4 Saving and Emergency Fund - Importance of saving - Emergency | 3\nfund concept - Impact of inflation (basic idea only)\nII Banking and Digital Payments 11 19\n5 Basics of Banking - Role of banks - Types of bank accounts - KYC | 3\nand nomination\n6 Deposits and Interest - Savings account - Fixed deposit - Recurring | 3\ndeposit - Simple vs compound interest (concept only, no problems)\n7 Digital Payments - UPI, ATM, debit card - Internet banking - Basic | 3\nprecautions\n8 Financial Safety - Cyber fraud awareness - Password safety - | 2\nGrievance redressal\nIII Introduction to Investment 12 19\n9 Why Invest? - Saving vs investing - Risk and return (simple | 3\nexplanation) - Diversification (basic idea)\n10 Safe Investment Options - Bank deposits - Post office schemes | 3\n(overview only) - Public Provident Fund (basic idea)\n11 Market-Linked Investments - Basic idea of stock market - Mutual | 3\nfunds - SIP concept\n12 Basics of Tax Awareness - Why tax matters - Simple idea of income | 3\ntax - Tax saving investments\nIV Credit and Insurance 10 13\n13 Understanding Loans - Good debt vs bad debt - Types of loans - | 3\nEMI concept\n14 Responsible Borrowing - Credit score (basic idea) - Over-borrowing 2\nrisks - Financial discipline\n15 Insurance Basics - Risk and uncertainty - Life insurance - Health | 3\ninsurance - Term policy\n16 Consumer Awareness in Finance - Rights of financial consumers - | 2\nComplaint mechanisms - Safe financial behaviour\nV Practicum: 30\nPersonal Finance Workbook - Students shall prepare:\n Monthly budget\n Savings plan\n Emergency fund calculation\n Simple investment comparison\n EMI calculation (basic format)\nPersonal Financial Plan Project\nPreparation of a Basic Personal Financial Plan including:\n Financial goals\n Income–expense statement\n Savings strategy\n Investment choice\n Risk protection plan\nReferences:\n1. Bodie, Z., Kane, A., & Marcus, A. J. (2021). Investments (12th ed.). McGraw-Hill\nEducation.\n2. Gitman, L. J., Joehnk, M. D., & Billingsley, R. S. (2019). Personal financial planning\n(14th ed.). Cengage Learning.\n3. Kapoor, J. R., Dlabay, L. R., & Hughes, R. J. (2022). Personal finance (14th ed.).\nMcGraw-Hill Education.\n4. Madura, J. (2020). Personal finance (6th ed.). Pearson.\n5. Reserve Bank of India. (2023). Financial education handbook. RBI.\nhttps://www.rbi.org.in\n6. Securities and Exchange Board of India. (2023). Investor awareness and financial\neducation material. SEBI. https://www.sebi.gov.in\n7. Ministry of Finance, Government of India. (2023). Financial inclusion initiatives in\nIndia. https://www.finmin.nic.in\n8. OECD. (2020). OECD/INFE 2020 international survey of adult financial literacy.\nOECD Publishing. https://www.oecd.org",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 329,
+  "pdfPageEnd": 334,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

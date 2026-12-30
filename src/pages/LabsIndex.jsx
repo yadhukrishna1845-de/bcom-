@@ -248,11 +248,11 @@ export default function LabsIndex() {
       <div className="flex flex-wrap gap-2" role="tablist" aria-label="Filter labs by department">
         {[
           { id: "all", label: `All Labs (${labsData.length})` },
-          { id: "accounting", label: "Accounting & Finance (4)" },
-          { id: "banking", label: "Banking & Insurance (5)" },
-          { id: "corporate", label: "Corporate & Management (3)" },
-          { id: "government", label: "Government Sector (2)" },
-          { id: "tech", label: "Technology & Modern Roles (5)" }
+          { id: "accounting", label: `Accounting & Finance (${labsData.filter((l) => l.deptId === "accounting").length})` },
+          { id: "banking", label: `Banking & Insurance (${labsData.filter((l) => l.deptId === "banking").length})` },
+          { id: "corporate", label: `Corporate & Management (${labsData.filter((l) => l.deptId === "corporate").length})` },
+          { id: "government", label: `Government Sector (${labsData.filter((l) => l.deptId === "government").length})` },
+          { id: "tech", label: `Technology & Modern Roles (${labsData.filter((l) => l.deptId === "tech").length})` }
         ].map((tab) => {
           const active = filterDept === tab.id;
           return (
@@ -275,6 +275,7 @@ export default function LabsIndex() {
       </div>
 
       {/* All Labs Bento Grid (Clean Reference Cards without boxy border-t-4) */}
+      {filteredLabs.length > 0 ? (
       <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
         {filteredLabs.map((lab, idx) => {
           const dept = deptMap[lab.deptId];
@@ -357,6 +358,28 @@ export default function LabsIndex() {
           );
         })}
       </div>
+      ) : (
+        <div className="corp-card p-10 text-center">
+          <p className="text-[14px] font-semibold text-[#10122F] dark:text-white">
+            No practice labs matched your search or filters.
+          </p>
+          <p className="mt-1 text-[13px] text-[#626879] dark:text-[#D4D7E5]">
+            Try clearing your search term, switching difficulty tier, or selecting All Labs.
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              setFilterDept("all");
+              setSearchQuery("");
+              setDiffFilter("all");
+            }}
+            className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-[#1A7DF0] px-5 py-2.5 text-[12.5px] font-bold text-white transition hover:bg-[#7957F5]"
+          >
+            <RotateCcw className="h-3.5 w-3.5" />
+            Reset Filters
+          </button>
+        </div>
+      )}
 
       <ConfirmResetModal
         open={confirmResetAll}

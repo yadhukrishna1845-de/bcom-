@@ -1,0 +1,189 @@
+{
+  "id": "uoc-2026-27__COM3MN207",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3MN207",
+  "normalizedCourseCode": "COM3MN207",
+  "printedCourseCode": "COM3MN207",
+  "officialCourseTitle": "SALES MANAGEMENT",
+  "catalogTitle": "Sales Management",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "MINORMINOR",
+  "specializationOrGroup": "D1: DIGITAL MARKETING",
+  "semester": 3,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Understand the pivotal role of sales management within an   AssignmentAssignment organization and its integration   Quiz with marketing strategy development.",
+      "cognitiveLevel": "U C ExaminationExamination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Acquire comprehensive knowledge of personal sellingselling   AssignmentAssignment techniques, including prospecting, lead generation, and effective sales presentation methods.",
+      "cognitiveLevel": "An P ExaminationExamination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Develop essential personal selling skills such as   AssignmentAssignment negotiation, communication,   Exam and effective follow-up strategies across various communication channels.",
+      "cognitiveLevel": "Ap P Case analysis",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Gain proficiency in sales administration by mastering   Marketing Game quota setting, sales team   Exam formation, and territory design to optimize sales efforts and enhance organizational performance.",
+      "cognitiveLevel": "Ap P Project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "II",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "PERSONAL SELLING SKILLS",
+          "hours": null,
+          "topics": [
+            "PERSONAL SELLING SKILLS"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Negotiation – Communication – Listening Skills",
+          "hours": null,
+          "topics": [
+            "Negotiation",
+            "Communication",
+            "Listening Skills"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Presentation & Demonstration Skills",
+          "hours": null,
+          "topics": [
+            "Presentation & Demonstration Skills"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Body Language – Space, Moments, Eye Contacts & Postures",
+          "hours": null,
+          "topics": [
+            "Body Language",
+            "Space",
+            "Moments",
+            "Eye Contacts & Postures"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Follow-up Calls – Writing Effective Sales Letters, E-Mail, SMS",
+          "hours": null,
+          "topics": [
+            "Follow",
+            "up Calls",
+            "Writing Effective Sales Letters",
+            "Mail",
+            "SMS"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "V SALES ADMINISTRATION",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "15 Objectives & Types of Quotas",
+          "hours": null,
+          "topics": [
+            "15 Objectives & Types of Quotas"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Quota Setting Procedure 17Administering the Quota System – Sales Team Formation",
+          "hours": null,
+          "topics": [
+            "Quota Setting Procedure",
+            "17Administering the Quota System",
+            "Sales Team Formation"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Designing Sales Territories & Allocating Sales Efforts to Sales Territories V Practicum: It is recommended to conduct the following practical exercises 30",
+          "hours": null,
+          "topics": [
+            "Designing Sales Territories & Allocating Sales Efforts to Sales",
+            "Territories",
+            "V Practicum: It is recommended to conduct the following practical exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Analyze real-world case studies of successful and unsuccessful sales management strategies. Discuss lessons learned and best practices.",
+          "hours": null,
+          "topics": [
+            "Analyze real",
+            "world case studies of successful and unsuccessful sales",
+            "management strategies. Discuss lessons learned and best practices."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Conduct role-playing exercises where students take on different roles within a sales organization (sales manager, sales representative, client, etc.). This helps students understand various perspectives and challenges in sales management.",
+          "hours": null,
+          "topics": [
+            "Conduct role",
+            "playing exercises where students take on different",
+            "roles within a sales organization (sales manager",
+            "sales representative",
+            "client",
+            "etc.). This helps students understand various perspectives and",
+            "challenges in sales management."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "William L. Cron, Thomas E. Decarlo, Sales Management: Concepts and Cases, 10 ed,Wiley.",
+    "Stanton, Buskirk and Spiro: Management of a Sales Force,Irwin Publishers.",
+    "Pradip Mallik, Sales Management, Oxford University Press.",
+    "Charles Futrell: ABC’s of Selling, Irwin Publishers.",
+    "Anderson, Hair and Bush: Professional Sales Management, McGraw Hill International editions.",
+    "WilliamJStanton,FundamentalsofMarketing,McGrawHillPublishingCo,NewYork",
+    "Lamb.Hair,McDaniel, Marketing,CengageLearningIncUSA.",
+    "Rayport,JeffreyFandJaworksi.BernardJ,IntroductiontoE- Commerce,TataMcGrawHill,NewDelhi"
+  ],
+  "rawTextExcerpt": "Course Code COM3MN207COM3MN207\nCourse Title SALES MANAGEMENT\nType of Course MINORMINOR\nSemester III\nAcademic | 200-299299\nLevel\nCourse Details CreditCredit Lecture per | Tutorial | Practical | Total Hours\nweek\nper week | per weekper week\n44 3 2 | 75\nPre-requisites\nCourse | ThisThis coursecourse providesprovides aa comprehensive understanding ofof salessales\nSummary | management, covering topics such as the role of sales management,\nmarketing strategy development, personal selling techniques, theories of\nselling, and essential personal selling skills. Students will learn theselling, and essential personal selling skills. Students will learn t\nfundamentals of sales administration, including quota setting, sales team\nformation, and territory design, equipping them with the knowledge and\nskills necessary to excel in sales roles.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools\nLevel* | Category | usedused\nCO1 Understand the pivotal role of | U C ExaminationExamination\nsales management within an | AssignmentAssignment\norganization and its integration | Quiz\nwith marketing strategy\ndevelopment.\nCO2 Acquire comprehensive | An P ExaminationExamination\nknowledge of personal sellingselling | AssignmentAssignment\ntechniques, including\nprospecting, lead generation,\nand effective sales presentation\nmethods.\nCO3 Develop essential personal | Ap P Case analysis\nselling skills such as | AssignmentAssignment\nnegotiation, communication, | Exam\nand effective follow-up\nstrategies across various\ncommunication channels.\nCO4 Gain proficiency in sales | Ap P Project\nadministration by mastering | Marketing Game\nquota setting, sales team | Exam\nformation, and territory design\nto optimize sales efforts and\nenhance organizational\nperformance.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI | 8 15\nUNDERSTANDING SERVICES\n1 Role of Sales Management in Organisation\n2 Marketing Strategy Development and Sales Management\n3 Personal Selling and Salesmanship – Objectives & Importance of\nPersonal Selling\n4 Types of Selling\n5 Qualities of Winning Sales Professionals – Physical, Mental,\nSocial and Character Traits\nII | 14 20\nTHEORIES OF SELLING AND PERSONAL SELLING POCESS\n6 AIDA – Buying Formula Theory – Behavioural Equation Theory\n7 Personal Selling Process – Prospecting – Objectives, Sources &\nMethods – Lead Generation, Getting Appointment\n8 Pre-Approach – Sales Planning, Customer Need Discovery &\nAnalysis – Approach – Sales Presentation / Demonstration\n9 Handling Objections – Closing the Sale\n10 Follow Up After Sales\nIII | 10 15\nPERSONAL SELLING SKILLS\n11 Negotiation – Communication – Listening Skills\n12 Presentation & Demonstration Skills\n13 Body Language – Space, Moments, Eye Contacts & Postures\n14 Follow-up Calls – Writing Effective Sales Letters, E-Mail, SMS\nIV SALES ADMINISTRATION 13 20\n15 15 Objectives & Types of Quotas\n16 Quota Setting Procedure\n17Administering the Quota System – Sales Team Formation\n18 Designing Sales Territories & Allocating Sales Efforts to Sales\nTerritories\nV Practicum: It is recommended to conduct the following practical exercises 30\n1. Analyze real-world case studies of successful and unsuccessful sales\nmanagement strategies. Discuss lessons learned and best practices.\n2. Conduct role-playing exercises where students take on different\nroles within a sales organization (sales manager, sales representative,\nclient, etc.). This helps students understand various perspectives and\nchallenges in sales management.\nReferences\nth\n1. William L. Cron, Thomas E. Decarlo, Sales Management: Concepts and Cases, 10 ed,Wiley.\n2. Stanton, Buskirk and Spiro: Management of a Sales Force,Irwin Publishers.\n3. Pradip Mallik, Sales Management, Oxford University Press.\n4. Charles Futrell: ABC’s of Selling, Irwin Publishers.\n5. Anderson, Hair and Bush: Professional Sales Management, McGraw Hill International\neditions.\n4. WilliamJStanton,FundamentalsofMarketing,McGrawHillPublishingCo,NewYork\n5. Lamb.Hair,McDaniel, Marketing,CengageLearningIncUSA.\n6. Rayport,JeffreyFandJaworksi.BernardJ,IntroductiontoE-\nCommerce,TataMcGrawHill,NewDelhi",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 277,
+  "pdfPageEnd": 280,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

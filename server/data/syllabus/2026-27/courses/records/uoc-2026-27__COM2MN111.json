@@ -1,0 +1,285 @@
+{
+  "id": "uoc-2026-27__COM2MN111",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM2MN111",
+  "normalizedCourseCode": "COM2MN111",
+  "printedCourseCode": "COM2MN111",
+  "officialCourseTitle": "Basics of Marketing",
+  "catalogTitle": "Basics of Marketing",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "MINOR",
+  "specializationOrGroup": "F1: BUSINESS STUDIES",
+  "semester": 3,
+  "academicLevel": "200-299",
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": null,
+  "courseSummary": "This course aims to equip students with a comprehensive understanding of key marketing concepts, theories, and practice. It covers the key concepts, terms, principle of marketing.",
+  "courseOutcomes": [],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "ntroduction to Marketing",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Marketing-Definition, Features and Scope of Marketing 2",
+          "hours": null,
+          "topics": [
+            "Marketing",
+            "Definition",
+            "Features and Scope of Marketing 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Evolution of Marketing Concepts and Philosophies 1",
+          "hours": null,
+          "topics": [
+            "Evolution of Marketing Concepts and Philosophies 1"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Significance of Marketing in Business 1",
+          "hours": null,
+          "topics": [
+            "Significance of Marketing in Business 1"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Functions of Marketing 2",
+          "hours": null,
+          "topics": [
+            "Functions of Marketing 2"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Overview of marketing Management Process 2",
+          "hours": null,
+          "topics": [
+            "Overview of marketing Management Process 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Consumer Behaviour",
+      "hours": 10,
+      "marks": 17,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Consumer Behaviour – Factors affecting Buyer Behaviour 2",
+          "hours": null,
+          "topics": [
+            "Consumer Behaviour",
+            "Factors affecting Buyer Behaviour 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Consumer Buying Decision Process 2",
+          "hours": null,
+          "topics": [
+            "Consumer Buying Decision Process 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Market Segmentation-Importance 1",
+          "hours": null,
+          "topics": [
+            "Market Segmentation",
+            "Importance 1"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Market Segmentation-Basis of Market Segmentation 2",
+          "hours": null,
+          "topics": [
+            "Market Segmentation",
+            "Basis of Market Segmentation 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Target Marketing 1",
+          "hours": null,
+          "topics": [
+            "Target Marketing 1"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Strategies of Market Positioning 2",
+          "hours": null,
+          "topics": [
+            "Strategies of Market Positioning 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Marketing Mix",
+      "hours": 14,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Concept of Marketing Mix -Product –Product Classifications – Product 12 2 Levels",
+          "hours": null,
+          "topics": [
+            "Concept of Marketing Mix",
+            "Product",
+            "Product Classifications",
+            "12 2",
+            "Levels"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Stages of New Product Development-Product Life Cycle Strategies 3",
+          "hours": null,
+          "topics": [
+            "Stages of New Product Development",
+            "Product Life Cycle Strategies 3"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "An overview of Brand Management – Co-Branding 2",
+          "hours": null,
+          "topics": [
+            "An overview of Brand Management",
+            "Branding 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Packaging & Labeling Decisions – Warranties & Guarantees 1",
+          "hours": null,
+          "topics": [
+            "Packaging & Labeling Decisions",
+            "Warranties & Guarantees 1"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Pricing-Factors influencing pricing decision-Pricing strategies 2 Distribution- Role of Marketing Channels – Channel Functions- 17 2 Channel Levels Promotion – Advertising, Sales promotion, 18 2 Personal selling and Public relations",
+          "hours": null,
+          "topics": [
+            "Pricing",
+            "Factors influencing pricing decision",
+            "Pricing strategies 2",
+            "Distribution",
+            "Role of Marketing Channels",
+            "Channel Functions",
+            "17 2",
+            "Channel Levels",
+            "Promotion",
+            "Advertising",
+            "Sales promotion",
+            "18 2",
+            "Personal selling and Public relations"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Modern Marketing Trends and Developments",
+      "hours": 13,
+      "marks": 18,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "19",
+          "content": "Digital Marketing – Meaning and Scope 2",
+          "hours": null,
+          "topics": [
+            "Digital Marketing",
+            "Meaning and Scope 2"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Influencer Marketing 2",
+          "hours": null,
+          "topics": [
+            "Influencer Marketing 2"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Sustainable Marketing and CRM 3",
+          "hours": null,
+          "topics": [
+            "Sustainable Marketing and CRM 3"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Green Marketing 3",
+          "hours": null,
+          "topics": [
+            "Green Marketing 3"
+          ]
+        },
+        {
+          "unitNo": "23",
+          "content": "Purpose driven marketing 2",
+          "hours": null,
+          "topics": [
+            "Purpose driven marketing 2"
+          ]
+        },
+        {
+          "unitNo": "24",
+          "content": "Ethical Issues in Marketing 1 Practicum: It is recommended to conduct the following practical exercises Recommended to organize the following: Field Project: Example: A project on Green Marketing Initiatives in different Organizations in nearby locality Conduct real case studies to analyze marketing challenges, and successes and encourage learners to apply marketing concepts to solve practical problems Assign group projects where students develop marketing plans for hypothetical products or services",
+          "hours": null,
+          "topics": [
+            "Ethical Issues in Marketing 1",
+            "Practicum: It is recommended to conduct the following practical",
+            "exercises",
+            "Recommended to organize the following:",
+            "Field Project:",
+            "Example: A project on Green Marketing Initiatives in different",
+            "Organizations in nearby locality",
+            "Conduct real case studies to analyze marketing challenges",
+            "and",
+            "successes and encourage learners to apply marketing concepts to solve",
+            "practical problems",
+            "Assign group projects where students develop marketing plans for",
+            "hypothetical products or services"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Philip Kotler,Kevin Lane Keller,“Marketing Management”(15e),Pearson India Education Services Pvt Ltd 2.VS Ramaswamy & S Namakumari,“Marketing Management”(Latest Edition)-Mc Graw Hill Education (India) Private Limited, New Delhi 3.S.A.Sherlekar,“Marketing Management-Concepts and Cases”, Himalaya Publishing House Pvt Ltd 4.William J Stanton, “Fundamentals of Marketing”,Mc Graw Hill Publishing Co, New York 5.Lamb.Hair,McDaniel,“Marketing”,Cengage Learning Inc USA. 6.Rayport,Jeffrey Fand Jaworksi .BernardJ,“Introduction to E-Commerce”,Tata Mc Graw Hill, New Delhi"
+  ],
+  "rawTextExcerpt": "Course Code COM2MN111\nCourse Title Basics of Marketing\nType Course MINOR\nSEMESTER 3\nAcademic level 200-299\nCourse details Credit Lecture Tutorial Practical Total hours\nper | per | per\nweek | week | week\n4 3 2 75\nPre requisites General understanding of commerce and business\nCourse summary This course aims to equip students with a comprehensive understanding\nof key marketing concepts, theories, and practice. It covers the key\nconcepts, terms, principle of marketing.\nCourse Outcome(CO):\nCognitive Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nDevelop basic\nknowledge about the concepts\nCO | Examinations/Quizzes/\nand principles of marketing. U C\n1 | Assignment/Seminar\nAnalyze consumer behavior and | Examinations/\ndecision- making processes to | Assignment/\nidentify market opportunities and\nRole play/\nCO\ndevelop effective marketing | An C\n2 | Project.\nstrategies.\nCommunicate marketing\nconcepts, strategies through\nwritten reports and oral | Project/\nCO\npresentations. Ap p | Case\nstudies/\nExamination\n*-Remember(R),Understand(U),Apply(Ap),Analyse(An),Evaluate(E),Create(C) # -\nFactual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModule Unit Content Hrs Marks\nIntroduction to Marketing 8 15\n1 Marketing-Definition, Features and Scope of Marketing 2\n2 Evolution of Marketing Concepts and Philosophies 1\nI\n3 Significance of Marketing in Business 1\n4 Functions of Marketing 2\n5 Overview of marketing Management Process 2\nModule Unit Content Hrs\nConsumer Behaviour 10 17\n6 Consumer Behaviour – Factors affecting Buyer Behaviour 2\n7 Consumer Buying Decision Process 2\nII | 8 Market Segmentation-Importance 1\n9 Market Segmentation-Basis of Market Segmentation 2\n10 Target Marketing 1\n11 Strategies of Market Positioning 2\nMarketing Mix 14 20\nConcept of Marketing Mix -Product –Product Classifications – Product\n12 | 2\nLevels\n13 Stages of New Product Development-Product Life Cycle Strategies 3\nIII | 14 An overview of Brand Management – Co-Branding 2\n15 Packaging & Labeling Decisions – Warranties & Guarantees 1\n16 Pricing-Factors influencing pricing decision-Pricing strategies 2\nDistribution- Role of Marketing Channels – Channel Functions-\n17 | 2\nChannel Levels\nPromotion – Advertising, Sales promotion,\n18 | 2\nPersonal selling and Public relations\nModern Marketing Trends and Developments 13 18\n19 Digital Marketing – Meaning and Scope 2\n20 Influencer Marketing 2\n21 Sustainable Marketing and CRM 3\nIV\n22 Green Marketing 3\n23 Purpose driven marketing 2\n24 Ethical Issues in Marketing 1\nPracticum: It is recommended to conduct the following practical\nexercises\nRecommended to organize the following:\nField Project:\nExample: A project on Green Marketing Initiatives in different\nOrganizations in nearby locality\nV | 30\nConduct real case studies to analyze marketing challenges, and\nsuccesses and encourage learners to apply marketing concepts to solve\npractical problems\nAssign group projects where students develop marketing plans for\nhypothetical products or services\nConduct role-playing exercises to simulate various marketing scenarios.\nReferences:\n1.Philip Kotler,Kevin Lane Keller,“Marketing Management”(15e),Pearson India Education\nServices Pvt Ltd\n2.VS Ramaswamy & S Namakumari,“Marketing Management”(Latest Edition)-Mc Graw Hill\nEducation (India) Private Limited, New Delhi\n3.S.A.Sherlekar,“Marketing Management-Concepts and Cases”, Himalaya Publishing House Pvt\nLtd\n4.William J Stanton, “Fundamentals of Marketing”,Mc Graw Hill Publishing Co, New York\n5.Lamb.Hair,McDaniel,“Marketing”,Cengage Learning Inc USA.\n6.Rayport,Jeffrey Fand Jaworksi .BernardJ,“Introduction to E-Commerce”,Tata Mc Graw Hill,\nNew Delhi",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 316,
+  "pdfPageEnd": 319,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
+}

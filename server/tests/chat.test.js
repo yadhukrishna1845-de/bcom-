@@ -242,15 +242,25 @@ test("OpenAI-compatible client supports custom base URLs, retries 503, handles 4
   assert.equal(capturedBody.messages[1].role, "user");
   assert.equal(reply, "Fast Groq reply!");
 
-  const activeOpenAi = getActiveAiProvider({
+  const activePrimary = getActiveAiProvider({
     aiProvider: "auto",
     openaiApiKey: "gsk_real_key_value",
     openaiBaseUrl: "https://api.groq.com/openai/v1",
     openaiModel: "llama-3.3-70b-versatile",
     geminiApiKey: "AIza_backup"
   });
-  assert.equal(activeOpenAi.provider, "openai");
-  assert.equal(activeOpenAi.configured, true);
+  assert.equal(activePrimary.provider, "gemini");
+  assert.equal(activePrimary.configured, true);
+
+  const explicitOpenAi = getActiveAiProvider({
+    aiProvider: "openai",
+    openaiApiKey: "gsk_real_key_value",
+    openaiBaseUrl: "https://api.groq.com/openai/v1",
+    openaiModel: "llama-3.3-70b-versatile",
+    geminiApiKey: "AIza_backup"
+  });
+  assert.equal(explicitOpenAi.provider, "openai");
+  assert.equal(explicitOpenAi.configured, true);
 
   const authFailClient = createOpenAiCompatibleClient({
     apiKey: "sk-bad-key",
@@ -284,6 +294,68 @@ test("OpenAI-compatible client supports custom base URLs, retries 503, handles 4
     assert.equal(body.aiProvider, "openai");
     assert.equal(body.aiModel, "llama-3.3-70b-versatile");
     assert.ok(!JSON.stringify(body).includes("gsk_secret_do_not_leak"));
+  } finally {
+    server.close();
+  }
+});
+
+test("createGeminiClient omits thinkingBudget on Gemini 3.x and falls back on 404 deprecated model", async () => {
+  const seenCalls = [];
+  const client = createGeminiClient("fake-test-key", {
+    retryDelayMs: 10,
+    aiOverride: {
+      models: {
+        async generateContent({ model, config }) {
+          seenCalls.push({ model, hasThinkingConfig: Boolean(config?.thinkingConfig) });
+          if (model === "gemini-2.5-flash") {
+            const err = new Error("This model models/gemini-2.5-flash is no longer available to new users.");
+            err.status = 404;
+            throw err;
+          }
+          return { text: "Finance is the management of money, investments, and capital." };
+        }
+      }
+    }
+  });
+  const reply = await client.generateReply({
+    model: "gemini-2.5-flash",
+    systemInstruction: "test",
+    contents: [],
+    timeoutMs: 5000
+  });
+  assert.match(reply, /Finance is the management/);
+  assert.deepEqual(seenCalls, [
+    { model: "gemini-2.5-flash", hasThinkingConfig: true },
+    { model: "gemini-3.5-flash-lite", hasThinkingConfig: false }
+  ]);
+});
+
+test("SANTA AI falls back from primary Gemini to OpenAI-compatible client on rate limit or 503", async () => {
+  let openAiCalled = false;
+  const app = createApp({
+    geminiClientOverride: {
+      async generateReply() {
+        throw new GeminiClientError("GEMINI_RATE_LIMITED", "Rate limited", 429);
+      }
+    },
+    openAiClientOverride: {
+      async generateReply() {
+        openAiCalled = true;
+        return "Fallback reply from OpenAI-compatible provider.";
+      }
+    }
+  });
+  const { server, baseUrl } = await startEphemeral(app);
+  try {
+    const res = await fetch(`${baseUrl}/api/santa-ai`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message: "What is finance?" })
+    });
+    const body = await res.json();
+    assert.equal(res.status, 200);
+    assert.equal(openAiCalled, true);
+    assert.match(body.reply, /Fallback reply/);
   } finally {
     server.close();
   }

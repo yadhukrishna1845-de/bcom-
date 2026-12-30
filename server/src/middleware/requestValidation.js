@@ -26,6 +26,11 @@ export function createChatRequestValidator(envConfig) {
           "dashboard",
           "syllabus",
           "practical-labs",
+          "subjects",
+          "theory",
+          "assessments",
+          "assignments",
+          "exam-prep",
           "general"
         ])
         .optional(),
@@ -37,6 +42,11 @@ export function createChatRequestValidator(envConfig) {
       hintLevel: z.number().int().min(1).max(3).optional(),
       companyName: z.string().max(140).optional(),
       examMode: z.enum(["timed", "practice", "none"]).optional(),
+      syllabusVersion: z.string().max(40).optional(),
+      semester: z.number().int().min(1).max(8).optional(),
+      courseCode: z.string().max(40).optional(),
+      learningLanguage: z.string().max(20).optional(),
+      santaMode: z.string().max(40).optional(),
       studentInputs: z.record(z.union([z.string().max(160), z.number(), z.boolean()])).optional()
     })
     .strict()

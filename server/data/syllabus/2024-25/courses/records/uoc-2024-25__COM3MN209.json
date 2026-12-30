@@ -6,99 +6,310 @@
   "officialCourseCode": "COM3MN209",
   "normalizedCourseCode": "COM3MN209",
   "printedCourseCode": "COM3MN209",
-  "altMinorCode": null,
   "officialCourseTitle": "BUSINESS ANALYTICS TOOLS",
-  "titleComparison": {
-    "syllabusHeaderTitle": "BUSINESS ANALYTICS TOOLS",
-    "structureCatalogTitle": "Business Analytics Tools",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Business Analytics Tools",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group E: BUSINESS ANALYTICS AND INTELLIGENCE / E1: BUSINESS ANALYTICS",
+  "specializationOrGroup": "E1: BUSINESS ANALYTICS",
   "semester": 3,
-  "printedSemester": "III",
-  "academicLevel": "200-299",
+  "academicLevel": null,
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": null,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details per week per week per week | 4 3 - 2 75",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
+  "hoursPerWeek": 5,
+  "totalHours": 75,
   "prerequisites": "Basic skills in computer applications",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
   "courseSummary": "This course provides students with the knowledge and skills needed to operate software tools for data analysis, and decision-making in a business context",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "Students should gain proficiency in using basic analytical software tools such as Microsoft Excel",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations/Quizzes/ Assignment"
+      "statement": "such as Microsoft Excel U C Assignment Understand fundamental   Examinations data structures such as",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "Understand fundamental data structures such as tables, rows, columns, and cells",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations Assignment Practicum"
+      "statement": "U C tables, rows, columns, and cells   Practicum Apply basic analytical tools   Project",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "Apply basic analytical tools to perform descriptive analytics",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "p",
-      "evaluationTools": "Project exam"
+      "statement": "to perform descriptive Ap p analytics   exam",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
-  "modules": [],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [],
-    "coEvaluationTools": [
-      "Examinations/Quizzes/ Assignment",
-      "Examinations Assignment Practicum",
-      "Project exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 296,
-    "pdfPageEnd": 299,
-    "printedPageStart": 294,
-    "printedPageEnd": 297
-  },
-  "extractionQuality": {
-    "status": "incomplete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "modules",
-      "references"
-    ],
-    "flags": [],
-    "needsManualReview": true
-  }
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "I Organizing data with Excel",
+      "hours": 8,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Formatting cells- Using the Ribbon to Format Numbers - Using the 1 Format Cells Dialog Box-Add a Border, background Color - Change the Font, Font Size, Font Color.",
+          "hours": null,
+          "topics": [
+            "Formatting cells",
+            "Using the Ribbon to Format Numbers",
+            "Using the 1",
+            "Format Cells Dialog Box",
+            "Add a Border",
+            "background Color",
+            "Change the Font",
+            "Font Size",
+            "Font Color."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Formatting input data- Understanding Dates and Times - Format 1 Percentages, Fractions, In Scientific Notations",
+          "hours": null,
+          "topics": [
+            "Formatting input data",
+            "Understanding Dates and Times",
+            "Format 1",
+            "Percentages",
+            "Fractions",
+            "In Scientific Notations"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Formatting worksheet- Align Data, Rotate Data, Wrap Text, Merge 2 and Center-Apply a Style, Using Format Painter, Clear Formats- Structuring the workbook - Cut, Copy, and Paste Cells",
+          "hours": null,
+          "topics": [
+            "Formatting worksheet",
+            "Align Data",
+            "Rotate Data",
+            "Wrap Text",
+            "Merge 2",
+            "and Center",
+            "Apply a Style",
+            "Using Format Painter",
+            "Clear Formats",
+            "Structuring the workbook",
+            "Cut",
+            "Copy",
+            "and Paste Cells"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Using Live Preview with Paste, Paste from the Office Clipboard, 1 Insert or Delete - Find and Replace Information",
+          "hours": null,
+          "topics": [
+            "Using Live Preview with Paste",
+            "Paste from the Office Clipboard",
+            "Insert or Delete",
+            "Find and Replace Information"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Change the Name of a Worksheet, Change Column Widths or Row 1 Heights, Hide Columns or Rows, Hide a Worksheet",
+          "hours": null,
+          "topics": [
+            "Change the Name of a Worksheet",
+            "Change Column Widths or Row 1",
+            "Heights",
+            "Hide Columns or Rows",
+            "Hide a Worksheet"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Move or Copy a Worksheet - Freeze Worksheet Titles - Hide 2 Gridlines, Headings, or the Formula Bar",
+          "hours": null,
+          "topics": [
+            "Move or Copy a Worksheet",
+            "Freeze Worksheet Titles",
+            "Hide 2",
+            "Gridlines",
+            "Headings",
+            "or the Formula Bar"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "II 10 Searching and Combining Data with Power Query",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Getting started with Power Query-Know the Environment tabs and 3 toolbars",
+          "hours": null,
+          "topics": [
+            "Getting started with Power Query",
+            "Know the Environment tabs and 3",
+            "toolbars"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Access new or existing reports - Importing and combining data 3 from databases, web, files-Splitting and aggregating data",
+          "hours": null,
+          "topics": [
+            "Access new or existing reports",
+            "Importing and combining data 3",
+            "from databases",
+            "web",
+            "files",
+            "Splitting and aggregating data"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Query data from SQL - Working in the Select Part of an SQL 3 Query",
+          "hours": null,
+          "topics": [
+            "Query data from SQL",
+            "Working in the Select Part of an SQL 3",
+            "Query"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Managing SQL commands-Managing Tables 3",
+          "hours": null,
+          "topics": [
+            "Managing SQL commands",
+            "Managing Tables 3"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "V Performing computations and aggregations using Excel",
+      "hours": 13,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Understanding formulas - Calculate with an Operator - Calculate 1 Using a Function and Cell Addresses",
+          "hours": null,
+          "topics": [
+            "Understanding formulas",
+            "Calculate with an Operator",
+            "Calculate 1",
+            "Using a Function and Cell Addresses"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Create an Array Formula using the Sum, Average, Count, Min, and 1 Max Functions Managing formulas in Excel",
+          "hours": null,
+          "topics": [
+            "Create an Array Formula using the Sum",
+            "Average",
+            "Count",
+            "Min",
+            "and 1",
+            "Max Functions Managing formulas in Excel"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Create a Formula that Refers to Another Worksheet-Understanding 1 Relative and Absolute Cell Addresses-Edit Formulas, Name Cells and Ranges",
+          "hours": null,
+          "topics": [
+            "Create a Formula that Refers to Another Worksheet",
+            "Understanding 1",
+            "Relative and Absolute Cell Addresses",
+            "Edit Formulas",
+            "Name Cells",
+            "and Ranges"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Define and Display Constants-Create Formulas That Include 2 Names-Check Formulas for Errors, Trace Precedents and Dependents",
+          "hours": null,
+          "topics": [
+            "Define and Display Constants",
+            "Create Formulas That Include 2",
+            "Names",
+            "Check Formulas for Errors",
+            "Trace Precedents and",
+            "Dependents"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Introduction to functions in Excel- Understanding the Function 2 Wizard-Create a Conditional Formula - Calculate a Conditional Sum - Calculate a Conditional Count",
+          "hours": null,
+          "topics": [
+            "Introduction to functions in Excel",
+            "Understanding the Function 2",
+            "Wizard",
+            "Create a Conditional Formula",
+            "Calculate a Conditional",
+            "Sum",
+            "Calculate a Conditional Count"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Find the Square Root - Using VLOOKUP and index- Retrieve 3 Column or Row Numbers - Using VLOOKUP- Using Index: Match, Search and Text- based functions in Excel- Determine the Location of a Value Using INDEX",
+          "hours": null,
+          "topics": [
+            "Find the Square Root",
+            "Using VLOOKUP and index",
+            "Retrieve 3",
+            "Column or Row Numbers",
+            "Using VLOOKUP",
+            "Using Index:",
+            "Match",
+            "Search and Text",
+            "based functions in Excel",
+            "Determine the",
+            "Location of a Value Using INDEX"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Calculate Future Value, Present Value -Exploring inbuilt statistical 3 functions and tools- Calculate an Average - Calculate a Conditional Average - Calculate the Median or the Mode - Calculate Rank V Practicum: It is recommended to conduct the 30 following practical exercises Identify any two BA tools and prepare a detailed note Any two practical works to understand the properties of an excel Practical problems using various formulas used in excel with special reference to finance function (minimum five)",
+          "hours": null,
+          "topics": [
+            "Calculate Future Value",
+            "Present Value",
+            "Exploring inbuilt statistical 3",
+            "functions and tools",
+            "Calculate an Average",
+            "Calculate a Conditional",
+            "Average",
+            "Calculate the Median or the Mode",
+            "Calculate Rank",
+            "V Practicum: It is recommended to conduct the 30",
+            "following practical exercises",
+            "Identify any two BA tools and prepare a detailed note",
+            "Any two practical works to understand the properties of an excel",
+            "Practical problems using various formulas used in excel with"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Excel 2016 for Dummies; Greg Harvey; ISBN: 9788126558964",
+    "Microsoft Excel Power Pivot & Power Query for Dummies; Michael Alexander; ISBN: 9788126562305",
+    "Microsoft Excel Formulas & Functions for Dummies, 4ed; Ken Bluttman; ISBN:509788126559466"
+  ],
+  "rawTextExcerpt": "Course Code COM3MN209\nCourse Title BUSINESS ANALYTICS TOOLS\nType of Course Minor\nSemester III\nAcademic | 200-299\nLevel\nLecture | Tutorial | Practical\nCredit | Total Hours\nCourse Details | per week | per week | per week\n4 3 - 2 75\nPre-requisites Basic skills in computer applications\nCourse | This course provides students with the knowledge and skills needed to operate\nSummary | software tools for data analysis, and decision-making in a business context\nCourse Outcome (CO):\nCognitive Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nStudents should gain\nproficiency in using basic\nanalytical software tools\nExaminations/Quizzes/\nCO1 such as Microsoft Excel U C\nAssignment\nUnderstand fundamental | Examinations\ndata structures such as\nCO2 | U C | Assignment\ntables, rows, columns, and\ncells | Practicum\nApply basic analytical tools | Project\nCO3 to perform descriptive Ap p\nanalytics | exam\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive\nKnowledge (M)\nModul | Unit content Hours Marks\ne\nMonetizing data to drive business decisions\nI | 12 15\nNeed for data driven decision making-Solving the business\n1 | 4\nproblem using Analytics\nOverview of Analytical cycle and Hierarchy of information user\n2 | 4\nThe Complete BA professional - Understand BA roles and\n3 | 4\nResponsibilities-Identify the Popular BA Tools.\nII Organizing data with Excel 08 20\n4 Formatting cells- Using the Ribbon to Format Numbers - Using the 1\nFormat Cells Dialog Box-Add a Border, background Color -\nChange the Font, Font Size, Font Color.\n5 Formatting input data- Understanding Dates and Times - Format 1\nPercentages, Fractions, In Scientific Notations\n6 Formatting worksheet- Align Data, Rotate Data, Wrap Text, Merge 2\nand Center-Apply a Style, Using Format Painter, Clear Formats-\nStructuring the workbook - Cut, Copy, and Paste Cells\n7 Using Live Preview with Paste, Paste from the Office Clipboard, 1\nInsert or Delete - Find and Replace Information\n8 Change the Name of a Worksheet, Change Column Widths or Row 1\nHeights, Hide Columns or Rows, Hide a Worksheet\n9 Move or Copy a Worksheet - Freeze Worksheet Titles - Hide 2\nGridlines, Headings, or the Formula Bar\nIII 10 Searching and Combining Data with Power Query 12 20\n11 Getting started with Power Query-Know the Environment tabs and 3\ntoolbars\n12 Access new or existing reports - Importing and combining data 3\nfrom databases, web, files-Splitting and aggregating data\n13 Query data from SQL - Working in the Select Part of an SQL 3\nQuery\n14 Managing SQL commands-Managing Tables 3\nIV Performing computations and aggregations using Excel 13 15\n15 Understanding formulas - Calculate with an Operator - Calculate 1\nUsing a Function and Cell Addresses\n16 Create an Array Formula using the Sum, Average, Count, Min, and 1\nMax Functions Managing formulas in Excel\n17 Create a Formula that Refers to Another Worksheet-Understanding 1\nRelative and Absolute Cell Addresses-Edit Formulas, Name Cells\nand Ranges\n18 Define and Display Constants-Create Formulas That Include 2\nNames-Check Formulas for Errors, Trace Precedents and\nDependents\n19 Introduction to functions in Excel- Understanding the Function 2\nWizard-Create a Conditional Formula - Calculate a Conditional\nSum - Calculate a Conditional Count\n20 Find the Square Root - Using VLOOKUP and index- Retrieve 3\nColumn or Row Numbers - Using VLOOKUP- Using Index:\nMatch, Search and Text- based functions in Excel- Determine the\nLocation of a Value Using INDEX\n21 Calculate Future Value, Present Value -Exploring inbuilt statistical 3\nfunctions and tools- Calculate an Average - Calculate a Conditional\nAverage - Calculate the Median or the Mode - Calculate Rank\nV Practicum: It is recommended to conduct the 30\nfollowing practical exercises\nIdentify any two BA tools and prepare a detailed note\nAny two practical works to understand the properties of an excel\nPractical problems using various formulas used in excel with\nspecial reference to finance function (minimum five)\nReferences\n1. Excel 2016 for Dummies; Greg Harvey; ISBN: 9788126558964\n2. Microsoft Excel Power Pivot & Power Query for Dummies;\nMichael Alexander; ISBN:\n9788126562305\n3. Microsoft Excel Formulas & Functions for Dummies, 4ed; Ken\nBluttman; ISBN:509788126559466",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 296,
+  "pdfPageEnd": 299,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

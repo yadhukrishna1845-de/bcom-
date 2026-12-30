@@ -1,0 +1,294 @@
+{
+  "id": "uoc-2026-27__COM5EJ305-3",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ305(3)",
+  "normalizedCourseCode": "COM5EJ305",
+  "printedCourseCode": "COM5EJ305(3)",
+  "officialCourseTitle": "COOPERATIVE THEORY AND PRACTICE",
+  "catalogTitle": "Co-operative Theory and Practice",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "undefined: CO OPERATION",
+  "semester": 5,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Having a background in a related field such as business, management or",
+  "courseSummary": "This course is designed to explore the fundamental principles, theories, and practical applications of cooperation.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gain knowledge of the legal and regulatory   Assignment framework governing cooperatives, including laws, regulations, and policies relevant to cooperative formation, governance, and operation.",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Explain the fundamental principles underlying   Assignment cooperative organizations.",
+      "cognitiveLevel": "An C Instructor-created exams,",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Analyze the legal frameworks, regulatory   Project structures, and government policies governing cooperative enterprises",
+      "cognitiveLevel": "An C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Apply theoretical concepts to practical   Project scenarios, developing Exam business plans, feasibility Case study studies, and cooperative development strategies for new or existing cooperative enterprises.",
+      "cognitiveLevel": "Ap P",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Origin of Cooperative Movement in the World",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Co-operation- MeaningMeaning-Definition- Features Importance- Objectives, Benefits of Co-operation- Cooperation and otherObjectives, Benefits of Co economic systems",
+          "hours": 5,
+          "topics": [
+            "operation",
+            "MeaningMeaning",
+            "Definition",
+            "Features Importance",
+            "Objectives",
+            "Benefits of Co",
+            "Cooperation and otherObjectives",
+            "economic systems"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "OriginOriginOrigin andandand DevelopmentDevelopmentDevelopment ofofof cooperativecooperativecooperative movementmovementmovement ininin GreatGreatGreat BritainBritainBritain 4 (Consumer)-Germany (Agricultural Credit) Denmark (Dairy)",
+          "hours": null,
+          "topics": [
+            "OriginOriginOrigin andandand DevelopmentDevelopmentDevelopment ofofof cooperativecooperativecooperative movementmovementmovement ininin GreatGreatGreat BritainBritainBritain 4",
+            "(Consumer)",
+            "Germany (Agricultural Credit) Denmark (Dairy)"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Cooperative movement in China (Induscos)-Japan (Multi-purpose societies)-USA (Marketing)- USSR (Collective Farms)",
+          "hours": 3,
+          "topics": [
+            "Cooperative movement in China (Induscos)",
+            "Japan (Multi",
+            "purpose",
+            "societies)",
+            "USA (Marketing)",
+            "USSR (Collective Farms)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Origin of Cooperative Movement in India",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Brief history of cooperative movement in India 3",
+          "hours": null,
+          "topics": [
+            "Brief history of cooperative movement in India 3"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Principles of Co-operation: Rochdale (first stage) - Reformulated Co- operative Principles by ICA (2nd stage) - Karve Committee in Co-operative principles (3rd stage) and Principles at the4th stage by ICA in1995",
+          "hours": 5,
+          "topics": [
+            "Principles of Co",
+            "operation: Rochdale (first stage)",
+            "Reformulated Co",
+            "operative Principles by ICA (2nd stage)",
+            "Karve Committee in Co",
+            "operative",
+            "principles (3rd stage) and Principles at the4th stage by ICA in1995"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "International Cooperative Alliance- Objectives- role- membership- Governing bodies",
+          "hours": 4,
+          "topics": [
+            "International Cooperative Alliance",
+            "Objectives",
+            "role",
+            "membership",
+            "Governing bodies"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Cooperative Credit Structure in India",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Urban Cooperative Banks – Role and Functions 3",
+          "hours": null,
+          "topics": [
+            "Urban Cooperative Banks",
+            "Role and Functions 3"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Rural cooperative credit system- Short term structure- SCB, CCB and PACS",
+          "hours": 3,
+          "topics": [
+            "Rural cooperative credit system",
+            "Short term structure",
+            "SCB",
+            "CCB and",
+            "PACS"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Primary Agricultural and Rural Development Banks- State Co-operative Agricultural and Rural Development Banks",
+          "hours": 2,
+          "topics": [
+            "Primary Agricultural and Rural Development Banks",
+            "State Co",
+            "operative",
+            "Agricultural and Rural Development Banks"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "NABARD and its role in the co-operative movement 4",
+          "hours": null,
+          "topics": [
+            "NABARD and its role in the co",
+            "operative movement 4"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Cooperatives in Kerala",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "An overview of history of co-operatives in Kerala-Short term credit structure in Kerala Since 2019- Concept of Kerala Bank-Management and organisation structure",
+          "hours": 6,
+          "topics": [
+            "An overview of history of co",
+            "operatives in Kerala",
+            "Short term credit",
+            "structure in Kerala Since 2019",
+            "Concept of Kerala Bank",
+            "Management and",
+            "organisation structure"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "MILMA-HANTEX-MATSYAFED-KERAFED, CONSUMERFED 5",
+          "hours": null,
+          "topics": [
+            "MILMA",
+            "HANTEX",
+            "MATSYAFED",
+            "KERAFED",
+            "CONSUMERFED 5"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Workers Co-operatives-Significance of Workers Co- operatives in Kerala- An overview of ULCC,COFEEHOUSE",
+          "hours": 3,
+          "topics": [
+            "Workers Co",
+            "operatives",
+            "Significance of Workers Co",
+            "operatives in Kerala",
+            "An overview of ULCC",
+            "COFEEHOUSE"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "OPEN ENDED MODULE 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "The Role of Cooperatives in Sustainable Development",
+          "hours": null,
+          "topics": [
+            "The Role of Cooperatives in Sustainable Development"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Digital Transformation and Technology Adoption in Cooperatives",
+          "hours": null,
+          "topics": [
+            "Digital Transformation and Technology Adoption in Cooperatives"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Visit a nearby co-operative society and write a report on its activities. It is recommended to prepare syllabus of the fifth module of this course by ensuring a balance between theoretical exploration and practical application. Participants should not only understand cooperative theories but also be able to apply them in real-world scenarios.",
+          "hours": null,
+          "topics": [
+            "Visit a nearby co",
+            "operative society and write a report on its activities.",
+            "It is recommended to prepare syllabus of the fifth module of this course by",
+            "ensuring a balance between theoretical exploration and practical",
+            "application. Participants should not only understand cooperative theories",
+            "but also be able to apply them in real",
+            "world scenarios."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Hejela,T.N., Principles, Problems and Practice of Co-operation, Konark Publishers, New Delhi.",
+    "Krishnaswami, O.R., Fundamentals of Co-operation, S. Chand & Company, New Delhi.",
+    "Krishnaswami, O.R., Kulandaisamy, V., Theory of Co-operation- An in-depth Analysis, Shanma Publication, Coimbatore.",
+    "Mathur, B.S., Co-operation in India, Sahithya Bhavan Publishers, Agra.",
+    "Bedi, R.D., Theory, History and Practice of Co-operation. R. Lal Book Depot, Meerut"
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ305 (3)\nCourse Title COOPERATIVE THEORY AND PRACTICE\nType of Course Major (Elective)\nSemester V\nAcademic | 300-399\nLevel\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites Having a background in a related field such as business, management or\na similar discipline can be beneficial.\nCourse | This course is designed to explore the fundamental principles, theories,\nSummary | and practical applications of cooperation.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Gain knowledge of the | U C Examinations\nlegal and regulatory | Assignment\nframework governing\ncooperatives, including\nlaws, regulations, and\npolicies relevant to\ncooperative formation,\ngovernance, and\noperation.\nCO2 Explain the fundamental | An C Instructor-created exams,\nprinciples underlying | Assignment\ncooperative organizations.\nCO3 Analyze the legal | An C Examinations\nframeworks, regulatory | Project\nstructures, and\ngovernment policies\ngoverning cooperative\nenterprises\nCO4 Apply theoretical | Ap P\nconcepts to practical | Project\nscenarios, developing\nExam\nbusiness plans, feasibility\nCase study\nstudies, and cooperative\ndevelopment strategies for\nnew or existing\ncooperative enterprises.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModul Unit | Content | Hr Ma\ne | s | rks\nI Origin of Cooperative Movement in the World | 12 15\n1 Co-operation- MeaningMeaning-Definition- Features Importance- | 5\nObjectives, Benefits of Co-operation- Cooperation and otherObjectives, Benefits of Co\neconomic systems\n2 OriginOriginOrigin andandand DevelopmentDevelopmentDevelopment ofofof cooperativecooperativecooperative movementmovementmovement ininin GreatGreatGreat BritainBritainBritain 4\n(Consumer)-Germany (Agricultural Credit) Denmark (Dairy)\n3 Cooperative movement in China (Induscos)-Japan (Multi-purpose | 3\nsocieties)-USA (Marketing)- USSR (Collective Farms)\nII Origin of Cooperative Movement in India 12 20\n4 Brief history of cooperative movement in India 3\n5 Principles of Co-operation: Rochdale (first stage) - Reformulated Co- | 5\noperative Principles by ICA (2nd stage) - Karve Committee in Co-operative\nprinciples (3rd stage) and Principles at the4th stage by ICA in1995\n6 International Cooperative Alliance- Objectives- role- membership- | 4\nGoverning bodies\nIII Cooperative Credit Structure in India 12 20\n7 Urban Cooperative Banks – Role and Functions 3\n8 Rural cooperative credit system- Short term structure- SCB, CCB and | 3\nPACS\n9 Primary Agricultural and Rural Development Banks- State Co-operative | 2\nAgricultural and Rural Development Banks\n10 NABARD and its role in the co-operative movement 4\nIV Cooperatives in Kerala 12 15\n11 An overview of history of co-operatives in Kerala-Short term credit | 6\nstructure in Kerala Since 2019- Concept of Kerala Bank-Management and\norganisation structure\n12 MILMA-HANTEX-MATSYAFED-KERAFED, CONSUMERFED 5\n13 Workers Co-operatives-Significance of Workers Co- | 3\noperatives in Kerala- An overview of ULCC,COFEEHOUSE\nV OPEN ENDED MODULE 12\n1 The Role of Cooperatives in Sustainable Development\n2 Digital Transformation and Technology Adoption in Cooperatives\n3 Visit a nearby co-operative society and write a report on its activities.\nIt is recommended to prepare syllabus of the fifth module of this course by\nensuring a balance between theoretical exploration and practical\napplication. Participants should not only understand cooperative theories\nbut also be able to apply them in real-world scenarios.\nReferences\n1. Hejela,T.N., Principles, Problems and Practice of Co-operation, Konark Publishers, New\nDelhi.\n2. Krishnaswami, O.R., Fundamentals of Co-operation, S. Chand & Company, New Delhi.\n3. Krishnaswami, O.R., Kulandaisamy, V., Theory of Co-operation- An in-depth Analysis,\nShanma\nPublication, Coimbatore.\n4. Mathur, B.S., Co-operation in India, Sahithya Bhavan Publishers, Agra.\n5. Bedi, R.D., Theory, History and Practice of Co-operation. R. Lal Book Depot, Meerut",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 140,
+  "pdfPageEnd": 143,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

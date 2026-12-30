@@ -1,0 +1,248 @@
+{
+  "id": "uoc-2026-27__COM6FS113-1",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6FS113(1)",
+  "normalizedCourseCode": "COM6FS113",
+  "printedCourseCode": "COM6FS113(1)",
+  "officialCourseTitle": "STOCK MARKET INVESTMENT AND TRADING",
+  "catalogTitle": "Stock Market Investment and Trading",
+  "courseCategory": "SEC",
+  "courseCategoryLabel": "SEC",
+  "specializationOrGroup": null,
+  "semester": 6,
+  "academicLevel": "100-199",
+  "credits": 3,
+  "hoursPerWeek": 3,
+  "totalHours": 45,
+  "prerequisites": "Basic knowledge of commerce and elementary awareness of",
+  "courseSummary": "management. It is designed for beginners and enables students to understand, analyse, and evaluate simple investment decisions.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "structure, and functioning of the securities market in India.   assignments Describe the process of investing Examinations",
+      "cognitiveLevel": "U C",
+      "knowledgeCategory": "exams/practical",
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "and trading in the primary and U P Assignment secondary markets. Analyse basic stock market Practical Assignment / information using simple",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Ap P fundamental and technical Skills concepts. Evaluate investment decisions by Projects",
+      "cognitiveLevel": "Observation of Practical",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "considering risk, diversification, and regulatory aspects.",
+      "cognitiveLevel": "Ap P",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Basics of Investment and Securities Market",
+      "hours": 9,
+      "marks": 13,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Investment Concepts - Meaning of investment, speculation and gambling- 2 Investment vs trading - Objectives of investment Introduction to Securities Market - Meaning and importance - Role in 2 economic development Structure of Indian Securities Market - Primary market and secondary 2 market - Role of stock exchanges - Role of SEBI and investor protection Participants in the Market - Investors and traders - Brokers and 3 depositories - Overview of Demat system",
+          "hours": null,
+          "topics": [
+            "Investment Concepts",
+            "Meaning of investment",
+            "speculation and gambling",
+            "Investment vs trading",
+            "Objectives of investment",
+            "Introduction to Securities Market",
+            "Meaning and importance",
+            "Role in 2",
+            "economic development",
+            "Structure of Indian Securities Market",
+            "Primary market and secondary 2",
+            "market",
+            "Role of stock exchanges",
+            "Role of SEBI and investor protection"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Participation in Stock Market",
+      "hours": 8,
+      "marks": 11,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Pre-requisites for Investing - Bank account - Demat account - Trading 2 account - KYC and Nomination Primary Market Operations - IPO – meaning and types - Pricing of IPO - 2 Allotment and listing Secondary Market Trading - Buying and selling shares - Market order and 2 limit order - Settlement process (basic idea) Charges and Taxation- Brokerage - Transaction charges - Introduction to 2 taxation on equity",
+          "hours": null,
+          "topics": [
+            "Pre",
+            "requisites for Investing",
+            "Bank account",
+            "Demat account",
+            "Trading 2",
+            "account",
+            "KYC and Nomination",
+            "Primary Market Operations",
+            "IPO",
+            "meaning and types",
+            "Pricing of IPO",
+            "Allotment and listing",
+            "Secondary Market Trading",
+            "Buying and selling shares"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Basics of Stock Analysis",
+      "hours": 10,
+      "marks": 13,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction to Fundamental Analysis - Meaning and purpose - EIC 2 approach (conceptual) Company-Level Analysis - Business model - Sales and profit growth - 3 Basic financial indicators (EPS, P/E – conceptual) Introduction to Technical Analysis - Meaning and purpose - Basic charts 3 (Line and Candlestick) - Trend and support/resistance Dividend and Investment - Dividend concept - Long-term vs short-term 2 investment",
+          "hours": null,
+          "topics": [
+            "Introduction to Fundamental Analysis",
+            "Meaning and purpose",
+            "EIC 2",
+            "approach (conceptual)",
+            "Company",
+            "Level Analysis",
+            "Business model",
+            "Sales and profit growth",
+            "Basic financial indicators (EPS",
+            "P/E",
+            "conceptual)",
+            "Introduction to Technical Analysis",
+            "Basic charts 3",
+            "(Line and Candlestick)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Risk, Portfolio and Derivative Awareness",
+      "hours": 9,
+      "marks": 13,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Risk in Stock Market - Market risk and company risk - Importance of 13 2 informed decisions Portfolio and Diversification - Meaning of portfolio - Benefits of 14 2 diversification - Portfolio revision Introduction to Derivatives - Meaning of futures and options - Difference 15 3 between cash and derivative market - Margin and leverage (basic idea) Ethical and Regulatory Aspects - Insider trading - Role of SEBI and 16 2 SCORES",
+          "hours": null,
+          "topics": [
+            "Risk in Stock Market",
+            "Market risk and company risk",
+            "Importance of",
+            "13 2",
+            "informed decisions",
+            "Portfolio and Diversification",
+            "Meaning of portfolio",
+            "Benefits of",
+            "14 2",
+            "diversification",
+            "Portfolio revision",
+            "Introduction to Derivatives",
+            "Meaning of futures and options",
+            "Difference"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 9",
+      "hours": 9,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Reading and Interpreting Market News - Economic indicators - Company announcements",
+          "hours": null,
+          "topics": [
+            "Reading and Interpreting Market News",
+            "Economic indicators",
+            "Company",
+            "announcements"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Case-Based Discussion in Share Selection - Simple company evaluation - Decision-making exercise",
+          "hours": null,
+          "topics": [
+            "Case",
+            "Based Discussion in Share Selection",
+            "Simple company evaluation",
+            "Decision",
+            "making exercise"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Overview of Online Trading Platforms - Features and precautions",
+          "hours": null,
+          "topics": [
+            "Overview of Online Trading Platforms",
+            "Features and precautions"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Trends in Indian Stock Market - Growth of retail investors -Increasing participation in derivatives",
+          "hours": null,
+          "topics": [
+            "Trends in Indian Stock Market",
+            "Growth of retail investors",
+            "Increasing",
+            "participation in derivatives"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Demonstration of fundamental analysis by using screener applications",
+          "hours": null,
+          "topics": [
+            "Demonstration of fundamental analysis by using screener",
+            "applications"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Agrawal, O. P. (2021). Stock market operations. Himalaya Publishing House.",
+    "Chandra, P. (2017). Investment analysis and portfolio management (5th ed.). McGraw Hill Education.",
+    "Graham, B., & Dodd, D. L. (2008). Security analysis (6th ed.). McGraw Hill.",
+    "Mishra, S., & Puri, V. K. (2020). Indian financial system. Himalaya Publishing House.",
+    "NSE Academy. (2019). Stock market basics. National Stock Exchange of India."
+  ],
+  "rawTextExcerpt": "Course Code COM6FS113 (1)\nCourse Title STOCK MARKET INVESTMENT AND TRADING\nType of Course SEC\nVI\nSemester\nAcademic Level 100-199\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n3 3 45\nPre-requisites Basic knowledge of commerce and elementary awareness of\nfinancial terms is desirable. No prior knowledge of stock\nmarket investment or trading is required.\nThis course introduces students to the fundamentals of stock\nmarket investment and trading, covering market structure,\ninvestment processes, basic stock analysis, and risk\nCourse Summary\nmanagement. It is designed for beginners and enables students\nto understand, analyse, and evaluate simple investment\ndecisions.\nCourse Outcome (CO):\nCognitive Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category\nExplain the basic concepts, | Instructor created\nCO1 | structure, and functioning of the | U C | exams/practical\nsecurities market in India. | assignments\nDescribe the process of investing\nExaminations\nCO2 | and trading in the primary and U P\nAssignment\nsecondary markets.\nAnalyse basic stock market\nPractical Assignment /\ninformation using simple\nCO3 | Ap P | Observation of Practical\nfundamental and technical\nSkills\nconcepts.\nEvaluate investment decisions by\nProjects\nCO4 | considering risk, diversification, | Ap P\nand regulatory aspects.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive\nKnowledge (M)\nMod Unit Content Hrs Marks\nule | 50\nBasics of Investment and Securities Market 9 13\nInvestment Concepts - Meaning of investment, speculation and gambling- | 2\nInvestment vs trading - Objectives of investment\nIntroduction to Securities Market - Meaning and importance - Role in | 2\nI | economic development\nStructure of Indian Securities Market - Primary market and secondary | 2\nmarket - Role of stock exchanges - Role of SEBI and investor protection\nParticipants in the Market - Investors and traders - Brokers and | 3\ndepositories - Overview of Demat system\nII Participation in Stock Market 8 11\nPre-requisites for Investing - Bank account - Demat account - Trading | 2\naccount - KYC and Nomination\nPrimary Market Operations - IPO – meaning and types - Pricing of IPO - | 2\nAllotment and listing\nSecondary Market Trading - Buying and selling shares - Market order and | 2\nlimit order - Settlement process (basic idea)\nCharges and Taxation- Brokerage - Transaction charges - Introduction to | 2\ntaxation on equity\nBasics of Stock Analysis 10 13\nIntroduction to Fundamental Analysis - Meaning and purpose - EIC | 2\napproach (conceptual)\nCompany-Level Analysis - Business model - Sales and profit growth - | 3\nIII | Basic financial indicators (EPS, P/E – conceptual)\nIntroduction to Technical Analysis - Meaning and purpose - Basic charts | 3\n(Line and Candlestick) - Trend and support/resistance\nDividend and Investment - Dividend concept - Long-term vs short-term | 2\ninvestment\nRisk, Portfolio and Derivative Awareness 9 13\nRisk in Stock Market - Market risk and company risk - Importance of\n13 | 2\ninformed decisions\nPortfolio and Diversification - Meaning of portfolio - Benefits of\n14 | 2\nIV | diversification - Portfolio revision\nIntroduction to Derivatives - Meaning of futures and options - Difference\n15 | 3\nbetween cash and derivative market - Margin and leverage (basic idea)\nEthical and Regulatory Aspects - Insider trading - Role of SEBI and\n16 | 2\nSCORES\nOpen Ended Module 9\n1. Reading and Interpreting Market News - Economic indicators - Company\nannouncements\n2. Case-Based Discussion in Share Selection - Simple company evaluation -\nDecision-making exercise\n3. Overview of Online Trading Platforms - Features and precautions\nV\n4. Trends in Indian Stock Market - Growth of retail investors -Increasing\nparticipation in derivatives\n5. Demonstration of fundamental analysis by using screener\napplications\nReferences\n1. Agrawal, O. P. (2021). Stock market operations. Himalaya Publishing House.\n2. Chandra, P. (2017). Investment analysis and portfolio management (5th ed.). McGraw\nHill Education.\n3. Graham, B., & Dodd, D. L. (2008). Security analysis (6th ed.). McGraw Hill.\n4. Mishra, S., & Puri, V. K. (2020). Indian financial system. Himalaya Publishing\nHouse.\n5. NSE Academy. (2019). Stock market basics. National Stock Exchange of India.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 364,
+  "pdfPageEnd": 367,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

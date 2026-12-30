@@ -4,101 +4,54 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM5EJ316(8)",
-  "normalizedCourseCode": "COM5EJ316(8)",
-  "printedCourseCode": "COM5EJ316 (8)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM5EJ316",
+  "printedCourseCode": "COM5EJ316(8)",
   "officialCourseTitle": "ESSENTIALS OF INVESTMENT BANKING OPERATIONS",
-  "titleComparison": {
-    "syllabusHeaderTitle": "ESSENTIALS OF INVESTMENT BANKING OPERATIONS",
-    "structureCatalogTitle": "Essentials of Investment Banking Operations",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Essentials of Investment Banking Operations",
   "courseCategory": "MAJOR_ELECTIVE",
-  "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major (Elective)",
-  "specializationOrGroup": "INVESTMENT BANKING",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "undefined: INVESTMENT BANKING",
   "semester": 5,
-  "printedSemester": "V",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week | per week per week | 4 4 - - 60",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": null,
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
-  "courseSummary": "The course aims to help students gain an understanding of a variety of topics pertaining to the operational procedures that comprise investment banking and the operational processes of investment banks. In addition, a comprehensive analysis of emerging developments in investment banking operations is also covered in the course.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": null,
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "Develop a comprehensive U understanding of the operational aspects of investment banking, including the processes involved in executing financial transactions and",
-      "cognitiveLevel": null,
-      "knowledgeCategory": "C",
-      "evaluationTools": "Written examination Assignment"
+      "statement": "Develop a comprehensive U C Written examination understanding of the operational aspects of investment banking, including the processes involved in executing financial transactions and providing financial services to clients.",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "providing financial services to clients. Foster comprehension of the methods utilized by investment bankers in reference management, asset management, and collateral management techniques.",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Written examination Assignment Project"
+      "statement": "Foster comprehension of the methodsAn C utilized by investment bankers in reference management, asset   Assignment management, and collateral   Project management techniques. Case Analysis",
+      "cognitiveLevel": "Written examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "Develop risk management techniques and practices specific to investment banking operations, including identifying, assessing, and mitigating various types of risks.",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Case Analysis Written examination Assignment Project"
+      "statement": "Develop risk management techniquesAn C Written examination and practices specific to investment banking operations, including   Project identifying, assessing, and mitigating various types of risks.",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
   "modules": [],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [],
-    "coEvaluationTools": [
-      "Written examination Assignment",
-      "Written examination Assignment Project",
-      "Case Analysis Written examination Assignment Project"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 187,
-    "pdfPageEnd": 191,
-    "printedPageStart": 185,
-    "printedPageEnd": 189
-  },
-  "extractionQuality": {
-    "status": "incomplete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "modules",
-      "references"
-    ],
-    "flags": [],
-    "needsManualReview": true
-  }
+  "references": [
+    "management, and collateral | Project management techniques. Case Analysis CO | Develop risk management techniquesAn C Written examination 3 | and practices specific to investment | Assignment banking operations, including | Project identifying, assessing, and mitigating various types of risks. * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive Knowledge (M) Modul | Unit Content Hrs Marks e I Introduction to Reference Data Management 10 15 1 Significance of Reference Data Management, The Depository Trust | 3 and Clearing Corporation (DTCC), Society for Worldwide Interbank Financial Telecommunications (SWIFT), Markit 2 Securities Identification Numbers, Instrument / Investor Set-up, | 3 Standard Settlement Instructions - Counter Party Identifiers, Other 3 Corporate Action, Purpose of Corporate Action, Types of Corporate | 4 Actions, Important Dates in Corporate Actions, Trade life Cycle in Corporate Action Events II Introduction to Asset Management and ISDA 18 20 4 Asset Management and Types of Asset Management, Role and | 2 Functions of Asset Management, Tools of Asset Management, Mutual Funds, Structure of Mutual funds, Types of Mutual Funds Scheme, NAV Calculations, 5 Hedge Funds, Structure of Hedge Funds, Hedge Fund Operations, Roles 3 & Activities, Fund Administration, Fund Accounting, Management Fee ,Performance Fee and Admin Fee, Basic Fee Calculations 6 Investment Banking Reconciliation, Meaning and Definition, Position | 3 within the TLC, Different Types of Reconciliations, Nostro, Intra and Inter Reconciliations 7 Lifecycle of Typical Reconciliation Process, Risks Addressed by | 3 Reconciliation, Integrity of the Reconciliation Framework 8 International Swaps and Derivatives Association (ISDA), Role and | 3 Importance, Architecture, Hierarchy, ISDA Master Agreement, Provisions, Schedule, Various ISDA Documents, Confirmations, Best Practices 9 Trade Life Cycle Settlement and Processes, Trade Life Cycle (TLC) 2 10 Exchange Traded Product TLC & OTC Product TLC Simulation 2 III Stock Borrow Lending and Collateral Management 10 15 11 Securities Lending and Borrowing, Market Participants of SBL, Sorts of 2 Securities Traded in SBL, Triplicate SBL 12 Benefits and Disadvantages of Trading in SBL,Stock Lending | 2 Difference from Repo, Reasons for SBL, Difference between SBL/SLB and Repo 13 Collateral Meaning, Types & Participants of Collateral Management 2 14 Process in Collateral Management, Key Terms in Collateral | 2 Management 15 Advantages & Disadvantages of Collateral Agreements 2 IV Introduction to Risk Management 10 20 16 Managing Risks in Investment Banking, Types of Risks 3 17 The Comprehensive Capital Analysis and Review (CCAR), Meaning | 3 and Concept 18 Stress Testing in Investment Banks, Dodd-Frank Act stress tests | 2 (DFAST) 19 Overview of Recovery and Resolution Plans 2 V Open-Ended Module 12 This module aims to promote critical examination and analysis of emerging developments in investment banking operations. Through the analysis of real-world cases and recent trends, students will get a more profound understanding of the constantly evolving nature of investment banking industry. Suggested topics:  Analyse and discuss impact of corporate actions of companies  Identify mutual fund schemes and discuss NAV calculations  Discuss the role of DTCC and SWIFT in the international financial system and investment banking  Identify leading hedge funds and how they operate  Gain insight into the Stock Borrow Lending (SLB) process through a straightforward assignment that can assist in evaluating its complexities like rate of interest or tenure  Any other relevant assignments/ cases seem fit to be discussed in the subject domain  Joshua Rosenbaum & Joshua Pearl, Investment Banking, Valuation, Leveraged Buyouts and Mergers and Acquisitions, John Wiley & Sons, Inc., Hoboken, New Jersey, 2013.  Prathap Giri S, Investment Banking-Concept, Analysis and Cases, Tata McGraw Hill.  K. Thomas Liaw, The Business of Investment Banking: A Comprehensive Overview, Wiley,2015  Marc Alvarez, Market Data Explained, A Practical Guide to Global Capital Markets Information, Elsvier, 2011  Michael Simmons, Security Operations: A Guide to trade and position management, John&Wiley sons, 2008  Oliver Hardy, Introduction to Asset Management, Larsen & Keller Education,2020  Frank J Fabozzi & Francesco A Fabozzi, Fundamentals Of Institutional Asset Management, World Scientific Publishing Company, 2020  Ignazio Basile & Pierpaolo Ferrari Asset Management and Institutional Investors, Springer, 2016  Michel Fleuriet, Investment Banking Explained: An Insider's Guide to the Industry, McGraw Hill Publishing, 2008"
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ316 (8)\nCourse Title ESSENTIALS OF INVESTMENT BANKING OPERATIONS\nType of Course Major (Elective)\nSemester V\nAcademic Level 300-399\nCourse Details Credit Lecture per Tutorial | Practical | Total Hours\nweek\nper week | per week\n4 4 - - 60\nPre-requisites\nCourse | The course aims to help students gain an understanding of a variety of\nSummary\ntopics pertaining to the operational procedures that comprise investment\nbanking and the operational processes of investment banks. In addition,\na comprehensive analysis of emerging developments in investment\nbanking operations is also covered in the course.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Develop a comprehensive U C Written examination\n1 | understanding of the operational | Assignment\naspects of investment banking,\nincluding the processes involved in\nexecuting financial transactions and\nproviding financial services to clients.\nCO | Foster comprehension of the methodsAn C\n2 | utilized by investment bankers in | Written examination\nreference management, asset | Assignment\nmanagement, and collateral | Project\nmanagement techniques.\nCase Analysis\nCO | Develop risk management techniquesAn C Written examination\n3 | and practices specific to investment | Assignment\nbanking operations, including | Project\nidentifying, assessing, and mitigating\nvarious types of risks.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModul | Unit Content Hrs Marks\ne\nI Introduction to Reference Data Management 10 15\n1 Significance of Reference Data Management, The Depository Trust | 3\nand Clearing Corporation (DTCC), Society for Worldwide Interbank\nFinancial Telecommunications (SWIFT), Markit\n2 Securities Identification Numbers, Instrument / Investor Set-up, | 3\nStandard Settlement Instructions - Counter Party Identifiers, Other\nReference Data Example\n3 Corporate Action, Purpose of Corporate Action, Types of Corporate | 4\nActions, Important Dates in Corporate Actions, Trade life Cycle in\nCorporate Action Events\nII Introduction to Asset Management and ISDA 18 20\n4 Asset Management and Types of Asset Management, Role and | 2\nFunctions of Asset Management, Tools of Asset Management, Mutual\nFunds, Structure of Mutual funds, Types of Mutual Funds Scheme, NAV\nCalculations,\n5 Hedge Funds, Structure of Hedge Funds, Hedge Fund Operations, Roles 3\n& Activities, Fund Administration, Fund Accounting, Management\nFee ,Performance Fee and Admin Fee, Basic Fee Calculations\n6 Investment Banking Reconciliation, Meaning and Definition, Position | 3\nwithin the TLC, Different Types of Reconciliations, Nostro, Intra and\nInter Reconciliations\n7 Lifecycle of Typical Reconciliation Process, Risks Addressed by | 3\nReconciliation, Integrity of the Reconciliation Framework\n8 International Swaps and Derivatives Association (ISDA), Role and | 3\nImportance, Architecture, Hierarchy, ISDA Master Agreement,\nProvisions, Schedule, Various ISDA Documents, Confirmations, Best\nPractices\n9 Trade Life Cycle Settlement and Processes, Trade Life Cycle (TLC) 2\n10 Exchange Traded Product TLC & OTC Product TLC Simulation 2\nIII Stock Borrow Lending and Collateral Management 10 15\n11 Securities Lending and Borrowing, Market Participants of SBL, Sorts of 2\nSecurities Traded in SBL, Triplicate SBL\n12 Benefits and Disadvantages of Trading in SBL,Stock Lending | 2\nDifference from Repo, Reasons for SBL, Difference between SBL/SLB\nand Repo\n13 Collateral Meaning, Types & Participants of Collateral Management 2\n14 Process in Collateral Management, Key Terms in Collateral | 2\nManagement\n15 Advantages & Disadvantages of Collateral Agreements 2\nIV Introduction to Risk Management 10 20\n16 Managing Risks in Investment Banking, Types of Risks 3\n17 The Comprehensive Capital Analysis and Review (CCAR), Meaning | 3\nand Concept\n18 Stress Testing in Investment Banks, Dodd-Frank Act stress tests | 2\n(DFAST)\n19 Overview of Recovery and Resolution Plans 2\nV Open-Ended Module 12\nThis module aims to promote critical examination and analysis of\nemerging developments in investment banking operations. Through the\nanalysis of real-world cases and recent trends, students will get a more\nprofound understanding of the constantly evolving nature of investment\nbanking industry.\nSuggested topics:\n Analyse and discuss impact of corporate actions of companies\n Identify mutual fund schemes and discuss NAV calculations\n Discuss the role of DTCC and SWIFT in the international\nfinancial system and investment banking\n Identify leading hedge funds and how they operate\n Gain insight into the Stock Borrow Lending (SLB) process\nthrough a straightforward assignment that can assist in\nevaluating its complexities like rate of interest or tenure\n Any other relevant assignments/ cases seem fit to be\ndiscussed in the subject domain\nREFERENCES\n Joshua Rosenbaum & Joshua Pearl, Investment Banking, Valuation, Leveraged\nBuyouts and Mergers and Acquisitions, John Wiley & Sons, Inc., Hoboken, New\nJersey, 2013.\n Prathap Giri S, Investment Banking-Concept, Analysis and Cases, Tata McGraw\nHill.\n K. Thomas Liaw, The Business of Investment Banking: A Comprehensive Overview,\nWiley,2015\n Marc Alvarez, Market Data Explained, A Practical Guide to Global Capital Markets\nInformation, Elsvier, 2011\n Michael Simmons, Security Operations: A Guide to trade and position management,\nJohn&Wiley sons, 2008\n Oliver Hardy, Introduction to Asset Management, Larsen & Keller Education,2020\n Frank J Fabozzi & Francesco A Fabozzi, Fundamentals Of Institutional Asset\nManagement, World Scientific Publishing Company, 2020\n Ignazio Basile & Pierpaolo Ferrari Asset Management and Institutional Investors,\nSpringer, 2016\n Michel Fleuriet, Investment Banking Explained: An Insider's Guide to the Industry,\nMcGraw Hill Publishing, 2008",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 187,
+  "pdfPageEnd": 191,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_MODULES_PARSED"
+  ]
 }

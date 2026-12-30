@@ -4,152 +4,321 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM5EJ310(5)",
-  "normalizedCourseCode": "COM5EJ310(5)",
-  "printedCourseCode": "COM5EJ310 (5)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM5EJ310",
+  "printedCourseCode": "COM5EJ310(5)",
   "officialCourseTitle": "TOURISM RESOURCES AND PRODUCTS IN INDIA",
-  "titleComparison": {
-    "syllabusHeaderTitle": "TOURISM RESOURCES AND PRODUCTS IN INDIA",
-    "structureCatalogTitle": "Tourism Resources and Products in India",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Tourism Resources and Products in India",
   "courseCategory": "MAJOR_ELECTIVE",
   "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major Elective",
-  "specializationOrGroup": "TRAVEL AND TOURISM",
+  "specializationOrGroup": "undefined: TRAVEL AND TOURISM",
   "semester": 5,
-  "printedSemester": "V",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 4 - - 60",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": null,
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
   "courseSummary": "This course enables students to understand the fundamental concepts of tourism resources and products of India.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U An",
-      "knowledgeCategory": "C C",
-      "evaluationTools": "Assignment Examinations Examinations"
+      "statement": "Gain a comprehensive understanding of including its geographical, cultural, historical, and natural attractions.",
+      "cognitiveLevel": "U C Assignment India's diverse tourism landscape,",
+      "knowledgeCategory": "Examinations",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Assignment Examinations"
+      "statement": "Learn to identify and categorize the India, including natural attractions",
+      "cognitiveLevel": "An C Examinations various tourism resources available in",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Assignment Project"
+      "statement": "Analyze different tourism products and adventure tourism, cultural tourism, eco- tourism, heritage tourism, wellness tourism, and religious tourism",
+      "cognitiveLevel": "An P Examinations experiences available in India, such as",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Exam"
+      "statement": "Learn about the principles of ecotourism environmental conservation, community development",
+      "cognitiveLevel": "An P Project and responsible travel, including",
+      "knowledgeCategory": "Exam",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Module Uni Content t Tourism Resources 1 Tourism Resources-Concept and definition 2 Types of Tourism Resources in India- Natural and Cultural Tourism Resources 3 Tourism Product-definition, components and characteristics 4 Tourism Resources to Tourism product Tourism product 5 Classification of tourism products- Natural Tourism Products, Manmade Tourism Products, Symbiotic Tourism Products, Site based Tourism Products, Event Based Tourism Products 6 Travel and Tourism products and services 7 Tourist Oriented Products(TOP) ,Resident Oriented products (ROP) and Intangible Products of Tourism 8 Tour Operator’s Products and Services 9 Protection of Tourism Products 10 UNESCO World Heritage Sites 11 UNESCO World Heritage Sites In India Adventure Tourism Products 12 Land based activities and Destinations (Trekking, Ice Skiing, Mountaineering, Deserts Safaris etc)- 13 Water based activities and Destinations (Rafting, Kayaking, Canoeing, Surfing, scuba Diving) 14 Air based activities and Destinations ( Para- Sailing, Para- gliding, Ballooning Etc.) 15 Popular Hill stations In India 16 Protected Areas in India- Biosphere Reserves, National Parks Wildlife Sanctuaries-Activities in Protected Areas Major Tourism Destinations in India 17 Delhi-Agra-Jaipur (Golden Triangle)- Metro cities &Two Tier cities, Srinagar- Leh- Ladak - Shimla- Kulu- Manali- Goa- Hyderabad- Hampi- Madurai- Rameswaram- Mysore- Bangalore- Cochin- Munnar Alappuzha- Thekkadi-Kumarakom- Bekal- Wayanad- Wagamon- Kovalam",
-      "hours": null,
-      "marks": 2,
+      "title": "Tourism Resources",
+      "hours": 10,
+      "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Tourism Resources-Concept and definition 2",
+          "hours": null,
+          "topics": [
+            "Tourism Resources",
+            "Concept and definition 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Types of Tourism Resources in India- Natural and Cultural Tourism Resources",
+          "hours": 3,
+          "topics": [
+            "Types of Tourism Resources in India",
+            "Natural and Cultural Tourism",
+            "Resources"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Tourism Product-definition, components and characteristics 3",
+          "hours": null,
+          "topics": [
+            "Tourism Product",
+            "definition",
+            "components and characteristics 3"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Tourism Resources to Tourism product 2",
+          "hours": null,
+          "topics": [
+            "Tourism Resources to Tourism product 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Tourism product",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Classification of tourism products- Natural Tourism Products, Manmade Tourism Products, Symbiotic Tourism Products, Site based Tourism Products, Event Based Tourism Products",
+          "hours": 5,
+          "topics": [
+            "Classification of tourism products",
+            "Natural Tourism Products",
+            "Manmade",
+            "Tourism Products",
+            "Symbiotic Tourism Products",
+            "Site based Tourism",
+            "Products",
+            "Event Based Tourism Products"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Travel and Tourism products and services 2",
+          "hours": null,
+          "topics": [
+            "Travel and Tourism products and services 2"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Tourist Oriented Products(TOP) ,Resident Oriented products (ROP) and Intangible Products of Tourism",
+          "hours": 2,
+          "topics": [
+            "Tourist Oriented Products(TOP)",
+            "Resident Oriented products (ROP) and",
+            "Intangible Products of Tourism"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Tour Operator’s Products and Services 1",
+          "hours": null,
+          "topics": [
+            "Tour Operator’s Products and Services 1"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Protection of Tourism Products 1",
+          "hours": null,
+          "topics": [
+            "Protection of Tourism Products 1"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "UNESCO World Heritage Sites 1",
+          "hours": null,
+          "topics": [
+            "UNESCO World Heritage Sites 1"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "UNESCO World Heritage Sites In India 1",
+          "hours": null,
+          "topics": [
+            "UNESCO World Heritage Sites In India 1"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Adventure Tourism Products",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "12",
+          "content": "Land based activities and Destinations (Trekking, Ice Skiing, Mountaineering, Deserts Safaris etc)-",
+          "hours": 2,
+          "topics": [
+            "Land based activities and Destinations (Trekking",
+            "Ice Skiing",
+            "Mountaineering",
+            "Deserts Safaris etc)"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Water based activities and Destinations (Rafting, Kayaking, Canoeing, Surfing, scuba Diving)",
+          "hours": 2,
+          "topics": [
+            "Water based activities and Destinations (Rafting",
+            "Kayaking",
+            "Canoeing",
+            "Surfing",
+            "scuba Diving)"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Air based activities and Destinations ( Para- Sailing, Para- gliding, Ballooning Etc.)",
+          "hours": 2,
+          "topics": [
+            "Air based activities and Destinations ( Para",
+            "Sailing",
+            "Para",
+            "gliding",
+            "Ballooning Etc.)"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Popular Hill stations In India 2",
+          "hours": null,
+          "topics": [
+            "Popular Hill stations In India 2"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Protected Areas in India- Biosphere Reserves, National Parks and 2 Wildlife Sanctuaries-Activities in Protected Areas",
+          "hours": null,
+          "topics": [
+            "Protected Areas in India",
+            "Biosphere Reserves",
+            "National Parks and 2",
+            "Wildlife Sanctuaries",
+            "Activities in Protected Areas"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Major Tourism Destinations in India",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "17",
+          "content": "Delhi-Agra-Jaipur (Golden Triangle)- Metro cities &Two Tier cities, Srinagar- Leh- Ladak - Shimla- Kulu- Manali- Goa- Hyderabad- Hampi- Madurai- Rameswaram- Mysore- Bangalore- Cochin- Munnar Alappuzha- Thekkadi-Kumarakom- Bekal- Wayanad- Wagamon- Kovalam",
+          "hours": null,
+          "topics": [
+            "Delhi",
+            "Agra",
+            "Jaipur (Golden Triangle)",
+            "Metro cities &Two Tier cities",
+            "Srinagar",
+            "Leh",
+            "Ladak",
+            "Shimla",
+            "Kulu",
+            "Manali",
+            "Goa",
+            "Hyderabad",
+            "Hampi",
+            "Madurai"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "Open Ended Module - Tourism Circuits in India",
-      "hours": null,
-      "marks": 12,
+      "title": "Open Ended Module - Tourism Circuits in India 12",
+      "hours": 12,
+      "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "18 The Golden Triangle (Delhi-Agra-Jaipur)-DesertTriangle(Jodhpur- Bikaner-Jaisalmer) -Himachal Circuit(Shimla-Kullu-Manali-Dalhousie- Dharamsala) -Wildlife Circuit(Kanha National Park, Bandhavgarh 19 Nilgiri Circuit (Bangalore-Mysore-Ooty) -Backwater Circuit(Kochi- Alleppey-Kumarakom) -Buddhist Tourist Circuit (Lumbini, Bodhgaya, Sarnath, Kushinagar)"
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "The Golden Triangle (Delhi-Agra-Jaipur)-DesertTriangle(Jodhpur- Bikaner-Jaisalmer) -Himachal Circuit(Shimla-Kullu-Manali-Dalhousie- Dharamsala) -Wildlife Circuit(Kanha National Park, Bandhavgarh",
+          "hours": 6,
+          "topics": [
+            "The Golden Triangle (Delhi",
+            "Agra",
+            "Jaipur)",
+            "DesertTriangle(Jodhpur",
+            "Bikaner",
+            "Jaisalmer)",
+            "Himachal Circuit(Shimla",
+            "Kullu",
+            "Manali",
+            "Dalhousie",
+            "Dharamsala)",
+            "Wildlife Circuit(Kanha National Park",
+            "Bandhavgarh"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Nilgiri Circuit (Bangalore-Mysore-Ooty) -Backwater Circuit(Kochi- Alleppey-Kumarakom) -Buddhist Tourist Circuit (Lumbini, Bodhgaya, Sarnath, Kushinagar)",
+          "hours": 6,
+          "topics": [
+            "Nilgiri Circuit (Bangalore",
+            "Mysore",
+            "Ooty)",
+            "Backwater Circuit(Kochi",
+            "Alleppey",
+            "Kumarakom)",
+            "Buddhist Tourist Circuit (Lumbini",
+            "Bodhgaya",
+            "Sarnath",
+            "Kushinagar)"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "Open Ended Module - Tourism Circuits in India",
-      "hours": null,
-      "content": "18 The Golden Triangle (Delhi-Agra-Jaipur)-DesertTriangle(Jodhpur- Bikaner-Jaisalmer) -Himachal Circuit(Shimla-Kullu-Manali-Dalhousie- Dharamsala) -Wildlife Circuit(Kanha National Park, Bandhavgarh 19 Nilgiri Circuit (Bangalore-Mysore-Ooty) -Backwater Circuit(Kochi- Alleppey-Kumarakom) -Buddhist Tourist Circuit (Lumbini, Bodhgaya, Sarnath, Kushinagar)"
-    },
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Module Uni Content t Tourism Resources 1 Tourism Resources-Concept and definition 2 Types of Tourism Resources in India- Natural and Cultural Tourism Resources 3 Tourism Product-definition, components and characteristics 4 Tourism Resources to Tourism product Tourism product 5 Classification of tourism products- Natural Tourism Products, Manmade Tourism Products, Symbiotic Tourism Products, Site based Tourism Products, Event Based Tourism Products 6 Travel and Tourism products and services 7 Tourist Oriented Products(TOP) ,Resident Oriented products (ROP) and Intangible Products of Tourism 8 Tour Operator’s Products and Services 9 Protection of Tourism Products 10 UNESCO World Heritage Sites 11 UNESCO World Heritage Sites In India Adventure Tourism Products 12 Land based activities and Destinations (Trekking, Ice Skiing, Mountaineering, Deserts Safaris etc)- 13 Water based activities and Destinations (Rafting, Kayaking, Canoeing, Surfing, scuba Diving) 14 Air based activities and Destinations ( Para- Sailing, Para- gliding, Ballooning Etc.) 15 Popular Hill stations In India 16 Protected Areas in India- Biosphere Reserves, National Parks Wildlife Sanctuaries-Activities in Protected Areas Major Tourism Destinations in India 17 Delhi-Agra-Jaipur (Golden Triangle)- Metro cities &Two Tier cities, Srinagar- Leh- Ladak - Shimla- Kulu- Manali- Goa- Hyderabad- Hampi- Madurai- Rameswaram- Mysore- Bangalore- Cochin- Munnar Alappuzha- Thekkadi-Kumarakom- Bekal- Wayanad- Wagamon- Kovalam",
-        "marks": 2
-      }
-    ],
-    "coEvaluationTools": [
-      "Assignment Examinations Examinations",
-      "Assignment Examinations",
-      "Assignment Project",
-      "Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1.Gupta, S.P. (2002). Cultural tourism in India: Museums, Monuments &Arts: Theory and Practice. New Delhi: Indraprastha Museum of Art and Archaeology & D.K. Print world.",
-      "2.Jacob, R. (2007). Indian Tourism Products. New Delhi: Abhijeet Publications.",
-      "3.Dixit, M. (2002). Tourism Products. Lucknow: New Royal Book Co.",
-      "4. Douglas, N. (Ed.). (2001). Special Interest Tourism. Australia: John Wiley & Sons.",
-      "5.Singh, S. (2008). Lonely Planet India. Gurugram: Lonely Planet Publications."
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 158,
-    "pdfPageEnd": 161,
-    "printedPageStart": 156,
-    "printedPageEnd": 159
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (2) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "1.Gupta, S.P. (2002). Cultural tourism in India: Museums, Monuments &Arts: Theory and Practice. New Delhi: Indraprastha Museum of Art and Archaeology & D.K. Print world. 2.Jacob, R. (2007). Indian Tourism Products. New Delhi: Abhijeet Publications. 3.Dixit, M. (2002). Tourism Products. Lucknow: New Royal Book Co.",
+    "Douglas, N. (Ed.). (2001). Special Interest Tourism. Australia: John Wiley & Sons. 5.Singh, S. (2008). Lonely Planet India. Gurugram: Lonely Planet Publications."
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ310 (5)\nCourse Title TOURISM RESOURCES AND PRODUCTS IN INDIA\nType of Course Major Elective\nSemester V\nAcademic Level 300-399\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites\nCourse | This course enables students to understand the fundamental concepts of\nSummary | tourism resources and products of India.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO | Gain a comprehensive understanding of | U C Assignment\n1 | India's diverse tourism landscape, | Examinations\nincluding its geographical, cultural,\nhistorical, and natural attractions.\nCO | Learn to identify and categorize the | An C Examinations\n2 | various tourism resources available in | Assignment\nIndia, including natural attractions\nCO | Analyze different tourism products and | An P Examinations\n3 | experiences available in India, such as | Assignment\nadventure tourism, cultural tourism, eco-\ntourism, heritage tourism, wellness\ntourism, and religious tourism\nCO | Learn about the principles of ecotourism | An P Project\n4 | and responsible travel, including | Exam\nenvironmental conservation, community\ndevelopment\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Uni | Content Hrs Ma\nt | rks\nI Tourism Resources 10 15\n1 Tourism Resources-Concept and definition 2\n2 Types of Tourism Resources in India- Natural and Cultural Tourism | 3\nResources\n3 Tourism Product-definition, components and characteristics 3\n4 Tourism Resources to Tourism product 2\nII Tourism product 13 20\n5 Classification of tourism products- Natural Tourism Products, Manmade | 5\nTourism Products, Symbiotic Tourism Products, Site based Tourism\nProducts, Event Based Tourism Products\n6 Travel and Tourism products and services 2\n7 Tourist Oriented Products(TOP) ,Resident Oriented products (ROP) and | 2\nIntangible Products of Tourism\n8 Tour Operator’s Products and Services 1\n9 Protection of Tourism Products 1\n10 UNESCO World Heritage Sites 1\n11 UNESCO World Heritage Sites In India 1\nIII Adventure Tourism Products 10 15\n12 Land based activities and Destinations (Trekking, Ice Skiing, | 2\nMountaineering, Deserts Safaris etc)-\n13 Water based activities and Destinations (Rafting, Kayaking, Canoeing, | 2\nSurfing, scuba Diving)\n14 Air based activities and Destinations ( Para- Sailing, Para- gliding, | 2\nBallooning Etc.)\n15 Popular Hill stations In India 2\n16 Protected Areas in India- Biosphere Reserves, National Parks and 2\nWildlife Sanctuaries-Activities in Protected Areas\nIV Major Tourism Destinations in India 15 20\n17 Delhi-Agra-Jaipur (Golden Triangle)- Metro cities &Two Tier cities,\nSrinagar- Leh- Ladak - Shimla- Kulu- Manali- Goa- Hyderabad- Hampi-\nMadurai- Rameswaram- Mysore- Bangalore- Cochin- Munnar\nAlappuzha- Thekkadi-Kumarakom- Bekal- Wayanad- Wagamon-\nKovalam\nV Open Ended Module - Tourism Circuits in India 12\n18 The Golden Triangle (Delhi-Agra-Jaipur)-DesertTriangle(Jodhpur- | 6\nBikaner-Jaisalmer) -Himachal Circuit(Shimla-Kullu-Manali-Dalhousie-\nDharamsala) -Wildlife Circuit(Kanha National Park, Bandhavgarh\n19 Nilgiri Circuit (Bangalore-Mysore-Ooty) -Backwater Circuit(Kochi- | 6\nAlleppey-Kumarakom) -Buddhist Tourist Circuit (Lumbini, Bodhgaya,\nSarnath, Kushinagar)\nReferences:\n1.Gupta, S.P. (2002). Cultural tourism in India: Museums, Monuments &Arts: Theory and\nPractice. New Delhi: Indraprastha Museum of Art and Archaeology & D.K. Print world.\n2.Jacob, R. (2007). Indian Tourism Products. New Delhi: Abhijeet Publications.\n3.Dixit, M. (2002). Tourism Products. Lucknow: New Royal Book Co.\n4. Douglas, N. (Ed.). (2001). Special Interest Tourism. Australia: John Wiley & Sons.\n5.Singh, S. (2008). Lonely Planet India. Gurugram: Lonely Planet Publications.",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 158,
+  "pdfPageEnd": 161,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

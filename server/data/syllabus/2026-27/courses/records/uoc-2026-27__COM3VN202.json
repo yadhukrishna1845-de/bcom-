@@ -1,0 +1,301 @@
+{
+  "id": "uoc-2026-27__COM3VN202",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3VN202",
+  "normalizedCourseCode": "COM3VN202",
+  "printedCourseCode": "COM3VN202",
+  "officialCourseTitle": "DIGITAL TRANSFORMATION IN TOURISM",
+  "catalogTitle": "Digital Transformation in Tourism",
+  "courseCategory": "VOCATIONAL_MINOR",
+  "courseCategoryLabel": "Vocational Minor",
+  "specializationOrGroup": "G2: HOSPITALITY MANAGEMENT",
+  "semester": 3,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Basic idea about digital technology and its usages",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Discuss and evaluate the concept, stages, and   Quiz/Seminar/ Assignments/ trends of Digital   Discussion/ External transformation   Examination",
+      "cognitiveLevel": "E P Instructor-created exams /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Evaluate the impact of digitization on tourists   Quiz/Seminar/ Assignments/Quiz/Seminar/ Assignments Discussion/Debate/ External Examination",
+      "cognitiveLevel": "E P Instructor-created exams /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Appreciate the role of digitization in tourism   Quiz/Seminar/ Assignments/ and hotel operations   Discussion/ External Examination",
+      "cognitiveLevel": "U C Instructor-created exams /",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Digital Transformation in Tourism",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Digital Transformation: Concepts and scope",
+          "hours": 2,
+          "topics": [
+            "Digital Transformation: Concepts and scope"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Stages of digital transformation",
+          "hours": 2,
+          "topics": [
+            "Stages of digital transformation"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Digital Trends in Hospitality Industry- AI(Artificial Intelligence) and 8 Chat GPT, Chatbot, IoT(Internet of Things),VR(Virtual reality) &AR(Augmented Reality), Voice on Search, Robotics",
+          "hours": null,
+          "topics": [
+            "Digital Trends in Hospitality Industry",
+            "AI(Artificial Intelligence) and 8",
+            "Chat GPT",
+            "Chatbot",
+            "IoT(Internet of Things)",
+            "VR(Virtual reality)",
+            "&AR(Augmented Reality)",
+            "Voice on Search",
+            "Robotics"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Digital Tourists",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Digital Tourists- Meaning & definition",
+          "hours": 1,
+          "topics": [
+            "Digital Tourists",
+            "Meaning & definition"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Digital Touch Points in Tourism and Hospitality Industry",
+          "hours": 1,
+          "topics": [
+            "Digital Touch Points in Tourism and Hospitality Industry"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "5 stages of Travel Consumer Journey",
+          "hours": 2,
+          "topics": [
+            "5 stages of Travel Consumer Journey"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Tourism Apps- Advantages & Features of Mobile applications",
+          "hours": 2,
+          "topics": [
+            "Tourism Apps",
+            "Advantages & Features of Mobile applications"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Mobile apps as a marketing tool 2",
+          "hours": null,
+          "topics": [
+            "Mobile apps as a marketing tool 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Digital interpretation 2",
+          "hours": null,
+          "topics": [
+            "Digital interpretation 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Use of audio / video guides and apps 2",
+          "hours": null,
+          "topics": [
+            "Use of audio / video guides and apps 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Digital Economy in Tourism",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Concept and main elements of digital economy in tourism 3",
+          "hours": null,
+          "topics": [
+            "Concept and main elements of digital economy in tourism 3"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Digital platforms in hotel industry 3",
+          "hours": null,
+          "topics": [
+            "Digital platforms in hotel industry 3"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Essential features of a tourism business website 2",
+          "hours": null,
+          "topics": [
+            "Essential features of a tourism business website 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Online payment modes-internet and mobile banking, cards, wallets, m payment interface, sharing economy platforms, blockchain technology and crypto currency",
+          "hours": 4,
+          "topics": [
+            "Online payment modes",
+            "internet and mobile banking",
+            "cards",
+            "wallets",
+            "payment interface",
+            "sharing economy platforms",
+            "blockchain technology",
+            "and crypto currency"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Digitalization in Hotels",
+      "hours": 9,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Digitalization in Hotels: Advantages and applications in daily operations",
+          "hours": 4,
+          "topics": [
+            "Digitalization in Hotels: Advantages and applications in daily",
+            "operations"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Property Management system (PMS) and interfaces 3",
+          "hours": null,
+          "topics": [
+            "Property Management system (PMS) and interfaces 3"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Systems used in Point of Sale (House Keeping, Front office, Restaurant etc.) V Practicum: It is recommended to conduct the following practical exercises 30",
+          "hours": 2,
+          "topics": [
+            "Systems used in Point of Sale (House Keeping",
+            "Front office",
+            "Restaurant etc.)",
+            "V Practicum: It is recommended to conduct the following practical exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Recommended to implement the following: Conduct a debate on the challenges faced in adoption of digitization",
+          "hours": null,
+          "topics": [
+            "Recommended to implement the following:",
+            "Conduct a debate on the challenges faced in adoption of digitization"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Conduct at least two case study on international hotel brands - Marriott, Accor and Radisson hotels in India",
+          "hours": null,
+          "topics": [
+            "Conduct at least two case study on international hotel brands",
+            "Marriott",
+            "Accor and Radisson hotels in India"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Use online booking platforms and simulations to teach students how to make reservations for accommodations, flights, and activities. Conduct group discussions.",
+          "hours": null,
+          "topics": [
+            "Use online booking platforms and simulations to teach students how to",
+            "make reservations for accommodations",
+            "flights",
+            "and activities. Conduct",
+            "group discussions."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Conduct workshops on digital marketing strategies specific to the travel and tourism industry.",
+          "hours": null,
+          "topics": [
+            "Conduct workshops on digital marketing strategies specific to the",
+            "travel and tourism industry."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Arrange visits to technology companies specializing in travel solutions. Provide students with exposure to the latest innovations and trends in the digital technology sector",
+          "hours": null,
+          "topics": [
+            "Arrange visits to technology companies specializing in travel",
+            "solutions.",
+            "Provide students with exposure to the latest innovations and trends in",
+            "the digital technology sector"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "1.Dredge, D., Phi, G., Mahadevan, R., Meehan, E. & Popescu, E.S. (2018), Digitalization in Tourism: In-depth analysis of challenges and opportunities. 2.Diana Foris, Adriana Florescu, Tiberi Foris and Sorin Barabas (2020). Improving the Management of Tourist Destinations: A New Approach to Strategic Management at the DMO Level by Integrating Lean Techniques 3.Khurramov O.K. The Highlight Priorities for The Development of Digital Tourism in Uzbekistan. 4.ToninoPencarelli (2020). The digital revolution in the travel and tourism industry",
+    "OECD (2020). Preparing tourism businesses for the digital future, Chapter 2, OECD Global Tourism Trends and Policies 2020"
+  ],
+  "rawTextExcerpt": "Course Code COM3VN202\nCourse Title DIGITAL TRANSFORMATION IN TOURISM\nType of Course Vocational Minor\nSemester III\nAcademic | 200-299\nLevel\nCourse Details CreditCredit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 | 3 - 2 | 75\nPre-requisites Basic idea about digital technology and its usages\nCourse | The students will gain an in-depth understanding on various digital\nSummary | applications in tourism and hospitality industry.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Discuss and evaluate | E P Instructor-created exams /\nthe concept, stages, and | Quiz/Seminar/ Assignments/\ntrends of Digital | Discussion/ External\ntransformation | Examination\nCO2 Evaluate the impact of | E P Instructor-created exams /\ndigitization on tourists | Quiz/Seminar/ Assignments/Quiz/Seminar/ Assignments\nDiscussion/Debate/ External\nExamination\nCO3 Appreciate the role of | U C Instructor-created exams /\ndigitization in tourism | Quiz/Seminar/ Assignments/\nand hotel operations | Discussion/ External\nExamination\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content | Hrs Marks\nI Introduction to Digital Transformation in Tourism | 12 15\n1 Digital Transformation: Concepts and scope | 2\n2 Stages of digital transformation | 2\n3 Digital Trends in Hospitality Industry- AI(Artificial Intelligence) and 8\nChat GPT, Chatbot, IoT(Internet of Things),VR(Virtual reality)\n&AR(Augmented Reality), Voice on Search, Robotics\nII Digital Tourists | 12 20\n4 Digital Tourists- Meaning & definition | 1\n5 Digital Touch Points in Tourism and Hospitality Industry | 1\n6 5 stages of Travel Consumer Journey | 2\n7 Tourism Apps- Advantages & Features of Mobile applications | 2\n8 Mobile apps as a marketing tool 2\n9 Digital interpretation 2\n10 Use of audio / video guides and apps 2\nIII Digital Economy in Tourism 12 20\n11 Concept and main elements of digital economy in tourism 3\n12 Digital platforms in hotel industry 3\n13 Essential features of a tourism business website 2\n14 Online payment modes-internet and mobile banking, cards, wallets, m | 4\npayment interface, sharing economy platforms, blockchain technology\nand crypto currency\nIV Digitalization in Hotels 9 15\n15 Digitalization in Hotels: Advantages and applications in daily | 4\noperations\n16 Property Management system (PMS) and interfaces 3\n17 Systems used in Point of Sale (House Keeping, Front office, | 2\nRestaurant etc.)\nV Practicum: It is recommended to conduct the following practical exercises 30\n1 Recommended to implement the following:\nConduct a debate on the challenges faced in adoption of digitization\n2 Conduct at least two case study on international hotel brands -\nMarriott, Accor and Radisson hotels in India\n3 Use online booking platforms and simulations to teach students how to\nmake reservations for accommodations, flights, and activities. Conduct\ngroup discussions.\n4 Conduct workshops on digital marketing strategies specific to the\ntravel and tourism industry.\n5 Arrange visits to technology companies specializing in travel\nsolutions.\nProvide students with exposure to the latest innovations and trends in\nthe digital technology sector\nReferences:\n1.Dredge, D., Phi, G., Mahadevan, R., Meehan, E. & Popescu, E.S. (2018), Digitalization in\nTourism: In-depth analysis of challenges and opportunities.\n2.Diana Foris, Adriana Florescu, Tiberi Foris and Sorin Barabas (2020). Improving the\nManagement of Tourist Destinations: A New Approach to Strategic Management at the DMO\nLevel by Integrating Lean Techniques\n3.Khurramov O.K. The Highlight Priorities for The Development of Digital Tourism in\nUzbekistan.\n4.ToninoPencarelli (2020). The digital revolution in the travel and tourism industry\n5. OECD (2020). Preparing tourism businesses for the digital future, Chapter 2, OECD\nGlobal Tourism Trends and Policies 2020",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 351,
+  "pdfPageEnd": 353,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

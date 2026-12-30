@@ -6,197 +6,185 @@
   "officialCourseCode": "COM8MN305",
   "normalizedCourseCode": "COM8MN305",
   "printedCourseCode": "COM8MN305",
-  "altMinorCode": null,
   "officialCourseTitle": "MICRO FINANCE",
-  "titleComparison": {
-    "syllabusHeaderTitle": "MICRO FINANCE",
-    "structureCatalogTitle": "Micro Finance",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Micro Finance",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group C: FINANCIAL MASTERY / C1: FINANCIAL STUDIES",
+  "specializationOrGroup": "C1: FINANCIAL STUDIES",
   "semester": 8,
-  "printedSemester": "VIII",
-  "academicLevel": "300-399",
+  "academicLevel": null,
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total Hours | per week | per week per week | 4 4 - 60",
-    "moduleHoursSum": 47,
-    "openEndedHours": 12
-  },
-  "prerequisites": null,
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
-  "courseSummary": "The course provides a comprehensive overview of rural financial services and microfinance in India, examining the roles of regulatory bodies, credit institutions, subsidy programs, and microfinance models, while also exploring emerging trends and innovations in microcredit and financial inclusion.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": null,
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations/Review Questions/ Assignment Quizzes/"
-    },
-    {
-      "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Assignment/Seminar/ Examinations"
+      "statement": "Understand rural financial services in India, including the roles of regulatory bodies like RBI and NABARD, various   Examinations/Review credit institutions, and the   Questions/ Assignment impact of communication technologies and government subsidies. CO Grasp microfinance as a Quizzes/ 2 development strategy and   An P industry, covering its features, Assignment/Seminar/ evolution, operational models Examinations in India, and the importance of legal compliance and ethics.",
+      "cognitiveLevel": "U C",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Exam Case analysis"
+      "statement": "Analyze microcredit and microfinance dynamics, focusing on intermediaries,   An P Project self-help groups, constraints of   Exam microcredit, empowerment of   Case analysis women, and the impact on rural development.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": null,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Rural Financial Services in India 1.Role of RBI and NABARD in Rural Economy 2.Overview of Rural Credit Institutions: Indigenous Bankers, Grameen Banks, Scheduled Banks, Foreign Banks 3.Government Subsidy Linked Programs in Rural Financial Services 4.Role of Microfinance Institutions in Rural Financial Inclusion",
+      "title": "Rural Financial Services in India",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "1.Role of RBI and NABARD in Rural Economy 2.Overview of Rural Credit Institutions: Indigenous Bankers, Grameen Banks, Scheduled Banks, Foreign Banks 3.Government Subsidy Linked Programs in Rural Financial Services 4.Role of Microfinance Institutions in Rural Financial Inclusion",
+          "hours": null,
+          "topics": [
+            "1.Role of RBI and NABARD in Rural Economy",
+            "2.Overview of Rural Credit Institutions: Indigenous",
+            "Bankers",
+            "Grameen Banks",
+            "Scheduled Banks",
+            "Foreign Banks",
+            "3.Government Subsidy Linked Programs in Rural Financial",
+            "Services",
+            "4.Role of Microfinance Institutions in Rural Financial",
+            "Inclusion"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Microfinance Fundamentals and Evolution 5.Definition and Scope of Microfinance 6.Salient Features and Objectives of Microfinance 7.Evolution of Microfinance 8.Historical Development of Microfinance 9.Concepts and Approaches in Microfinance 10.Financial Inclusion through Microfinance 11.Models of Microfinance Operating in India-Self-Help Groups (SHGs), Microfinance Institutions (MFIs),Cooperative Banks 12.Regulatory Framework for Microfinance Institutions",
+      "title": "I Microfinance Fundamentals and Evolution",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "5.Definition and Scope of Microfinance 6.Salient Features and Objectives of Microfinance 7.Evolution of Microfinance 8.Historical Development of Microfinance 9.Concepts and Approaches in Microfinance 10.Financial Inclusion through Microfinance 11.Models of Microfinance Operating in India-Self-Help Groups (SHGs), Microfinance Institutions (MFIs),Cooperative Banks 12.Regulatory Framework for Microfinance Institutions",
+          "hours": null,
+          "topics": [
+            "5.Definition and Scope of Microfinance",
+            "6.Salient Features and Objectives of Microfinance",
+            "7.Evolution of Microfinance",
+            "8.Historical Development of Microfinance",
+            "9.Concepts and Approaches in Microfinance",
+            "10.Financial Inclusion through Microfinance",
+            "11.Models of Microfinance Operating in India",
+            "Self",
+            "Help Groups",
+            "(SHGs)",
+            "Microfinance Institutions (MFIs)",
+            "Cooperative Banks",
+            "12.Regulatory Framework for Microfinance Institutions"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Microfinance and Microcredit 13.Intermediaries for Microfinance in India 14.Role and Functions of Intermediaries: NGOs, Banks, and MFIs 15.Challenges and Opportunities for Intermediaries 16.Types of Microfinance Products: Loans, Savings, Insurance 17.Microcredit: Importance, Limitations, and Alternatives 18.Role of Self-Help Groups in Microfinance and Women Empowerment 19.Importance of Self-Help Groups in Microfinance Delivery",
+      "title": "II Microfinance and Microcredit",
       "hours": 13,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "13.Intermediaries for Microfinance in India 3 14.Role and Functions of Intermediaries: NGOs, Banks, and MFIs 15.Challenges and Opportunities for Intermediaries 16.Types of Microfinance Products: Loans, Savings, Insurance 17.Microcredit: Importance, Limitations, and Alternatives 18.Role of Self-Help Groups in Microfinance and Women Empowerment 19.Importance of Self-Help Groups in Microfinance Delivery",
+          "hours": null,
+          "topics": [
+            "13.Intermediaries for Microfinance in India 3",
+            "14.Role and Functions of Intermediaries: NGOs",
+            "Banks",
+            "and MFIs",
+            "15.Challenges and Opportunities for Intermediaries",
+            "16.Types of Microfinance Products: Loans",
+            "Savings",
+            "Insurance",
+            "17.Microcredit: Importance",
+            "Limitations",
+            "and Alternatives",
+            "18.Role of Self",
+            "Help Groups in Microfinance and Women",
+            "Empowerment"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Future Directions and Emerging 20. Microcredit Innovations: Digital Finance and Block chain Technology 21 Micro-insurance and Micro-savings Products 22. Integration of Microcredit with Social Impact Investing",
+      "title": "V Future Directions and Emerging",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "20",
+          "content": "Microcredit Innovations: Digital Finance and Block chain Technology",
+          "hours": null,
+          "topics": [
+            "Microcredit Innovations: Digital Finance and Block chain",
+            "Technology"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Micro-insurance and Micro-savings Products",
+          "hours": null,
+          "topics": [
+            "Micro",
+            "insurance and Micro",
+            "savings Products"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Integration of Microcredit with Social Impact Investing",
+          "hours": null,
+          "topics": [
+            "Integration of Microcredit with Social Impact Investing"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "Open Ended Module",
+      "title": "Open Ended Module 12",
       "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "Emerging trends in micro finance"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Emerging trends in micro finance",
+          "hours": null,
+          "topics": [
+            "Emerging trends in micro finance"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "Open Ended Module",
-      "hours": 12,
-      "content": "Emerging trends in micro finance"
-    },
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": null
-      },
-      {
-        "moduleNo": "I",
-        "title": "Rural Financial Services in India 1.Role of RBI and NABARD in Rural Economy 2.Overview of Rural Credit Institutions: Indigenous Bankers, Grameen Banks, Scheduled Banks, Foreign Banks 3.Government Subsidy Linked Programs in Rural Financial Services 4.Role of Microfinance Institutions in Rural Financial Inclusion",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Microfinance Fundamentals and Evolution 5.Definition and Scope of Microfinance 6.Salient Features and Objectives of Microfinance 7.Evolution of Microfinance 8.Historical Development of Microfinance 9.Concepts and Approaches in Microfinance 10.Financial Inclusion through Microfinance 11.Models of Microfinance Operating in India-Self-Help Groups (SHGs), Microfinance Institutions (MFIs),Cooperative Banks 12.Regulatory Framework for Microfinance Institutions",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "Microfinance and Microcredit 13.Intermediaries for Microfinance in India 14.Role and Functions of Intermediaries: NGOs, Banks, and MFIs 15.Challenges and Opportunities for Intermediaries 16.Types of Microfinance Products: Loans, Savings, Insurance 17.Microcredit: Importance, Limitations, and Alternatives 18.Role of Self-Help Groups in Microfinance and Women Empowerment 19.Importance of Self-Help Groups in Microfinance Delivery",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Future Directions and Emerging 20. Microcredit Innovations: Digital Finance and Block chain Technology 21 Micro-insurance and Micro-savings Products 22. Integration of Microcredit with Social Impact Investing",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations/Review Questions/ Assignment Quizzes/",
-      "Assignment/Seminar/ Examinations",
-      "Project Exam Case analysis"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Bandyopadhyay S.C ,Rural Banking.",
-      "2. Beatriz and Jonathan, The Economics Of Micro finance, Prentice Hall of India.",
-      "3. Indian Institute of Banking and Finance, Microfinance: Perspectives and Operations, Macmillan India Ltd., 2011.",
-      "4. 2.Datt,Sundaram,IndianEconomy,S.Chand&Sons, GROUP 6. FINTECH"
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 256,
-    "pdfPageEnd": 258,
-    "printedPageStart": 254,
-    "printedPageEnd": 256
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (47) + Open-ended hrs (12) = 59 != totalHours (60)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Bandyopadhyay S.C ,Rural Banking.",
+    "Beatriz and Jonathan, The Economics Of Micro finance, Prentice Hall of India.",
+    "Indian Institute of Banking and Finance, Microfinance: Perspectives and Operations, Macmillan India Ltd., 2011.",
+    "2.Datt,Sundaram,IndianEconomy,S.Chand&Sons, GROUP 6. FINTECH"
+  ],
+  "rawTextExcerpt": "Course Code COM8MN305\nCourse Title MICRO FINANCE\nType of Course Minor\nSemester VIII\nAcademic | 300-399\nLevel\nCourse Details Credit Lecture | Tutorial | Practical | Total Hours\nper week\nper week | per week\n4 4 - 60\nPre-requisites\nCourse | The course provides a comprehensive overview of rural financial\nSummary | services and microfinance in India, examining the roles of regulatory\nbodies, credit institutions, subsidy programs, and microfinance models,\nwhile also exploring emerging trends and innovations in microcredit and\nfinancial inclusion.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Understand rural financial\n1 | services in India, including the | U C\nroles of regulatory bodies like\nRBI and NABARD, various | Examinations/Review\ncredit institutions, and the | Questions/ Assignment\nimpact of communication\ntechnologies and government\nsubsidies.\nCO Grasp microfinance as a Quizzes/\n2 development strategy and | An P\nindustry, covering its features,\nAssignment/Seminar/\nevolution, operational models\nExaminations\nin India, and the importance of\nlegal compliance and ethics.\nCO | Analyze microcredit and\n3 | microfinance dynamics,\nfocusing on intermediaries, | An P Project\nself-help groups, constraints of | Exam\nmicrocredit, empowerment of | Case analysis\nwomen, and the impact on\nrural development.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni | Content Hr | Marks\ne | t | s\nI Rural Financial Services in India 10 15\n1.Role of RBI and NABARD in Rural Economy\n2.Overview of Rural Credit Institutions: Indigenous\nBankers, Grameen Banks, Scheduled Banks, Foreign Banks\n3.Government Subsidy Linked Programs in Rural Financial\nServices\n4.Role of Microfinance Institutions in Rural Financial\nInclusion\nII Microfinance Fundamentals and Evolution 12 20\n5.Definition and Scope of Microfinance\n6.Salient Features and Objectives of Microfinance\n7.Evolution of Microfinance\n8.Historical Development of Microfinance\n9.Concepts and Approaches in Microfinance\n10.Financial Inclusion through Microfinance\n11.Models of Microfinance Operating in India-Self-Help Groups\n(SHGs), Microfinance Institutions (MFIs),Cooperative Banks\n12.Regulatory Framework for Microfinance Institutions\nIII Microfinance and Microcredit 13 20\n13.Intermediaries for Microfinance in India 3\n14.Role and Functions of Intermediaries: NGOs, Banks, and MFIs\n15.Challenges and Opportunities for Intermediaries\n16.Types of Microfinance Products: Loans, Savings, Insurance\n17.Microcredit: Importance, Limitations, and Alternatives\n18.Role of Self-Help Groups in Microfinance and Women\nEmpowerment\n19.Importance of Self-Help Groups in Microfinance Delivery\nIV Future Directions and Emerging 12 15\n20. Microcredit Innovations: Digital Finance and Block chain\nTechnology\n21 Micro-insurance and Micro-savings Products\n22. Integration of Microcredit with Social Impact Investing\nV Open Ended Module 12\nEmerging trends in micro finance\nReferences:\n1. Bandyopadhyay S.C ,Rural Banking.\n2. Beatriz and Jonathan, The Economics Of Micro finance, Prentice Hall of India.\n3. Indian Institute of Banking and Finance, Microfinance: Perspectives and Operations,\nMacmillan India Ltd., 2011.\n4. 2.Datt,Sundaram,IndianEconomy,S.Chand&Sons,\nGROUP 6. FINTECH",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 256,
+  "pdfPageEnd": 258,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

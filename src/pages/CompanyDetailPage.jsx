@@ -25,16 +25,12 @@ const LEGACY_COMPANY_ALIASES = {
 
 export default function CompanyDetailPage() {
   const { id } = useParams();
-
-  if (id && LEGACY_COMPANY_ALIASES[id]) {
-    return <Navigate to={`/companies/${LEGACY_COMPANY_ALIASES[id]}`} replace />;
-  }
-
-  const company = companies.find((c) => c.id === id);
-
   const [selectedYear, setSelectedYear] = useState("FY 2024-25");
   const [basis, setBasis] = useState("consolidated");
   const [activeTab, setActiveTab] = useState("statements");
+
+  const resolvedId = id && LEGACY_COMPANY_ALIASES[id] ? LEGACY_COMPANY_ALIASES[id] : id;
+  const company = companies.find((c) => c.id === resolvedId);
 
   const financials = company ? companyFinancials[company.id] : null;
   const questions = company ? companyQuestions[company.id] || [] : [];
@@ -52,6 +48,10 @@ export default function CompanyDetailPage() {
     }
     return computeCorporateRatios(yearData, prevYearData);
   }, [company, yearData, prevYearData]);
+
+  if (id && LEGACY_COMPANY_ALIASES[id]) {
+    return <Navigate to={`/companies/${LEGACY_COMPANY_ALIASES[id]}`} replace />;
+  }
 
   if (!company) {
     return (

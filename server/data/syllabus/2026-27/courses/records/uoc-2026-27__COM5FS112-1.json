@@ -1,0 +1,259 @@
+{
+  "id": "uoc-2026-27__COM5FS112-1",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5FS112(1)",
+  "normalizedCourseCode": "COM5FS112",
+  "printedCourseCode": "COM5FS112(1)",
+  "officialCourseTitle": "ADVANCED SPREADSHEET APPLICATIONS IN",
+  "catalogTitle": "Advanced Spreadsheet Applications in Business",
+  "courseCategory": "SEC",
+  "courseCategoryLabel": "SEC",
+  "specializationOrGroup": null,
+  "semester": 5,
+  "academicLevel": "100-199",
+  "credits": 3,
+  "hoursPerWeek": 3,
+  "totalHours": 45,
+  "prerequisites": "Basic knowledge of business concepts and elementary",
+  "courseSummary": "is theory-oriented and enables students to understand, apply, and interpret spreadsheet concepts and basic business decision- making.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C spreadsheet applications used in assignments business. Apply simple spreadsheet formulas Examinations",
+      "cognitiveLevel": "exams/practical",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "and basic functions for performing Ap P Assignment business calculations. Prepare and analyse basic business statements such as sales reports,   Practical Assignment /",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "budgets, and simple financial Ap P calculations using spreadsheet   Skills concepts. Interpret spreadsheet outputs,   Projects",
+      "cognitiveLevel": "Observation of Practical",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Ap P charts, and business data to support simple decision-making.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "ntroduction to Spreadsheet",
+      "hours": 8,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning and Importance of Spreadsheets- Meaning and features- 2 Applications in business and commerce- Advantages and limitations Structure of Spreadsheet- Workbook and worksheet- Rows, columns and 2 cells- Cell address Types of Data and Data Entry- Text, numbers and dates- Entering and 2 editing data- Importance of accuracy Basic Formula Concept- Meaning of formula- Arithmetic operations- 2 Writing simple formulas",
+          "hours": null,
+          "topics": [
+            "Meaning and Importance of Spreadsheets",
+            "Meaning and features",
+            "Applications in business and commerce",
+            "Advantages and limitations",
+            "Structure of Spreadsheet",
+            "Workbook and worksheet",
+            "Rows",
+            "columns and 2",
+            "cells",
+            "Cell address",
+            "Types of Data and Data Entry",
+            "Text",
+            "numbers and dates",
+            "Entering and 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Functions and Formatting",
+      "hours": 10,
+      "marks": 13,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Basic Functions- SUM – AVERAGE – COUNT - MAX and MIN 3 Cell Referencing- Relative reference (basic idea) - Absolute reference 2 (basic idea only) - Difference between them.",
+          "hours": null,
+          "topics": [
+            "Basic Functions",
+            "SUM",
+            "AVERAGE",
+            "COUNT",
+            "MAX and MIN 3",
+            "Cell Referencing",
+            "Relative reference (basic idea)",
+            "Absolute reference 2",
+            "(basic idea only)",
+            "Difference between them."
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Logical Function- Meaning of IF function- Simple IF applications 3 Formatting and Presentation- Number format- Currency format- 2 Percentage format- Importance of presentation in business reports",
+          "hours": null,
+          "topics": [
+            "Logical Function",
+            "Meaning of IF function",
+            "Simple IF applications 3",
+            "Formatting and Presentation",
+            "Number format",
+            "Currency format",
+            "Percentage format",
+            "Importance of presentation in business reports"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Spreadsheet Applications in Business",
+      "hours": 10,
+      "marks": 13,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Preparation of Sales Statement- Total sales calculation- Profit calculation- 2 Profit percentage",
+          "hours": null,
+          "topics": [
+            "Preparation of Sales Statement",
+            "Total sales calculation",
+            "Profit calculation",
+            "Profit percentage"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Expense Statement and Balance- Total expenses- Net balance 2 Budget Preparation- Meaning of budget- Simple monthly budget- 3 Comparison of budget and actual Basic Ratio and Percentage Calculation- Profit ratio- Current ratio- 3 Interpretation of results",
+          "hours": null,
+          "topics": [
+            "Expense Statement and Balance",
+            "Total expenses",
+            "Net balance 2",
+            "Budget Preparation",
+            "Meaning of budget",
+            "Simple monthly budget",
+            "Comparison of budget and actual",
+            "Basic Ratio and Percentage Calculation",
+            "Profit ratio",
+            "Current ratio",
+            "Interpretation of results"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Data Analysis and Interpretation",
+      "hours": 8,
+      "marks": 12,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Sorting and Filtering (Conceptual Understanding)- Meaning and purpose- 13 2 Business applications- Introduction to Charts- Meaning and importance- Types: Bar, Line, Pie- 14 2 Interpretation of charts- Common Spreadsheet Errors- Formula errors- Data entry errors- 15 2 Importance of verification Role of Spreadsheets in Business Decision-Making -Use in Accounting- 16 2 Use in Marketing- Use in HR- Limitations of spreadsheets",
+          "hours": null,
+          "topics": [
+            "Sorting and Filtering (Conceptual Understanding)",
+            "Meaning and purpose",
+            "13 2",
+            "Business applications",
+            "Introduction to Charts",
+            "Meaning and importance",
+            "Types: Bar",
+            "Line",
+            "Pie",
+            "14 2",
+            "Interpretation of charts",
+            "Common Spreadsheet Errors",
+            "Formula errors",
+            "Data entry errors"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 9",
+      "hours": 9,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Spreadsheet for Small Business Management -Maintaining daily sales records - Stock tracking concept",
+          "hours": null,
+          "topics": [
+            "Spreadsheet for Small Business Management",
+            "Maintaining daily sales records",
+            "Stock tracking concept"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Spreadsheet in Personal Finance - Household budget - Savings planning",
+          "hours": null,
+          "topics": [
+            "Spreadsheet in Personal Finance",
+            "Household budget",
+            "Savings planning"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Spreadsheet and Digital Literacy- Importance in modern workplaces - Career relevance",
+          "hours": null,
+          "topics": [
+            "Spreadsheet and Digital Literacy",
+            "Importance in modern workplaces",
+            "Career",
+            "relevance"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Case-Based Discussion - Simple business scenarios - Interpretation and decision-making",
+          "hours": null,
+          "topics": [
+            "Case",
+            "Based Discussion",
+            "Simple business scenarios",
+            "Interpretation and",
+            "decision",
+            "making"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Alexander, M., &Kusleika, R. (2019). Excel 2019 Bible. Wiley.",
+    "Frye, C. (2018). Microsoft Excel 2019 step by step. Microsoft Press.",
+    "Walkenbach, J. (2015). Excel 2016 Bible. Wiley.",
+    "Winston, W. L. (2016). Microsoft Excel 2016 data analysis and business modeling. Microsoft Press.",
+    "Poole, L., & Frye, C. (2016). Microsoft Excel 2016 for dummies. Wiley."
+  ],
+  "rawTextExcerpt": "Course Code COM5FS112 (1)\nADVANCED SPREADSHEET APPLICATIONS IN\nCourse Title\nBUSINESS\nType of Course SEC\nSemester V\nAcademic Level 100-199\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n3 3 45\nPre-requisites Basic knowledge of business concepts and elementary\ncomputer skills such as using a keyboard and mouse are\nsufficient; no prior knowledge of spreadsheets is required.\nThis course introduces the fundamentals of spreadsheet\napplications for business, focusing on basic data entry, formula\nwriting, simple functions, budgeting, and report preparation. It\nCourse Summary\nis theory-oriented and enables students to understand, apply,\nand interpret spreadsheet concepts and basic business decision-\nmaking.\nCourse Outcome (CO):\nCognitive Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category\nExplain the basic concepts,\nInstructor created\nstructure, and components of\nCO1 | U C | exams/practical\nspreadsheet applications used in\nassignments\nbusiness.\nApply simple spreadsheet formulas\nExaminations\nCO2 | and basic functions for performing Ap P\nAssignment\nbusiness calculations.\nPrepare and analyse basic business\nstatements such as sales reports, | Practical Assignment /\nCO3 | budgets, and simple financial Ap P | Observation of Practical\ncalculations using spreadsheet | Skills\nconcepts.\nInterpret spreadsheet outputs, | Projects\nCO4 | Ap P\ncharts, and business data to support\nsimple decision-making.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive\nKnowledge (M)\nMod Unit Content Hrs Marks\nule | 50\nIntroduction to Spreadsheet 8 12\nMeaning and Importance of Spreadsheets- Meaning and features- | 2\nApplications in business and commerce- Advantages and limitations\nStructure of Spreadsheet- Workbook and worksheet- Rows, columns and | 2\nI | cells- Cell address\nTypes of Data and Data Entry- Text, numbers and dates- Entering and | 2\nediting data- Importance of accuracy\nBasic Formula Concept- Meaning of formula- Arithmetic operations- | 2\nWriting simple formulas\nFunctions and Formatting 10 13\n5 Basic Functions- SUM – AVERAGE – COUNT - MAX and MIN 3\nCell Referencing- Relative reference (basic idea) - Absolute reference | 2\nII | (basic idea only) - Difference between them.\n7 Logical Function- Meaning of IF function- Simple IF applications 3\nFormatting and Presentation- Number format- Currency format- | 2\nPercentage format- Importance of presentation in business reports\nSpreadsheet Applications in Business 10 13\nPreparation of Sales Statement- Total sales calculation- Profit calculation- | 2\nProfit percentage\n10 Expense Statement and Balance- Total expenses- Net balance 2\nIII\nBudget Preparation- Meaning of budget- Simple monthly budget- | 3\nComparison of budget and actual\nBasic Ratio and Percentage Calculation- Profit ratio- Current ratio- | 3\nInterpretation of results\nData Analysis and Interpretation 8 12\nSorting and Filtering (Conceptual Understanding)- Meaning and purpose-\n13 | 2\nBusiness applications-\nIntroduction to Charts- Meaning and importance- Types: Bar, Line, Pie-\n14 | 2\nIV | Interpretation of charts-\nCommon Spreadsheet Errors- Formula errors- Data entry errors-\n15 | 2\nImportance of verification\nRole of Spreadsheets in Business Decision-Making -Use in Accounting-\n16 | 2\nUse in Marketing- Use in HR- Limitations of spreadsheets\nOpen Ended Module 9\n1. Spreadsheet for Small Business Management -Maintaining daily sales records -\nStock tracking concept\n2. Spreadsheet in Personal Finance - Household budget - Savings planning\n3. Spreadsheet and Digital Literacy- Importance in modern workplaces - Career\nV\nrelevance\n4. Case-Based Discussion - Simple business scenarios - Interpretation and\ndecision-making\nReferences\n1. Alexander, M., &Kusleika, R. (2019). Excel 2019 Bible. Wiley.\n2. Frye, C. (2018). Microsoft Excel 2019 step by step. Microsoft Press.\n3. Walkenbach, J. (2015). Excel 2016 Bible. Wiley.\n4. Winston, W. L. (2016). Microsoft Excel 2016 data analysis and business modeling.\nMicrosoft Press.\n5. Poole, L., & Frye, C. (2016). Microsoft Excel 2016 for dummies. Wiley.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 357,
+  "pdfPageEnd": 359,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

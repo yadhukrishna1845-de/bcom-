@@ -6,120 +6,309 @@
   "officialCourseCode": "COM5CJ301",
   "normalizedCourseCode": "COM5CJ301",
   "printedCourseCode": "COP5CJ301",
-  "altMinorCode": null,
   "officialCourseTitle": "INCOME TAX LAW AND ACCOUNTS",
-  "titleComparison": {
-    "syllabusHeaderTitle": "INCOME TAX LAW AND ACCOUNTS",
-    "structureCatalogTitle": "Income Tax Law and Accounts",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Income Tax Law and Accounts",
   "courseCategory": "MAJOR",
   "courseCategoryLabel": "Major",
-  "printedTypeOfCourse": "Major",
   "specializationOrGroup": null,
   "semester": 5,
-  "printedSemester": "V",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": null,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details per week per week per week Hours | 4 3 - 2 75",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": "Understanding basic accounting principles, such as debits and credits, financial statements provide a solid foundation for learning about income tax. This course aims to provide a comprehensive understanding of income",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Understanding basic accounting principles, such as debits and credits,",
   "courseSummary": "tax principles and practices, equipping the students with the knowledge and skills necessary to navigate the complexities of the tax system",
-  "courseOutcomes": [
+  "courseOutcomes": [],
+  "modules": [
     {
-      "coCode": "CO1",
-      "statement": "Demonstrate a basic understanding of the theories and practices of Income Tax Shows the skill to",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations"
+      "moduleNo": "I",
+      "title": "Basic Concepts of Income Tax",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "An introduction to income tax- History and Relevance of Income Tax 2",
+          "hours": null,
+          "topics": [
+            "An introduction to income tax",
+            "History and Relevance of Income Tax 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Basic Concepts and Definitions of Income Tax Act 1",
+          "hours": null,
+          "topics": [
+            "Basic Concepts and Definitions of Income Tax Act 1"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Brief Outline of Income Tax Authorities in India 2",
+          "hours": null,
+          "topics": [
+            "Brief Outline of Income Tax Authorities in India 2"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Exempted Incomes (List only) 1",
+          "hours": null,
+          "topics": [
+            "Exempted Incomes (List only) 1"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Agricultural Income (Theory only) 1",
+          "hours": null,
+          "topics": [
+            "Agricultural Income (Theory only) 1"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Residential Status and Incidence of Tax of Individual 3",
+          "hours": null,
+          "topics": [
+            "Residential Status and Incidence of Tax of Individual 3"
+          ]
+        }
+      ]
     },
     {
-      "coCode": "CO2",
-      "statement": "calculate the taxable income from Salary, House Property, and Profit and Gains of Business or Profession",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations/Practicum"
+      "moduleNo": "II",
+      "title": "ncome from Salaries",
+      "hours": 15,
+      "marks": 22,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "II 7 Meaning and Components of Salary 1",
+          "hours": null,
+          "topics": [
+            "II 7 Meaning and Components of Salary 1"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Allowances 2",
+          "hours": null,
+          "topics": [
+            "Allowances 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Perquisites 3",
+          "hours": null,
+          "topics": [
+            "Perquisites 3"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Profit in lieu of salary 1",
+          "hours": null,
+          "topics": [
+            "Profit in lieu of salary 1"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Provident Fund and tax implications 2",
+          "hours": null,
+          "topics": [
+            "Provident Fund and tax implications 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Deductions from Gross Salary under Section 16 1",
+          "hours": null,
+          "topics": [
+            "Deductions from Gross Salary under Section 16 1"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Calculation of Income from Salary 2 Retirement benefit: Gratuity, Commuted pension, Earned leave 3 salary, VRS compensation",
+          "hours": null,
+          "topics": [
+            "Calculation of Income from Salary 2",
+            "Retirement benefit: Gratuity",
+            "Commuted pension",
+            "Earned leave 3",
+            "salary",
+            "VRS compensation"
+          ]
+        }
+      ]
     },
     {
-      "coCode": "CO3",
-      "statement": "Interpret tax laws and regulations to address complex tax issues",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Case study Assignment examinations"
+      "moduleNo": "III",
+      "title": "II Income from House Property",
+      "hours": 10,
+      "marks": 13,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction to House Property: Meaning of House Property, Annual 15 2 Value, Exempted House Property Income",
+          "hours": null,
+          "topics": [
+            "Introduction to House Property: Meaning of House Property",
+            "Annual",
+            "15 2",
+            "Value",
+            "Exempted House Property Income"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Calculation of Gross Annual Value 2",
+          "hours": null,
+          "topics": [
+            "Calculation of Gross Annual Value 2"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Calculation of Annual Value in different situations 2",
+          "hours": null,
+          "topics": [
+            "Calculation of Annual Value in different situations 2"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Deductions under Section 24 2",
+          "hours": null,
+          "topics": [
+            "Deductions under Section 24 2"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Calculation of Income from House Property 2",
+          "hours": null,
+          "topics": [
+            "Calculation of Income from House Property 2"
+          ]
+        }
+      ]
     },
     {
-      "coCode": "CO4",
-      "statement": "Evaluate tax planning strategies to minimize tax liabilities for individuals and businesses within the bounds of legal compliance.",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Project Examination"
-    },
-    {
-      "coCode": "CO5",
-      "statement": "Critically analyses and appreciates the importance of taxation",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Debates/Discussions/ Examinations"
+      "moduleNo": "IV",
+      "title": "Profit and Gains of Business or Profession",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction: Meaning and Definition of Business and Profession, 20 1 Incomes chargeable under this Head.",
+          "hours": null,
+          "topics": [
+            "Introduction: Meaning and Definition of Business and Profession",
+            "20 1",
+            "Incomes chargeable under this Head."
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Allowed and Disallowed Expenses 2",
+          "hours": null,
+          "topics": [
+            "Allowed and Disallowed Expenses 2"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "General Deductions 1",
+          "hours": null,
+          "topics": [
+            "General Deductions 1"
+          ]
+        },
+        {
+          "unitNo": "23",
+          "content": "Calculation of Income from Business 3",
+          "hours": null,
+          "topics": [
+            "Calculation of Income from Business 3"
+          ]
+        },
+        {
+          "unitNo": "24",
+          "content": "Calculation of Income from Profession 2",
+          "hours": null,
+          "topics": [
+            "Calculation of Income from Profession 2"
+          ]
+        },
+        {
+          "unitNo": "25",
+          "content": "Provisions related to Depreciation 1 Practicum: It is recommended to conduct the following practical exercises Recommended to implement the following: Seminar / Group discussions / Assignments on practical problems related to the first four modules Group work Example: Ask students to calculate depreciation using different methods and analyse the impact on taxable income Conduct at least two Case Studies relating to the Course Example: Present a tax planning scenario for an individual or",
+          "hours": null,
+          "topics": [
+            "Provisions related to Depreciation 1",
+            "Practicum: It is recommended to conduct the following",
+            "practical exercises",
+            "Recommended to implement the following:",
+            "Seminar / Group discussions / Assignments on practical problems",
+            "related to the first four modules",
+            "Group work",
+            "Example: Ask students to calculate depreciation using different",
+            "methods and analyse the impact on taxable income",
+            "Conduct at least two Case Studies relating to the Course",
+            "Example: Present a tax planning scenario for an individual or"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Collect data from salaried persons or owner of a house property and calculate their income.",
+          "hours": null,
+          "topics": [
+            "Collect data from salaried persons or owner of a house property",
+            "and calculate their income."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Collect and examine the profit and loss accounts of business organizations and calculate income from business. The practical exercise should provide a holistic approach to learning income tax by combining theoretical knowledge with real-world applications.",
+          "hours": null,
+          "topics": [
+            "Collect and examine the profit and loss accounts of business",
+            "organizations and calculate income from business.",
+            "The practical exercise should provide a holistic approach to learning",
+            "income tax by combining theoretical knowledge with real",
+            "world",
+            "applications."
+          ]
+        }
+      ]
     }
   ],
-  "modules": [],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [],
-    "coEvaluationTools": [
-      "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations",
-      "Internal Examinations/Review Questions/Quizzes/ Assignment/Seminar/External Examinations/Practicum",
-      "Case study Assignment examinations",
-      "Project Examination",
-      "Debates/Discussions/ Examinations"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 75,
-    "pdfPageEnd": 78,
-    "printedPageStart": 73,
-    "printedPageEnd": 76
-  },
-  "extractionQuality": {
-    "status": "incomplete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "modules",
-      "references"
-    ],
-    "flags": [
-      {
-        "code": "OFFICIAL_PDF_CODE_TYPO",
-        "detail": "Official 2024-25 PDF p.75 header prints 'COP5CJ301' (typo for 'COM5CJ301'). Corrected to 'COM5CJ301' in 2026-27 PDF p.74."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Dr.Vinod K. Singhania : Direct Taxes - Law and Practice, Taxman publication.",
+    "Dr.Mehrotra and Dr.Goyal: Direct Taxes - Law and Practice, Sahitya Bhavan Publication.",
+    "B.B. Lai: Direct Taxes, Konark Publisher (P) ltd.",
+    "BhagwathiPrasad : Direct Taxes - Law and Practice. Wishwa Prakashana.",
+    "DinakarPagare : Law and Practice of Income Tax. Sultan Chand and sons",
+    "Gaur &Narang : Income Tax."
+  ],
+  "rawTextExcerpt": "Course Code COP5CJ301\nCourse Title INCOME TAX LAW AND ACCOUNTS\nType of Course Major\nSemester V\nAcademic Level 300-399\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites Understanding basic accounting principles, such as debits and credits,\nfinancial statements provide a solid foundation for learning about\nincome tax.\nThis course aims to provide a comprehensive understanding of income\nCourse Summary | tax principles and practices, equipping the students with the knowledge\nand skills necessary to navigate the complexities of the tax system\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nDemonstrate a basic | Internal Examinations/Review\nCO | understanding of the | Questions/Quizzes/\nU C\n1 | theories and practices | Assignment/Seminar/External\nof Income Tax | Examinations\nShows the skill to\ncalculate the taxable\nInternal Examinations/Review\nincome from Salary,\nCO | Questions/Quizzes/\nHouse Property, and Ap P\n2 | Assignment/Seminar/External\nProfit and Gains of\nExaminations/Practicum\nBusiness or\nProfession\nInterpret tax laws and | Case study\nCO\nregulations to address An C | Assignment\ncomplex tax issues | examinations\nEvaluate tax planning\nstrategies to minimize\ntax liabilities for\nCO | Project\nindividuals and E P\n4 | Examination\nbusinesses within the\nbounds of legal\ncompliance.\nCritically analyses\nCO | Debates/Discussions/\nand appreciates the | E P\n5 | Examinations\nimportance of taxation\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModul | Uni | Content Hrs Marks\ne | t | 70\nBasic Concepts of Income Tax 10 15\n1 An introduction to income tax- History and Relevance of Income Tax 2\n2 Basic Concepts and Definitions of Income Tax Act 1\nI | 3 Brief Outline of Income Tax Authorities in India 2\n4 Exempted Incomes (List only) 1\n5 Agricultural Income (Theory only) 1\n6 Residential Status and Incidence of Tax of Individual 3\nIncome from Salaries 15 22\nII 7 Meaning and Components of Salary 1\n8 Allowances 2\n9 Perquisites 3\n10 Profit in lieu of salary 1\n11 Provident Fund and tax implications 2\n12 Deductions from Gross Salary under Section 16 1\n13 Calculation of Income from Salary 2\nRetirement benefit: Gratuity, Commuted pension, Earned leave | 3\nsalary, VRS compensation\nIII Income from House Property 10 13\nIntroduction to House Property: Meaning of House Property, Annual\n15 | 2\nValue, Exempted House Property Income\n16 Calculation of Gross Annual Value 2\n17 Calculation of Annual Value in different situations 2\n18 Deductions under Section 24 2\n19 Calculation of Income from House Property 2\nProfit and Gains of Business or Profession 10 20\nIntroduction: Meaning and Definition of Business and Profession,\n20 | 1\nIncomes chargeable under this Head.\n21 Allowed and Disallowed Expenses 2\nIV\n22 General Deductions 1\n23 Calculation of Income from Business 3\n24 Calculation of Income from Profession 2\n25 Provisions related to Depreciation 1\nPracticum: It is recommended to conduct the following\npractical exercises\nRecommended to implement the following:\nSeminar / Group discussions / Assignments on practical problems\nrelated to the first four modules\nGroup work\nExample: Ask students to calculate depreciation using different\nmethods and analyse the impact on taxable income\nConduct at least two Case Studies relating to the Course\nExample: Present a tax planning scenario for an individual or\nbusiness and ask students to analyse the situation and recommend\nstrategies to minimize tax liabilities.\nV\nCourse Project\nExample:\n1. Collect data from salaried persons or owner of a house property\nand calculate their income.\n2. Collect and examine the profit and loss accounts of business\norganizations and calculate income from business.\nThe practical exercise should provide a holistic approach to learning\nincome tax by combining theoretical knowledge with real-world\napplications.\nReferences:\n1. Dr.Vinod K. Singhania : Direct Taxes - Law and Practice, Taxman publication.\n2. Dr.Mehrotra and Dr.Goyal: Direct Taxes - Law and Practice, Sahitya Bhavan Publication.\n3. B.B. Lai: Direct Taxes, Konark Publisher (P) ltd.\n4. BhagwathiPrasad : Direct Taxes - Law and Practice. Wishwa Prakashana.\n5. DinakarPagare : Law and Practice of Income Tax. Sultan Chand and sons\n6. Gaur &Narang : Income Tax.",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 75,
+  "pdfPageEnd": 78,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "OFFICIAL_PDF_CODE_TYPO: Printed 'COP5CJ301', normalized to 'COM5CJ301'.",
+    "NO_CO_PARSED"
+  ]
 }

@@ -1,0 +1,185 @@
+{
+  "id": "uoc-2026-27__COM8CJ489",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8CJ489",
+  "normalizedCourseCode": "COM8CJ489",
+  "printedCourseCode": "COM8CJ489",
+  "officialCourseTitle": "ADVANCED METHODOLOGY FOR BUSINESS RESEARCH",
+  "catalogTitle": null,
+  "courseCategory": "MAJOR",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": null,
+  "semester": 8,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Fundamental knowledge on research methodology is essential.",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Explain the basic Knowledge about philosophy and   Assignment approaches of research.",
+      "cognitiveLevel": "U C Examinations",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Evaluate the research techniques and method   Project suitable for different kinds of   Exam research",
+      "cognitiveLevel": "E P Assignments",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Application of quantitative and qualitative research   Assignment methods in research   Exam according to different phenomenon",
+      "cognitiveLevel": "Ap P Minor project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Apply the innovative practices introduced in the   Exam field of research according to its suitability",
+      "cognitiveLevel": "E P Major project",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO5",
+      "statement": "Show sensitivity to ethical issues and to follow ethical   research papers research practices while preparing research report and writing research papers",
+      "cognitiveLevel": "Ap P Assignment for writing",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "I Research Techniques and procedures",
+      "hours": 16,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "3",
+          "content": "Research Design: Concept and Importance in Research – Features of a good research design",
+          "hours": 4,
+          "topics": [
+            "Research Design: Concept and Importance in Research",
+            "Features of a",
+            "good research design"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Exploratory Research Design –uses and techniques, Descriptive Research 8 Designs – concept, Longitudinal and cross-sectional research designs, applications- Experimental Design: Concept of Independent & Dependent variables- independent measures, repeated measures, matched pairs and quasi-experimental designs-",
+          "hours": null,
+          "topics": [
+            "Exploratory Research Design",
+            "uses and techniques",
+            "Descriptive Research 8",
+            "Designs",
+            "concept",
+            "Longitudinal and cross",
+            "sectional research designs",
+            "applications",
+            "Experimental Design: Concept of Independent & Dependent",
+            "variables",
+            "independent measures",
+            "repeated measures",
+            "matched pairs and",
+            "quasi"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "choosing sample groups, developing questionnaire content, preparing 4 interviews III Quantitative & Qualitative/Interpretive Methods –. 11 20",
+          "hours": null,
+          "topics": [
+            "choosing sample groups",
+            "developing questionnaire content",
+            "preparing 4",
+            "interviews",
+            "III Quantitative & Qualitative/Interpretive Methods",
+            ". 11 20"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Quantitative Methods: Primary, Secondary data introduction. Measurement and Scaling – Itemised scale, Noncomparative Itemised Scale, Scale Evaluation- Reliability and Validity",
+          "hours": 6,
+          "topics": [
+            "Quantitative Methods: Primary",
+            "Secondary data introduction.",
+            "Measurement and Scaling",
+            "Itemised scale",
+            "Noncomparative Itemised",
+            "Scale",
+            "Scale Evaluation",
+            "Reliability and Validity"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Qualitative Methods: - a) Designing Qualitative Research b) Interviews c) 5 Participant/Direct Observation d) Ethnography e) Case Studies -content analysis - Focus Groups - Historiography - Archival Research - - Discourse Analysis and Reading Texts - Hermeneutics - Phenomenology",
+          "hours": null,
+          "topics": [
+            "Qualitative Methods:",
+            "a) Designing Qualitative Research b) Interviews c) 5",
+            "Participant/Direct Observation d) Ethnography e) Case Studies",
+            "content",
+            "analysis",
+            "Focus Groups",
+            "Historiography",
+            "Archival Research",
+            "Discourse Analysis and Reading Texts",
+            "Hermeneutics",
+            "Phenomenology"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "V Nuances in Research",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "- Systematic Literature Review- Bibliometric Analysis-Meta Analysis-",
+          "hours": 3,
+          "topics": [
+            "Systematic Literature Review",
+            "Bibliometric Analysis",
+            "Meta Analysis"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "14 Use of technology in research- AI based technologies- Introduction to | 3 software for data analysis- SPSS/Python/E-views/Gretel-/Amos/PLS 15 Publication& Ethics: Ethical issues in research, ethical committees | 4 (human & animal); IPR- intellectual property right- scholarly publishing- Organisation of research papers-Ethical issues in publishing IMRAD concept and design of research paper, Key words-JEL classification- citation- H index 16 plagiarism and self-plagiarism- paraphrasing -reproducibility and 2 accountability V Open Ended Module 12",
+    "Design suitable case Studies to identify the Research methods",
+    "Assign research articles for students to critically appraise it.",
+    "Project on applying qualitative research techniques",
+    "Organize project relating to Industry and Commerce",
+    "Hands-on training on Academic Writing and Publication.",
+    "Provide session on IPR and publication ethics",
+    "Introduce students to statistical software tools in research",
+    "Research Design: Qualitative, Quantitative, and Mixed Methods Approaches\" by John W. Creswell and J. David Creswell",
+    "Designing and Conducting Mixed Methods Research\" by John W. Creswell and Vicki L. Plano Clark",
+    "Advanced Qualitative Research: A Guide to Using Theory\" by Janet Salmons MAJOR ELECTIVE COURSES MAJOR ELECTIVE: FINANCE (1)"
+  ],
+  "rawTextExcerpt": "Course Code COM8CJ489\nCourse Title ADVANCED METHODOLOGY FOR BUSINESS RESEARCH\nType of Course Major\nSemester VIII\nAcademic | 400-499\nLevel\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 4 - - 60\nPre-requisites Fundamental knowledge on research methodology is essential.\nCourse | The Course is intended to provide deep understanding into the\nSummary | philosophy and new paradigms in the field of research and explore\nknowledge in IPR and publication ethics\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Explain the basic Knowledge | U C Examinations\nabout philosophy and | Assignment\napproaches of research.\nCO2 Evaluate the research | E P Assignments\ntechniques and method | Project\nsuitable for different kinds of | Exam\nresearch\nCO3 Application of quantitative | Ap P Minor project\nand qualitative research | Assignment\nmethods in research | Exam\naccording to different\nphenomenon\nCO4 Apply the innovative | E P Major project\npractices introduced in the | Exam\nfield of research according to\nits suitability\nCO5 Show sensitivity to ethical | Ap P Assignment for writing\nissues and to follow ethical | research papers\nresearch practices while\npreparing research report and\nwriting research papers\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Ma\nrks\nI Philosophy and paradigm of research:. 9 10\n1 research onion- Research philosophy-positivism-interpretivism-Critical | 5\nrealism- post modernism-pragmatism\n2 approach to theory development-Deductive approach and Inductive | 4\nApproach-Abductive approach\nII Research Techniques and procedures 16 20\n3 Research Design: Concept and Importance in Research – Features of a | 4\ngood research design\n4 Exploratory Research Design –uses and techniques, Descriptive Research 8\nDesigns – concept, Longitudinal and cross-sectional research designs,\napplications- Experimental Design: Concept of Independent & Dependent\nvariables- independent measures, repeated measures, matched pairs and\nquasi-experimental designs-\n5 choosing sample groups, developing questionnaire content, preparing 4\ninterviews\nIII Quantitative & Qualitative/Interpretive Methods –. 11 20\n6 Quantitative Methods: Primary, Secondary data introduction. | 6\nMeasurement and Scaling – Itemised scale, Noncomparative Itemised\nScale, Scale Evaluation- Reliability and Validity\n7 Qualitative Methods: - a) Designing Qualitative Research b) Interviews c) 5\nParticipant/Direct Observation d) Ethnography e) Case Studies -content\nanalysis - Focus Groups - Historiography - Archival Research - -\nDiscourse Analysis and Reading Texts - Hermeneutics - Phenomenology\nIV Nuances in Research 12 20\n13 - Systematic Literature Review- Bibliometric Analysis-Meta Analysis- | 3\nReference Management\n14 Use of technology in research- AI based technologies- Introduction to | 3\nsoftware for data analysis- SPSS/Python/E-views/Gretel-/Amos/PLS\n15 Publication& Ethics: Ethical issues in research, ethical committees | 4\n(human & animal); IPR- intellectual property right- scholarly publishing-\nOrganisation of research papers-Ethical issues in publishing IMRAD\nconcept and design of research paper, Key words-JEL classification-\ncitation- H index\n16 plagiarism and self-plagiarism- paraphrasing -reproducibility and 2\naccountability\nV Open Ended Module 12\n1) Design suitable case Studies to identify the Research methods\n2) Assign research articles for students to critically appraise it.\n3) Project on applying qualitative research techniques\n4) Organize project relating to Industry and Commerce\n5) Hands-on training on Academic Writing and Publication.\n6) Provide session on IPR and publication ethics\n7) Introduce students to statistical software tools in research\nReferences\n1. Research Design: Qualitative, Quantitative, and Mixed Methods Approaches\"\nby John W. Creswell and J. David Creswell\n2. Designing and Conducting Mixed Methods Research\" by John W. Creswell\nand Vicki L. Plano Clark\n3. Advanced Qualitative Research: A Guide to Using Theory\" by Janet Salmons\nMAJOR ELECTIVE COURSES\nMAJOR ELECTIVE: FINANCE (1)",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 117,
+  "pdfPageEnd": 120,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

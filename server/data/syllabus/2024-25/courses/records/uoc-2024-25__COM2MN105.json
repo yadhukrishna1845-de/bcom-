@@ -6,188 +6,347 @@
   "officialCourseCode": "COM2MN105",
   "normalizedCourseCode": "COM2MN105",
   "printedCourseCode": "COM2MN105",
-  "altMinorCode": null,
   "officialCourseTitle": "ESSENTIALS OF INVESTMENT",
-  "titleComparison": {
-    "syllabusHeaderTitle": "ESSENTIALS OF INVESTMENT",
-    "structureCatalogTitle": "Essentials of Investment",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Essentials of Investment",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group C: FINANCIAL MASTERY / C1: FINANCIAL STUDIES",
+  "specializationOrGroup": "C1: FINANCIAL STUDIES",
   "semester": 2,
-  "printedSemester": "II",
   "academicLevel": "100-199",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": "Familiarity with basic economic principles, such as supply and demand, inflation, interest rates, and economic indicators, can provide a foundational understanding for studying investments.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
-  "courseSummary": "A basic of Investment is an introductory course designed to provide students with foundational knowledge and skills in the field of investment.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Familiarity with basic economic principles, such as supply and demand,",
+  "courseSummary": null,
   "courseOutcomes": [
     {
-      "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U An",
-      "knowledgeCategory": "C C, P",
-      "evaluationTools": "Examinations/Quizzes/ Assignment/Seminar Examinations Assignment"
-    },
-    {
-      "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Project Assignment"
-    },
-    {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Exam"
+      "statement": "investment",
+      "cognitiveLevel": "Assignment opportunities available An P",
+      "knowledgeCategory": "Exam",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Introduction to Investment 1 Definition of Investment-Need for Investment- role of investment in personal finance and wealth building 2 Relationship between savings and investment Overview of savings schemes Importance of systematic saving for investment purposes 3 Key features of investment -Objectives of investment: Wealth accumulation, capital appreciation, income generation, etc. 4 Difference between investment and speculation Understanding the risks associated with speculative activities Comparison between trading and investment 5 Introduction to risk in investment Elements of risk: Systematic and Unsystematic risk",
+      "title": "Introduction to Investment",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Definition of Investment-Need for Investment- role of investment in personal finance and wealth building",
+          "hours": 1,
+          "topics": [
+            "Definition of Investment",
+            "Need for Investment",
+            "role of investment in",
+            "personal finance and wealth building"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Relationship between savings and investment Overview of savings schemes Importance of systematic saving for investment purposes",
+          "hours": 2,
+          "topics": [
+            "Relationship between savings and investment",
+            "Overview of savings schemes",
+            "Importance of systematic saving for investment purposes"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Key features of investment -Objectives of investment: Wealth accumulation, capital appreciation, income generation, etc.",
+          "hours": 2,
+          "topics": [
+            "Key features of investment",
+            "Objectives of investment: Wealth",
+            "accumulation",
+            "capital appreciation",
+            "income generation",
+            "etc."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Difference between investment and speculation Understanding the risks associated with speculative activities Comparison between trading and investment",
+          "hours": 2,
+          "topics": [
+            "Difference between investment and speculation",
+            "Understanding the risks associated with speculative activities",
+            "Comparison between trading and investment"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Introduction to risk in investment Elements of risk: Systematic and Unsystematic risk",
+          "hours": 3,
+          "topics": [
+            "Introduction to risk in investment",
+            "Elements of risk: Systematic and Unsystematic risk"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Alternative Investment Avenues 6 Overview of alternative investment options- Bank Deposits: Recurring and Fixed deposits 7 Fixed Interest-bearing instruments 8 Government schemes: PPF, NSC, Sukanya Samridhi Yojana- Investment in Real Estate 9 Commodity – Bullion – Gold - ETF - Investment in Crypto-currency 10 Understanding equity market investment-Direct Equity vs. Mutual Funds- -Overview of equity and debt funds",
+      "title": "I Alternative Investment Avenues",
       "hours": 10,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Overview of alternative investment options- Bank Deposits: Recurring and Fixed deposits",
+          "hours": 2,
+          "topics": [
+            "Overview of alternative investment options",
+            "Bank Deposits: Recurring and Fixed deposits"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Fixed Interest-bearing instruments 2",
+          "hours": null,
+          "topics": [
+            "Fixed Interest",
+            "bearing instruments 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Government schemes: PPF, NSC, Sukanya Samridhi Yojana- Investment in Real Estate",
+          "hours": 2,
+          "topics": [
+            "Government schemes: PPF",
+            "NSC",
+            "Sukanya Samridhi Yojana",
+            "Investment in Real Estate"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Commodity – Bullion – Gold - ETF - Investment in Crypto-currency 2",
+          "hours": null,
+          "topics": [
+            "Commodity",
+            "Bullion",
+            "Gold",
+            "ETF",
+            "Investment in Crypto",
+            "currency 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Understanding equity market investment-Direct Equity vs. Mutual Funds- -Overview of equity and debt funds",
+          "hours": 2,
+          "topics": [
+            "Understanding equity market investment",
+            "Direct Equity vs. Mutual",
+            "Funds",
+            "Overview of equity and debt funds"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Mutual Funds 11 Concept of a Mutual funds, Structure of Mutual funds 12 Types of funds, Equity and Debt funds 13 Lump sum and SIP investments 14 Net Asset Value (NAV) 15 Direct and Regular funds 16 Factsheet 17 Steps to start investing in mutual funds- Selection of mutual funds based on investment goals and risk profile",
+      "title": "II Mutual Funds",
       "hours": 13,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Concept of a Mutual funds, Structure of Mutual funds 2",
+          "hours": null,
+          "topics": [
+            "Concept of a Mutual funds",
+            "Structure of Mutual funds 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Types of funds, Equity and Debt funds 2",
+          "hours": null,
+          "topics": [
+            "Types of funds",
+            "Equity and Debt funds 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Lump sum and SIP investments 2",
+          "hours": null,
+          "topics": [
+            "Lump sum and SIP investments 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Net Asset Value (NAV) 1",
+          "hours": null,
+          "topics": [
+            "Net Asset Value (NAV) 1"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Direct and Regular funds 2",
+          "hours": null,
+          "topics": [
+            "Direct and Regular funds 2"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Factsheet 2",
+          "hours": null,
+          "topics": [
+            "Factsheet 2"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Steps to start investing in mutual funds- Selection of mutual funds based on investment goals and risk profile",
+          "hours": 2,
+          "topics": [
+            "Steps to start investing in mutual funds",
+            "Selection of mutual funds based on investment goals and risk profile"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Investment in direct equity 18 Opening a Bank Account, DEMAT Account, Trading Account- Documents required for opening a DEMAT Account- Role of Depository and Depository Participants (NSCCL, ICCL). 19 Types of Brokers: Full Service, Online, Discount Brokers- Online Trading platforms 20 Online Trading- Stock Selection 21 Introduction to fundamental analysis- Introduction to technical analysis- Understanding stock valuation techniques 22 Investment Portfolio - Diversification of Portfolio and Risk Reduction. Practicum: It is recommended to conduct the following practical exercises 1 1. Identify the risk-return analysis of different investments. 2. Present real-world investment case studies to illustrate different investment scenarios, strategies, and outcomes. Analyze the factors influencing investment decisions, the risks involved, and the lessons learned from each case study. 2.Use investment simulation games or trading platforms to create hands-on experiences for students 3. Assign students to write investment research reports on companies, industries, or investment themes. Students can analyze financial statements, assess business fundamentals, and evaluate investment prospects based on qualitative and quantitative factors. 4. Students may be encouraged to do mobile application based trading with nominal capital or using mock trading applications",
+      "title": "V Investment in direct equity",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "Opening a Bank Account, DEMAT Account, Trading Account- Documents required for opening a DEMAT Account- Role of Depository and Depository Participants (NSCCL, ICCL).",
+          "hours": 3,
+          "topics": [
+            "Opening a Bank Account",
+            "DEMAT Account",
+            "Trading Account",
+            "Documents required for opening a DEMAT Account",
+            "Role of Depository and Depository Participants (NSCCL",
+            "ICCL)."
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Types of Brokers: Full Service, Online, Discount Brokers- Online Trading platforms",
+          "hours": 2,
+          "topics": [
+            "Types of Brokers: Full Service",
+            "Online",
+            "Discount Brokers",
+            "Online Trading platforms"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Online Trading- Stock Selection 2",
+          "hours": null,
+          "topics": [
+            "Online Trading",
+            "Stock Selection 2"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Introduction to fundamental analysis- Introduction to technical analysis- Understanding stock valuation techniques",
+          "hours": 3,
+          "topics": [
+            "Introduction to fundamental analysis",
+            "Introduction to technical analysis",
+            "Understanding stock valuation techniques"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Investment Portfolio - Diversification of Portfolio and Risk Reduction. 2 V Practicum: It is recommended to conduct the following 30 practical exercises",
+          "hours": null,
+          "topics": [
+            "Investment Portfolio",
+            "Diversification of Portfolio and Risk Reduction. 2",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "1. Identify the risk-return analysis of different investments.",
+          "hours": null,
+          "topics": [
+            "1. Identify the risk",
+            "return analysis of different investments."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Present real-world investment case studies to illustrate different investment scenarios, strategies, and outcomes. Analyze the factors influencing investment decisions, the risks involved, and the lessons learned from each case study. 2.Use investment simulation games or trading platforms to create hands-on experiences for students",
+          "hours": null,
+          "topics": [
+            "Present real",
+            "world investment case studies to illustrate different",
+            "investment scenarios",
+            "strategies",
+            "and outcomes. Analyze the factors",
+            "influencing investment decisions",
+            "the risks involved",
+            "and the lessons",
+            "learned from each case study.",
+            "2.Use investment simulation games or trading platforms to create",
+            "hands",
+            "on experiences for students"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Assign students to write investment research reports on companies, industries, or investment themes. Students can analyze financial statements, assess business fundamentals, and evaluate investment prospects based on qualitative and quantitative factors.",
+          "hours": null,
+          "topics": [
+            "Assign students to write investment research reports on companies",
+            "industries",
+            "or investment themes. Students can analyze financial",
+            "statements",
+            "assess business fundamentals",
+            "and evaluate investment",
+            "prospects based on qualitative and quantitative factors."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Students may be encouraged to do mobile application based trading with nominal capital or using mock trading applications",
+          "hours": null,
+          "topics": [
+            "Students may be encouraged to do mobile application based trading",
+            "with nominal capital or using mock trading applications"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Introduction to Investment 1 Definition of Investment-Need for Investment- role of investment in personal finance and wealth building 2 Relationship between savings and investment Overview of savings schemes Importance of systematic saving for investment purposes 3 Key features of investment -Objectives of investment: Wealth accumulation, capital appreciation, income generation, etc. 4 Difference between investment and speculation Understanding the risks associated with speculative activities Comparison between trading and investment 5 Introduction to risk in investment Elements of risk: Systematic and Unsystematic risk",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Alternative Investment Avenues 6 Overview of alternative investment options- Bank Deposits: Recurring and Fixed deposits 7 Fixed Interest-bearing instruments 8 Government schemes: PPF, NSC, Sukanya Samridhi Yojana- Investment in Real Estate 9 Commodity – Bullion – Gold - ETF - Investment in Crypto-currency 10 Understanding equity market investment-Direct Equity vs. Mutual Funds- -Overview of equity and debt funds",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "Mutual Funds 11 Concept of a Mutual funds, Structure of Mutual funds 12 Types of funds, Equity and Debt funds 13 Lump sum and SIP investments 14 Net Asset Value (NAV) 15 Direct and Regular funds 16 Factsheet 17 Steps to start investing in mutual funds- Selection of mutual funds based on investment goals and risk profile",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Investment in direct equity 18 Opening a Bank Account, DEMAT Account, Trading Account- Documents required for opening a DEMAT Account- Role of Depository and Depository Participants (NSCCL, ICCL). 19 Types of Brokers: Full Service, Online, Discount Brokers- Online Trading platforms 20 Online Trading- Stock Selection 21 Introduction to fundamental analysis- Introduction to technical analysis- Understanding stock valuation techniques 22 Investment Portfolio - Diversification of Portfolio and Risk Reduction. Practicum: It is recommended to conduct the following practical exercises 1 1. Identify the risk-return analysis of different investments. 2. Present real-world investment case studies to illustrate different investment scenarios, strategies, and outcomes. Analyze the factors influencing investment decisions, the risks involved, and the lessons learned from each case study. 2.Use investment simulation games or trading platforms to create hands-on experiences for students 3. Assign students to write investment research reports on companies, industries, or investment themes. Students can analyze financial statements, assess business fundamentals, and evaluate investment prospects based on qualitative and quantitative factors. 4. Students may be encouraged to do mobile application based trading with nominal capital or using mock trading applications",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations/Quizzes/ Assignment/Seminar Examinations Assignment",
-      "Project Assignment",
-      "Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. VanitaTripathi ,Fundamentals of Investments.",
-      "2. Prasanna Chandra ,Investment Analysis and Portfolio Management .",
-      "3. Dr. L. Natarajan ,Investment Management.",
-      "4. Vinod Kumar and Atul Gupta and Manmeet Kaur Bawa, Financial Markets & Institutions.",
-      "5. Zerodha Varsity - https://zerodha.com/varsity/"
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 251,
-    "pdfPageEnd": 253,
-    "printedPageStart": 249,
-    "printedPageEnd": 251
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "VanitaTripathi ,Fundamentals of Investments.",
+    "Prasanna Chandra ,Investment Analysis and Portfolio Management .",
+    "Dr. L. Natarajan ,Investment Management.",
+    "Vinod Kumar and Atul Gupta and Manmeet Kaur Bawa, Financial Markets & Institutions.",
+    "Zerodha Varsity - https://zerodha.com/varsity/"
+  ],
+  "rawTextExcerpt": "Course Code COM2MN105\nCourse Title ESSENTIALS OF INVESTMENT\nType of Course Minor\nSemester II\nAcademic Level 100-199\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites Familiarity with basic economic principles, such as supply and demand,\ninflation, interest rates, and economic indicators, can provide a\nfoundational understanding for studying investments.\nCourse | A basic of Investment is an introductory course designed to provide\nSummary | students with foundational knowledge and skills in the field of\ninvestment.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nDeveloping a strong\nfoundation on various\nExaminations/Quizzes/\nconcepts of savings\nCO | U C\nAssignment/Seminar\n&investment, and\ninvestment avenues.\nAble to analyze various\ninvestment options, | Examinations\nsuch as stocks, bonds\nCO | An C, P | Assignment\netc\nAble to identify various | Project\nCO | investment | Assignment\n3 | opportunities available An P | Exam\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni | Content Hr Marks\ne | t | s | 70\nI Introduction to Investment 10 15\n1 Definition of Investment-Need for Investment- role of investment in | 1\npersonal finance and wealth building\n2 Relationship between savings and investment | 2\nOverview of savings schemes\nImportance of systematic saving for investment purposes\n3 Key features of investment -Objectives of investment: Wealth | 2\naccumulation, capital appreciation, income generation, etc.\n4 Difference between investment and speculation | 2\nUnderstanding the risks associated with speculative activities\nComparison between trading and investment\n5 Introduction to risk in investment | 3\nElements of risk: Systematic and Unsystematic risk\nII Alternative Investment Avenues 10 20\n6 Overview of alternative investment options- | 2\nBank Deposits: Recurring and Fixed deposits\n7 Fixed Interest-bearing instruments 2\n8 Government schemes: PPF, NSC, Sukanya Samridhi Yojana- | 2\nInvestment in Real Estate\n9 Commodity – Bullion – Gold - ETF - Investment in Crypto-currency 2\n10 Understanding equity market investment-Direct Equity vs. Mutual | 2\nFunds-\n-Overview of equity and debt funds\nIII Mutual Funds 13 20\n11 Concept of a Mutual funds, Structure of Mutual funds 2\n12 Types of funds, Equity and Debt funds 2\n13 Lump sum and SIP investments 2\n14 Net Asset Value (NAV) 1\n15 Direct and Regular funds 2\n16 Factsheet 2\n17 Steps to start investing in mutual funds- | 2\nSelection of mutual funds based on investment goals and risk profile\nIV Investment in direct equity 12 15\n18 Opening a Bank Account, DEMAT Account, Trading Account- | 3\nDocuments required for opening a DEMAT Account-\nRole of Depository and Depository Participants (NSCCL, ICCL).\n19 Types of Brokers: Full Service, Online, Discount Brokers- | 2\nOnline Trading platforms\n20 Online Trading- Stock Selection 2\n21 Introduction to fundamental analysis- | 3\nIntroduction to technical analysis-\nUnderstanding stock valuation techniques\n22 Investment Portfolio - Diversification of Portfolio and Risk Reduction. 2\nV Practicum: It is recommended to conduct the following | 30\npractical exercises\n1 1. Identify the risk-return analysis of different investments.\n2. Present real-world investment case studies to illustrate different\ninvestment scenarios, strategies, and outcomes. Analyze the factors\ninfluencing investment decisions, the risks involved, and the lessons\nlearned from each case study.\n2.Use investment simulation games or trading platforms to create\nhands-on experiences for students\n3. Assign students to write investment research reports on companies,\nindustries, or investment themes. Students can analyze financial\nstatements, assess business fundamentals, and evaluate investment\nprospects based on qualitative and quantitative factors.\n4. Students may be encouraged to do mobile application based trading\nwith nominal capital or using mock trading applications\nReferences:\n1. VanitaTripathi ,Fundamentals of Investments.\n2. Prasanna Chandra ,Investment Analysis and Portfolio Management .\n3. Dr. L. Natarajan ,Investment Management.\n4. Vinod Kumar and Atul Gupta and Manmeet Kaur Bawa, Financial Markets &\nInstitutions.\n5. Zerodha Varsity - https://zerodha.com/varsity/",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 251,
+  "pdfPageEnd": 253,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

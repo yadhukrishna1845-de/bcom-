@@ -6,164 +6,264 @@
   "officialCourseCode": "COM3MN203",
   "normalizedCourseCode": "COM3MN203",
   "printedCourseCode": "COM3MN203",
-  "altMinorCode": null,
-  "officialCourseTitle": "CORPORATE FINANCIAL STATEMENTS",
-  "titleComparison": {
-    "syllabusHeaderTitle": "CORPORATE FINANCIAL STATEMENTS",
-    "structureCatalogTitle": "Corporate Financial Statements",
-    "exactMatchCaseInsensitive": true
-  },
+  "officialCourseTitle": "Course Name CORPORATE FINANCIAL STATEMENTS",
+  "catalogTitle": "Corporate Financial Statements",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group B: PROFESSIONAL ACCOUNTING / B1: FINANCIAL REPORTING",
+  "specializationOrGroup": "B1: FINANCIAL REPORTING",
   "semester": 3,
-  "printedSemester": "III",
   "academicLevel": "200-299",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total Hours | per week per week per week | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": "Understanding of fundamental accounting principles, such as the accounting equation, double-entry accounting, and the basic structure of financial statements.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
-  "courseSummary": "Corporate financial statements covers various aspects related to the preparation, analysis, and interpretation of financial statements used by businesses CO CO Statement Cognitive Knowledge Evaluation Tools used Level* Category# CO Recognize and measure inventory, An P Examinations / Quiz 1 and intangible assets, impairment Assignments of assets CO Recognize and measure borrowing An P Examination 2 cost and income tax Assignments CO Prepare income statement and Ap P Examination 3 balance sheet of corporate entities Assignment Project CO Prepare cash flow statement under Ap P Examination 4 direct method AssignmentProject * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive Knowledge (M)",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Understanding of fundamental accounting principles, such as the accounting",
+  "courseSummary": null,
   "courseOutcomes": [],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "e",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Accounting Standards for Assets 1 Accounting for Inventories (Ind AS – 2)- Objective, scope, recognition and measurement 2 Impairment of Assets (Ind AS 36) Objective, scope, recognition and measurement. 3 Intangible Assets (Ind AS 38)- Objective, scope, recognition and measurement",
+      "title": "Accounting Standards for Assets",
       "hours": 11,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Accounting for Inventories (Ind AS – 2)- Objective, scope, recognition and measurement",
+          "hours": 3,
+          "topics": [
+            "Accounting for Inventories (Ind AS",
+            "Objective",
+            "scope",
+            "recognition and",
+            "measurement"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Impairment of Assets (Ind AS 36) Objective, scope, recognition and measurement.",
+          "hours": 4,
+          "topics": [
+            "Impairment of Assets (Ind AS 36) Objective",
+            "scope",
+            "recognition and",
+            "measurement."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Intangible Assets (Ind AS 38)- Objective, scope, recognition and measurement",
+          "hours": 4,
+          "topics": [
+            "Intangible Assets (Ind AS 38)",
+            "Objective",
+            "scope",
+            "recognition and",
+            "measurement"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Accounting Standards for Liabilities 4 Accounting for Borrowing Cost (Ind AS 23)- Objective, scope, recognition and measurement 5 Income Tax (Ind AS 12 )- Objective, scope, recognition and measurement",
+      "title": "I Accounting Standards for Liabilities",
       "hours": 11,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "4",
+          "content": "Accounting for Borrowing Cost (Ind AS 23)- Objective, scope, recognition and measurement",
+          "hours": 5,
+          "topics": [
+            "Accounting for Borrowing Cost (Ind AS 23)",
+            "Objective",
+            "scope",
+            "recognition",
+            "and measurement"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Income Tax (Ind AS 12 )- Objective, scope, recognition and measurement 6",
+          "hours": null,
+          "topics": [
+            "Income Tax (Ind AS 12 )",
+            "Objective",
+            "scope",
+            "recognition and measurement 6"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Preparation of Single Entity Financial Statements 6 Financial statements (Ind AS 1)- Objective, scope 7 SOPL- Preparation of SOPL 8 Balance Sheet- Preparation of Balance Sheet",
+      "title": "II Preparation of Single Entity Financial Statements",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Financial statements (Ind AS 1)- Objective, scope 4",
+          "hours": null,
+          "topics": [
+            "Financial statements (Ind AS 1)",
+            "Objective",
+            "scope 4"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "SOPL- Preparation of SOPL 4",
+          "hours": null,
+          "topics": [
+            "SOPL",
+            "Preparation of SOPL 4"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Balance Sheet- Preparation of Balance Sheet 4",
+          "hours": null,
+          "topics": [
+            "Balance Sheet",
+            "Preparation of Balance Sheet 4"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Cash flow statement 9 Objectives, Scope of AS-3- Benefits of cash flow information- Meaning and Definition of Cash Flow Statement 10 Presentation of a cash flow statement- Operating-Investing and Financing activities. 11 Reporting cash flow from operating, financing and investing activities Practicum: It is recommended to conduct the following practical exercises Recommended to conduct the following: Group Discussions: 1 Facilitate group discussions on controversial financial reporting topics and encourage students to critically analyze financial statements and find the potential impact of different reporting choices. 2 Project work: 1. Provide students with financial statements from real companies and guide them through the process of analyzing balance sheets and income statements to understand the company's financial position and performance. 2. Assign projects on emerging issues in corporate financial reporting. 3 Company Visits: Organize field trips to companies with accounting departments and allow students to observe and understand how accounting principles are implemented in a professional setting. 4 Panel discussions: Conduct panel discussions with experts discussing current challenges and trends in financial reporting. 5 Presentation Skill training: Conduct sessions on effective communication of financial information. The students can create presentations summarizing key findings from financial statements and explaining their implications. Practical Assignments on the basis of first four modules can also be given.",
+      "title": "V Cash flow statement",
       "hours": 11,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Objectives, Scope of AS-3- Benefits of cash flow information- Meaning and Definition of Cash Flow Statement",
+          "hours": 3,
+          "topics": [
+            "Objectives",
+            "Scope of AS",
+            "Benefits of cash flow information",
+            "Meaning",
+            "and Definition of Cash Flow Statement"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Presentation of a cash flow statement- Operating-Investing and Financing activities.",
+          "hours": 4,
+          "topics": [
+            "Presentation of a cash flow statement",
+            "Operating",
+            "Investing and Financing",
+            "activities."
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Reporting cash flow from operating, financing and investing activities 4 V Practicum: It is recommended to conduct the following 30 practical exercises Recommended to conduct the following: Group Discussions:",
+          "hours": null,
+          "topics": [
+            "Reporting cash flow from operating",
+            "financing and investing activities 4",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises",
+            "Recommended to conduct the following:",
+            "Group Discussions:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Facilitate group discussions on controversial financial reporting topics and encourage students to critically analyze financial statements and find the potential impact of different reporting choices.",
+          "hours": null,
+          "topics": [
+            "Facilitate group discussions on controversial financial reporting topics and",
+            "encourage students to critically analyze financial statements and find the",
+            "potential impact of different reporting choices."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Project work:",
+          "hours": null,
+          "topics": [
+            "Project work:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Provide students with financial statements from real companies and guide them through the process of analyzing balance sheets and income statements to understand the company's financial position and performance.",
+          "hours": null,
+          "topics": [
+            "Provide students with financial statements from real companies and",
+            "guide them through the process of analyzing balance sheets and",
+            "income statements to understand the company's financial position",
+            "and performance."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Assign projects on emerging issues in corporate financial reporting.",
+          "hours": null,
+          "topics": [
+            "Assign projects on emerging issues in corporate financial reporting."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Company Visits: Organize field trips to companies with accounting departments and allow students to observe and understand how accounting principles are implemented in a professional setting.",
+          "hours": null,
+          "topics": [
+            "Company Visits:",
+            "Organize field trips to companies with accounting departments and allow",
+            "students to observe and understand how accounting principles are",
+            "implemented in a professional setting."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Panel discussions: Conduct panel discussions with experts discussing current challenges and trends in financial reporting.",
+          "hours": null,
+          "topics": [
+            "Panel discussions:",
+            "Conduct panel discussions with experts discussing current challenges and",
+            "trends in financial reporting."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Presentation Skill training: Conduct sessions on effective communication of financial information. The students can create presentations summarizing key findings from financial statements and explaining their implications. Practical Assignments on the basis of first four modules can also be given.",
+          "hours": null,
+          "topics": [
+            "Presentation Skill training:",
+            "Conduct sessions on effective communication of financial information.",
+            "The students can create presentations summarizing key findings from",
+            "financial statements and explaining their implications. Practical",
+            "Assignments on the basis of first four modules can also be given."
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "e",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Accounting Standards for Assets 1 Accounting for Inventories (Ind AS – 2)- Objective, scope, recognition and measurement 2 Impairment of Assets (Ind AS 36) Objective, scope, recognition and measurement. 3 Intangible Assets (Ind AS 38)- Objective, scope, recognition and measurement",
-        "marks": 20
-      },
-      {
-        "moduleNo": "II",
-        "title": "Accounting Standards for Liabilities 4 Accounting for Borrowing Cost (Ind AS 23)- Objective, scope, recognition and measurement 5 Income Tax (Ind AS 12 )- Objective, scope, recognition and measurement",
-        "marks": 15
-      },
-      {
-        "moduleNo": "III",
-        "title": "Preparation of Single Entity Financial Statements 6 Financial statements (Ind AS 1)- Objective, scope 7 SOPL- Preparation of SOPL 8 Balance Sheet- Preparation of Balance Sheet",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Cash flow statement 9 Objectives, Scope of AS-3- Benefits of cash flow information- Meaning and Definition of Cash Flow Statement 10 Presentation of a cash flow statement- Operating-Investing and Financing activities. 11 Reporting cash flow from operating, financing and investing activities Practicum: It is recommended to conduct the following practical exercises Recommended to conduct the following: Group Discussions: 1 Facilitate group discussions on controversial financial reporting topics and encourage students to critically analyze financial statements and find the potential impact of different reporting choices. 2 Project work: 1. Provide students with financial statements from real companies and guide them through the process of analyzing balance sheets and income statements to understand the company's financial position and performance. 2. Assign projects on emerging issues in corporate financial reporting. 3 Company Visits: Organize field trips to companies with accounting departments and allow students to observe and understand how accounting principles are implemented in a professional setting. 4 Panel discussions: Conduct panel discussions with experts discussing current challenges and trends in financial reporting. 5 Presentation Skill training: Conduct sessions on effective communication of financial information. The students can create presentations summarizing key findings from financial statements and explaining their implications. Practical Assignments on the basis of first four modules can also be given.",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Chintan Patel, Bhupendra Mantri, Indian Accounting Standards, Taxmann Publications",
-      "2. T.P Ghosh, Illustrated Guide to Indian Accounting Standards, Taxmann Publications",
-      "3. B.D Chatterjee, Illustrated Guide to Indian Accounting Standards, Taxmann Publications",
-      "4. Dolphy D’Souza, Vishal Bansal, Indian Accounting Standards, Snow White Publications",
-      "5. ICAI, Study material of ICAI- Financial Reporting (Final Level)",
-      "6. IASB, IFRS (Red Book)"
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 232,
-    "pdfPageEnd": 235,
-    "printedPageStart": 230,
-    "printedPageEnd": 233
-  },
-  "extractionQuality": {
-    "status": "partial",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "courseOutcomes"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Chintan Patel, Bhupendra Mantri, Indian Accounting Standards, Taxmann Publications",
+    "T.P Ghosh, Illustrated Guide to Indian Accounting Standards, Taxmann Publications",
+    "B.D Chatterjee, Illustrated Guide to Indian Accounting Standards, Taxmann Publications",
+    "Dolphy D’Souza, Vishal Bansal, Indian Accounting Standards, Snow White Publications",
+    "ICAI, Study material of ICAI- Financial Reporting (Final Level)",
+    "IASB, IFRS (Red Book)"
+  ],
+  "rawTextExcerpt": "Course Code COM3MN203\nCourse Name CORPORATE FINANCIAL STATEMENTS\nType of Course Minor\nSemester III\nAcademic Level 200-299\nCourse Details Credit Lecture | Tutorial | Practical | Total Hours\nper week | per week | per week\n4 3 - 2 75\nPre-requisites Understanding of fundamental accounting principles, such as the accounting\nequation, double-entry accounting, and the basic structure of financial\nstatements.\nCourse | Corporate financial statements covers various aspects related to the\nSummary | preparation, analysis, and interpretation of financial statements used by\nbusinesses\nCO CO Statement Cognitive Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Recognize and measure inventory, | An P Examinations / Quiz\n1 | and intangible assets, impairment | Assignments\nof assets\nCO | Recognize and measure borrowing | An P Examination\n2 | cost and income tax | Assignments\nCO | Prepare income statement and | Ap P Examination\n3 | balance sheet of corporate entities | Assignment Project\nCO | Prepare cash flow statement under | Ap P Examination\n4 | direct method | AssignmentProject\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModul Unit Content Hrs Marks\ne | 70\nI Accounting Standards for Assets 11 20\n1 Accounting for Inventories (Ind AS – 2)- Objective, scope, recognition and | 3\nmeasurement\n2 Impairment of Assets (Ind AS 36) Objective, scope, recognition and | 4\nmeasurement.\n3 Intangible Assets (Ind AS 38)- Objective, scope, recognition and | 4\nmeasurement\nII Accounting Standards for Liabilities 11 15\n4 Accounting for Borrowing Cost (Ind AS 23)- Objective, scope, recognition | 5\nand measurement\n5 Income Tax (Ind AS 12 )- Objective, scope, recognition and measurement 6\nIII Preparation of Single Entity Financial Statements 12 20\n6 Financial statements (Ind AS 1)- Objective, scope 4\n7 SOPL- Preparation of SOPL 4\n8 Balance Sheet- Preparation of Balance Sheet 4\nIV Cash flow statement 11 15\n9 Objectives, Scope of AS-3- Benefits of cash flow information- Meaning | 3\nand Definition of Cash Flow Statement\n10 Presentation of a cash flow statement- Operating-Investing and Financing | 4\nactivities.\n11 Reporting cash flow from operating, financing and investing activities 4\nV Practicum: It is recommended to conduct the following | 30\npractical exercises\nRecommended to conduct the following:\nGroup Discussions:\n1 | Facilitate group discussions on controversial financial reporting topics and\nencourage students to critically analyze financial statements and find the\npotential impact of different reporting choices.\n2 Project work:\n1. Provide students with financial statements from real companies and\nguide them through the process of analyzing balance sheets and\nincome statements to understand the company's financial position\nand performance.\n2. Assign projects on emerging issues in corporate financial reporting.\n3 Company Visits:\nOrganize field trips to companies with accounting departments and allow\nstudents to observe and understand how accounting principles are\nimplemented in a professional setting.\n4 Panel discussions:\nConduct panel discussions with experts discussing current challenges and\ntrends in financial reporting.\n5 Presentation Skill training:\nConduct sessions on effective communication of financial information.\nThe students can create presentations summarizing key findings from\nfinancial statements and explaining their implications. Practical\nAssignments on the basis of first four modules can also be given.\nReferences:\n1. Chintan Patel, Bhupendra Mantri, Indian Accounting Standards, Taxmann Publications\n2. T.P Ghosh, Illustrated Guide to Indian Accounting Standards, Taxmann Publications\n3. B.D Chatterjee, Illustrated Guide to Indian Accounting Standards, Taxmann\nPublications\n4. Dolphy D’Souza, Vishal Bansal, Indian Accounting Standards, Snow White\nPublications\n5. ICAI, Study material of ICAI- Financial Reporting (Final Level)\n6. IASB, IFRS (Red Book)",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 232,
+  "pdfPageEnd": 235,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
 }

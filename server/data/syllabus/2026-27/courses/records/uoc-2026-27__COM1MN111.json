@@ -1,0 +1,317 @@
+{
+  "id": "uoc-2026-27__COM1MN111",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM1MN111",
+  "normalizedCourseCode": "COM1MN111",
+  "printedCourseCode": "COM1MN111",
+  "officialCourseTitle": "Foundations of Business and Management",
+  "catalogTitle": "Foundations of Business and Management",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "F1: BUSINESS STUDIES",
+  "semester": 1,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "This course is designed for beginners and does not require any prior formal",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C and functions of business Assignment/Seminar and management. Identify different forms of business organization,   Examinations/",
+      "cognitiveLevel": "Questions/Quizzes/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "business environment factors, and leadership   Project practices in organizations. Apply fundamental principles of motivation,   Examinations",
+      "cognitiveLevel": "An C",
+      "knowledgeCategory": "Assignment",
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "leadership, and decision- making to simple business   Exam situations..",
+      "cognitiveLevel": "Ap P",
+      "knowledgeCategory": "Project",
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Foundations of Business",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning and definition of Business-Characteristics of Business",
+          "hours": null,
+          "topics": [
+            "Meaning and definition of Business",
+            "Characteristics of Business"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Objectives of Business: Economic and Social Forms of business Organisation- Sole Proprietorship: Features, merits, 2 and limitations",
+          "hours": null,
+          "topics": [
+            "Objectives of Business: Economic and Social",
+            "Forms of business Organisation",
+            "Sole Proprietorship: Features",
+            "merits",
+            "and limitations"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Partnership: Meaning, types, partnership deed, merits and demerits 2 Company - Concept, merits and limitations; Types: Private, Public and 2 One Person Company –(concepts only)",
+          "hours": null,
+          "topics": [
+            "Partnership: Meaning",
+            "types",
+            "partnership deed",
+            "merits and demerits 2",
+            "Company",
+            "Concept",
+            "merits and limitations",
+            "Types: Private",
+            "Public and 2",
+            "One Person Company",
+            "(concepts only)"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Co-operative Society: Meaning, principles, advantages and limitations. 2",
+          "hours": null,
+          "topics": [
+            "operative Society: Meaning",
+            "principles",
+            "advantages and limitations. 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Business Environment",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning and importance of Business Environment 1",
+          "hours": null,
+          "topics": [
+            "Meaning and importance of Business Environment 1"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Nature and characteristics of Business Environment 2",
+          "hours": null,
+          "topics": [
+            "Nature and characteristics of Business Environment 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Micro Environment: Customers, suppliers, competitors, intermediaries 2 Macro Environment: Economic, social, political, legal, and 3 technological environment",
+          "hours": null,
+          "topics": [
+            "Micro Environment: Customers",
+            "suppliers",
+            "competitors",
+            "intermediaries 2",
+            "Macro Environment: Economic",
+            "social",
+            "political",
+            "legal",
+            "and 3",
+            "technological environment"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Impact of liberalization, privatization, and globalization on business 2",
+          "hours": null,
+          "topics": [
+            "Impact of liberalization",
+            "privatization",
+            "and globalization on business 2"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Management and Organization",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "12",
+          "content": "Meaning, nature, and importance of Management 2",
+          "hours": null,
+          "topics": [
+            "Meaning",
+            "nature",
+            "and importance of Management 2"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Levels of Management 2 Functions of Management: Planning, Organizing, Staffing, Directing, 3 and Controlling",
+          "hours": null,
+          "topics": [
+            "Levels of Management 2",
+            "Functions of Management: Planning",
+            "Organizing",
+            "Staffing",
+            "Directing",
+            "and Controlling"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Principles of Management (Henry Fayol) 2 Organizational Structure: Meaning, types (Line, Functional, Line and 3 Staff)",
+          "hours": null,
+          "topics": [
+            "Principles of Management (Henry Fayol) 2",
+            "Organizational Structure: Meaning",
+            "types (Line",
+            "Functional",
+            "Line and 3",
+            "Staff)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Motivation and Leadership",
+      "hours": 11,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Meaning and concept of Motivation-Importance of motivation in business organizations Motivation theories-Maslow’s Need Hierarchy Theory- McGregor’s Theory X and Theory Y",
+          "hours": null,
+          "topics": [
+            "Meaning and concept of Motivation",
+            "Importance of motivation in",
+            "business organizations",
+            "Motivation theories",
+            "Maslow’s Need Hierarchy Theory",
+            "McGregor’s",
+            "Theory X and Theory Y"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Types of motivation: Financial and Non-financial Leadership: Meaning, concept, and importance 20 2",
+          "hours": null,
+          "topics": [
+            "Types of motivation: Financial and Non",
+            "financial",
+            "Leadership: Meaning",
+            "concept",
+            "and importance",
+            "20 2"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Qualities of an effective business leader Leadership styles: Autocratic leadership-Democratic leadership- Laissez-faire leadership Practicum: It is recommended to conduct the following practical exercises Group Activity:",
+          "hours": null,
+          "topics": [
+            "Qualities of an effective business leader",
+            "Leadership styles: Autocratic leadership",
+            "Democratic leadership",
+            "Laissez",
+            "faire leadership",
+            "Practicum: It is recommended to conduct the following practical exercises",
+            "Group Activity:"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Formation of small teams to perform a task highlighting leadership roles, team building, and coordination Case Study Analysis:",
+          "hours": null,
+          "topics": [
+            "Formation of small teams to perform a task highlighting leadership",
+            "roles",
+            "team building",
+            "and coordination",
+            "Case Study Analysis:"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Students analyze simple real-life business cases focusing on motivation, leadership style, and decision-making. Role Play:",
+          "hours": null,
+          "topics": [
+            "Students analyze simple real",
+            "life business cases focusing on",
+            "motivation",
+            "leadership style",
+            "and decision",
+            "making.",
+            "Role Play:"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Role play on different leadership styles (autocratic, democratic, and laissez-faire) in workplace situations. Mini Project:",
+          "hours": null,
+          "topics": [
+            "Role play on different leadership styles (autocratic",
+            "democratic",
+            "and",
+            "laissez",
+            "faire) in workplace situations.",
+            "Mini Project:"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Preparation of a short report on leadership and motivation practices in a local business or organization Group or individual presentation on a selected topic related to motivation, leadership, or team management.",
+          "hours": null,
+          "topics": [
+            "Preparation of a short report on leadership and motivation practices in",
+            "a local business or organization",
+            "Group or individual presentation on a selected topic related to",
+            "motivation",
+            "leadership",
+            "or team management."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Koontz, H. & Weihrich, H., Essentials of Management, McGraw-Hill Education.",
+    "K. Aswathappa, Business Studies, Himalaya Publishing House.",
+    "Gupta, C.B., Business Organisation and Management, Sultan Chand & Sons.",
+    "Stoner, J.A.F., Freeman, R.E., & Gilbert, D.R., Management, Pearson Education.",
+    "Drucker, P.F., The Practice of Management, Harper & Row."
+  ],
+  "rawTextExcerpt": "Course Code COM1MN111\nCourse Title Foundations of Business and Management\nType of Course Minor\nSemester I\nAcademic | 100-199\nLevel\nLecture | Tutorial | Practical\nCredit | Total Hours\nCourse Details | per week | per week | per week\n4 3 - 2 75\nPre-requisites This course is designed for beginners and does not require any prior formal\nstudy in business or management.\nThis foundation course introduces students to the basic concepts of\nCourse | business, management, motivation, and leadership. It aims to develop an\nSummary | understanding of how business organizations operate and how managerial\ndecisions influence organizational performance.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nUnderstand and explain\nExaminations/Review\nthe basic concepts, nature,\nCO1 | U C | Questions/Quizzes/\nand functions of business\nAssignment/Seminar\nand management.\nIdentify different forms of\nbusiness organization, | Examinations/\nCO2 business environment | An C | Assignment\nfactors, and leadership | Project\npractices in organizations.\nApply fundamental\nprinciples of motivation, | Examinations\nCO3 leadership, and decision- | Ap P | Project\nmaking to simple business | Exam\nsituations..\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nModul | Unit Content Hrs Mar\ne | ks\nFoundations of Business 12 15\n1 Meaning and definition of Business-Characteristics of Business\n2 Objectives of Business: Economic and Social\nI\nForms of business Organisation- Sole Proprietorship: Features, merits, | 2\nand limitations\n4 Partnership: Meaning, types, partnership deed, merits and demerits 2\nCompany - Concept, merits and limitations; Types: Private, Public and | 2\nOne Person Company –(concepts only)\n6 Co-operative Society: Meaning, principles, advantages and limitations. 2\nBusiness Environment 10 20\nMeaning and importance of Business Environment 1\n8 Nature and characteristics of Business Environment 2\nII\n9 Micro Environment: Customers, suppliers, competitors, intermediaries 2\nMacro Environment: Economic, social, political, legal, and | 3\ntechnological environment\n11 Impact of liberalization, privatization, and globalization on business 2\nManagement and Organization 12 20\n12 Meaning, nature, and importance of Management 2\n13 Levels of Management 2\nFunctions of Management: Planning, Organizing, Staffing, Directing, | 3\nIII | 14\nand Controlling\n15 Principles of Management (Henry Fayol) 2\nOrganizational Structure: Meaning, types (Line, Functional, Line and | 3\nStaff)\nMotivation and Leadership 11 15\nIV\nMeaning and concept of Motivation-Importance of motivation in\nbusiness organizations\nMotivation theories-Maslow’s Need Hierarchy Theory- McGregor’s\nTheory X and Theory Y\n19 Types of motivation: Financial and Non-financial\nLeadership: Meaning, concept, and importance\n20 | 2\n21 Qualities of an effective business leader\nLeadership styles: Autocratic leadership-Democratic leadership-\nLaissez-faire leadership\nPracticum: It is recommended to conduct the following practical exercises\nGroup Activity:\n1 | Formation of small teams to perform a task highlighting leadership\nroles, team building, and coordination\nCase Study Analysis:\n2 | Students analyze simple real-life business cases focusing on\nmotivation, leadership style, and decision-making.\nV | Role Play:\n3 | Role play on different leadership styles (autocratic, democratic, and\nlaissez-faire) in workplace situations.\nMini Project:\n4 | Preparation of a short report on leadership and motivation practices in\na local business or organization\nGroup or individual presentation on a selected topic related to\nmotivation, leadership, or team management.\nReferences:\n7. Koontz, H. & Weihrich, H., Essentials of Management, McGraw-Hill Education.\n8. K. Aswathappa, Business Studies, Himalaya Publishing House.\n9. Gupta, C.B., Business Organisation and Management, Sultan Chand & Sons.\n10. Stoner, J.A.F., Freeman, R.E., & Gilbert, D.R., Management, Pearson Education.\n11. Drucker, P.F., The Practice of Management, Harper & Row.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 314,
+  "pdfPageEnd": 316,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

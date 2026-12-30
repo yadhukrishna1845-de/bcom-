@@ -1,0 +1,178 @@
+{
+  "id": "uoc-2026-27__COM8MN301",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM8MN301",
+  "normalizedCourseCode": "COM8MN301",
+  "printedCourseCode": "COM8MN301",
+  "officialCourseTitle": "BUSINESS MODEL DEVELOPMENT",
+  "catalogTitle": "Business Model Development",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "A1: ENTREPRENEURIAL FINANCE",
+  "semester": 8,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": "This course provides a comprehensive overview of key aspects of business model development, covering topics such as customer needs analysis, value proposition design, market analysis, revenue models, and resource assessment.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gain an understanding of what constitutes a business model,   U C Examinations/Review its components, and its   QuestionsQuestions significance in creating and   Assignment/Seminar sustaining successful ventures.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Learn how to identify and understand customer needs,   An P Examination segment markets effectively, Case studies and develop value Project propositions that resonate with target customers.",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Explore various revenue models and develop the ability   Examination to innovate and tailor revenue   An P   Assignment streams to maximize   Project profitability and sustainability",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Introduction to Business Models",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "1.Definition of business model 2.Importance of business model development 3.Historical perspectives and evolution of business models 4.Case studies of successful and failed business models",
+          "hours": null,
+          "topics": [
+            "1.Definition of business model",
+            "2.Importance of business model development",
+            "3.Historical perspectives and evolution of business models",
+            "4.Case studies of successful and failed business models"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Understanding Customer Needs and Value",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Proposition 5.Customer discovery process 6.Customer segmentation and profiling",
+          "hours": null,
+          "topics": [
+            "Proposition",
+            "5.Customer discovery process",
+            "6.Customer segmentation and profiling"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Techniques for gathering customer feedback 8.Identifying pain points and unmet needs 9.Defining value proposition 10.Creating compelling value propositions",
+          "hours": null,
+          "topics": [
+            "Techniques for gathering customer feedback",
+            "8.Identifying pain points and unmet needs",
+            "9.Defining value proposition",
+            "10.Creating compelling value propositions"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Market Analysis and Revenue models",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Market research methodologies",
+          "hours": null,
+          "topics": [
+            "Market research methodologies"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Analyzing industry trends and dynamics 13.Competitive analysis frameworks 14.Identifying market opportunities and threats 15Types of revenue models 16.Pricing strategies and tactics 17.Forecasting revenue streams",
+          "hours": null,
+          "topics": [
+            "Analyzing industry trends and dynamics",
+            "13.Competitive analysis frameworks",
+            "14.Identifying market opportunities and threats",
+            "15Types of revenue models",
+            "16.Pricing strategies and tactics",
+            "17.Forecasting revenue streams"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Resource and Capability Assessment",
+      "hours": 13,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "18.Identifying key resources and capabilities 19.Core competency analysis 20.Resource allocation and management 21.Sustainable business practices 22.Balancing growth with sustainability",
+          "hours": null,
+          "topics": [
+            "18.Identifying key resources and capabilities",
+            "19.Core competency analysis",
+            "20.Resource allocation and management",
+            "21.Sustainable business practices",
+            "22.Balancing growth with sustainability"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Analysis of real-world business model examples Presentation of capstone projects",
+          "hours": null,
+          "topics": [
+            "Analysis of real",
+            "world business model examples",
+            "Presentation of capstone projects"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Design a Better Business: New Tools, Skills, and Mindset for Strategy and Innovation\" by Patrick Van Der Pijl, Justin Lokitz, and Lisa Kay Solomon",
+    "Business Model Innovation: Concepts, Analysis, and Cases\" by Allan Afuah and Christopher Tucci (Published by Sage Publications India Pvt Ltd)",
+    "New Age Entrepreneurship and Business Models\" by Dr. Vasant Desai (Published by Himalaya Publishing House) GROUP 2: ENTREPRENEURIAL LEADERSHIP"
+  ],
+  "rawTextExcerpt": "Course Code COM8MN301COM8MN301\nCourse Title BUSINESS MODEL DEVELOPMENT\nType of Course Minor\nSemester VIII\nAcademic | 300-399\nLevel\nCourse Details CreditCredit Lecture | Tutorial | Practical | Total Hours\nper week\nper week | per week\n4 | 4 - | 60\nPre-requisites\nCourse | This course provides a comprehensive overview of key aspects of\nSummary | business model development, covering topics such as customer needs\nanalysis, value proposition design, market analysis, revenue models, and\nresource assessment.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO1 Gain an understanding of what\nconstitutes a business model, | U C Examinations/Review\nits components, and its | QuestionsQuestions\nsignificance in creating and | Assignment/Seminar\nsustaining successful ventures.\nCO2 Learn how to identify and\nunderstand customer needs, | An P\nExamination\nsegment markets effectively,\nCase studies\nand develop value\nProject\npropositions that resonate with\ntarget customers.\nCO3 Explore various revenue\nmodels and develop the ability | Examination\nto innovate and tailor revenue | An P | Assignment\nstreams to maximize | Project\nprofitability and sustainability\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content | Hrs Marks\nI Introduction to Business Models 10 15\n1.Definition of business model\n2.Importance of business model development\n3.Historical perspectives and evolution of business models\n4.Case studies of successful and failed business models\nII Understanding Customer Needs and Value | 12 20\nProposition\n5.Customer discovery process\n6.Customer segmentation and profiling\n7 Techniques for gathering customer feedback\n8.Identifying pain points and unmet needs\n9.Defining value proposition\n10.Creating compelling value propositions\nIII Market Analysis and Revenue models 13 20\n11 Market research methodologies\n12 Analyzing industry trends and dynamics\n13.Competitive analysis frameworks\n14.Identifying market opportunities and threats\n15Types of revenue models\n16.Pricing strategies and tactics\n17.Forecasting revenue streams\nIV Resource and Capability Assessment 13 15\n18.Identifying key resources and capabilities\n19.Core competency analysis\n20.Resource allocation and management\n21.Sustainable business practices\n22.Balancing growth with sustainability\nV Open Ended Module 12\nAnalysis of real-world business model examples\nPresentation of capstone projects\nReference book:\n1. Design a Better Business: New Tools, Skills, and Mindset for Strategy and Innovation\" by Patrick Van\nDer Pijl, Justin Lokitz, and Lisa Kay Solomon\n2. Business Model Innovation: Concepts, Analysis, and Cases\" by Allan Afuah and Christopher Tucci\n(Published by Sage Publications India Pvt Ltd)\n3. New Age Entrepreneurship and Business Models\" by Dr. Vasant Desai (Published by Himalaya\nPublishing House)\nGROUP 2: ENTREPRENEURIAL LEADERSHIP",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 218,
+  "pdfPageEnd": 220,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

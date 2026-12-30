@@ -1,0 +1,171 @@
+{
+  "id": "uoc-2026-27__COM3MN208",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM3MN208",
+  "normalizedCourseCode": "COM3MN208",
+  "printedCourseCode": "COM3MN208",
+  "officialCourseTitle": "RETAIL BUSINESS MANAGEMENT",
+  "catalogTitle": "Retail Business Management",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "MINOR",
+  "specializationOrGroup": "D2: LOGISTICS",
+  "semester": 3,
+  "academicLevel": "200-299",
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Students should know about the basic concepts of marketing",
+  "courseSummary": "By the end of this course, students will comprehend the fundamental principles and dynamics of retailing, distinguishing between organized and unorganized retail formats, and understanding the retail life cycle, challenges, and opportunities in the Indian context. They will also develop a comprehensive understanding of consumer behavior in retail settings, the significance of store formats, pricing strategies, and the integration of technology in retail decision-making processes.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Gain a comprehensive understanding of the retail   Assignment industry, including its role, classification, growth patterns, and challenges, with a focus on the Indian context.",
+      "cognitiveLevel": "U C Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Develop proficiency in analyzing factors influencing consumer   Assignment behavior in retail settings,   Case analysis identifying various types of retail stores, and evaluating location, positioning, and visual merchandising strategies. Demonstrate competence in   Ap P Case Study formulating retail pricing policies,   Project implementing pricing strategies,   Exam and designing effective sales promotion campaigns, while also understanding the role of technology and ethical considerations in retail decision- making processes.",
+      "cognitiveLevel": "Ap P Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "II",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "RETAIL PRICING AND PROMOTION",
+          "hours": null,
+          "topics": [
+            "RETAIL PRICING AND PROMOTION"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Retail Pricing – Pricing Policies –Factors Influencing Pricing – Elements of Retail Price",
+          "hours": null,
+          "topics": [
+            "Retail Pricing",
+            "Pricing Policies",
+            "Factors Influencing Pricing",
+            "Elements of Retail Price"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Price Sensitivity and Mark Down Policy",
+          "hours": null,
+          "topics": [
+            "Price Sensitivity and Mark Down Policy"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Retail Pricing Strategies – Every Day Low Pricing (EDLP) – Discussion on Retail Pricing Strategies of Major Retail Groups in India – Case Studies 13.Retail Sales Promotion Strategies",
+          "hours": null,
+          "topics": [
+            "Retail Pricing Strategies",
+            "Every Day Low Pricing (EDLP)",
+            "Discussion on Retail Pricing Strategies of Major Retail Groups in India",
+            "Case Studies",
+            "13.Retail Sales Promotion Strategies"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "V TECHNOLOGY AND RETAIL DECISIONS",
+      "hours": 13,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "14",
+          "content": "Integrated Systems & Networking - EDI",
+          "hours": null,
+          "topics": [
+            "Integrated Systems & Networking",
+            "EDI"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Bar Coding – RFID – Its Applications in Retailing 16.Electronic Retailing – Role of Online Retailing",
+          "hours": null,
+          "topics": [
+            "Bar Coding",
+            "RFID",
+            "Its Applications in Retailing",
+            "16.Electronic Retailing",
+            "Role of Online Retailing"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Consumerism & Ethics in Retailing V Practicum: It is recommended to conduct the following practical exercises 30",
+          "hours": null,
+          "topics": [
+            "Consumerism & Ethics in Retailing",
+            "V Practicum: It is recommended to conduct the following practical exercises 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Assign students to conduct a SWOT analysis of various retail businesses. They can analyze factors such as location, product assortment, pricing strategy, customer service, and competition. Students should identify key insights and propose strategies based on their analysis.",
+          "hours": null,
+          "topics": [
+            "Assign students to conduct a SWOT analysis of various retail",
+            "businesses. They can analyze factors such as location",
+            "product",
+            "assortment",
+            "pricing strategy",
+            "customer service",
+            "and competition.",
+            "Students should identify key insights and propose strategies based",
+            "on their analysis."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Divide students into groups and assign each group a specific retail market segment. Students should conduct market research to understand consumer preferences, market trends, competitive landscape, and growth opportunities within their assigned segment. They can present their findings and recommendations to the class.",
+          "hours": null,
+          "topics": [
+            "Divide students into groups and assign each group a specific retail",
+            "market segment. Students should conduct market research to",
+            "understand consumer preferences",
+            "market trends",
+            "competitive",
+            "landscape",
+            "and growth opportunities within their assigned segment.",
+            "They can present their findings and recommendations to the class."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Chetan Bajaj, Rajnish Thuli, Nidhi Varma Srivastava – Retail Management – Oxford Publishing, India",
+    "Michael Levy, Barton Weitz, Retail Management, McGraw Hill",
+    "Barman, Evans &Mathur – Retail Management- A Strategic Approach, Pearson Publications",
+    "David Gilbert – Retailing Management – Pearson Education",
+    "K.V.S. Madaan – Fundamentals of Retailing – Tata McGraw Hill"
+  ],
+  "rawTextExcerpt": "Course Code COM3MN208\nCourse Title RETAIL BUSINESS MANAGEMENT\nType of Course MINOR\nSemester III\nAcademic Level 200-299\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek\nper week | per week\n4 3 2 75\nPre-requisites Students should know about the basic concepts of marketing\nCourse Summary By the end of this course, students will comprehend the fundamental\nprinciples and dynamics of retailing, distinguishing between organized\nand unorganized retail formats, and understanding the retail life cycle,\nchallenges, and opportunities in the Indian context. They will also\ndevelop a comprehensive understanding of consumer behavior in retail\nsettings, the significance of store formats, pricing strategies, and the\nintegration of technology in retail decision-making processes.\nCourse Outcomes (CO):\nCO CO Statement Cognitive Knowledge Evaluation Tools used\nLevel* | Category\nCO1 Gain a comprehensive | U C Examination\nunderstanding of the retail | Assignment\nindustry, including its role,\nclassification, growth patterns, and\nchallenges, with a focus on the\nIndian context.\nCO2 Develop proficiency in analyzing | Ap P Examination\nfactors influencing consumer | Assignment\nbehavior in retail settings, | Case analysis\nidentifying various types of retail\nstores, and evaluating location,\npositioning, and visual\nmerchandising strategies.\nDemonstrate competence in | Ap P Case Study\nformulating retail pricing policies, | Project\nimplementing pricing strategies, | Exam\nand designing effective sales\npromotion campaigns, while also\nunderstanding the role of\ntechnology and ethical\nconsiderations in retail decision-\nmaking processes.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI | 10 15\nTHE RETAIL FUNCTION\n1 Introduction to Retailing – Role of Retailing\n2 Organised vs Un-organised Retailing – Classification of Retail\nStores – Growth of Retail Formats – Observation Study on Mall\nManagement (Mall Visit Required) – Retail Life Cycle\n3 An Overview of Retail Industry in India – Problems & Prospects\nof Retailing in India\n.4 Multi-Channel Retailing – Franchising – Non-Store Retailing\nIndian Scenario\n5 Functions of Retailing\nII | 10 20\nUNDERSTANDING RETAIL CONSUMERS & STORE FORMATS\n6. Factors Influencing Retail Shopper\n7 Types of Retail Stores\n8 Factors affecting Retail Location – Location Analysis -\n9 Store Positioning – Store Design & Visual Merchandising\nIII | 12 20\nRETAIL PRICING AND PROMOTION\n10 Retail Pricing – Pricing Policies –Factors Influencing Pricing –\nElements of Retail Price\n11. Price Sensitivity and Mark Down Policy\n12. Retail Pricing Strategies – Every Day Low Pricing (EDLP) –\nDiscussion on Retail Pricing Strategies of Major Retail Groups in India –\nCase Studies\n13.Retail Sales Promotion Strategies\nIV TECHNOLOGY AND RETAIL DECISIONS 13 15\n14. Integrated Systems & Networking - EDI\n15. Bar Coding – RFID – Its Applications in Retailing\n16.Electronic Retailing – Role of Online Retailing\n17. Consumerism & Ethics in Retailing\nV Practicum: It is recommended to conduct the following practical exercises 30\n1. Assign students to conduct a SWOT analysis of various retail\nbusinesses. They can analyze factors such as location, product\nassortment, pricing strategy, customer service, and competition.\nStudents should identify key insights and propose strategies based\non their analysis.\n2. Divide students into groups and assign each group a specific retail\nmarket segment. Students should conduct market research to\nunderstand consumer preferences, market trends, competitive\nlandscape, and growth opportunities within their assigned segment.\nThey can present their findings and recommendations to the class.\nReferences:\n1. Chetan Bajaj, Rajnish Thuli, Nidhi Varma Srivastava – Retail Management – Oxford\nPublishing, India\n2. Michael Levy, Barton Weitz, Retail Management, McGraw Hill\n3. Barman, Evans &Mathur – Retail Management- A Strategic Approach, Pearson\nPublications\n4. David Gilbert – Retailing Management – Pearson Education\n5. K.V.S. Madaan – Fundamentals of Retailing – Tata McGraw Hill",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 289,
+  "pdfPageEnd": 292,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

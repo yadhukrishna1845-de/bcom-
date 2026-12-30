@@ -1,0 +1,408 @@
+{
+  "id": "uoc-2026-27__COM5EJ302-1",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ302(1)",
+  "normalizedCourseCode": "COM5EJ302",
+  "printedCourseCode": "COM5EJ302(1)",
+  "officialCourseTitle": "SECURITY ANALYSIS AND PORTFOLIO",
+  "catalogTitle": "Security Analysis and Portfolio Management",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "undefined: FINANCE",
+  "semester": 5,
+  "academicLevel": "300-399",
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Students should have basic knowledge of Financial Markets",
+  "courseSummary": "instruments, market efficiency, behavioural aspects of investing, and modern portfolio theory. The course also includes an applied component enabling students to analyse securities and construct portfolios using practical tools.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C return characteristics of financial   Assignment/Seminar/Pra securities.   cticum Construct and evaluate investment   Examination/Assignment portfolios using portfolio theory,   /",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Ap P CAPM, and performance   Seminar/Practicum measurement techniques.   Case study Apply appropriate valuation techniques to determine the intrinsic value of bonds, preference   Project",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "An P shares, and equity shares using   Case study fundamental and technical approaches. Examinations Examine market efficiency and Seminar/Debate",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "behavioural factors influencing Project investment decisions. Case study",
+      "cognitiveLevel": "U C",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "nvestment Environment and Risk–Return Foundations",
+      "hours": 12,
+      "marks": 18,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Investment Framework - Meaning of Investment - Investment vs Speculation vs 2 Gambling - Objectives of Investment (income, growth, safety, liquidity) -",
+          "hours": null,
+          "topics": [
+            "Investment Framework",
+            "Meaning of Investment",
+            "Investment vs Speculation vs 2",
+            "Gambling",
+            "Objectives of Investment (income",
+            "growth",
+            "safety",
+            "liquidity)"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Investment process: policy statement, analysis, selection, review–Classification of investments:Based on Nature of Asset – Real and Financial Assets -Marketability –Income Pattern –Maturity Financial Markets & Instruments - Primary and secondary markets - Role of stock 2",
+          "hours": null,
+          "topics": [
+            "Investment process: policy statement",
+            "analysis",
+            "selection",
+            "review",
+            "Classification of",
+            "investments:Based on Nature of Asset",
+            "Real and Financial Assets",
+            "Marketability",
+            "Income Pattern",
+            "Maturity",
+            "Financial Markets & Instruments",
+            "Primary and secondary markets",
+            "Role of stock 2"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "exchanges - Market participants (investors, brokers, institutions, regulators) - Overview of regulatory framework (role of SEBI). Risk – Types and Measurement - Meaning of risk - Systematic and unsystematic 3 risk - Business risk and financial risk - Measurement of risk: - Variance - Standard deviation - Numerical problems on variance and standard deviation (simple data sets) Return Measurement - Holding Period Return (HPR) - Expected return - 3",
+          "hours": null,
+          "topics": [
+            "exchanges",
+            "Market participants (investors",
+            "brokers",
+            "institutions",
+            "regulators)",
+            "Overview of regulatory framework (role of SEBI).",
+            "Risk",
+            "Types and Measurement",
+            "Meaning of risk",
+            "Systematic and unsystematic 3",
+            "risk",
+            "Business risk and financial risk",
+            "Measurement of risk:",
+            "Variance"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Historical return calculation - Average return (arithmetic mean) - Simple numerical problems Risk–Return Trade-off & Diversification- Relationship between risk and return - 2",
+          "hours": null,
+          "topics": [
+            "Historical return calculation",
+            "Average return (arithmetic mean)",
+            "Simple",
+            "numerical problems",
+            "Risk",
+            "Return Trade",
+            "off & Diversification",
+            "Relationship between risk and return"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Risk aversion - Concept of diversification - Reduction of unsystematic risk - Introduction to portfolio concept",
+          "hours": null,
+          "topics": [
+            "Risk aversion",
+            "Concept of diversification",
+            "Reduction of unsystematic risk",
+            "Introduction to portfolio concept"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "Portfolio Theory and Asset Pricing",
+      "hours": 12,
+      "marks": 18,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Portfolio Risk and Return -Portfolio concept - Portfolio return (only two-asset",
+          "hours": null,
+          "topics": [
+            "Portfolio Risk and Return",
+            "Portfolio concept",
+            "Portfolio return (only two",
+            "asset"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "case) - Correlation coefficient - Portfolio risk calculation (two-asset case) - Numerical problems (simple level) Markowitz Model -Efficient frontier - Minimum variance portfolio - Risk-return 7 3 combinations (Conceptual - no problems) Capital Asset Pricing Model (CAPM) -Systematic vs unsystematic risk - Beta –",
+          "hours": 3,
+          "topics": [
+            "case)",
+            "Correlation coefficient",
+            "Portfolio risk calculation (two",
+            "asset case)",
+            "Numerical problems (simple level)",
+            "Markowitz Model",
+            "Efficient frontier",
+            "Minimum variance portfolio",
+            "Risk",
+            "return",
+            "7 3",
+            "combinations (Conceptual",
+            "no problems)",
+            "Capital Asset Pricing Model (CAPM)"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "meaning and interpretation - Security Market Line (SML) - Capital Market Line (CML) - CAPM equation (basic numerical problems) Portfolio Management & Performance Evaluation - Active vs passive management - Portfolio revision strategies - Performance evaluation 9 3 measures:Sharpe Ratio - Treynor Ratio - Jensen’s Alpha (concept + simple computation)",
+          "hours": 3,
+          "topics": [
+            "meaning and interpretation",
+            "Security Market Line (SML)",
+            "Capital Market Line",
+            "(CML)",
+            "CAPM equation (basic numerical problems)",
+            "Portfolio Management & Performance Evaluation",
+            "Active vs passive",
+            "management",
+            "Portfolio revision strategies",
+            "Performance evaluation",
+            "9 3",
+            "measures:Sharpe Ratio",
+            "Treynor Ratio",
+            "Jensen’s Alpha (concept + simple"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "Security Valuation",
+      "hours": 14,
+      "marks": 18,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Bond Valuation - Features of bonds - Types of bonds (government, corporate, 3",
+          "hours": null,
+          "topics": [
+            "Bond Valuation",
+            "Features of bonds",
+            "Types of bonds (government",
+            "corporate"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "zero coupon) - Bond pricing model - Yield to Maturity (YTM) – concept - Simple numerical problems on bond valuation Preference Share Valuation - Features of preference shares - Valuation formula 2 (perpetuity model) - Numerical problems Equity Valuation - Concept of intrinsic value - Dividend Discount Model (DDM) 3",
+          "hours": null,
+          "topics": [
+            "zero coupon)",
+            "Bond pricing model",
+            "Yield to Maturity (YTM)",
+            "concept",
+            "Simple",
+            "numerical problems on bond valuation",
+            "Preference Share Valuation",
+            "Features of preference shares",
+            "Valuation formula 2",
+            "(perpetuity model)",
+            "Numerical problems",
+            "Equity Valuation",
+            "Concept of intrinsic value",
+            "Dividend Discount Model (DDM) 3"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "- Zero growth model - Constant growth model (Gordon model) - Simple numerical problems - Earnings capitalization approach (concept only) Fundamental Analysis - Economic analysis (GDP, inflation, interest rate – 3",
+          "hours": null,
+          "topics": [
+            "Zero growth model",
+            "Constant growth model (Gordon model)",
+            "Simple",
+            "numerical problems",
+            "Earnings capitalization approach (concept only)",
+            "Fundamental Analysis",
+            "Economic analysis (GDP",
+            "inflation",
+            "interest rate"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "overview) - Industry analysis (life cycle concept) - Company analysis - Intrinsic value vs market value Technical Analysis - Assumptions of technical analysis - Dow Theory (basic 3 principles) - Chart types (line, bar, candlestick – conceptual) - Support and resistance levels - Moving averages - Relative Strength Index (concept only – no calculation)",
+          "hours": null,
+          "topics": [
+            "overview)",
+            "Industry analysis (life cycle concept)",
+            "Company analysis",
+            "Intrinsic",
+            "value vs market value",
+            "Technical Analysis",
+            "Assumptions of technical analysis",
+            "Dow Theory (basic 3",
+            "principles)",
+            "Chart types (line",
+            "bar",
+            "candlestick",
+            "conceptual)",
+            "Support and"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "Market Efficiency and Behavioural Finance",
+      "hours": 10,
+      "marks": 16,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Efficient Market Hypothesis - Concept of market efficiency - Weak, semi-strong 3 and strong forms - Implications for investors - Criticisms of EMH Behavioural Finance - Limitations of traditional finance - Investor 3",
+          "hours": null,
+          "topics": [
+            "Efficient Market Hypothesis",
+            "Concept of market efficiency",
+            "Weak",
+            "semi",
+            "strong 3",
+            "and strong forms",
+            "Implications for investors",
+            "Criticisms of EMH",
+            "Behavioural Finance",
+            "Limitations of traditional finance",
+            "Investor 3"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "biases:Overconfidence - Herd behaviour – Anchoring - Loss aversion - Prospect theory (basic idea) Credit Rating - Meaning and need for credit rating - Credit rating process - 2 Rating symbols - Limitations of credit rating Market Indices - Meaning and purpose of stock market indices -Methods of index 2",
+          "hours": null,
+          "topics": [
+            "biases:Overconfidence",
+            "Herd behaviour",
+            "Anchoring",
+            "Loss aversion",
+            "Prospect",
+            "theory (basic idea)",
+            "Credit Rating",
+            "Meaning and need for credit rating",
+            "Credit rating process",
+            "Rating symbols",
+            "Limitations of credit rating",
+            "Market Indices",
+            "Meaning and purpose of stock market indices",
+            "Methods of index 2"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "construction (price-weighted, market-cap weighted – concept) - Uses of indices - Index as performance benchmark",
+          "hours": null,
+          "topics": [
+            "construction (price",
+            "weighted",
+            "market",
+            "cap weighted",
+            "concept)",
+            "Uses of indices",
+            "Index as performance benchmark"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "OPEN-ENDED MODULE 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Calculation of Risk and Return of securities using Stock Exchange data base with the help of Spread Sheet Packages.",
+          "hours": null,
+          "topics": [
+            "Calculation of Risk and Return of securities using Stock Exchange data",
+            "base with the help of Spread Sheet Packages."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Conduct practical exercises of Technical Analysis",
+          "hours": null,
+          "topics": [
+            "Conduct practical exercises of Technical Analysis"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Case analysis using Stock Market Data Investment Research Report -Structure of an investment report- buy/sell/hold recommendations - Risk disclosure Stock Selection Workshop - Selecting listed companies - Data collection- Ratio analysis - Intrinsic value estimation Seminar / Case Study / Live Market Observation - Case discussion on market crash - IPO analysis - Sectoral analysis - Student presentations",
+          "hours": null,
+          "topics": [
+            "Case analysis using Stock Market Data",
+            "Investment Research Report",
+            "Structure of an investment report",
+            "buy/sell/hold recommendations",
+            "Risk disclosure",
+            "Stock Selection Workshop",
+            "Selecting listed companies",
+            "Data collection",
+            "Ratio analysis",
+            "Intrinsic value estimation",
+            "Seminar / Case Study / Live Market Observation",
+            "Case discussion on",
+            "market crash",
+            "IPO analysis"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Bodie, Z., Kane, A., & Marcus, A. J. (2021). Investments (12th ed.). McGraw-HillBodie, Z., Kane, A., & Marcus, A. J. (2021). Investments (12th ed.). McGraw Education.",
+    "Brigham, E. F., & Ehrhardt, M. C. (2020). Financial management: Theory and practice (16th ed.). Cengage Learning.",
+    "Chandra, P. (2017). Investment analysis and portfolio management (5th ed.). McGraw-Chandra, P. (2017). Investment analysis and portfolio management (5th ed.). McGraw Hill Education.",
+    "Fabozzi, F. J. (2018). Investment management (2nd ed.). Pearson.",
+    "Fischer, D. E., & Jordan, R. J. (2019). Security analysis and portfolio management (6th ed.). Pearson.",
+    "Reilly, F. K., & Brown, K. C. (2019). Investment analysis and portfolio management (11th ed.). Cengage Learning. Sharpe, W. F., Alexander, G. J., & Bailey, J. V. (2018). Investments (7th ed.). Pearson"
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ302 (1)\nSECURITY ANALYSIS AND PORTFOLIO\nCourse Title\nMANAGEMENT\nType of Course Major (Elective)\nSemester V\nAcademic Level 300-399\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 4 60\nPre-requisites Students should have basic knowledge of Financial Markets\nand Financial Accounting. They are expected to understand\ntime value of money concepts, financial statements, and\nelementary statistical measures such as mean and standard\ndeviation. Basic numerical and analytical skills are required.\nThis course introduces students to the principles of investment\nanalysis, security valuation, and portfolio management. It\ncovers risk–return analysis, valuation of equity and debt\nCourse Summary | instruments, market efficiency, behavioural aspects of\ninvesting, and modern portfolio theory. The course also\nincludes an applied component enabling students to analyse\nsecurities and construct portfolios using practical tools.\nCourse Outcome (CO):\nCognitive Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category\nExplain the investment | Examinations/Review\nenvironment and analyse the risk– | /Quizzes/\nCO1 | U C\nreturn characteristics of financial | Assignment/Seminar/Pra\nsecurities. | cticum\nConstruct and evaluate investment | Examination/Assignment\nportfolios using portfolio theory, | /\nCO2 | Ap P\nCAPM, and performance | Seminar/Practicum\nmeasurement techniques. | Case study\nApply appropriate valuation\ntechniques to determine the\nintrinsic value of bonds, preference | Project\nCO3 | An P\nshares, and equity shares using | Case study\nfundamental and technical\napproaches.\nExaminations\nExamine market efficiency and\nSeminar/Debate\nCO4 | behavioural factors influencing | U C\nProject\ninvestment decisions.\nCase study\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta cognitive\nKnowledge (M)\nMod Unit Content Hrs Marks\nule | 70\nInvestment Environment and Risk–Return Foundations 12 18\nInvestment Framework - Meaning of Investment - Investment vs Speculation vs | 2\nGambling - Objectives of Investment (income, growth, safety, liquidity) -\n1 | Investment process: policy statement, analysis, selection, review–Classification of\nI | investments:Based on Nature of Asset – Real and Financial Assets -Marketability\n–Income Pattern –Maturity\nFinancial Markets & Instruments - Primary and secondary markets - Role of stock | 2\n2 | exchanges - Market participants (investors, brokers, institutions, regulators) -\nOverview of regulatory framework (role of SEBI).\nRisk – Types and Measurement - Meaning of risk - Systematic and unsystematic | 3\nrisk - Business risk and financial risk - Measurement of risk: - Variance -\nStandard deviation - Numerical problems on variance and standard deviation\n(simple data sets)\nReturn Measurement - Holding Period Return (HPR) - Expected return - | 3\n4 | Historical return calculation - Average return (arithmetic mean) - Simple\nnumerical problems\nRisk–Return Trade-off & Diversification- Relationship between risk and return - | 2\n5 | Risk aversion - Concept of diversification - Reduction of unsystematic risk -\nIntroduction to portfolio concept\nPortfolio Theory and Asset Pricing 12 18\nPortfolio Risk and Return -Portfolio concept - Portfolio return (only two-asset\n6 | case) - Correlation coefficient - Portfolio risk calculation (two-asset case) - | 3\nNumerical problems (simple level)\nMarkowitz Model -Efficient frontier - Minimum variance portfolio - Risk-return\n7 | 3\ncombinations (Conceptual - no problems)\nII | Capital Asset Pricing Model (CAPM) -Systematic vs unsystematic risk - Beta –\n8 | meaning and interpretation - Security Market Line (SML) - Capital Market Line | 3\n(CML) - CAPM equation (basic numerical problems)\nPortfolio Management & Performance Evaluation - Active vs passive\nmanagement - Portfolio revision strategies - Performance evaluation\n9 | 3\nmeasures:Sharpe Ratio - Treynor Ratio - Jensen’s Alpha (concept + simple\ncomputation)\nSecurity Valuation 14 18\nBond Valuation - Features of bonds - Types of bonds (government, corporate, | 3\n10 | zero coupon) - Bond pricing model - Yield to Maturity (YTM) – concept - Simple\nnumerical problems on bond valuation\nPreference Share Valuation - Features of preference shares - Valuation formula | 2\n(perpetuity model) - Numerical problems\nIII\nEquity Valuation - Concept of intrinsic value - Dividend Discount Model (DDM) | 3\n12 | - Zero growth model - Constant growth model (Gordon model) - Simple\nnumerical problems - Earnings capitalization approach (concept only)\nFundamental Analysis - Economic analysis (GDP, inflation, interest rate – | 3\n13 | overview) - Industry analysis (life cycle concept) - Company analysis - Intrinsic\nvalue vs market value\nTechnical Analysis - Assumptions of technical analysis - Dow Theory (basic | 3\nprinciples) - Chart types (line, bar, candlestick – conceptual) - Support and\nresistance levels - Moving averages - Relative Strength Index (concept only – no\ncalculation)\nMarket Efficiency and Behavioural Finance 10 16\nEfficient Market Hypothesis - Concept of market efficiency - Weak, semi-strong | 3\nand strong forms - Implications for investors - Criticisms of EMH\nBehavioural Finance - Limitations of traditional finance - Investor | 3\n16 | biases:Overconfidence - Herd behaviour – Anchoring - Loss aversion - Prospect\ntheory (basic idea)\nIV\nCredit Rating - Meaning and need for credit rating - Credit rating process - | 2\nRating symbols - Limitations of credit rating\nMarket Indices - Meaning and purpose of stock market indices -Methods of index | 2\n18 | construction (price-weighted, market-cap weighted – concept) - Uses of indices -\nIndex as performance benchmark\nOPEN-ENDED MODULE 12\nCalculation of Risk and Return of securities using Stock Exchange data\nbase with the help of Spread Sheet Packages.\n2 Conduct practical exercises of Technical Analysis\n3 Case a",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 122,
+  "pdfPageEnd": 126,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

@@ -225,7 +225,7 @@ export default function Home() {
             to="/about"
             className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full border border-[#10122F] bg-white px-5 py-2.5 text-[13px] font-bold text-[#10122F] transition hover:bg-[#080B35] hover:text-white dark:border-white/25 dark:bg-[#111648] dark:text-white"
           >
-            How BrightMinds + COMMERCIA Works <ArrowRight className="h-4 w-4" />
+            How COMMERCIA Works <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
 

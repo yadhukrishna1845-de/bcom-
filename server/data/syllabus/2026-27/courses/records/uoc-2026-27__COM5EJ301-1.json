@@ -1,0 +1,223 @@
+{
+  "id": "uoc-2026-27__COM5EJ301-1",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ301(1)",
+  "normalizedCourseCode": "COM5EJ301",
+  "printedCourseCode": "COM5EJ301(1)",
+  "officialCourseTitle": "MANAGEMENT OF FINANCIAL SERVICES",
+  "catalogTitle": "Management of Financial Services",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "undefined: FINANCE",
+  "semester": 5,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Understanding of basic financial concepts such as interest rates,",
+  "courseSummary": "This course provides an in-depth exploration of financial markets and the crucial role played by intermediaries in facilitating the flow of funds and managing financial transactions.",
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "Understanding the role and function ofU C ExaminationExamination financial markets in the economy.   Quiz AssignmentAssignment",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Analyzing the various types of financialAn C Instructor-createdInstructor intermediaries and their significance in   exams the financial system.   AssignmentsAssignments",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "Evaluating the regulatory E C Project frameworks governing   Case studyCase study financial markets and Exam intermediaries",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO4",
+      "statement": "Applying theoretical concepts to realAp P Case studyCase study world financial market scenarios.   Exam",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "INTRODUCTION TO FINANCIAL SERVICES",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Indian Financial System- structure of financial system- financial market-financial institutions-financial instruments- financial services- intermediaries",
+          "hours": null,
+          "topics": [
+            "Indian Financial System",
+            "structure of financial system",
+            "financial market",
+            "financial institutions",
+            "financial instruments",
+            "financial services",
+            "intermediaries"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Financial services Industry-emergence and developments- financial innovation",
+          "hours": null,
+          "topics": [
+            "Financial services Industry",
+            "emergence and developments",
+            "financial innovation"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Current scenario and challenges in the financial services sector in India.",
+          "hours": null,
+          "topics": [
+            "Current scenario and challenges in the financial services",
+            "sector in India."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I FEE BASED FINANCIAL SERVICES",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "4.Merchant Banking-functions and role of merchant bankers- SEBI guidelines on merchant bankers- Merchant Banking in India 5.Credit Rating- Concept- process of Credit rating- Credit rating agencies in India 6.Securitization of debt/assets- parties to securitization transaction- process -mechanism- securitization in India",
+          "hours": null,
+          "topics": [
+            "4.Merchant Banking",
+            "functions and role of merchant bankers",
+            "SEBI guidelines on merchant bankers",
+            "Merchant Banking in",
+            "India",
+            "5.Credit Rating",
+            "Concept",
+            "process of Credit rating",
+            "Credit",
+            "rating agencies in India",
+            "6.Securitization of debt/assets",
+            "parties to securitization",
+            "transaction",
+            "process"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II FUND BASED FINANCIAL SERVICE",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Mutual Funds-concept- growth- types-product/scheme- functions of AMC-regulations regarding mutual funds 8.Venture Capital- scope- stages of venture capital financing- Guidelines for venture capital companies in India.",
+          "hours": null,
+          "topics": [
+            "Mutual Funds",
+            "concept",
+            "growth",
+            "types",
+            "product/scheme",
+            "functions of AMC",
+            "regulations regarding mutual funds",
+            "8.Venture Capital",
+            "scope",
+            "stages of venture capital financing",
+            "Guidelines for venture capital companies in India."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V FUND BASED FINANCIAL SERVICE",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Factoring mechanism-Types- functions- forfeiting – difference between factoring and forfeiting- Bill discounting",
+          "hours": null,
+          "topics": [
+            "Factoring mechanism",
+            "Types",
+            "functions",
+            "forfeiting",
+            "difference between factoring and forfeiting",
+            "Bill discounting"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "leasing – types of lease – regulatory framework of leasing in India ( Theory only) 11.Hire Purchase - legal framework- difference between leasing and hire purchase.",
+          "hours": null,
+          "topics": [
+            "leasing",
+            "types of lease",
+            "regulatory framework of leasing",
+            "in India ( Theory only)",
+            "11.Hire Purchase",
+            "legal framework",
+            "difference between",
+            "leasing and hire purchase."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "OPEN ENDED MODULE 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Advanced topics in financial services",
+          "hours": null,
+          "topics": [
+            "Advanced topics in financial services"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Kohn,Meir: Financial Institutions and Markets, Tata McGraw Hill.",
+    "BholeL.M: Financial Institutions and Markets,TataMc Graw Hill.",
+    "Desai,Vasantha:The Indian Financial System,HimalayaPublishingHouse.",
+    "Machiraju.R.H:Indian Financial System,Vikas Publishing House.",
+    "KhanM.Y:Indian Financial System,Tata McGraw Hill.",
+    "Varshney,P.M.,&D.K.Mittal,D.K.:Indian Financial System, Sulthan Chand &Sons",
+    "GordonE.&Natarajan K.: Financial Markets &Services, Himalaya Publishing House.",
+    "Pathak. V. Bharati: Indian Financial System. Pearson Education."
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ301 (1)\nCourse Title MANAGEMENT OF FINANCIAL SERVICES\nType of Course Major (Elective)\nSemester V\nAcademic | 300-399\nLevel\nCourse Details Credit | Lecture per | Tutorial | Practical | Total HoursTotal Hours\nweek | per week | per week\n4 | 4 - - | 60\nPre-requisites Understanding of basic financial concepts such as interest rates,\ncompounding, present value, and future value and knowledge of\nfinancial statements.\nCourse | This course provides an in-depth exploration of financial markets and\nSummary | the crucial role played by intermediaries in facilitating the flow of funds\nand managing financial transactions.\nCourse Outcomes (CO):\nCO CO Statement | Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO1 Understanding the role and function ofU C ExaminationExamination\nfinancial markets in the economy. | Quiz\nAssignmentAssignment\nCO2 Analyzing the various types of financialAn C Instructor-createdInstructor\nintermediaries and their significance in | exams\nthe financial system. | AssignmentsAssignments\nCO3 Evaluating the regulatory E C Project\nframeworks governing | Case studyCase study\nfinancial markets and\nExam\nintermediaries\nCO4 Applying theoretical concepts to realAp P Case studyCase study\nworld financial market scenarios. | Exam\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Content Hours Marks\nI INTRODUCTION TO FINANCIAL SERVICES 12 15\n1 Indian Financial System- structure of financial system-\nfinancial market-financial institutions-financial instruments-\nfinancial services- intermediaries\n2 Financial services Industry-emergence and developments-\nfinancial innovation\n3 Current scenario and challenges in the financial services\nsector in India.\nII FEE BASED FINANCIAL SERVICES 12 20\n4.Merchant Banking-functions and role of merchant bankers-\nSEBI guidelines on merchant bankers- Merchant Banking in\nIndia\n5.Credit Rating- Concept- process of Credit rating- Credit\nrating agencies in India\n6.Securitization of debt/assets- parties to securitization\ntransaction- process -mechanism- securitization in India\nIII FUND BASED FINANCIAL SERVICE 12 20\n7. Mutual Funds-concept- growth- types-product/scheme-\nfunctions of AMC-regulations regarding mutual funds\n8.Venture Capital- scope- stages of venture capital financing-\nGuidelines for venture capital companies in India.\nIV FUND BASED FINANCIAL SERVICE 12 15\n9. Factoring mechanism-Types- functions- forfeiting –\ndifference between factoring and forfeiting- Bill discounting\n10. leasing – types of lease – regulatory framework of leasing\nin India ( Theory only)\n11.Hire Purchase - legal framework- difference between\nleasing and hire purchase.\nV OPEN ENDED MODULE 12\nAdvanced topics in financial services\nReferences:\n1. Kohn,Meir: Financial Institutions and Markets, Tata McGraw Hill.\n2. BholeL.M: Financial Institutions and Markets,TataMc Graw Hill.\n3. Desai,Vasantha:The Indian Financial System,HimalayaPublishingHouse.\n4. Machiraju.R.H:Indian Financial System,Vikas Publishing House.\n5. KhanM.Y:Indian Financial System,Tata McGraw Hill.\n6. Varshney,P.M.,&D.K.Mittal,D.K.:Indian Financial System, Sulthan Chand &Sons\n7. GordonE.&Natarajan K.: Financial Markets &Services, Himalaya Publishing\nHouse.\n8. Pathak. V. Bharati: Indian Financial System.\nPearson Education.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 120,
+  "pdfPageEnd": 122,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

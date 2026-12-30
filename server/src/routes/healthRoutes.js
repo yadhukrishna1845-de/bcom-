@@ -22,7 +22,7 @@ export function createHealthRouter({ db, envConfig = null } = {}) {
 
     const activeAi = envConfig
       ? getActiveAiProvider(envConfig)
-      : { provider: "none", model: "gemini-2.5-flash", configured: false };
+      : { provider: "none", model: "gemini-3.5-flash-lite", configured: false };
     const geminiConfigured = envConfig ? isGeminiConfigured(envConfig) : false;
     const openaiConfigured = envConfig ? isOpenAiConfigured(envConfig) : false;
 
@@ -36,7 +36,7 @@ export function createHealthRouter({ db, envConfig = null } = {}) {
       aiModel: activeAi.model,
       openaiConfigured,
       geminiConfigured,
-      geminiModel: envConfig?.geminiModel || "gemini-2.5-flash",
+      geminiModel: envConfig?.geminiModel || "gemini-3.5-flash-lite",
       database: db ? (dbHealthy ? "connected" : "error") : "none",
       catalog: counts
     });

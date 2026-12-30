@@ -19,6 +19,16 @@ const CompanyComparePage = lazy(() => import("./pages/CompanyComparePage"));
 const DashboardPage = lazy(() => import("./pages/DashboardPage"));
 const SyllabusPage = lazy(() => import("./pages/SyllabusPage"));
 const PracticalLabsPage = lazy(() => import("./pages/PracticalLabsPage"));
+const AcademicProfilePage = lazy(() => import("./pages/AcademicProfilePage"));
+const SubjectsPage = lazy(() => import("./pages/SubjectsPage"));
+const TheoryLearningPage = lazy(() => import("./pages/TheoryLearningPage"));
+const SubjectPracticalLabCentre = lazy(() => import("./pages/SubjectPracticalLabCentre"));
+const AssessmentCentrePage = lazy(() => import("./pages/AssessmentCentrePage"));
+const ExamPrepPage = lazy(() => import("./pages/ExamPrepPage"));
+const AssignmentCentrePage = lazy(() => import("./pages/AssignmentCentrePage"));
+const AcademicProgressPage = lazy(() => import("./pages/AcademicProgressPage"));
+const FacultyDashboardPage = lazy(() => import("./pages/FacultyDashboardPage"));
+const AdminDashboardPage = lazy(() => import("./pages/AdminDashboardPage"));
 
 function RouteFallback() {
   return (
@@ -55,6 +65,16 @@ export default function App() {
               <Route path="/companies/:id" element={<CompanyDetailPage />} />
               <Route path="/syllabus" element={<SyllabusPage />} />
               <Route path="/syllabus/labs" element={<PracticalLabsPage />} />
+              <Route path="/profile" element={<AcademicProfilePage />} />
+              <Route path="/subjects" element={<SubjectsPage />} />
+              <Route path="/theory" element={<TheoryLearningPage />} />
+              <Route path="/practical-labs" element={<SubjectPracticalLabCentre />} />
+              <Route path="/assessments" element={<AssessmentCentrePage />} />
+              <Route path="/exam-prep" element={<ExamPrepPage />} />
+              <Route path="/assignments" element={<AssignmentCentrePage />} />
+              <Route path="/progress" element={<AcademicProgressPage />} />
+              <Route path="/faculty" element={<FacultyDashboardPage />} />
+              <Route path="/admin" element={<AdminDashboardPage />} />
               <Route path="/dashboard" element={<DashboardPage />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>

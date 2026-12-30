@@ -6,199 +6,204 @@
   "officialCourseCode": "COM3MN204",
   "normalizedCourseCode": "COM3MN204",
   "printedCourseCode": "COM3MN204",
-  "altMinorCode": null,
   "officialCourseTitle": "Financial Statement analysis and Cost Audit",
-  "titleComparison": {
-    "syllabusHeaderTitle": "Financial Statement analysis and Cost Audit",
-    "structureCatalogTitle": "Financial Statement analysis and Cost Audit",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Financial Statement analysis and Cost Audit",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group B: PROFESSIONAL ACCOUNTING / B2: COST AND MANAGEMENT ACCOUNTING",
+  "specializationOrGroup": "B2: COST AND MANAGEMENT ACCOUNTING",
   "semester": 3,
-  "printedSemester": "III",
   "academicLevel": "200 - 299",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": "Understand fundamental accounting principles, including the accounting equation, double-entry accounting, and the components of financial statements.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
-  "courseSummary": "Financial statement analysis involves understanding financial statements and interpreting the information they contain. The evolution of performance through statutory and non-statutory means is vital to entities and society.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "Understand fundamental accounting principles, including the accounting",
+  "courseSummary": null,
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U An",
-      "knowledgeCategory": "C P",
-      "evaluationTools": "Instructor-created exams / Quiz Examination Seminar"
+      "statement": "Understand fundamental basic financial statement analysis   Examination",
+      "cognitiveLevel": "U C Instructor-created tools and techniques of",
+      "knowledgeCategory": "exams / Quiz",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Examination Practical"
+      "statement": "Familiarize students with the and Cost Audit Reports.",
+      "cognitiveLevel": "An P Seminar basic structure of Cost Auditing",
+      "knowledgeCategory": "Examination",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Assignment / project Exam Project"
+      "statement": "Enable the students to apply the practice   project Exam",
+      "cognitiveLevel": "Ap P Practical financial analysis tools in",
+      "knowledgeCategory": "Assignment /",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "objectively based on and results and make",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Exam"
+      "statement": "Develop critical thinking skills entities objectively based on cost and results and make informed decisions.",
+      "cognitiveLevel": "An P Project to assess the performance of",
+      "knowledgeCategory": "Exam",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "e",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Cost Reduction Techniques and Performance management. 1 Cost control and cost reduction techniques –Contemporary Techniques 2 Learning Curve 3 Inventory Accounting and Valuation as per the Income Tax Act 4 Balance Score Card ,Social-Cost Benefit Analysis and Social Audit 5 Calculation of Different types costs related to the proposed project. (Focus on Cost Reduction)",
-      "hours": 10,
-      "marks": 15,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "II",
-      "title": "Financial Statement Analysis. 6 Evolution of Financial Accounting ,Cost Accounting and Management Accounting 7 Ratio Analysis: Meaning, Objectives, Utility, Limitations. RBI guidelines concerning different ratios and sector-specific thresholds. 8 Fund Flow statement 9 Cash Flow statement as per Ind AS 7.",
-      "hours": 12,
-      "marks": 25,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "III",
-      "title": "Cost Audit as per Companies(Cost Records and Audit) Rules,2014 (As Amended). 10 Audit ,Cost Audit , Management Audit, Government of India Report on Cost Accounting Records and Cost Audit 2024 11 Cost Auditor and Cost Audit Programme 12 Cost Auditing Assurance Standards 13 Cost Audit Process, Preparation and filing of Cost audit report to MCA in XBRL format.",
+      "title": "II Cost Audit as per Companies(Cost Records and Audit) Rules,2014 (As",
       "hours": 13,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "IV",
-      "title": "Fixed Capital and Working Capital. 14 Working Capital: Concepts, Types, and Importance 15 Factors Influencing Working Capital and Principles of Management 16 Estimation Techniques: Operating Cycle Method, Projected Balance Sheet Approach. 17 Presentation of Fixed Capital and Working Capital requirements concerning the proposed project in the project report. Module Unit Content Hours Practicum: It is recommended to conduct the following practical exercises Recommended to conduct the following: 1 Workshops: Conduct workshops on using spreadsheet software for financial statement analysis and provide hands-on exercises where students can perform ratio analysis, and visualize financial data. 2 Case studies: Develop case studies reflecting real-world financial scenarios, requiring students to analyze corporate financial statements, perform calculations, and provide recommendations for decision-making 3 Conducting mock Cost Audits of Institutions 4 Preparation of Project reports",
-      "hours": 10,
-      "marks": 15,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Amended).",
+          "hours": null,
+          "topics": [
+            "Amended)."
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Audit ,Cost Audit , Management Audit, Government of India Report on Cost Accounting Records and Cost Audit 2024",
+          "hours": 3,
+          "topics": [
+            "Audit",
+            "Cost Audit",
+            "Management Audit",
+            "Government of India Report",
+            "on Cost Accounting Records and Cost Audit 2024"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Cost Auditor and Cost Audit Programme 3",
+          "hours": null,
+          "topics": [
+            "Cost Auditor and Cost Audit Programme 3"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Cost Auditing Assurance Standards 3",
+          "hours": null,
+          "topics": [
+            "Cost Auditing Assurance Standards 3"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Cost Audit Process, Preparation and filing of Cost audit report to MCA 4 in XBRL format. IV Fixed Capital and Working Capital. 10 15",
+          "hours": null,
+          "topics": [
+            "Cost Audit Process",
+            "Preparation and filing of Cost audit report to MCA 4",
+            "in XBRL format.",
+            "IV Fixed Capital and Working Capital. 10 15"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Working Capital: Concepts, Types, and Importance 2",
+          "hours": null,
+          "topics": [
+            "Working Capital: Concepts",
+            "Types",
+            "and Importance 2"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Factors Influencing Working Capital and Principles of Management 3",
+          "hours": null,
+          "topics": [
+            "Factors Influencing Working Capital and Principles of Management 3"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Estimation Techniques: Operating Cycle Method, Projected Balance Sheet Approach.",
+          "hours": 3,
+          "topics": [
+            "Estimation Techniques: Operating Cycle Method",
+            "Projected Balance",
+            "Sheet Approach."
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Presentation of Fixed Capital and Working Capital requirements concerning the proposed project in the project report. Practicum: It is recommended to conduct the following practical exercises V Recommended to conduct the following: 30",
+          "hours": 2,
+          "topics": [
+            "Presentation of Fixed Capital and Working Capital requirements",
+            "concerning the proposed project in the project report.",
+            "Practicum: It is recommended to conduct the following practical exercises",
+            "V Recommended to conduct the following: 30"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Workshops: Conduct workshops on using spreadsheet software for financial statement analysis and provide hands-on exercises where students can perform ratio analysis, and visualize financial data.",
+          "hours": null,
+          "topics": [
+            "Workshops:",
+            "Conduct workshops on using spreadsheet software for financial statement",
+            "analysis and provide hands",
+            "on exercises where students can perform ratio",
+            "analysis",
+            "and visualize financial data."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Case studies: Develop case studies reflecting real-world financial scenarios, requiring students to analyze corporate financial statements, perform calculations, and provide recommendations for decision-making",
+          "hours": null,
+          "topics": [
+            "Case studies:",
+            "Develop case studies reflecting real",
+            "world financial scenarios",
+            "requiring",
+            "students to analyze corporate financial statements",
+            "perform calculations",
+            "and",
+            "provide recommendations for decision",
+            "making"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Conducting mock Cost Audits of Institutions",
+          "hours": null,
+          "topics": [
+            "Conducting mock Cost Audits of Institutions"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Preparation of Project reports",
+          "hours": null,
+          "topics": [
+            "Preparation of Project reports"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": 70,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "e",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Cost Reduction Techniques and Performance management. 1 Cost control and cost reduction techniques –Contemporary Techniques 2 Learning Curve 3 Inventory Accounting and Valuation as per the Income Tax Act 4 Balance Score Card ,Social-Cost Benefit Analysis and Social Audit 5 Calculation of Different types costs related to the proposed project. (Focus on Cost Reduction)",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Financial Statement Analysis. 6 Evolution of Financial Accounting ,Cost Accounting and Management Accounting 7 Ratio Analysis: Meaning, Objectives, Utility, Limitations. RBI guidelines concerning different ratios and sector-specific thresholds. 8 Fund Flow statement 9 Cash Flow statement as per Ind AS 7.",
-        "marks": 25
-      },
-      {
-        "moduleNo": "III",
-        "title": "Cost Audit as per Companies(Cost Records and Audit) Rules,2014 (As Amended). 10 Audit ,Cost Audit , Management Audit, Government of India Report on Cost Accounting Records and Cost Audit 2024 11 Cost Auditor and Cost Audit Programme 12 Cost Auditing Assurance Standards 13 Cost Audit Process, Preparation and filing of Cost audit report to MCA in XBRL format.",
-        "marks": 15
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Fixed Capital and Working Capital. 14 Working Capital: Concepts, Types, and Importance 15 Factors Influencing Working Capital and Principles of Management 16 Estimation Techniques: Operating Cycle Method, Projected Balance Sheet Approach. 17 Presentation of Fixed Capital and Working Capital requirements concerning the proposed project in the project report. Module Unit Content Hours Practicum: It is recommended to conduct the following practical exercises Recommended to conduct the following: 1 Workshops: Conduct workshops on using spreadsheet software for financial statement analysis and provide hands-on exercises where students can perform ratio analysis, and visualize financial data. 2 Case studies: Develop case studies reflecting real-world financial scenarios, requiring students to analyze corporate financial statements, perform calculations, and provide recommendations for decision-making 3 Conducting mock Cost Audits of Institutions 4 Preparation of Project reports",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Instructor-created exams / Quiz Examination Seminar",
-      "Examination Practical",
-      "Assignment / project Exam Project",
-      "Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Dr. S.N. Maheswari: Management Accounting.",
-      "2. Saxena: Management Accounting.",
-      "3. Made Gowda: Management Accounting.",
-      "4. Dr. S. N. Goyal and Manmohan: Management Accounting.",
-      "5. Advanced Management Accounting Taxmann Ravi M. Kishore.",
-      "6. R.S.N. Pillai and Bagavathi: Management Accounting.",
-      "7. Sharma and Gupta: Management Accounting.",
-      "8.ICMAI Study Materials"
-    ],
-    "sectionHeading": "References :"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 243,
-    "pdfPageEnd": 246,
-    "printedPageStart": 241,
-    "printedPageEnd": 244
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Dr. S.N. Maheswari: Management Accounting.",
+    "Saxena: Management Accounting.",
+    "Made Gowda: Management Accounting.",
+    "Dr. S. N. Goyal and Manmohan: Management Accounting.",
+    "Advanced Management Accounting Taxmann Ravi M. Kishore.",
+    "R.S.N. Pillai and Bagavathi: Management Accounting.",
+    "Sharma and Gupta: Management Accounting. 8.ICMAI Study Materials"
+  ],
+  "rawTextExcerpt": "Course Code COM3MN204\nCourse Title Financial Statement analysis and Cost Audit\nType of Course Minor\nSemester III\nAcademic Level 200 - 299\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites Understand fundamental accounting principles, including the accounting\nequation, double-entry accounting, and the components of financial\nstatements.\nCourse | Financial statement analysis involves understanding financial statements\nSummary | and interpreting the information they contain. The evolution of\nperformance through statutory and non-statutory means is vital to\nentities and society.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools\nLevel* | Category# | used\nCO | Understand fundamental basic | U C Instructor-created\n1 | tools and techniques of | exams / Quiz\nfinancial statement analysis | Examination\nCO | Familiarize students with the | An P Seminar\n2 | basic structure of Cost Auditing | Examination\nand Cost Audit Reports.\nCO | Enable the students to apply the | Ap P Practical\n3 | financial analysis tools in | Assignment /\npractice | project\nExam\nCO | Develop critical thinking skills | An P Project\n4 | to assess the performance of | Exam\nentities objectively based on\ncost and results and make\ninformed decisions.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Unit Content Hours Marks\ne | 70\nI Cost Reduction Techniques and Performance management. 10 15\n1 Cost control and cost reduction techniques –Contemporary Techniques 3\n2 Learning Curve 2\n3 Inventory Accounting and Valuation as per the Income Tax Act 2\n4 Balance Score Card ,Social-Cost Benefit Analysis and Social Audit 3\n5 Calculation of Different types costs related to the proposed project.\n(Focus on Cost Reduction)\nII Financial Statement Analysis. 12 25\n6 Evolution of Financial Accounting ,Cost Accounting and Management 3\nAccounting\n7 Ratio Analysis: Meaning, Objectives, Utility, Limitations. RBI 3\nguidelines concerning different ratios and sector-specific thresholds.\n8 Fund Flow statement 3\n9 Cash Flow statement as per Ind AS 7. 3\nIII Cost Audit as per Companies(Cost Records and Audit) Rules,2014 (As 13 15\nAmended).\n10 Audit ,Cost Audit , Management Audit, Government of India Report | 3\non Cost Accounting Records and Cost Audit 2024\n11 Cost Auditor and Cost Audit Programme 3\n12 Cost Auditing Assurance Standards 3\n13 Cost Audit Process, Preparation and filing of Cost audit report to MCA 4\nin XBRL format.\nIV Fixed Capital and Working Capital. 10 15\n14 Working Capital: Concepts, Types, and Importance 2\n15 Factors Influencing Working Capital and Principles of Management 3\n16 Estimation Techniques: Operating Cycle Method, Projected Balance | 3\nSheet Approach.\n17 Presentation of Fixed Capital and Working Capital requirements | 2\nconcerning the proposed project in the project report.\nModule Unit Content Hours\nPracticum: It is recommended to conduct the following practical exercises\nV Recommended to conduct the following: 30\n1 Workshops:\nConduct workshops on using spreadsheet software for financial statement\nanalysis and provide hands-on exercises where students can perform ratio\nanalysis, and visualize financial data.\n2 Case studies:\nDevelop case studies reflecting real-world financial scenarios, requiring\nstudents to analyze corporate financial statements, perform calculations, and\nprovide recommendations for decision-making\n3 Conducting mock Cost Audits of Institutions\n4 Preparation of Project reports\nReferences :\n1. Dr. S.N. Maheswari: Management Accounting.\n2. Saxena: Management Accounting.\n3. Made Gowda: Management Accounting.\n4. Dr. S. N. Goyal and Manmohan: Management Accounting.\n5. Advanced Management Accounting Taxmann Ravi M. Kishore.\n6. R.S.N. Pillai and Bagavathi: Management Accounting.\n7. Sharma and Gupta: Management Accounting.\n8.ICMAI Study Materials",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 243,
+  "pdfPageEnd": 246,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

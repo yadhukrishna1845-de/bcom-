@@ -1,0 +1,268 @@
+{
+  "id": "uoc-2026-27__COM6EJ308-4",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM6EJ308(4)",
+  "normalizedCourseCode": "COM6EJ308",
+  "printedCourseCode": "COM6EJ308(4)",
+  "officialCourseTitle": "COMPUTERIZED ACCOUNTING WITH TALLY",
+  "catalogTitle": "Computerized Accounting with Tally",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major-elective",
+  "specializationOrGroup": "undefined: COMPUTER APPLICATIONS",
+  "semester": 6,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Students should have a foundational understanding of accounting",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C regarding the concepts   Assignment Computerized Accounting Shows the skill to use   Practical examinations",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "Tally software for Accounting   Exam Critically analyses and appreciates the   Project",
+      "cognitiveLevel": "Ap P",
+      "knowledgeCategory": "Project",
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "E P technological   Exam advantages of Tally",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Computerized accounting fundamentals",
+      "hours": 15,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction to Tally-Tally interface–f 11features–f 12configuration- Companycreation-Accounting groups-Accounting ledgers-.",
+          "hours": 7,
+          "topics": [
+            "Introduction to Tally",
+            "Tally interface",
+            "f 11features",
+            "f 12configuration",
+            "Companycreation",
+            "Accounting groups",
+            "Accounting ledgers"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Accounting vouchers-Vouchers entry. InventoryManagementwithTally-Stockgroups-Stockitems- Stockcategory-Unitofmeasures-Godown -Inventory vouchers",
+          "hours": 8,
+          "topics": [
+            "Accounting vouchers",
+            "Vouchers entry.",
+            "InventoryManagementwithTally",
+            "Stockgroups",
+            "Stockitems",
+            "Stockcategory",
+            "Unitofmeasures",
+            "Godown",
+            "Inventory vouchers"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Integration of Accounting with Inventory",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "3",
+          "content": "Bill wise details - Invoicing - Costcentre-Costcategory- Budgetandcontrol-Bankreconciliation-Interestcalculation–Order Processing - Bill of material",
+          "hours": 5,
+          "topics": [
+            "Bill wise details",
+            "Invoicing",
+            "Costcentre",
+            "Costcategory",
+            "Budgetandcontrol",
+            "Bankreconciliation",
+            "Interestcalculation",
+            "Order",
+            "Processing",
+            "Bill of material"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Accounting and Inventory Reports - Trading, Profit and loss A/c - 5 Balance Sheet -LedgersLedgers -Cost centre and budget reports",
+          "hours": null,
+          "topics": [
+            "Accounting and Inventory Reports",
+            "Trading",
+            "Profit and loss A/c",
+            "Balance Sheet",
+            "LedgersLedgers",
+            "Cost centre and budget reports"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Cash book and bank book - Inventory reports – Decision supporting 5 tools - Ratio analysis - Cash flows - Fund flow",
+          "hours": null,
+          "topics": [
+            "Cash book and bank book",
+            "Inventory reports",
+            "Decision supporting 5",
+            "tools",
+            "Ratio analysis",
+            "Cash flows",
+            "Fund flow"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Tax Application in Tally",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Introduction toto GSTGST - GST activation and classification – GST 5 computation - Composite GST",
+          "hours": null,
+          "topics": [
+            "Introduction toto GSTGST",
+            "GST activation and classification",
+            "GST 5",
+            "computation",
+            "Composite GST"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Input Tax credit - Tax Invoice, Credit and Debit Notes -ReturnsReturns- 5 Transfer of Input Tax Credit – Recent features",
+          "hours": null,
+          "topics": [
+            "Input Tax credit",
+            "Tax Invoice",
+            "Credit and Debit Notes",
+            "ReturnsReturns",
+            "Transfer of Input Tax Credit",
+            "Recent features"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Technology Advantage of Tally",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "8",
+          "content": "Technology Advantage of Tally - Tally audit - Tally vault - Back up,Back up, 4 restore, merge and split of database",
+          "hours": null,
+          "topics": [
+            "Technology Advantage of Tally",
+            "Tally audit",
+            "Tally vault",
+            "Back up",
+            "restore",
+            "merge and split of database"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "ODBC interface - Export and import of data - web enabled reporting - 4 On line support of software",
+          "hours": null,
+          "topics": [
+            "ODBC interface",
+            "Export and import of data",
+            "web enabled reporting",
+            "On line support of software"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Practical applications for Tally – Generation of various reports in tally and preparation of financial statements using actual financial data of 12 business enterprises",
+          "hours": null,
+          "topics": [
+            "Practical applications for Tally",
+            "Generation of various reports in tally",
+            "and preparation of financial statements using actual financial data of 12",
+            "business enterprises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "A.K. Nadhani and K.K. Nadhani,Implementing Tally 6.3, 1/e BPB Publications, New Delhi.",
+          "hours": null,
+          "topics": [
+            "A.K. Nadhani and K.K. Nadhani",
+            "Implementing Tally 6.3",
+            "1/e BPB Publications",
+            "New",
+            "Delhi."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Namrata Agarwal, Tally 6.3 , 2004 Edition , Dream Tech., New Delhi.",
+          "hours": null,
+          "topics": [
+            "Namrata Agarwal",
+            "Tally 6.3",
+            "2004 Edition",
+            "Dream Tech.",
+            "New Delhi."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Sridharan,,Narmadha Publications, May 2003. MAJOR ELECTIVE COURSES: 5 TRAVEL AND TOURISM",
+          "hours": null,
+          "topics": [
+            "Sridharan",
+            "Narmadha Publications",
+            "May 2003.",
+            "MAJOR ELECTIVE COURSES: 5 TRAVEL AND TOURISM"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [],
+  "rawTextExcerpt": "Course Code COM6EJ308(4)\nCourse Title COMPUTERIZED ACCOUNTING WITH TALLY\nType of Course Major-elective\nSemester VI\nAcademic | 300-399\nLevel\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 4 - 60\nPre-requisites Students should have a foundational understanding of accounting\nprinciples, concepts, and practices.\nComputerized Accounting with Tally is a specialized course designed to\nCourse\nprovide students with comprehensive knowledge and practical skills in\nSummary\nusing Tally software for accounting and financial management purposes.\nCourse Outcome (CO):\nCognitive | Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nDemonstrate\nfundamental\nunderstanding | Examinations\nCO1 | U C\nregarding the concepts | Assignment\nComputerized\nAccounting\nShows the skill to use | Practical examinations\nCO2 Tally software for | Ap P | Project\nAccounting | Exam\nCritically analyses\nand appreciates the | Project\nCO3 | E P\ntechnological | Exam\nadvantages of Tally\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModule Unit Content Hrs Marks\nI Computerized accounting fundamentals 15 15\n1 Introduction to Tally-Tally interface–f 11features–f 12configuration- | 7\nCompanycreation-Accounting groups-Accounting ledgers-.\n2 Accounting vouchers-Vouchers entry. | 8\nInventoryManagementwithTally-Stockgroups-Stockitems-\nStockcategory-Unitofmeasures-Godown -Inventory vouchers\nII Integration of Accounting with Inventory 15 20\n3 Bill wise details - Invoicing - Costcentre-Costcategory- | 5\nBudgetandcontrol-Bankreconciliation-Interestcalculation–Order\nProcessing - Bill of material\n4 Accounting and Inventory Reports - Trading, Profit and loss A/c - 5\nBalance Sheet -LedgersLedgers -Cost centre and budget reports\n5 Cash book and bank book - Inventory reports – Decision supporting 5\ntools - Ratio analysis - Cash flows - Fund flow\nIII Tax Application in Tally | 10 20\n6 Introduction toto GSTGST - GST activation and classification – GST 5\ncomputation - Composite GST\n7 Input Tax credit - Tax Invoice, Credit and Debit Notes -ReturnsReturns- 5\nTransfer of Input Tax Credit – Recent features\nIV Technology Advantage of Tally | 8 15\n8 Technology Advantage of Tally - Tally audit - Tally vault - Back up,Back up, 4\nrestore, merge and split of database\n9 ODBC interface - Export and import of data - web enabled reporting - 4\nOn line support of software\nV Open Ended Module | 12\nPractical applications for Tally – Generation of various reports in tally\nand preparation of financial statements using actual financial data of 12\nbusiness enterprises\n1. A.K. Nadhani and K.K. Nadhani,Implementing Tally 6.3, 1/e BPB Publications, New\nDelhi.\n2. Namrata Agarwal, Tally 6.3 , 2004 Edition , Dream Tech., New Delhi.\n3. Sridharan,,Narmadha Publications, May 2003.\nMAJOR ELECTIVE COURSES: 5 TRAVEL AND TOURISM",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 158,
+  "pdfPageEnd": 160,
+  "status": "partial",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

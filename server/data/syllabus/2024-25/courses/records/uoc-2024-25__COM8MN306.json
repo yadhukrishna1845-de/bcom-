@@ -6,107 +6,365 @@
   "officialCourseCode": "COM8MN306",
   "normalizedCourseCode": "COM8MN306",
   "printedCourseCode": "COM8MN306",
-  "altMinorCode": null,
   "officialCourseTitle": "REGULATORY FRAMEWORK FOR BANKING AND INSURANCE",
-  "titleComparison": {
-    "syllabusHeaderTitle": "REGULATORY FRAMEWORK FOR BANKING AND INSURANCE",
-    "structureCatalogTitle": "Regulatory Framework for Banking and Insurance",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Regulatory Framework for Banking and Insurance",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group C: FINANCIAL MASTERY / C2: FINTECH",
+  "specializationOrGroup": "C2: FINTECH",
   "semester": 8,
-  "printedSemester": "VIII",
-  "academicLevel": "300-399",
+  "academicLevel": null,
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total Hours | per week | per week per week | 4 4 - 60",
-    "moduleHoursSum": null,
-    "openEndedHours": null
-  },
-  "prerequisites": null,
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
-  "courseSummary": "Banking and Insurance Regulations in India: Overview of laws, RBI powers, KYC, schemes, consumer protection, risk management, and insurance governance",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
+  "courseSummary": null,
   "courseOutcomes": [
     {
-      "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations/Review Questions/Quizzes/ Assignment Examination"
-    },
-    {
-      "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Assignment"
-    },
-    {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "U Ap",
-      "knowledgeCategory": "C P",
-      "evaluationTools": "Examination Assignment"
+      "statement": "Understand different types of risks in banking and the role of RBI in   U C   Assignment risk management.",
+      "cognitiveLevel": "Examination",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Case analysis Project Exam"
+      "statement": "Gain insights into product frameworks, and   Project IRDAI's governance   Exam role.",
+      "cognitiveLevel": "Ap P insurance regulations,",
+      "knowledgeCategory": "Case analysis",
+      "evaluationTools": null
     }
   ],
-  "modules": [],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [],
-    "coEvaluationTools": [
-      "Examinations/Review Questions/Quizzes/ Assignment Examination",
-      "Assignment",
-      "Examination Assignment",
-      "Case analysis Project Exam"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [],
-    "sectionHeading": null
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 265,
-    "pdfPageEnd": 269,
-    "printedPageStart": 263,
-    "printedPageEnd": 267
-  },
-  "extractionQuality": {
-    "status": "incomplete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)",
-      "modules",
-      "references"
-    ],
-    "flags": [],
-    "needsManualReview": true
-  }
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Indian Banking System and Regulatory Framework",
+      "hours": 16,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Legislations applicable to Banking Sector in India, Salient features of 4 legislations applicable to Banking Sector in India, The Reserve Bank of India Act, 1934, Banking Regulation Act, 1949, Payment and Settlement Systems Act, 2007",
+          "hours": null,
+          "topics": [
+            "Legislations applicable to Banking Sector in India",
+            "Salient features of 4",
+            "legislations applicable to Banking Sector in India",
+            "The Reserve Bank",
+            "of India Act",
+            "1934",
+            "Banking Regulation Act",
+            "1949",
+            "Payment and",
+            "Settlement Systems Act",
+            "2007"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Powers of Reserve Bank of India, Licensing of Banking Companies, Shareholding in Banking Companies, Subsidiaries of Banking Companies, Board of Directors of Banking Companies",
+          "hours": 3,
+          "topics": [
+            "Powers of Reserve Bank of India",
+            "Licensing of Banking Companies",
+            "Shareholding in Banking Companies",
+            "Subsidiaries of Banking",
+            "Companies",
+            "Board of Directors of Banking Companies"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Transactions in Banks , Your Customers (KYC) Documents, Verification and authentication of documents for KYC, Operational aspects in regard to opening of all types of accounts, Scrutiny of loan applications / documents",
+          "hours": 2,
+          "topics": [
+            "Transactions in Banks",
+            "Your Customers (KYC) Documents",
+            "Verification and authentication of documents for KYC",
+            "Operational",
+            "aspects in regard to opening of all types of accounts",
+            "Scrutiny of loan",
+            "applications / documents"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Pradhan Mantri Jan Dhan Yojana (PMJDY),Sukanya Samriddhi Yojana, MUDRA Bank Yojana , Pradhan Mantri Jeevan Jyoti Beema Yojana (PMJJBY) , Pradhan Mantri Suraksha Bima Yojana , (PMSBY) Atal Pension Scheme , Other Government Scheme",
+          "hours": 2,
+          "topics": [
+            "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+            "Sukanya Samriddhi",
+            "Yojana",
+            "MUDRA Bank Yojana",
+            "Pradhan Mantri Jeevan Jyoti Beema",
+            "Yojana (PMJJBY)",
+            "Pradhan Mantri Suraksha Bima Yojana",
+            "(PMSBY)",
+            "Atal Pension Scheme",
+            "Other Government Scheme"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Consumer protection Act, Operational Aspects of Consumer Protection 2 Act, Banking Ombudsman Schemes",
+          "hours": null,
+          "topics": [
+            "Consumer protection Act",
+            "Operational Aspects of Consumer Protection 2",
+            "Act",
+            "Banking Ombudsman Schemes"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Salient features of Negotiable Instruments Act, Role & Duties of Paying & Collecting Banks,Endorsements, Forged Instruments, Bouncing of Cheques",
+          "hours": 3,
+          "topics": [
+            "Salient features of Negotiable Instruments Act",
+            "Role & Duties of",
+            "Paying & Collecting Banks",
+            "Endorsements",
+            "Forged Instruments",
+            "Bouncing of Cheques"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Credit Facilities and Risk Management in Banks",
+      "hours": 13,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Types of Borrowers, Types of Fund Based Credit Facilities, Types of Non Fund Based Credit Facilities",
+          "hours": 3,
+          "topics": [
+            "Types of Borrowers",
+            "Types of Fund Based Credit Facilities",
+            "Types of",
+            "Non Fund Based Credit Facilities"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Types of Securities , Types of Charges , Types of Documents , Stamping , Limitation, Securitisation",
+          "hours": 2,
+          "topics": [
+            "Types of Securities",
+            "Types of Charges",
+            "Types of",
+            "Documents",
+            "Stamping",
+            "Limitation",
+            "Securitisation"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Classification of Bank Assets,Income Recognition Norms, Provisioning Norms ,Corporate Debt Restructuring (CDR) , Asset Reconstruction Companies (ARCs)",
+          "hours": 4,
+          "topics": [
+            "Classification of Bank Assets",
+            "Income Recognition Norms",
+            "Provisioning Norms",
+            "Corporate Debt Restructuring (CDR)",
+            "Asset",
+            "Reconstruction Companies (ARCs)"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Introduction to Risk Management, Types of Risks in Banking Sector, Reporting of Banking Risks,Risk Adjusted Performance Evaluation Basel- I, II & III Accords,Risk Weighted Assets,Role of RBI in Risk Management in bank , Risk Based Internal Audit in Banks (RBIA)",
+          "hours": 4,
+          "topics": [
+            "Introduction to Risk Management",
+            "Types of Risks in Banking Sector",
+            "Reporting of Banking Risks",
+            "Risk Adjusted Performance Evaluation",
+            "Basel",
+            "II & III Accords",
+            "Risk Weighted Assets",
+            "Role of RBI in Risk",
+            "Management in bank",
+            "Risk Based Internal Audit in Banks (RBIA)"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Regulatory Framework in Insurance",
+      "hours": 9,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "11",
+          "content": "Insurance Act, 1938 - Registration of Insurance Companies, FDI and FEMA provisions pertaining to Insurance Sector , Registration of Re- insurance Companies, Requirement of Solvency Margin , Constitution , Role & Powers of IRDAI",
+          "hours": 2,
+          "topics": [
+            "Insurance Act",
+            "1938",
+            "Registration of Insurance Companies",
+            "FDI and",
+            "FEMA provisions pertaining to Insurance Sector",
+            "Registration of Re",
+            "insurance Companies",
+            "Requirement of Solvency Margin",
+            "Constitution",
+            "Role & Powers of IRDAI"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Life Insurance Organization, Premiums and Bonuses, Plan of Life Insurance, Annuities , Group Insurance , Linked Life insurance policies , Policy Documents , Premium Payment , Policy Lapse and Revival , Assignment ,",
+          "hours": 2,
+          "topics": [
+            "Life Insurance Organization",
+            "Premiums and Bonuses",
+            "Plan of Life",
+            "Insurance",
+            "Annuities",
+            "Group Insurance",
+            "Linked Life insurance",
+            "policies",
+            "Policy Documents",
+            "Premium Payment",
+            "Policy Lapse and",
+            "Revival",
+            "Assignment"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Nomination and Surrender of Policy , Policy Claims , Life Insurance 3 Underwriting, Various regulations governing life insurance in India",
+          "hours": null,
+          "topics": [
+            "Nomination and Surrender of Policy",
+            "Policy Claims",
+            "Life Insurance 3",
+            "Underwriting",
+            "Various regulations governing life insurance in India"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Introduction of Health Insurance and Health system in India , Health Financing in India , Health Insurance Products",
+          "hours": 2,
+          "topics": [
+            "Introduction of Health Insurance and Health system in India",
+            "Health",
+            "Financing in India",
+            "Health Insurance Products"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Insurance Compliance and Governance",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Appointment & Role of Appointed Actuary, Product Pricing, 2 Reserving, Product Review, Actuarial Valuations",
+          "hours": null,
+          "topics": [
+            "Appointment & Role of Appointed Actuary",
+            "Product Pricing",
+            "Reserving",
+            "Product Review",
+            "Actuarial Valuations"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Individual Agency, Corporate Agency , Insurance Brokers , POSP (Point of Sales Person) , Web Aggregator . Common Public Service Centres (CPSC), Insurance Marketing Firm",
+          "hours": 2,
+          "topics": [
+            "Individual Agency",
+            "Corporate Agency",
+            "Insurance Brokers",
+            "POSP",
+            "(Point of Sales Person)",
+            "Web Aggregator . Common Public Service",
+            "Centres (CPSC)",
+            "Insurance Marketing Firm"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Other Insurance Participants: Network Hospitals , Third Party Service Providers (TPA) , Surveyors and Loss Assessors , Forensic Investigators , Pre-Inspection Agencies",
+          "hours": 2,
+          "topics": [
+            "Other Insurance Participants: Network Hospitals",
+            "Third Party Service",
+            "Providers (TPA)",
+            "Surveyors and Loss Assessors",
+            "Forensic",
+            "Investigators",
+            "Pre",
+            "Inspection Agencies"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "IRDAI regulations on Corporate Governance , Role and 4 responsibilities of the Board of Directors, Independent Directors , Delegation of functions to various Committees of Board, Audit Committee, Nomination & Remuneration Committee",
+          "hours": null,
+          "topics": [
+            "IRDAI regulations on Corporate Governance",
+            "Role and 4",
+            "responsibilities of the Board of Directors",
+            "Independent",
+            "Directors",
+            "Delegation of functions to various Committees of Board",
+            "Audit Committee",
+            "Nomination & Remuneration Committee"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open-Ended Module 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "This module encourages students to critically analyze the regulatory framework of the banking and insurance industries. By examining real-world cases and recent trends, students will gain a deeper understanding of the dynamic nature of these sectors. Topics include accessing and discussing the latest financial statements of banks, focusing on Reserve Bank of India's prescribed disclosures, as well as identifying and discussing recent case studies in consumer protection within the banking context.",
+          "hours": null,
+          "topics": [
+            "This module encourages students to critically analyze the regulatory",
+            "framework of the banking and insurance industries. By examining",
+            "real",
+            "world cases and recent trends",
+            "students will gain a deeper",
+            "understanding of the dynamic nature of these sectors. Topics include",
+            "accessing and discussing the latest financial statements of banks",
+            "focusing on Reserve Bank of India's prescribed disclosures",
+            "as well as",
+            "identifying and discussing recent case studies in consumer protection",
+            "within the banking context."
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    " Banking Law and Practice - P.N. Varshney , 25th Edition, Sultan Chand & Sons  Law and Practice of Banking - M.L. Tannan  The Consumer Protection Act, 2019.  The Reserve Bank - Integrated Ombudsman Scheme, 2021.  Guidance note on management of operational risk- RBI  Guidance note on credit risk management, RBI. MINOR COURSE GROUPING: (D) MARKETING GROUP 7. DIGITAL MARKETING"
+  ],
+  "rawTextExcerpt": "Course Code COM8MN306\nCourse Title REGULATORY FRAMEWORK FOR BANKING AND INSURANCE\nType of Course Minor\nSemester VIII\nAcademic | 300-399\nLevel\nCourse Details Credit Lecture | Tutorial | Practical | Total Hours\nper week\nper week | per week\n4 4 - 60\nPre-requisites\nCourse | Banking and Insurance Regulations in India: Overview of laws, RBI\nSummary | powers, KYC, schemes, consumer protection, risk management, and\ninsurance governance\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Understand key laws and\nExaminations/Review\n1 | regulations governing | U C\nQuestions/Quizzes/\nthe Indian banking\nAssignment\nsector.\nCO | Learn about KYC\nExamination\n2 | procedures, government | An P\nAssignment\nschemes, and consumer\nprotection measures.\nCO | Understand different\n3 | types of risks in banking | Examination\nand the role of RBI in | U C | Assignment\nrisk management.\nCO | Gain insights into | Ap P\n4 | insurance regulations, | Case analysis\nproduct frameworks, and | Project\nIRDAI's governance | Exam\nrole.\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nModul Unit Content Hours Marks\ne | 70\nI Indian Banking System and Regulatory Framework 16 20\n1 Legislations applicable to Banking Sector in India, Salient features of 4\nlegislations applicable to Banking Sector in India, The Reserve Bank\nof India Act, 1934, Banking Regulation Act, 1949, Payment and\nSettlement Systems Act, 2007\n2 Powers of Reserve Bank of India, Licensing of Banking Companies, | 3\nShareholding in Banking Companies, Subsidiaries of Banking\nCompanies, Board of Directors of Banking Companies\n3 Transactions in Banks , Your Customers (KYC) Documents, | 2\nVerification and authentication of documents for KYC, Operational\naspects in regard to opening of all types of accounts, Scrutiny of loan\napplications / documents\n4 Pradhan Mantri Jan Dhan Yojana (PMJDY),Sukanya Samriddhi | 2\nYojana, MUDRA Bank Yojana , Pradhan Mantri Jeevan Jyoti Beema\nYojana (PMJJBY) , Pradhan Mantri Suraksha Bima Yojana , (PMSBY)\nAtal Pension Scheme , Other Government Scheme\n5 Consumer protection Act, Operational Aspects of Consumer Protection 2\nAct, Banking Ombudsman Schemes\n6 Salient features of Negotiable Instruments Act, Role & Duties of | 3\nPaying & Collecting Banks,Endorsements, Forged Instruments,\nBouncing of Cheques\nII Credit Facilities and Risk Management in Banks 13 15\n7 Types of Borrowers, Types of Fund Based Credit Facilities, Types of | 3\nNon Fund Based Credit Facilities\n8 Types of Securities , Types of Charges , Types of | 2\nDocuments , Stamping , Limitation, Securitisation\n9 Classification of Bank Assets,Income Recognition Norms, | 4\nProvisioning Norms ,Corporate Debt Restructuring (CDR) , Asset\nReconstruction Companies (ARCs)\n10 Introduction to Risk Management, Types of Risks in Banking Sector, | 4\nReporting of Banking Risks,Risk Adjusted Performance Evaluation\nBasel- I, II & III Accords,Risk Weighted Assets,Role of RBI in Risk\nManagement in bank , Risk Based Internal Audit in Banks (RBIA)\nIII Regulatory Framework in Insurance 9 20\n11 Insurance Act, 1938 - Registration of Insurance Companies, FDI and | 2\nFEMA provisions pertaining to Insurance Sector , Registration of Re-\ninsurance Companies, Requirement of Solvency Margin ,\nConstitution , Role & Powers of IRDAI\n12 Life Insurance Organization, Premiums and Bonuses, Plan of Life | 2\nInsurance, Annuities , Group Insurance , Linked Life insurance\npolicies , Policy Documents , Premium Payment , Policy Lapse and\nRevival , Assignment ,\n13 Nomination and Surrender of Policy , Policy Claims , Life Insurance 3\nUnderwriting, Various regulations governing life insurance in India\n14 Introduction of Health Insurance and Health system in India , Health | 2\nFinancing in India , Health Insurance Products\nIV Insurance Compliance and Governance 10 15\n15 Appointment & Role of Appointed Actuary, Product Pricing, 2\nReserving, Product Review, Actuarial Valuations\n16 Individual Agency, Corporate Agency , Insurance Brokers , POSP | 2\n(Point of Sales Person) , Web Aggregator . Common Public Service\nCentres (CPSC), Insurance Marketing Firm\n17 Other Insurance Participants: Network Hospitals , Third Party Service | 2\nProviders (TPA) , Surveyors and Loss Assessors , Forensic\nInvestigators , Pre-Inspection Agencies\n18 IRDAI regulations on Corporate Governance , Role and 4\nresponsibilities of the Board of Directors, Independent\nDirectors , Delegation of functions to various Committees of Board,\nAudit Committee, Nomination & Remuneration Committee\nV Open-Ended Module 12\nThis module encourages students to critically analyze the regulatory\nframework of the banking and insurance industries. By examining\nreal-world cases and recent trends, students will gain a deeper\nunderstanding of the dynamic nature of these sectors. Topics include\naccessing and discussing the latest financial statements of banks,\nfocusing on Reserve Bank of India's prescribed disclosures, as well as\nidentifying and discussing recent case studies in consumer protection\nwithin the banking context.\nReferences\n Banking Law and Practice - P.N. Varshney , 25th Edition, Sultan Chand & Sons\n Law and Practice of Banking - M.L. Tannan\n The Consumer Protection Act, 2019.\n The Reserve Bank - Integrated Ombudsman Scheme, 2021.\n Guidance note on management of operational risk- RBI\n Guidance note on credit risk management, RBI.\nMINOR COURSE GROUPING: (D) MARKETING\nGROUP 7. DIGITAL MARKETING",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 265,
+  "pdfPageEnd": 269,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

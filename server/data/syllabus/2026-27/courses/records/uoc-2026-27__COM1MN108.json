@@ -1,0 +1,179 @@
+{
+  "id": "uoc-2026-27__COM1MN108",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM1MN108",
+  "normalizedCourseCode": "COM1MN108",
+  "printedCourseCode": "COM1MN108",
+  "officialCourseTitle": "ADVERTISEMENT AND SALES PROMOTION",
+  "catalogTitle": "Advertisement and Sales Promotion",
+  "courseCategory": "MINOR",
+  "courseCategoryLabel": "Minor",
+  "specializationOrGroup": "D2: LOGISTICS",
+  "semester": 1,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A foundational understanding of marketing principles and concepts is",
+  "courseSummary": null,
+  "courseOutcomes": [
+    {
+      "coCode": "CO1",
+      "statement": "U C within the broader context of   Review Questions/Quizzes/ marketing communication.   Assignment/Seminar Analyze and interpret consumer behavior theories and concepts to   Examinations/",
+      "cognitiveLevel": null,
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO2",
+      "statement": "develop insights into consumer An P motivations, attitudes, and decision- making processes. Project Evaluate various promotional tools and",
+      "cognitiveLevel": "Assignment",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    },
+    {
+      "coCode": "CO3",
+      "statement": "E P techniques Assignment",
+      "cognitiveLevel": "Exam",
+      "knowledgeCategory": null,
+      "evaluationTools": null
+    }
+  ],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "NTRODUCTION TO ADVERTISING",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "1.Meaning, Definition, Nature, and Importance of Advertising: 2.Scope of advertising 3.Key objectives and importance of advertising in marketing communication 4.Overview of various types of advertising (e.g., product advertising, institutional advertising, comparative advertising, etc.) 5.DAGMAR Approach and Setting of Advertising Budget: 6.Explanation of the DAGMAR (Defining Advertising Goals for Measured Advertising Results) approach to setting advertising objectives 7.Methods for determining advertising budget allocation",
+          "hours": null,
+          "topics": [
+            "1.Meaning",
+            "Definition",
+            "Nature",
+            "and Importance of Advertising:",
+            "2.Scope of advertising",
+            "3.Key objectives and importance of advertising in marketing",
+            "communication",
+            "4.Overview of various types of advertising (e.g.",
+            "product",
+            "advertising",
+            "institutional advertising",
+            "comparative advertising",
+            "etc.)",
+            "5.DAGMAR Approach and Setting of Advertising Budget:"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I ADVERTISING MESSAGE AND MEDIA",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "8.Advertising Message: Components of an advertising message: headline, body copy, visuals, etc. 9.Different types of advertising appeals and strategies for creating effective advertising copy 10.Types of Advertising Media: Overview of traditional and digital advertising media (e.g., print, television, radio, outdoor, online, social media, etc.) 11.Strengths and limitations of each advertising medium 12.Factors influencing the selection of advertising media 13.New Trends in Advertising: Emerging trends in advertising,",
+          "hours": null,
+          "topics": [
+            "8.Advertising Message: Components of an advertising message:",
+            "headline",
+            "body copy",
+            "visuals",
+            "etc.",
+            "9.Different types of advertising appeals and strategies for creating",
+            "effective advertising copy",
+            "10.Types of Advertising Media: Overview of traditional and digital",
+            "advertising media (e.g.",
+            "print",
+            "television",
+            "radio",
+            "outdoor",
+            "online"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "ADVERTISING EFFECTIVENESS",
+      "hours": 8,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "14.Communication and Sales Effects of Advertising: the dual objectives of advertising: communication and sales impact 15.Methods for measuring advertising effectiveness, including pre- testing and post-testing techniques 16.Ethical Aspects of Advertising in India: Overview of ethical considerations in advertising practices 17.Role and functions of the Advertising Standards Council of India (ASCI) in regulating advertising content and practices",
+          "hours": null,
+          "topics": [
+            "14.Communication and Sales Effects of Advertising: the dual",
+            "objectives of advertising: communication and sales impact",
+            "15.Methods for measuring advertising effectiveness",
+            "including pre",
+            "testing and post",
+            "testing techniques",
+            "16.Ethical Aspects of Advertising in India: Overview of ethical",
+            "considerations in advertising practices",
+            "17.Role and functions of the Advertising Standards Council of",
+            "India (ASCI) in regulating advertising content and practices"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "SALES PROMOTION",
+      "hours": 15,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "18.Nature and Importance of Sales Promotion: role of sales promotion in the marketing mix 19.Key objectives and benefits of sales promotion activities 20.Tools of Sales Promotion: Overview of various sales promotion tools and techniques, including premiums, price offs, coupons, sampling, refunds, contests, games, point-of-purchase displays, etc. 21.Strategies for effectively using each tool to drive sales and consumer engagement 22.Trade Promotion Tools: Convention, conferences, trade fairs,",
+          "hours": null,
+          "topics": [
+            "18.Nature and Importance of Sales Promotion: role of sales",
+            "promotion in the marketing mix",
+            "19.Key objectives and benefits of sales promotion activities",
+            "20.Tools of Sales Promotion: Overview of various sales promotion",
+            "tools and techniques",
+            "including premiums",
+            "price offs",
+            "coupons",
+            "sampling",
+            "refunds",
+            "contests",
+            "games",
+            "point",
+            "purchase displays"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "\"Advertising and Promotion: An Integrated Marketing Communications Perspective\" by George E. Belch and Michael A. Belch",
+    "\"Advertising and Promotion: An Integrated Marketing Communications Approach\" by Chris Hackley",
+    "\"Advertising Management\" by Rajeev Batra, John G. Myers, and David A. Aaker",
+    "\"Sales Promotion: How to Create, Implement, and Integrate Campaigns that Really Work\" by Roddy Mullin and Julian Cummins",
+    "\"Advertising: Principles and Practice\" by Sandra Moriarty, Nancy Mitchell, and William D. Wells",
+    "\"Sales Promotion and Direct Marketing\" by Ken Clow, Karen Whitehill King, and Donald Baack",
+    "\"Integrated Advertising, Promotion, and Marketing Communications\" by Kenneth E. Clow and Donald Baack",
+    "\"Sales Promotion Essentials: The 10 Basic Sales Promotion Techniques\" by Don Schultz, Beth Barnes, and Beth E. Barnes"
+  ],
+  "rawTextExcerpt": "Course Code COM1MN108\nCourse Title ADVERTISEMENT AND SALES PROMOTION\nType of Course Minor\nSemester I\nAcademic | 100-199\nLevel\nLecture | Tutorial | Practical | Total\nCredit\nCourse Details | per week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites A foundational understanding of marketing principles and concepts is\nuseful before delving into the specifics of advertisement and sales\npromotion.\nThis course that explores the fundamental concepts, strategies, and\nCourse\ntechniques employed in the field of marketing to stimulate sales and\nSummary\npromote products or services effectively.\nCourse Outcome (CO):\nCognitive Knowledge\nCO CO Statement | Evaluation Tools used\nLevel* | Category#\nUnderstanding of the role of\nadvertisement and sales promotion | Examinations/\nCO1 | U C\nwithin the broader context of | Review Questions/Quizzes/\nmarketing communication. | Assignment/Seminar\nAnalyze and interpret consumer\nbehavior theories and concepts to | Examinations/\nCO2 develop insights into consumer An P | Assignment\nmotivations, attitudes, and decision-\nmaking processes.\nProject\nEvaluate various promotional tools and\nCO3 | E P | Exam\ntechniques\nAssignment\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive Knowledge (M)\nModule Unit Content Hrs Mar\nks\nINTRODUCTION TO ADVERTISING 10 15\n1.Meaning, Definition, Nature, and Importance of Advertising:\n2.Scope of advertising\n3.Key objectives and importance of advertising in marketing\ncommunication\nI | 4.Overview of various types of advertising (e.g., product\nadvertising, institutional advertising, comparative advertising, etc.)\n5.DAGMAR Approach and Setting of Advertising Budget:\n6.Explanation of the DAGMAR (Defining Advertising Goals for\nMeasured Advertising Results) approach to setting advertising\nobjectives\n7.Methods for determining advertising budget allocation\nII ADVERTISING MESSAGE AND MEDIA 12 20\n8.Advertising Message: Components of an advertising message:\nheadline, body copy, visuals, etc.\n9.Different types of advertising appeals and strategies for creating\neffective advertising copy\n10.Types of Advertising Media: Overview of traditional and digital\nadvertising media (e.g., print, television, radio, outdoor, online,\nsocial media, etc.)\n11.Strengths and limitations of each advertising medium\n12.Factors influencing the selection of advertising media\n13.New Trends in Advertising: Emerging trends in advertising,\nincluding social media advertising and influencer marketing\nADVERTISING EFFECTIVENESS 8 15\n14.Communication and Sales Effects of Advertising: the dual\nobjectives of advertising: communication and sales impact\n15.Methods for measuring advertising effectiveness, including pre-\nIII\ntesting and post-testing techniques\n16.Ethical Aspects of Advertising in India: Overview of ethical\nconsiderations in advertising practices\n17.Role and functions of the Advertising Standards Council of\nIndia (ASCI) in regulating advertising content and practices\nSALES PROMOTION 15 20\n18.Nature and Importance of Sales Promotion: role of sales\npromotion in the marketing mix\n19.Key objectives and benefits of sales promotion activities\n20.Tools of Sales Promotion: Overview of various sales promotion\nIV\ntools and techniques, including premiums, price offs, coupons,\nsampling, refunds, contests, games, point-of-purchase displays, etc.\n21.Strategies for effectively using each tool to drive sales and\nconsumer engagement\n22.Trade Promotion Tools: Convention, conferences, trade fairs,\nexhibitions and fashion shows, specialties, and novelties.\nPracticum: It is recommended to conduct the following practical exercises\nDiscussions on various commercial and non-commercial\nadvertisements in detail with examples\nDebate on the ethical and moral issues in advertisement in the modern\nera\nV | Group discussions on digital advertisement and its importance in\nmodern business\nA mini project on the perception of youth towards celebrity\nendorsement in advertising\nPreparation of a report on various sales promotion tools experienced by\nstudents in their real life.\nReferences:\n1. \"Advertising and Promotion: An Integrated Marketing Communications Perspective\"\nby George E. Belch and Michael A. Belch\n2. \"Advertising and Promotion: An Integrated Marketing Communications Approach\" by\nChris Hackley\n3. \"Advertising Management\" by Rajeev Batra, John G. Myers, and David A. Aaker\n4. \"Sales Promotion: How to Create, Implement, and Integrate Campaigns that Really\nWork\" by Roddy Mullin and Julian Cummins\n5. \"Advertising: Principles and Practice\" by Sandra Moriarty, Nancy Mitchell, and\nWilliam D. Wells\n6. \"Sales Promotion and Direct Marketing\" by Ken Clow, Karen Whitehill King, and\nDonald Baack\n7. \"Integrated Advertising, Promotion, and Marketing Communications\" by Kenneth E.\nClow and Donald Baack\n8. \"Sales Promotion Essentials: The 10 Basic Sales Promotion Techniques\" by Don\nSchultz, Beth Barnes, and Beth E. Barnes",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 284,
+  "pdfPageEnd": 287,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
+}

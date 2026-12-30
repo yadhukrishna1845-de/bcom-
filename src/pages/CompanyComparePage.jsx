@@ -122,7 +122,7 @@ export default function CompanyComparePage() {
     downloadCsvFile(`Company_Comparison_${year}.csv`, buildCsvString(headers, rows));
   };
 
-  const LINE_COLORS = ["#7957F5", "#080B35", "#080B35", "#080B35"];
+  const LINE_COLORS = ["#7957F5", "#15D4D9", "#10B981", "#F59E0B"];
 
   return (
     <div className="mx-auto max-w-7xl space-y-6 px-4 py-8 sm:px-6">

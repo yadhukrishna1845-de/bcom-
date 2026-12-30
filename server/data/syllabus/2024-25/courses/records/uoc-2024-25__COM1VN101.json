@@ -6,191 +6,331 @@
   "officialCourseCode": "COM1VN101",
   "normalizedCourseCode": "COM1VN101",
   "printedCourseCode": "COM1VN101",
-  "altMinorCode": null,
   "officialCourseTitle": "FUNDAMENTALS OF TRAVEL AND TOURISM",
-  "titleComparison": {
-    "syllabusHeaderTitle": "FUNDAMENTALS OF TRAVEL AND TOURISM",
-    "structureCatalogTitle": "Fundamentals of Travel and Tourism",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Fundamentals of Travel and Tourism",
   "courseCategory": "VOCATIONAL_MINOR",
   "courseCategoryLabel": "Vocational Minor",
-  "printedTypeOfCourse": "Vocational Minor",
-  "specializationOrGroup": "Group F: TOURISM MANAGEMENT / F1: TRAVEL AND TOURISM MANAGEMENT",
+  "specializationOrGroup": "F1: TRAVEL AND TOURISM MANAGEMENT",
   "semester": 1,
-  "printedSemester": "I",
   "academicLevel": "100-199",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture Tutorial Practical Total | per week per week per week Hours | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
+  "hoursPerWeek": 5,
+  "totalHours": 75,
   "prerequisites": "A basic understanding about various tourism products and services.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
   "courseSummary": "This course introduces students to the fundamental principles, concepts, and practices within the travel and tourism industry. It covers a broad spectrum of topics to equip students with the necessary knowledge and skills to pursue careers in various sectors of the industry.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "the fundamental in Travel &",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination"
+      "statement": "Explain the fundamental Tourism Industry   Assignments/ Discussion/ External Examination",
+      "cognitiveLevel": "U C Instructor-created concepts in Travel &",
+      "knowledgeCategory": "exams / Quiz/Seminar/",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination"
+      "statement": "Identify and differentiate tourism   Assignments/ Discussion/ External Examination",
+      "cognitiveLevel": "Ap P Instructor-created exams / the types and forms of",
+      "knowledgeCategory": "Quiz/Seminar/",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination"
+      "statement": "Identify and evaluate the influencing tourism   Assignments/ Discussion/ demand   External Examination",
+      "cognitiveLevel": "E P Instructor-created role of various factors",
+      "knowledgeCategory": "exams / Quiz/Seminar/",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination"
+      "statement": "Compare the various and evaluate the relative   Assignments/ Discussion/ benefits   External Examination",
+      "cognitiveLevel": "E P Instructor-created modes of transportation",
+      "knowledgeCategory": "exams / Quiz/Seminar/",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "An overview of Tourism 1 Definition and Related concepts- Tourism - Tourist, Traveler, Visitor, Excursionist 2 Tourism System - Evolution and History of Tourism- Evolution of Indian Tourism 3 Significance and Reasons for growth of Tourism 4 Inter disciplinary approaches to tourism",
+      "title": "An overview of Tourism",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Definition and Related concepts- Tourism - Tourist, Traveler, Visitor, Excursionist",
+          "hours": 2,
+          "topics": [
+            "Definition and Related concepts",
+            "Tourism",
+            "Tourist",
+            "Traveler",
+            "Visitor",
+            "Excursionist"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Tourism System - Evolution and History of Tourism- Evolution of Indian Tourism",
+          "hours": 5,
+          "topics": [
+            "Tourism System",
+            "Evolution and History of Tourism",
+            "Evolution of",
+            "Indian Tourism"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Significance and Reasons for growth of Tourism 1",
+          "hours": null,
+          "topics": [
+            "Significance and Reasons for growth of Tourism 1"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Inter disciplinary approaches to tourism 2",
+          "hours": null,
+          "topics": [
+            "Inter disciplinary approaches to tourism 2"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Typology of Tourism 5 Classification of Tourism: International Tourism- Domestic tourism- Inbound and Outbound Tourism- Intra-regional and Inter regional Tourism 6 Leisure and Business Tourism- Mass and Niche tourism Cultural Tourism- Historical Tourism- Indigenous Tourism- Film Induced Tourism- Literary Tourism- Music Tourism Wine Tourism- Gastronomy Tourism- Ethnic Tourism-Pilgrimage tourism- Red / Black / Dark / Doom Tourism- Yoga tourism- Industrial Tourism- Alternative Tourism-",
+      "title": "I Typology of Tourism",
       "hours": 12,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Classification of Tourism: International Tourism- Domestic tourism- Inbound and Outbound Tourism- Intra-regional and Inter regional Tourism",
+          "hours": 2,
+          "topics": [
+            "Classification of Tourism: International Tourism",
+            "Domestic tourism",
+            "Inbound and Outbound Tourism",
+            "Intra",
+            "regional and Inter regional",
+            "Tourism"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Leisure and Business Tourism- Mass and Niche tourism Cultural Tourism- Historical Tourism- Indigenous Tourism- Film Induced Tourism- Literary Tourism- Music Tourism Wine Tourism- Gastronomy Tourism- Ethnic Tourism-Pilgrimage tourism- Red / Black / Dark / Doom Tourism- Yoga tourism- Industrial Tourism- Alternative Tourism-",
+          "hours": 10,
+          "topics": [
+            "Leisure and Business Tourism",
+            "Mass and Niche tourism",
+            "Cultural Tourism",
+            "Historical Tourism",
+            "Indigenous Tourism",
+            "Film Induced Tourism",
+            "Literary Tourism",
+            "Music Tourism",
+            "Wine Tourism",
+            "Gastronomy Tourism",
+            "Ethnic Tourism",
+            "Pilgrimage",
+            "tourism",
+            "Red / Black / Dark / Doom Tourism"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Motivation for Travelling and Demand for Tourism 7 Tourism Motivation: Introduction – Travel Motivators- Types 8 Travel Motivation Theories 9 Demand for Tourism- Indicators and Determinants – Measuring demand for tourism 10 Tourism Statistics- Volume Statistics- Value Statistics- Visitor profile 11",
+      "title": "II Motivation for Travelling and Demand for Tourism",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Tourism Motivation: Introduction – Travel Motivators- Types 2",
+          "hours": null,
+          "topics": [
+            "Tourism Motivation: Introduction",
+            "Travel Motivators",
+            "Types 2"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Travel Motivation Theories 3",
+          "hours": null,
+          "topics": [
+            "Travel Motivation Theories 3"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Demand for Tourism- Indicators and Determinants – Measuring demand for tourism",
+          "hours": 3,
+          "topics": [
+            "Demand for Tourism",
+            "Indicators and Determinants",
+            "Measuring",
+            "demand for tourism"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Tourism Statistics- Volume Statistics- Value Statistics- Visitor profile 4",
+          "hours": null,
+          "topics": [
+            "Tourism Statistics",
+            "Volume Statistics",
+            "Value Statistics",
+            "Visitor profile 4"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Transportation & Tourism 12 Concept of transportation- Inter relationship between Tourism and Transportation - Role of transport in Tourism 13 Modes of Transportation in India-Road, Rail, Air& Water. 14 Role of road transportation-Classification of roads in India 15 Rail transport- Types of trains -Luxury trains, Tourist trains 16 Air transport-Role and importance- International Airports in India- Major airlines 17 Water Transportation-Coastal shipping, inland waterways, Sea transport-Cruise Tourism Practicum: It is recommended to conduct the following practical exercises 1 Recommended to conduct the following: Group discussion on Luxury trains-Vande Bharat trains- Metro trains- Electric and CNG vehicles-Inland navigation- Regional air connectivity-UDAN Scheme -River cruises 2 Organize field trips to relevant destinations, travel agencies to give students first hand exposure to the industry and encourage them to interact with industry professionals 3 Present real-life case studies that require students to analyze and solve problems commonly faced in the travel and tourism sector. 4 Assign projects that require students to plan and execute various aspects of tourism. 5 Arrange seminars and workshops",
+      "title": "V Transportation & Tourism",
       "hours": 11,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "12",
+          "content": "Concept of transportation- Inter relationship between Tourism and Transportation - Role of transport in Tourism",
+          "hours": 2,
+          "topics": [
+            "Concept of transportation",
+            "Inter relationship between Tourism and",
+            "Transportation",
+            "Role of transport in Tourism"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Modes of Transportation in India-Road, Rail, Air& Water. 2",
+          "hours": null,
+          "topics": [
+            "Modes of Transportation in India",
+            "Road",
+            "Rail",
+            "Air& Water. 2"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Role of road transportation-Classification of roads in India 1",
+          "hours": null,
+          "topics": [
+            "Role of road transportation",
+            "Classification of roads in India 1"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Rail transport- Types of trains -Luxury trains, Tourist trains 2",
+          "hours": null,
+          "topics": [
+            "Rail transport",
+            "Types of trains",
+            "Luxury trains",
+            "Tourist trains 2"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Air transport-Role and importance- International Airports in India- Major airlines",
+          "hours": 2,
+          "topics": [
+            "Air transport",
+            "Role and importance",
+            "International Airports in India",
+            "Major airlines"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Water Transportation-Coastal shipping, inland waterways, Sea transport-Cruise Tourism V Practicum: It is recommended to conduct the following 30 practical exercises",
+          "hours": 2,
+          "topics": [
+            "Water Transportation",
+            "Coastal shipping",
+            "inland waterways",
+            "Sea",
+            "transport",
+            "Cruise Tourism",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Recommended to conduct the following: Group discussion on Luxury trains-Vande Bharat trains- Metro trains- Electric and CNG vehicles-Inland navigation- Regional air connectivity-UDAN Scheme -River cruises",
+          "hours": null,
+          "topics": [
+            "Recommended to conduct the following:",
+            "Group discussion on Luxury trains",
+            "Vande Bharat trains",
+            "Metro trains",
+            "Electric and CNG vehicles",
+            "Inland navigation",
+            "Regional air",
+            "connectivity",
+            "UDAN Scheme",
+            "River cruises"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Organize field trips to relevant destinations, travel agencies to give students first hand exposure to the industry and encourage them to interact with industry professionals",
+          "hours": null,
+          "topics": [
+            "Organize field trips to relevant destinations",
+            "travel agencies to give",
+            "students first hand exposure to the industry and encourage them to",
+            "interact with industry professionals"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Present real-life case studies that require students to analyze and solve problems commonly faced in the travel and tourism sector.",
+          "hours": null,
+          "topics": [
+            "Present real",
+            "life case studies that require students to analyze and solve",
+            "problems commonly faced in the travel and tourism sector."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Assign projects that require students to plan and execute various aspects of tourism.",
+          "hours": null,
+          "topics": [
+            "Assign projects that require students to plan and execute various",
+            "aspects of tourism."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Arrange seminars and workshops",
+          "hours": null,
+          "topics": [
+            "Arrange seminars and workshops"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "An overview of Tourism 1 Definition and Related concepts- Tourism - Tourist, Traveler, Visitor, Excursionist 2 Tourism System - Evolution and History of Tourism- Evolution of Indian Tourism 3 Significance and Reasons for growth of Tourism 4 Inter disciplinary approaches to tourism",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Typology of Tourism 5 Classification of Tourism: International Tourism- Domestic tourism- Inbound and Outbound Tourism- Intra-regional and Inter regional Tourism 6 Leisure and Business Tourism- Mass and Niche tourism Cultural Tourism- Historical Tourism- Indigenous Tourism- Film Induced Tourism- Literary Tourism- Music Tourism Wine Tourism- Gastronomy Tourism- Ethnic Tourism-Pilgrimage tourism- Red / Black / Dark / Doom Tourism- Yoga tourism- Industrial Tourism- Alternative Tourism-",
-        "marks": 15
-      },
-      {
-        "moduleNo": "III",
-        "title": "Motivation for Travelling and Demand for Tourism 7 Tourism Motivation: Introduction – Travel Motivators- Types 8 Travel Motivation Theories 9 Demand for Tourism- Indicators and Determinants – Measuring demand for tourism 10 Tourism Statistics- Volume Statistics- Value Statistics- Visitor profile 11",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Transportation & Tourism 12 Concept of transportation- Inter relationship between Tourism and Transportation - Role of transport in Tourism 13 Modes of Transportation in India-Road, Rail, Air& Water. 14 Role of road transportation-Classification of roads in India 15 Rail transport- Types of trains -Luxury trains, Tourist trains 16 Air transport-Role and importance- International Airports in India- Major airlines 17 Water Transportation-Coastal shipping, inland waterways, Sea transport-Cruise Tourism Practicum: It is recommended to conduct the following practical exercises 1 Recommended to conduct the following: Group discussion on Luxury trains-Vande Bharat trains- Metro trains- Electric and CNG vehicles-Inland navigation- Regional air connectivity-UDAN Scheme -River cruises 2 Organize field trips to relevant destinations, travel agencies to give students first hand exposure to the industry and encourage them to interact with industry professionals 3 Present real-life case studies that require students to analyze and solve problems commonly faced in the travel and tourism sector. 4 Assign projects that require students to plan and execute various aspects of tourism. 5 Arrange seminars and workshops",
-        "marks": 20
-      }
-    ],
-    "coEvaluationTools": [
-      "Instructor-created exams / Quiz/Seminar/ Assignments/ Discussion/ External Examination"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1.Basics of Tourism-Kamra & Chand, Kaniskha Publishers, New Delhi",
-      "2.M.R. Dileep, (2018). Tourism-Concept, Theory and Practice, IK International, New Delhi.",
-      "3.Sunetra Roday, Archana Biwal& Vandana Joshi(2009) ,Tourism operations and Management, Oxford University"
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 311,
-    "pdfPageEnd": 313,
-    "printedPageStart": 309,
-    "printedPageEnd": 311
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "1.Basics of Tourism-Kamra & Chand, Kaniskha Publishers, New Delhi 2.M.R. Dileep, (2018). Tourism-Concept, Theory and Practice, IK International, New Delhi. 3.Sunetra Roday, Archana Biwal& Vandana Joshi(2009) ,Tourism operations and Management, Oxford University"
+  ],
+  "rawTextExcerpt": "Course Code COM1VN101\nCourse Title FUNDAMENTALS OF TRAVEL AND TOURISM\nType of Course Vocational Minor\nSemester I\nAcademic Level 100-199\nCourse Details Credit Lecture | Tutorial | Practical | Total\nper week | per week | per week | Hours\n4 3 - 2 75\nPre-requisites A basic understanding about various tourism products and services.\nCourse | This course introduces students to the fundamental principles, concepts,\nSummary | and practices within the travel and tourism industry. It covers a broad\nspectrum of topics to equip students with the necessary knowledge and\nskills to pursue careers in various sectors of the industry.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Explain the fundamental | U C Instructor-created\n1 | concepts in Travel & | exams / Quiz/Seminar/\nTourism Industry | Assignments/ Discussion/\nExternal Examination\nCO | Identify and differentiate | Ap P Instructor-created exams /\n2 | the types and forms of | Quiz/Seminar/\ntourism | Assignments/ Discussion/\nExternal Examination\nCO | Identify and evaluate the | E P Instructor-created\n3 | role of various factors | exams / Quiz/Seminar/\ninfluencing tourism | Assignments/ Discussion/\ndemand | External Examination\nCO | Compare the various | E P Instructor-created\n4 | modes of transportation | exams / Quiz/Seminar/\nand evaluate the relative | Assignments/ Discussion/\nbenefits | External Examination\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni | Content Hr Marks\ne | t | s | 70\nI An overview of Tourism 10 15\n1 Definition and Related concepts- Tourism - Tourist, Traveler, Visitor, | 2\nExcursionist\n2 Tourism System - Evolution and History of Tourism- Evolution of | 5\nIndian Tourism\n3 Significance and Reasons for growth of Tourism 1\n4 Inter disciplinary approaches to tourism 2\nII Typology of Tourism 12 15\n5 Classification of Tourism: International Tourism- Domestic tourism- | 2\nInbound and Outbound Tourism- Intra-regional and Inter regional\nTourism\n6 Leisure and Business Tourism- Mass and Niche tourism | 10\nCultural Tourism- Historical Tourism- Indigenous Tourism-\nFilm Induced Tourism- Literary Tourism- Music Tourism\nWine Tourism- Gastronomy Tourism- Ethnic Tourism-Pilgrimage\ntourism- Red / Black / Dark / Doom Tourism- Yoga tourism- Industrial\nTourism- Alternative Tourism-\nIII Motivation for Travelling and Demand for Tourism 12 20\n7 Tourism Motivation: Introduction – Travel Motivators- Types 2\n8 Travel Motivation Theories 3\n9 Demand for Tourism- Indicators and Determinants – Measuring | 3\ndemand for tourism\n10 Tourism Statistics- Volume Statistics- Value Statistics- Visitor profile 4\nIV Transportation & Tourism 11 20\n12 Concept of transportation- Inter relationship between Tourism and | 2\nTransportation - Role of transport in Tourism\n13 Modes of Transportation in India-Road, Rail, Air& Water. 2\n14 Role of road transportation-Classification of roads in India 1\n15 Rail transport- Types of trains -Luxury trains, Tourist trains 2\n16 Air transport-Role and importance- International Airports in India- | 2\nMajor airlines\n17 Water Transportation-Coastal shipping, inland waterways, Sea | 2\ntransport-Cruise Tourism\nV Practicum: It is recommended to conduct the following | 30\npractical exercises\n1 Recommended to conduct the following:\nGroup discussion on Luxury trains-Vande Bharat trains- Metro trains-\nElectric and CNG vehicles-Inland navigation- Regional air\nconnectivity-UDAN Scheme -River cruises\n2 Organize field trips to relevant destinations, travel agencies to give\nstudents first hand exposure to the industry and encourage them to\ninteract with industry professionals\n3 Present real-life case studies that require students to analyze and solve\nproblems commonly faced in the travel and tourism sector.\n4 Assign projects that require students to plan and execute various\naspects of tourism.\n5 Arrange seminars and workshops\nReferences:\n1.Basics of Tourism-Kamra & Chand, Kaniskha Publishers, New Delhi\n2.M.R. Dileep, (2018). Tourism-Concept, Theory and Practice, IK International, New Delhi.\n3.Sunetra Roday, Archana Biwal& Vandana Joshi(2009) ,Tourism operations and\nManagement, Oxford University",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 311,
+  "pdfPageEnd": 313,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

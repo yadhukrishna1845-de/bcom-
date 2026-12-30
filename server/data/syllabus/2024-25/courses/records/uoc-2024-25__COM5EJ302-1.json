@@ -4,157 +4,325 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM5EJ302(1)",
-  "normalizedCourseCode": "COM5EJ302(1)",
-  "printedCourseCode": "COM5EJ302 (1)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM5EJ302",
+  "printedCourseCode": "COM5EJ302(1)",
   "officialCourseTitle": "SECURITY ANALYSIS AND PORTFOLIO MANAGEMENT",
-  "titleComparison": {
-    "syllabusHeaderTitle": "SECURITY ANALYSIS AND PORTFOLIO MANAGEMENT",
-    "structureCatalogTitle": "Security Analysis and Portfolio Management",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Security Analysis and Portfolio Management",
   "courseCategory": "MAJOR_ELECTIVE",
-  "courseCategoryLabel": "Major Elective",
-  "printedTypeOfCourse": "Major (Elective)",
-  "specializationOrGroup": "FINANCE",
+  "courseCategoryLabel": "Major (Elective)",
+  "specializationOrGroup": "undefined: FINANCE",
   "semester": 5,
-  "printedSemester": "v",
   "academicLevel": "300-399",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 4,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 4,
-    "totalHours": 60,
-    "rawDetailsText": "Credit Lecture per Tutorial Practical Total Hours | week | Course Details per week per week | 4 4 - - 60 | Understanding financial concepts such as time value of money, financial",
-    "moduleHoursSum": 15,
-    "openEndedHours": null
-  },
-  "prerequisites": "markets and instruments, and different types of securities",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "",
   "courseSummary": "This course provide a comprehensive understanding of investment principles, analytical techniques, and portfolio management strategies essential for making informed investment decisions",
-  "courseOutcomes": [
-    {
-      "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U Ap",
-      "knowledgeCategory": "C P",
-      "evaluationTools": "Examination Assignment Examinations Assignment"
-    },
-    {
-      "coCode": "CO2",
-      "statement": "security pricing",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Project Assignment"
-    },
-    {
-      "coCode": "CO3",
-      "statement": "functioning.",
-      "cognitiveLevel": "E",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examination Case study"
-    },
-    {
-      "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Project"
-    }
-  ],
+  "courseOutcomes": [],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Module Contents Hours Marks INTRODUCTION TO EQUITY INVESTMENT 12 1 Investment – Meaning and Definition - Objectives of Investment - Types of investment. 2 Types of investors – Speculation, Gambling - Source of Information for investments. 3 Securities Markets – Primary market - functions of primary market – Methods of Floating New Issue - Book building - private placement. Secondary Market - Organised stock exchanges - Functions of stock exchanges - Listing of Securities - Stock Market Indices. 4 Trading and Settlement process in Stock Exchanges- BSE and NSE – Types of orders and Settlement of Trade. 5 Depositories and Depository participants - Functions of Depository – Dematerialization - NSDL and CSDL 6 Regulation of Securities Market – SEBI – Functions. RISK AND RETURN 12 7. Concepts of risk and return - Factors contributing to risks - Risk and risk aversion. 8. Types of risks - Systematic and Unsystematic risk. 9. Measurement of risks – Expected Return - Measurement of Systematic and Unsystematic Risk - Security Beta. 10. Value at Risk (VaR). SECURITY ANALYSIS AND BEHAVIOURAL 12 FINANCE 11 Fundamental analysis: EIC Framework - Economy, Industry and Company Analysis - Valuation of Equity Share - Dividend Yield Model - Dividend Growth Model. 12 Technical analysis - Meaning and Basic principles of technical analysis - Dow Theory - Elliot wave theory - Charts and chart patterns - Mathematical Indicators. 13 Efficient market theory - Forms of Market Efficiency 14 Behavioural Finance – Meaning - Definition - Evolution - Traditional Vs Behavioural Finance - Behavioural Biases – Heuristic Theory - Prospect Theory – Cognitive and Emotional Biases. PORTFOLIO MANAGEMENT 12 15. Portfolio – Meaning – Types – Portfolio Management Process - Portfolio Analysis – Risk and Return of a portfolio –Reduction of Portfolio Risk through Diversification. 16. Portfolio Selection – Feasible set of portfolios - Selection of Optimal Portfolio - Portfolio Markowitz Model - Efficient Frontier - CAPM. 17. Portfolio Revision – Constraints in portfolio revision - Strategies of Portfolio Revision. 18. Portfolio Evaluation – Methods of Portfolio Evaluation – Sharp - Treynor and Jensen’s measure.",
-      "hours": 15,
-      "marks": null,
+      "title": "INTRODUCTION TO EQUITY INVESTMENT",
+      "hours": 12,
+      "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Investment – Meaning and Definition - Objectives of Investment - Types of investment.",
+          "hours": null,
+          "topics": [
+            "Investment",
+            "Meaning and Definition",
+            "Objectives of",
+            "Types of investment."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Types of investors – Speculation, Gambling - Source of Information for investments.",
+          "hours": null,
+          "topics": [
+            "Types of investors",
+            "Speculation",
+            "Gambling",
+            "Source of",
+            "Information for investments."
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Securities Markets – Primary market - functions of primary market – Methods of Floating New Issue - Book building - private placement. Secondary Market - Organised stock exchanges - Functions of stock exchanges - Listing of Securities - Stock Market Indices.",
+          "hours": null,
+          "topics": [
+            "Securities Markets",
+            "Primary market",
+            "functions of",
+            "primary market",
+            "Methods of Floating New Issue",
+            "Book",
+            "building",
+            "private placement.",
+            "Secondary Market",
+            "Organised stock exchanges",
+            "Functions of stock exchanges",
+            "Listing of Securities",
+            "Stock Market Indices."
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Trading and Settlement process in Stock Exchanges- BSE and NSE – Types of orders and Settlement of Trade.",
+          "hours": null,
+          "topics": [
+            "Trading and Settlement process in Stock Exchanges",
+            "BSE and NSE",
+            "Types of orders and Settlement of Trade."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Depositories and Depository participants - Functions of Depository – Dematerialization - NSDL and CSDL",
+          "hours": null,
+          "topics": [
+            "Depositories and Depository participants",
+            "Functions of",
+            "Depository",
+            "Dematerialization",
+            "NSDL and CSDL"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Regulation of Securities Market – SEBI – Functions.",
+          "hours": null,
+          "topics": [
+            "Regulation of Securities Market",
+            "SEBI",
+            "Functions."
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
+      "title": "I RISK AND RETURN",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Concepts of risk and return - Factors contributing to risks - Risk and risk aversion.",
+          "hours": null,
+          "topics": [
+            "Concepts of risk and return",
+            "Factors contributing to",
+            "risks",
+            "Risk and risk aversion."
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Types of risks - Systematic and Unsystematic risk.",
+          "hours": null,
+          "topics": [
+            "Types of risks",
+            "Systematic and Unsystematic risk."
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Measurement of risks – Expected Return - Measurement of Systematic and Unsystematic Risk - Security Beta.",
+          "hours": null,
+          "topics": [
+            "Measurement of risks",
+            "Expected Return",
+            "Measurement of Systematic and Unsystematic Risk",
+            "Security Beta."
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Value at Risk (VaR).",
+          "hours": null,
+          "topics": [
+            "Value at Risk (VaR)."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "SECURITY ANALYSIS AND BEHAVIOURAL",
+      "hours": 12,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "FINANCE",
+          "hours": null,
+          "topics": [
+            "FINANCE"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Fundamental analysis: EIC Framework - Economy, Industry and Company Analysis - Valuation of Equity Share - Dividend Yield Model - Dividend Growth Model.",
+          "hours": null,
+          "topics": [
+            "Fundamental analysis: EIC Framework",
+            "Economy",
+            "Industry and Company Analysis",
+            "Valuation of Equity",
+            "Share",
+            "Dividend Yield Model",
+            "Dividend Growth Model."
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Technical analysis - Meaning and Basic principles of technical analysis - Dow Theory - Elliot wave theory - Charts and chart patterns - Mathematical Indicators.",
+          "hours": null,
+          "topics": [
+            "Technical analysis",
+            "Meaning and Basic principles of",
+            "technical analysis",
+            "Dow Theory",
+            "Elliot wave theory",
+            "Charts and chart patterns",
+            "Mathematical Indicators."
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Efficient market theory - Forms of Market Efficiency",
+          "hours": null,
+          "topics": [
+            "Efficient market theory",
+            "Forms of Market Efficiency"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Behavioural Finance – Meaning - Definition - Evolution - Traditional Vs Behavioural Finance - Behavioural Biases – Heuristic Theory - Prospect Theory – Cognitive and Emotional Biases.",
+          "hours": null,
+          "topics": [
+            "Behavioural Finance",
+            "Meaning",
+            "Definition",
+            "Evolution",
+            "Traditional Vs Behavioural Finance",
+            "Behavioural Biases",
+            "Heuristic Theory",
+            "Prospect Theory",
+            "Cognitive and Emotional Biases."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V PORTFOLIO MANAGEMENT",
+      "hours": 12,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Portfolio – Meaning – Types – Portfolio Management Process - Portfolio Analysis – Risk and Return of a portfolio –Reduction of Portfolio Risk through Diversification.",
+          "hours": null,
+          "topics": [
+            "Portfolio",
+            "Meaning",
+            "Types",
+            "Portfolio Management",
+            "Process",
+            "Portfolio Analysis",
+            "Risk and Return of a",
+            "portfolio",
+            "Reduction of Portfolio Risk through",
+            "Diversification."
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Portfolio Selection – Feasible set of portfolios - Selection of Optimal Portfolio - Portfolio Markowitz Model - Efficient Frontier - CAPM.",
+          "hours": null,
+          "topics": [
+            "Portfolio Selection",
+            "Feasible set of portfolios",
+            "Selection of Optimal Portfolio",
+            "Portfolio Markowitz",
+            "Model",
+            "Efficient Frontier",
+            "CAPM."
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Portfolio Revision – Constraints in portfolio revision - Strategies of Portfolio Revision.",
+          "hours": null,
+          "topics": [
+            "Portfolio Revision",
+            "Constraints in portfolio revision",
+            "Strategies of Portfolio Revision."
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Portfolio Evaluation – Methods of Portfolio Evaluation – Sharp - Treynor and Jensen’s measure.",
+          "hours": null,
+          "topics": [
+            "Portfolio Evaluation",
+            "Methods of Portfolio",
+            "Evaluation",
+            "Sharp",
+            "Treynor and Jensen’s measure."
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
       "title": "Open ended module 12",
-      "hours": null,
+      "hours": 12,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "5.1 Calculation of Risk and Return of securities using Stock Exchange data base with the help of Spread Sheet Packages. 5.2 Conduct practical exercises of Technical Analysis 5.3 Case analysis using Stock Market Data"
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "5.1 Calculation of Risk and Return of securities using Stock Exchange data base with the help of Spread Sheet Packages. 5.2 Conduct practical exercises of Technical Analysis 5.3 Case analysis using Stock Market Data",
+          "hours": null,
+          "topics": [
+            "5.1 Calculation of Risk and Return of securities using",
+            "Stock Exchange data base with the help of Spread Sheet",
+            "Packages.",
+            "5.2 Conduct practical exercises of Technical Analysis",
+            "5.3 Case analysis using Stock Market Data"
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "II",
-      "title": "Open ended module 12",
-      "hours": null,
-      "content": "5.1 Calculation of Risk and Return of securities using Stock Exchange data base with the help of Spread Sheet Packages. 5.2 Conduct practical exercises of Technical Analysis 5.3 Case analysis using Stock Market Data"
-    },
-    "practicumMentions": [],
-    "activities": [
-      "Module II (Open-Ended): 5.1 Calculation of Risk and Return of securities using Stock Exchange data base with the help of Spread Sheet Packages. 5.2 Conduct practical exercises of Technical Analysis 5.3 Case analysis using Stock Market Data"
-    ],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Module Contents Hours Marks INTRODUCTION TO EQUITY INVESTMENT 12 1 Investment – Meaning and Definition - Objectives of Investment - Types of investment. 2 Types of investors – Speculation, Gambling - Source of Information for investments. 3 Securities Markets – Primary market - functions of primary market – Methods of Floating New Issue - Book building - private placement. Secondary Market - Organised stock exchanges - Functions of stock exchanges - Listing of Securities - Stock Market Indices. 4 Trading and Settlement process in Stock Exchanges- BSE and NSE – Types of orders and Settlement of Trade. 5 Depositories and Depository participants - Functions of Depository – Dematerialization - NSDL and CSDL 6 Regulation of Securities Market – SEBI – Functions. RISK AND RETURN 12 7. Concepts of risk and return - Factors contributing to risks - Risk and risk aversion. 8. Types of risks - Systematic and Unsystematic risk. 9. Measurement of risks – Expected Return - Measurement of Systematic and Unsystematic Risk - Security Beta. 10. Value at Risk (VaR). SECURITY ANALYSIS AND BEHAVIOURAL 12 FINANCE 11 Fundamental analysis: EIC Framework - Economy, Industry and Company Analysis - Valuation of Equity Share - Dividend Yield Model - Dividend Growth Model. 12 Technical analysis - Meaning and Basic principles of technical analysis - Dow Theory - Elliot wave theory - Charts and chart patterns - Mathematical Indicators. 13 Efficient market theory - Forms of Market Efficiency 14 Behavioural Finance – Meaning - Definition - Evolution - Traditional Vs Behavioural Finance - Behavioural Biases – Heuristic Theory - Prospect Theory – Cognitive and Emotional Biases. PORTFOLIO MANAGEMENT 12 15. Portfolio – Meaning – Types – Portfolio Management Process - Portfolio Analysis – Risk and Return of a portfolio –Reduction of Portfolio Risk through Diversification. 16. Portfolio Selection – Feasible set of portfolios - Selection of Optimal Portfolio - Portfolio Markowitz Model - Efficient Frontier - CAPM. 17. Portfolio Revision – Constraints in portfolio revision - Strategies of Portfolio Revision. 18. Portfolio Evaluation – Methods of Portfolio Evaluation – Sharp - Treynor and Jensen’s measure.",
-        "marks": null
-      }
-    ],
-    "coEvaluationTools": [
-      "Examination Assignment Examinations Assignment",
-      "Project Assignment",
-      "Examination Case study",
-      "Project"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. Donald E. Fisher and Ronald J. Jordan: Securities Analysis and Portfolio Management, Prentice Hall, New Delhi.",
-      "2. S.Kevin: Security Analysis and Portfolio Management.",
-      "3. Sourain.Harry; Investment Management, Prentice Hall of India.",
-      "4. Francis and Archer: Portfolio Management, Prentice Hall of India.",
-      "5. Gupta L.C.: Stock Exchange Trading in India, Society for Capital Market Research and Development, Delhi.",
-      "6. MachiRaju, H.R.:Working of StockExchanges in India,Wiley Eastern Ltd, New Delhi.",
-      "7. Sulphey, M. M. (2014). Behavioural Finance (First). PHI Learning Private Limited.",
-      "8. Michael M Pompian, Behavioural Finance and Wealth Management, Wiley."
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 122,
-    "pdfPageEnd": 124,
-    "printedPageStart": 120,
-    "printedPageEnd": 122
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (15) + Open-ended hrs (0) = 15 != totalHours (60)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Donald E. Fisher and Ronald J. Jordan: Securities Analysis and Portfolio Management, Prentice Hall, New Delhi.",
+    "S.Kevin: Security Analysis and Portfolio Management.",
+    "Sourain.Harry; Investment Management, Prentice Hall of India.",
+    "Francis and Archer: Portfolio Management, Prentice Hall of India.",
+    "Gupta L.C.: Stock Exchange Trading in India, Society for Capital Market Research and Development, Delhi.",
+    "MachiRaju, H.R.:Working of StockExchanges in India,Wiley Eastern Ltd, New Delhi.",
+    "Sulphey, M. M. (2014). Behavioural Finance (First). PHI Learning Private Limited.",
+    "Michael M Pompian, Behavioural Finance and Wealth Management, Wiley."
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ302 (1)\nCourse Title SECURITY ANALYSIS AND PORTFOLIO MANAGEMENT\nType of Course Major (Elective)\nSemester v\nAcademic Level 300-399\nCredit Lecture per | Tutorial | Practical | Total Hours\nweek\nCourse Details | per week | per week\n4 4 - - 60\nUnderstanding financial concepts such as time value of money, financial\nPre-requisites\nmarkets and instruments, and different types of securities\nCourse | This course provide a comprehensive understanding of investment\nSummary | principles, analytical techniques, and portfolio management strategies\nessential for making informed investment decisions\nCourse Outcomes (CO):\nCognitive | Knowledge | Evaluation Tools\nCO CO Statement\nLevel* | Category# | used\nDevelop a strong foundation\nCO | on the theories and principles | Examination\nU C\n1 | of security analysis and | Assignment\nportfolio management\nDevelop application skills to | Examinations\nCO\nassess the risk level and | Ap P | Assignment\nsecurity pricing\nCO Analytical and critical An C Project\nevaluation of security market | Assignment\nfunctioning. | Examination\nCO | Appreciate the relevance of | Case study\nE C\n4 | Portfolio Management | Project\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModule Contents Hours Marks\nI INTRODUCTION TO EQUITY INVESTMENT 12 15\n1 Investment – Meaning and Definition - Objectives of\nInvestment - Types of investment.\n2 Types of investors – Speculation, Gambling - Source of\nInformation for investments.\n3 Securities Markets – Primary market - functions of\nprimary market – Methods of Floating New Issue - Book\nbuilding - private placement.\nSecondary Market - Organised stock exchanges -\nFunctions of stock exchanges - Listing of Securities -\nStock Market Indices.\n4 Trading and Settlement process in Stock Exchanges-\nBSE and NSE – Types of orders and Settlement of Trade.\n5 Depositories and Depository participants - Functions of\nDepository – Dematerialization - NSDL and CSDL\n6 Regulation of Securities Market – SEBI – Functions.\nII RISK AND RETURN 12 20\n7. Concepts of risk and return - Factors contributing to\nrisks - Risk and risk aversion.\n8. Types of risks - Systematic and Unsystematic risk.\n9. Measurement of risks – Expected Return -\nMeasurement of Systematic and Unsystematic Risk -\nSecurity Beta.\n10. Value at Risk (VaR).\nSECURITY ANALYSIS AND BEHAVIOURAL 12 20\nIII\nFINANCE\n11 Fundamental analysis: EIC Framework - Economy,\nIndustry and Company Analysis - Valuation of Equity\nShare - Dividend Yield Model - Dividend Growth Model.\n12 Technical analysis - Meaning and Basic principles of\ntechnical analysis - Dow Theory - Elliot wave theory -\nCharts and chart patterns - Mathematical Indicators.\n13 Efficient market theory - Forms of Market Efficiency\n14 Behavioural Finance – Meaning - Definition -\nEvolution - Traditional Vs Behavioural Finance -\nBehavioural Biases – Heuristic Theory - Prospect Theory\n– Cognitive and Emotional Biases.\nIV PORTFOLIO MANAGEMENT 12 15\n15. Portfolio – Meaning – Types – Portfolio Management\nProcess - Portfolio Analysis – Risk and Return of a\nportfolio –Reduction of Portfolio Risk through\nDiversification.\n16. Portfolio Selection – Feasible set of portfolios -\nSelection of Optimal Portfolio - Portfolio Markowitz\nModel - Efficient Frontier - CAPM.\n17. Portfolio Revision – Constraints in portfolio revision -\nStrategies of Portfolio Revision.\n18. Portfolio Evaluation – Methods of Portfolio\nEvaluation – Sharp - Treynor and Jensen’s measure.\nOpen ended module 12\n5.1 Calculation of Risk and Return of securities using\nStock Exchange data base with the help of Spread Sheet\nV\nPackages.\n5.2 Conduct practical exercises of Technical Analysis\n5.3 Case analysis using Stock Market Data\nReferences\n1. Donald E. Fisher and Ronald J. Jordan: Securities Analysis and Portfolio\nManagement, Prentice Hall, New Delhi.\n2. S.Kevin: Security Analysis and Portfolio Management.\n3. Sourain.Harry; Investment Management, Prentice Hall of India.\n4. Francis and Archer: Portfolio Management, Prentice Hall of India.\n5. Gupta L.C.: Stock Exchange Trading in India, Society for Capital Market Research\nand Development, Delhi.\n6. MachiRaju, H.R.:Working of StockExchanges in India,Wiley Eastern Ltd, New\nDelhi.\n7. Sulphey, M. M. (2014). Behavioural Finance (First). PHI Learning Private Limited.\n8. Michael M Pompian, Behavioural Finance and Wealth Management, Wiley.",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 122,
+  "pdfPageEnd": 124,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
 }

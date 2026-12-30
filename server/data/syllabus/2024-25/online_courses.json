@@ -1,0 +1,73 @@
+{
+  "syllabusVersionCode": "uoc-bcom-hons-2024-25",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPage": 367,
+  "count": 13,
+  "courses": [
+    {
+      "slNo": 1,
+      "rawText": "1 Advanced Corporate Strategy Prof R Srinivasan &",
+      "pdfPage": 367
+    },
+    {
+      "slNo": 2,
+      "rawText": "2 Advanced Topics in Organizational Prof Sanjay Singh IIM Sirmaur ( H P) 6 Weeks",
+      "pdfPage": 367
+    },
+    {
+      "slNo": 3,
+      "rawText": "3 Banking and Financial Markets: A | Prof. P C Narayan IIM Bangalore 6 weeks",
+      "pdfPage": 367
+    },
+    {
+      "slNo": 4,
+      "rawText": "4 Behavioural Finance Prof. Shiktha Singh KIIT (deemed to be 8 weeks",
+      "pdfPage": 367
+    },
+    {
+      "slNo": 5,
+      "rawText": "5 Brand Management Prof. Preethi Krishnan IIM Bangalore 6 weeks",
+      "pdfPage": 367
+    },
+    {
+      "slNo": 6,
+      "rawText": "6 Foreign Exchange Market Prof P C Narayan IIM Bangalore 4 weeks",
+      "pdfPage": 367
+    },
+    {
+      "slNo": 7,
+      "rawText": "7 Equity Stock Market: Concepts, | Prof P C Narayan IIM Bangalore 6 weeks",
+      "pdfPage": 367
+    },
+    {
+      "slNo": 8,
+      "rawText": "8 Innovation and Start Up Policy Prof Rahul K Misra IILM Institute for | 8 weeks",
+      "pdfPage": 367
+    },
+    {
+      "slNo": 9,
+      "rawText": "9 Research Methodology and | Prof (Dr) Subodh | IGNOU 16",
+      "pdfPage": 367
+    },
+    {
+      "slNo": 10,
+      "rawText": "10 Total Productive Maintenance Dr Anil Kumar | QCI 10",
+      "pdfPage": 367
+    },
+    {
+      "slNo": 11,
+      "rawText": "11 Direct Tax Laws and Practice Prof Subhvangshu | Tezpur University - 15",
+      "pdfPage": 367
+    },
+    {
+      "slNo": 12,
+      "rawText": "12 Operation Management Prof B Mahadevan IIM Bangalore 6 weeks",
+      "pdfPage": 367
+    },
+    {
+      "slNo": 13,
+      "rawText": "13 Financial Accounting and Analysis Prof Padmini | IIM Bangalore 6 weeks",
+      "pdfPage": 367
+    }
+  ]
+}

@@ -6,188 +6,336 @@
   "officialCourseCode": "COM2MN106",
   "normalizedCourseCode": "COM2MN106",
   "printedCourseCode": "COM2MN106",
-  "altMinorCode": null,
   "officialCourseTitle": "LIFE INSURANCE: FUNDAMENTALS AND APPLICATIONS",
-  "titleComparison": {
-    "syllabusHeaderTitle": "LIFE INSURANCE: FUNDAMENTALS AND APPLICATIONS",
-    "structureCatalogTitle": "Life Insurance: Fundamentals and Applications",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Life Insurance: Fundamentals and Applications",
   "courseCategory": "MINOR",
   "courseCategoryLabel": "Minor",
-  "printedTypeOfCourse": "Minor",
-  "specializationOrGroup": "Group C: FINANCIAL MASTERY / C2: FINTECH",
+  "specializationOrGroup": "C2: FINTECH",
   "semester": 2,
-  "printedSemester": "II",
   "academicLevel": "100-199",
   "credits": 4,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": 2,
-    "hoursPerWeek": 5,
-    "totalHours": 75,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 4 3 - 2 75",
-    "moduleHoursSum": 45,
-    "openEndedHours": null
-  },
-  "prerequisites": "A basic understanding of finance, economics, business principles and legal regulations relevant to Insurance is recommended.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 5,
+  "totalHours": 75,
+  "prerequisites": "A basic understanding of finance, economics, business principles and",
   "courseSummary": "This course provides a comprehensive overview of insurance services, covering principles, products and practices in the insurance industry",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U",
-      "knowledgeCategory": "C",
-      "evaluationTools": "Examinations/Review Questions/Quizzes/ Assignment/Seminar Internal Examinations/"
+      "statement": "Understand the fundamental insurance   Assignment/Seminar",
+      "cognitiveLevel": "Examinations/Review concepts and principles of life",
+      "knowledgeCategory": "U C",
+      "evaluationTools": "Questions/Quizzes/"
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Assignment project"
+      "statement": "Analyse different types of life services project",
+      "cognitiveLevel": "Internal Examinations/ insurance products and",
+      "knowledgeCategory": "An P",
+      "evaluationTools": "Assignment"
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "Debates/Discussions/ Examinations"
+      "statement": "Discuss claims management practices and ethical considerations in the insurance   Examinations An P industry",
+      "cognitiveLevel": "Debates/Discussions/",
+      "knowledgeCategory": null,
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 70,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Introduction to Life Insurance 1 Definition of insurance-Types of insurance (emphasis on life insurance) -Principles of insurance 2 Evolution of life insurance globally Landmark events and milestones in the history of life insurance 3 Importance of life insurance in financial planning 4 Tax benefits available under the Income Tax Act related to life insurance premiums- tax implications on different types of life insurance policies 5 Introduction to the Insurance Regulatory and Development Authority of India (IRDA)- Functions and responsibilities of IRDA in regulating the insurance industry",
+      "title": "Introduction to Life Insurance",
       "hours": 10,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Definition of insurance-Types of insurance (emphasis on life insurance) -Principles of insurance",
+          "hours": 2,
+          "topics": [
+            "Definition of insurance",
+            "Types of insurance (emphasis on life",
+            "insurance)",
+            "Principles of insurance"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Evolution of life insurance globally Landmark events and milestones in the history of life insurance",
+          "hours": 2,
+          "topics": [
+            "Evolution of life insurance globally",
+            "Landmark events and milestones in the history of life insurance"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Importance of life insurance in financial planning 2",
+          "hours": null,
+          "topics": [
+            "Importance of life insurance in financial planning 2"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Tax benefits available under the Income Tax Act related to life insurance premiums- tax implications on different types of life insurance policies",
+          "hours": 2,
+          "topics": [
+            "Tax benefits available under the Income Tax Act related to life",
+            "insurance premiums",
+            "tax implications on different types of life",
+            "insurance policies"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Introduction to the Insurance Regulatory and Development Authority of India (IRDA)- Functions and responsibilities of IRDA in regulating the insurance industry",
+          "hours": 2,
+          "topics": [
+            "Introduction to the Insurance Regulatory and Development Authority",
+            "of India (IRDA)",
+            "Functions and responsibilities of IRDA in regulating",
+            "the insurance industry"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Types of Life Insurance policies 6 Features, benefits, and limitations of term life insurance- Characteristics of whole life insurance policies 7 Endowment policies- annuities-Overview of annuities and their role in providing regular income in retirement 8 Introduction to major life insurance providers in India-Comparison of products and services offered by different insurers 9 Analysis of factors influencing premium calculations, such as age, health, occupation, sum assured, and policy duration",
+      "title": "I Types of Life Insurance policies",
       "hours": 10,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "6",
+          "content": "Features, benefits, and limitations of term life insurance- Characteristics of whole life insurance policies",
+          "hours": 2,
+          "topics": [
+            "Features",
+            "benefits",
+            "and limitations of term life insurance",
+            "Characteristics of whole life insurance policies"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Endowment policies- annuities-Overview of annuities and their role in providing regular income in retirement",
+          "hours": 2,
+          "topics": [
+            "Endowment policies",
+            "annuities",
+            "Overview of annuities and their role in",
+            "providing regular income in retirement"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Introduction to major life insurance providers in India-Comparison of products and services offered by different insurers",
+          "hours": 3,
+          "topics": [
+            "Introduction to major life insurance providers in India",
+            "Comparison of",
+            "products and services offered by different insurers"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Analysis of factors influencing premium calculations, such as age, health, occupation, sum assured, and policy duration",
+          "hours": 3,
+          "topics": [
+            "Analysis of factors influencing premium calculations",
+            "such as age",
+            "health",
+            "occupation",
+            "sum assured",
+            "and policy duration"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Policy holders and life insurance claims 10 Rights and responsibilities of policyholders as per insurance contracts- Obligations regarding premium payments, disclosure of information, etc. 11 Grace periods and policy lapses 12 Step-by-step procedure for initiating a life insurance claim- Documentation required and formalities involved in the claims process 13 Documentation requirements for claims 14 various settlement options available to beneficiaries, such as lump sum payment, annuities, or a combination thereof",
+      "title": "II Policy holders and life insurance claims",
       "hours": 12,
       "marks": 20,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "10",
+          "content": "Rights and responsibilities of policyholders as per insurance contracts- Obligations regarding premium payments, disclosure of information, etc.",
+          "hours": 3,
+          "topics": [
+            "Rights and responsibilities of policyholders as per insurance",
+            "contracts",
+            "Obligations regarding premium payments",
+            "disclosure of information",
+            "etc."
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Grace periods and policy lapses 2",
+          "hours": null,
+          "topics": [
+            "Grace periods and policy lapses 2"
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "Step-by-step procedure for initiating a life insurance claim- Documentation required and formalities involved in the claims process",
+          "hours": 2,
+          "topics": [
+            "Step",
+            "step procedure for initiating a life insurance claim",
+            "Documentation required and formalities involved in the claims process"
+          ]
+        },
+        {
+          "unitNo": "13",
+          "content": "Documentation requirements for claims 3",
+          "hours": null,
+          "topics": [
+            "Documentation requirements for claims 3"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "various settlement options available to beneficiaries, such as lump sum payment, annuities, or a combination thereof",
+          "hours": 2,
+          "topics": [
+            "various settlement options available to beneficiaries",
+            "such as lump sum",
+            "payment",
+            "annuities",
+            "or a combination thereof"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Emerging trends in life insurance 15 Introduction to new and innovative life insurance products, such as unit-linked insurance plans (ULIPs), term riders, etc. 16 New distribution channels of life insurance- sales techniques 17 Impact of technological advancements on the life insurance industry 18 Future outlook and challenges facing the life insurance sector 19 Ethical issues in life insurance sales and marketing Practicum: It is recommended to conduct the following practical exercises 1 Projects Assign projects on topics such as emerging trends in life insurance 2 Group work Preparation of a proposal for Life insurance and how to claim insurance in case of any accident, death or damage 3 Case study Present a case study relating to life insurance business and encourage students to analyse cases and identify key issues 4 Role play Divide students in to groups and assign them roles to perform common scenarios such as selling a life insurance policy or processing a claim to stimulate real world challenges. 5 Institutional visit Organise visits to insurance companies to give students first-hand exposure to the workings of the life insurance sector.",
+      "title": "V Emerging trends in life insurance",
       "hours": 13,
       "marks": 15,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "15",
+          "content": "Introduction to new and innovative life insurance products, such as unit-linked insurance plans (ULIPs), term riders, etc.",
+          "hours": 3,
+          "topics": [
+            "Introduction to new and innovative life insurance products",
+            "such as",
+            "unit",
+            "linked insurance plans (ULIPs)",
+            "term riders",
+            "etc."
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "New distribution channels of life insurance- sales techniques 2",
+          "hours": null,
+          "topics": [
+            "New distribution channels of life insurance",
+            "sales techniques 2"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Impact of technological advancements on the life insurance industry 3",
+          "hours": null,
+          "topics": [
+            "Impact of technological advancements on the life insurance industry 3"
+          ]
+        },
+        {
+          "unitNo": "18",
+          "content": "Future outlook and challenges facing the life insurance sector 3",
+          "hours": null,
+          "topics": [
+            "Future outlook and challenges facing the life insurance sector 3"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Ethical issues in life insurance sales and marketing 2 V Practicum: It is recommended to conduct the following 30 practical exercises",
+          "hours": null,
+          "topics": [
+            "Ethical issues in life insurance sales and marketing 2",
+            "V Practicum: It is recommended to conduct the following 30",
+            "practical exercises"
+          ]
+        },
+        {
+          "unitNo": "1",
+          "content": "Projects Assign projects on topics such as emerging trends in life insurance",
+          "hours": null,
+          "topics": [
+            "Projects",
+            "Assign projects on topics such as emerging trends in life insurance"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Group work Preparation of a proposal for Life insurance and how to claim insurance in case of any accident, death or damage",
+          "hours": null,
+          "topics": [
+            "Group work",
+            "Preparation of a proposal for Life insurance and how to claim",
+            "insurance in case of any accident",
+            "death or damage"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Case study Present a case study relating to life insurance business and encourage students to analyse cases and identify key issues",
+          "hours": null,
+          "topics": [
+            "Case study",
+            "Present a case study relating to life insurance business and encourage",
+            "students to analyse cases and identify key issues"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Role play Divide students in to groups and assign them roles to perform common scenarios such as selling a life insurance policy or processing a claim to stimulate real world challenges.",
+          "hours": null,
+          "topics": [
+            "Role play",
+            "Divide students in to groups and assign them roles to perform common",
+            "scenarios such as selling a life insurance policy or processing a claim",
+            "to stimulate real world challenges."
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Institutional visit Organise visits to insurance companies to give students first-hand exposure to the workings of the life insurance sector.",
+          "hours": null,
+          "topics": [
+            "Institutional visit",
+            "Organise visits to insurance companies to give students first",
+            "hand",
+            "exposure to the workings of the life insurance sector."
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": null,
-    "practicumMentions": [],
-    "activities": [],
-    "practicalHoursPerWeek": 2
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 30,
-    "externalMarks": 70,
-    "totalMarks": 100,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 70
-      },
-      {
-        "moduleNo": "I",
-        "title": "Introduction to Life Insurance 1 Definition of insurance-Types of insurance (emphasis on life insurance) -Principles of insurance 2 Evolution of life insurance globally Landmark events and milestones in the history of life insurance 3 Importance of life insurance in financial planning 4 Tax benefits available under the Income Tax Act related to life insurance premiums- tax implications on different types of life insurance policies 5 Introduction to the Insurance Regulatory and Development Authority of India (IRDA)- Functions and responsibilities of IRDA in regulating the insurance industry",
-        "marks": 15
-      },
-      {
-        "moduleNo": "II",
-        "title": "Types of Life Insurance policies 6 Features, benefits, and limitations of term life insurance- Characteristics of whole life insurance policies 7 Endowment policies- annuities-Overview of annuities and their role in providing regular income in retirement 8 Introduction to major life insurance providers in India-Comparison of products and services offered by different insurers 9 Analysis of factors influencing premium calculations, such as age, health, occupation, sum assured, and policy duration",
-        "marks": 20
-      },
-      {
-        "moduleNo": "III",
-        "title": "Policy holders and life insurance claims 10 Rights and responsibilities of policyholders as per insurance contracts- Obligations regarding premium payments, disclosure of information, etc. 11 Grace periods and policy lapses 12 Step-by-step procedure for initiating a life insurance claim- Documentation required and formalities involved in the claims process 13 Documentation requirements for claims 14 various settlement options available to beneficiaries, such as lump sum payment, annuities, or a combination thereof",
-        "marks": 20
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Emerging trends in life insurance 15 Introduction to new and innovative life insurance products, such as unit-linked insurance plans (ULIPs), term riders, etc. 16 New distribution channels of life insurance- sales techniques 17 Impact of technological advancements on the life insurance industry 18 Future outlook and challenges facing the life insurance sector 19 Ethical issues in life insurance sales and marketing Practicum: It is recommended to conduct the following practical exercises 1 Projects Assign projects on topics such as emerging trends in life insurance 2 Group work Preparation of a proposal for Life insurance and how to claim insurance in case of any accident, death or damage 3 Case study Present a case study relating to life insurance business and encourage students to analyse cases and identify key issues 4 Role play Divide students in to groups and assign them roles to perform common scenarios such as selling a life insurance policy or processing a claim to stimulate real world challenges. 5 Institutional visit Organise visits to insurance companies to give students first-hand exposure to the workings of the life insurance sector.",
-        "marks": 15
-      }
-    ],
-    "coEvaluationTools": [
-      "Examinations/Review Questions/Quizzes/ Assignment/Seminar Internal Examinations/",
-      "Assignment project",
-      "Debates/Discussions/ Examinations"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (30 internal + 70 external = 100 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "1. D. C Srinivasan , Shashank Srivastava, Indian Insurance Industry.",
-      "2. M.N Mishra , Insurance Principles & Practices.",
-      "3. G. Krishanaswamy , Principles & Practices of life insurance.",
-      "4. Kothari &Bahl, Principles and Practices of Insurance.",
-      "5. Dr. P. Periyaswamy , Principles and Practices of Insurance, Himalaya Publishing House , Delhi."
-    ],
-    "sectionHeading": "References:"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 261,
-    "pdfPageEnd": 263,
-    "printedPageStart": 259,
-    "printedPageEnd": 261
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (140) != expected external marks (70)"
-      },
-      {
-        "code": "MODULE_HOURS_SUM_DIFF",
-        "detail": "Module hrs (45) + Open-ended hrs (0) = 45 != totalHours (75)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "D. C Srinivasan , Shashank Srivastava, Indian Insurance Industry.",
+    "M.N Mishra , Insurance Principles & Practices.",
+    "G. Krishanaswamy , Principles & Practices of life insurance.",
+    "Kothari &Bahl, Principles and Practices of Insurance.",
+    "Dr. P. Periyaswamy , Principles and Practices of Insurance, Himalaya Publishing House , Delhi."
+  ],
+  "rawTextExcerpt": "Course Code COM2MN106\nCourse Title LIFE INSURANCE: FUNDAMENTALS AND APPLICATIONS\nType of Course Minor\nSemester II\nAcademic Level 100-199\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n4 3 - 2 75\nPre-requisites A basic understanding of finance, economics, business principles and\nlegal regulations relevant to Insurance is recommended.\nCourse | This course provides a comprehensive overview of insurance services,\nSummary | covering principles, products and practices in the insurance industry\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation Tools used\nLevel* | Category#\nCO | Understand the fundamental | Examinations/Review\n1 | concepts and principles of life | U C | Questions/Quizzes/\ninsurance | Assignment/Seminar\nCO | Analyse different types of life | Internal Examinations/\n2 | insurance products and | An P | Assignment\nservices\nproject\nCO | Discuss claims management\n3 | practices and ethical | Debates/Discussions/\nconsiderations in the insurance | Examinations\nAn P\nindustry\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni | Content Hr Marks\ne | t | s | 70\nI Introduction to Life Insurance 10 15\n1 Definition of insurance-Types of insurance (emphasis on life | 2\ninsurance)\n-Principles of insurance\n2 Evolution of life insurance globally | 2\nLandmark events and milestones in the history of life insurance\n3 Importance of life insurance in financial planning 2\n4 Tax benefits available under the Income Tax Act related to life | 2\ninsurance premiums- tax implications on different types of life\ninsurance policies\n5 Introduction to the Insurance Regulatory and Development Authority | 2\nof India (IRDA)- Functions and responsibilities of IRDA in regulating\nthe insurance industry\nII Types of Life Insurance policies 10 20\n6 Features, benefits, and limitations of term life insurance- | 2\nCharacteristics of whole life insurance policies\n7 Endowment policies- annuities-Overview of annuities and their role in | 2\nproviding regular income in retirement\n8 Introduction to major life insurance providers in India-Comparison of | 3\nproducts and services offered by different insurers\n9 Analysis of factors influencing premium calculations, such as age, | 3\nhealth, occupation, sum assured, and policy duration\nIII Policy holders and life insurance claims 12 20\n10 Rights and responsibilities of policyholders as per insurance | 3\ncontracts-\nObligations regarding premium payments, disclosure of information,\netc.\n11 Grace periods and policy lapses 2\n12 Step-by-step procedure for initiating a life insurance claim- | 2\nDocumentation required and formalities involved in the claims process\n13 Documentation requirements for claims 3\n14 various settlement options available to beneficiaries, such as lump sum | 2\npayment, annuities, or a combination thereof\nIV Emerging trends in life insurance 13 15\n15 Introduction to new and innovative life insurance products, such as | 3\nunit-linked insurance plans (ULIPs), term riders, etc.\n16 New distribution channels of life insurance- sales techniques 2\n17 Impact of technological advancements on the life insurance industry 3\n18 Future outlook and challenges facing the life insurance sector 3\n19 Ethical issues in life insurance sales and marketing 2\nV Practicum: It is recommended to conduct the following | 30\npractical exercises\n1 Projects\nAssign projects on topics such as emerging trends in life insurance\n2 Group work\nPreparation of a proposal for Life insurance and how to claim\ninsurance in case of any accident, death or damage\n3 Case study\nPresent a case study relating to life insurance business and encourage\nstudents to analyse cases and identify key issues\n4 Role play\nDivide students in to groups and assign them roles to perform common\nscenarios such as selling a life insurance policy or processing a claim\nto stimulate real world challenges.\n5 Institutional visit\nOrganise visits to insurance companies to give students first-hand\nexposure to the workings of the life insurance sector.\nReferences:\n1. D. C Srinivasan , Shashank Srivastava, Indian Insurance Industry.\n2. M.N Mishra , Insurance Principles & Practices.\n3. G. Krishanaswamy , Principles & Practices of life insurance.\n4. Kothari &Bahl, Principles and Practices of Insurance.\n5. Dr. P. Periyaswamy , Principles and Practices of Insurance, Himalaya Publishing\nHouse , Delhi.",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 261,
+  "pdfPageEnd": 263,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }

@@ -1,0 +1,194 @@
+{
+  "id": "uoc-2026-27__COM5EJ311-6",
+  "syllabusVersionCode": "uoc-bcom-hons-2026-27",
+  "versionLabel": "2026-27",
+  "recordType": "taught_course",
+  "officialCourseCode": "COM5EJ311(6)",
+  "normalizedCourseCode": "COM5EJ311",
+  "printedCourseCode": "COM5EJ311(6)",
+  "officialCourseTitle": "INTRODUCTION TO ISLAMIC COMMERCIAL BANKING",
+  "catalogTitle": "Introduction to Islamic Commercial Banking",
+  "courseCategory": "MAJOR_ELECTIVE",
+  "courseCategoryLabel": "Major",
+  "specializationOrGroup": "undefined: ISLAMIC FINANCE",
+  "semester": 5,
+  "academicLevel": null,
+  "credits": 4,
+  "hoursPerWeek": 4,
+  "totalHours": 60,
+  "prerequisites": "Basic knowledge about finance & Commercial Banking",
+  "courseSummary": "This course helps the students to know about the Islamic banking. Islamic banking offers an alternative banking system based on ethical principles. It emphasizes fairness, transparency, and risk-sharing while prohibiting interest and speculative practices. CO CO Statement Cognitive | Knowledge | Evaluation Level* | Category# | Tools used CO1 Gain a deep understanding of the | U C Instructor- fundamental principles of Islamic | created exams / banking | Quiz/ Assignment CO2 Shows the skill to operate different | Ap P Assignment accounts in Islamic banking | Project Exam CO3 Analyse different product offered by | E P Examinations Islamic banks and its uses | project * - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C) # - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Metacognitive Knowledge (M)",
+  "courseOutcomes": [],
+  "modules": [
+    {
+      "moduleNo": "I",
+      "title": "Concept of Islamic Banking",
+      "hours": 15,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Introduction about Islamic Banking 3",
+          "hours": null,
+          "topics": [
+            "Introduction about Islamic Banking 3"
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Modern Islamic Banks 3",
+          "hours": null,
+          "topics": [
+            "Modern Islamic Banks 3"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "Difference between Islamic & Conventional Banking 4",
+          "hours": null,
+          "topics": [
+            "Difference between Islamic & Conventional Banking 4"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Principles of Islamic Finances 5",
+          "hours": null,
+          "topics": [
+            "Principles of Islamic Finances 5"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "II",
+      "title": "I Evolution & History of Islamic Banking",
+      "hours": 13,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "5",
+          "content": "Brief History of Islamic Banking 4",
+          "hours": null,
+          "topics": [
+            "Brief History of Islamic Banking 4"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "Functions of Islamic Banks 4",
+          "hours": null,
+          "topics": [
+            "Functions of Islamic Banks 4"
+          ]
+        },
+        {
+          "unitNo": "7",
+          "content": "Deposit Product in Islamic Banks 5",
+          "hours": null,
+          "topics": [
+            "Deposit Product in Islamic Banks 5"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "III",
+      "title": "II Islamic Finance Product",
+      "hours": 10,
+      "marks": 20,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "9",
+          "content": "Introduction of Financing Product 3",
+          "hours": null,
+          "topics": [
+            "Introduction of Financing Product 3"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Equity based product 5",
+          "hours": null,
+          "topics": [
+            "Equity based product 5"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Difference between conventional equity finance and participatory finance",
+          "hours": 2,
+          "topics": [
+            "Difference between conventional equity finance and participatory",
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "IV",
+      "title": "V Debt Based Financing Product",
+      "hours": 10,
+      "marks": 15,
+      "isOpenEnded": false,
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "Debt Based financing product 5",
+          "hours": null,
+          "topics": [
+            "Debt Based financing product 5"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Leasing Contract 5",
+          "hours": null,
+          "topics": [
+            "Leasing Contract 5"
+          ]
+        }
+      ]
+    },
+    {
+      "moduleNo": "V",
+      "title": "Open Ended Module: Suggested Topics 12",
+      "hours": 12,
+      "marks": null,
+      "isOpenEnded": true,
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "1.Current problems and issues faced by Islamic banks 2.Emerging trends in Islamic Banking 6",
+          "hours": 6,
+          "topics": [
+            "1.Current problems and issues faced by Islamic banks",
+            "2.Emerging trends in Islamic Banking 6"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    "Kamal, MohdHashim. A Shari‘a Analysis of Issues in Islamic Leasing. International Islamic University Malaysia",
+    "Obaidullah, Mohammed. Islamic Financial Services. Jeddah: Islamic Economics Research Center; King Abdulaziz University, 2005.",
+    "Ayub, Muhammad. Islamic Banking and Finance: Theory and Practice. 1st ed. Karachi: State Bank of Pakistan, 2002.",
+    "Usmani, Dr. Muhammad I. Meezan Bank‘s Guide to Islamic Banking. 1st ed. Karachi: DarulIshaat, 2002.",
+    "Usmani, Muhammad T. An Introduction to Islamic Finance. 1st ed. Karachi: IdaratulMa'Arif, 1999. 6) Interest free banking by Najathullasiddiqui, MarkaziMakthabaislami publishers, New Delhi",
+    "Al-Zuhayli, W. (2003). Financial Transactions in Islamic Jurisprudence (M. A. ElGamal, Trans. Vol. 1-2).Zuhayli, W. (2003). Financial Transactions in Islamic Jurisprudence (M. A. ElGamal, Trans. Vo Damascus: Dar al-Fikr.",
+    "Askari, H., Iqbal, Z., Mirakhor, A. &Krichenne, N. (2010). The Stability of Islamic Finance: Creating a Resilient Financial Environment for a Secure Future. Singapore: John Wiley & Sons (Asia).",
+    "Ayub, M. (2007). Understanding Islamic Finance. West Sussex, England: John Wiley & Sons."
+  ],
+  "rawTextExcerpt": "Course Code COM5EJ311 (6)\nCourse Title INTRODUCTION TO ISLAMIC COMMERCIAL BANKING\nType of Course Major\nSemester V\nAcademic | 300-399\nLevel\nCourse Details Credit Lecture perLecture per Tutorial | Practical | Total HoursTotal Hours\nweekweek | per week | per week\n4 4 | - - 60\nPre-requisites Basic knowledge about finance & Commercial Banking\nCourse | This course helps the students to know about the Islamic banking.\nSummary | Islamic banking offers an alternative banking system based on ethical\nprinciples. It emphasizes fairness, transparency, and risk-sharing while\nprohibiting interest and speculative practices.\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO1 Gain a deep understanding of the | U C Instructor-\nfundamental principles of Islamic | created exams /\nbanking | Quiz/\nAssignment\nCO2 Shows the skill to operate different | Ap P Assignment\naccounts in Islamic banking | Project\nExam\nCO3 Analyse different product offered by | E P Examinations\nIslamic banks and its uses | project\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P)\nMetacognitive Knowledge (M)\nModule Unit Content Hrs Marks\nI Concept of Islamic Banking 15 15\n1 Introduction about Islamic Banking 3\n2 Modern Islamic Banks 3\n3 Difference between Islamic & Conventional Banking 4\n4 Principles of Islamic Finances 5\nII Evolution & History of Islamic Banking 13 20\n5 Brief History of Islamic Banking 4\n6 Functions of Islamic Banks 4\n7 Deposit Product in Islamic Banks 5\nIII Islamic Finance Product 10 20\n9 Introduction of Financing Product 3\n10 Equity based product 5\n11 Difference between conventional equity finance and participatory | 2\nfinance\nIV Debt Based Financing Product 10 15\n18 Debt Based financing product 5\n19 Leasing Contract 5\nV Open Ended Module: Suggested Topics 12\n1 1.Current problems and issues faced by Islamic banks | 6\n2.Emerging trends in Islamic Banking | 6\nReferences\n1) Kamal, MohdHashim. A Shari‘a Analysis of Issues in Islamic Leasing. International Islamic University\nMalaysia\n2) Obaidullah, Mohammed. Islamic Financial Services. Jeddah: Islamic Economics Research Center; King\nAbdulaziz University, 2005.\n3) Ayub, Muhammad. Islamic Banking and Finance: Theory and Practice. 1st ed. Karachi: State Bank of\nPakistan, 2002.\n4) Usmani, Dr. Muhammad I. Meezan Bank‘s Guide to Islamic Banking. 1st ed. Karachi: DarulIshaat, 2002.\n5) Usmani, Muhammad T. An Introduction to Islamic Finance. 1st ed. Karachi: IdaratulMa'Arif, 1999. 6)\nInterest free banking by Najathullasiddiqui, MarkaziMakthabaislami publishers, New Delhi\n7) Al-Zuhayli, W. (2003). Financial Transactions in Islamic Jurisprudence (M. A. ElGamal, Trans. Vol. 1-2).Zuhayli, W. (2003). Financial Transactions in Islamic Jurisprudence (M. A. ElGamal, Trans. Vo\nDamascus: Dar al-Fikr.\n8) Askari, H., Iqbal, Z., Mirakhor, A. &Krichenne, N. (2010). The Stability of Islamic Finance: Creating a\nResilient Financial Environment for a Secure Future. Singapore: John Wiley & Sons (Asia).\n9) Ayub, M. (2007). Understanding Islamic Finance. West Sussex, England: John Wiley & Sons.",
+  "sourcePdf": "docs/2026-05-05 12_02_48_syl2538.pdf",
+  "pdfPageStart": 168,
+  "pdfPageEnd": 170,
+  "status": "partial",
+  "needsManualReview": true,
+  "reviewFlags": [
+    "NO_CO_PARSED"
+  ]
+}

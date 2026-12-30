@@ -4,217 +4,379 @@
   "versionLabel": "2024-25",
   "recordType": "taught_course",
   "officialCourseCode": "COM6FS113(1)",
-  "normalizedCourseCode": "COM6FS113(1)",
-  "printedCourseCode": "COM6FS113 (1)",
-  "altMinorCode": null,
+  "normalizedCourseCode": "COM6FS113",
+  "printedCourseCode": "COM6FS113(1)",
   "officialCourseTitle": "STOCK MARKET INVESTMENT AND TRADING",
-  "titleComparison": {
-    "syllabusHeaderTitle": "STOCK MARKET INVESTMENT AND TRADING",
-    "structureCatalogTitle": "Stock Market Investment and Trading",
-    "exactMatchCaseInsensitive": true
-  },
+  "catalogTitle": "Stock Market Investment and Trading",
   "courseCategory": "SEC",
-  "courseCategoryLabel": "Skill Enhancement Course (SEC)",
-  "printedTypeOfCourse": "SEC",
+  "courseCategoryLabel": "SEC",
   "specializationOrGroup": null,
   "semester": 6,
-  "printedSemester": "VI",
   "academicLevel": null,
   "credits": 3,
-  "teachingHours": {
-    "lecturePerWeek": 3,
-    "tutorialPerWeek": null,
-    "practicalPerWeek": null,
-    "hoursPerWeek": 3,
-    "totalHours": 45,
-    "rawDetailsText": "Course Details Credit Lecture per Tutorial Practical Total Hours | week per week per week | 3 3 45",
-    "moduleHoursSum": 36,
-    "openEndedHours": 9
-  },
-  "prerequisites": "It's helpful to have a fundamental understanding of financial concepts such as stocks, bonds, mutual funds, and basic accounting principles. This includes knowing how to read financial statements and understand key financial ratios.",
-  "courseObjectives": null,
-  "courseObjectivesNote": "Official University of Calicut CUFYUGP syllabus template provides 'Course Summary' rather than a separate 'Course Objectives' heading.",
+  "hoursPerWeek": 3,
+  "totalHours": 45,
+  "prerequisites": "It's helpful to have a fundamental understanding of financial concepts",
   "courseSummary": "This course aims to equip students with the knowledge, skills, and confidence to navigate the complexities of financial markets and make informed investment decisions. It provides a solid foundation for further study or a career in finance.",
   "courseOutcomes": [
     {
       "coCode": "CO1",
-      "statement": "",
-      "cognitiveLevel": "U Ap",
-      "knowledgeCategory": "C P",
-      "evaluationTools": "Instructor- created exams / Quiz Practical"
+      "statement": "Understand the pre-requisites to Quiz",
+      "cognitiveLevel": "U C Instructor- invest in securities market",
+      "knowledgeCategory": "created exams /",
+      "evaluationTools": null
     },
     {
       "coCode": "CO2",
-      "statement": "",
-      "cognitiveLevel": "An",
-      "knowledgeCategory": "P",
-      "evaluationTools": "assignments to evaluate companies Exam and"
+      "statement": "Develop skills to analyse the invest in public issues and   evaluate secondary market.   companies",
+      "cognitiveLevel": "Ap P Practical intrinsic worth of securities to",
+      "knowledgeCategory": "assignments to",
+      "evaluationTools": null
     },
     {
       "coCode": "CO3",
-      "statement": "",
-      "cognitiveLevel": "Ap",
-      "knowledgeCategory": "P",
-      "evaluationTools": "practical assignment Exam Project"
+      "statement": "Analyse the mechanism of trading exchanges   assignment Exam",
+      "cognitiveLevel": "An P Exam and futures and options in stock",
+      "knowledgeCategory": "practical",
+      "evaluationTools": null
     },
     {
       "coCode": "CO4",
-      "statement": "",
-      "cognitiveLevel": null,
-      "knowledgeCategory": null,
-      "evaluationTools": "Exm"
+      "statement": "Apply the knowledge in creating",
+      "cognitiveLevel": "Ap P Project an optimum portfolio",
+      "knowledgeCategory": "Exm",
+      "evaluationTools": null
     }
   ],
   "modules": [
     {
       "moduleNo": "I",
-      "title": "Modul Uni Content e t",
-      "hours": null,
-      "marks": 50,
-      "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
-    },
-    {
-      "moduleNo": "I",
-      "title": "Introduction to Securities Market 1 Difference between gambling, speculation and investment- Investment and Trading in stock market. 2 Pre-requisite to invest in stock Market- Bank Account, Demat Account and Trading account, Demonstration of Opening demat and trading account, BSDA, closing demat and trading account 3 KYC documents, CKYC, Power of attorney & DDPI, Nomination 4 Modes of investment - Mutual fund & Direct equity 5 Trading- Intra-day trading, swing trading & derivative trading (F& O)- Online trading 6 SEBI, Scores",
+      "title": "Introduction to Securities Market",
       "hours": 7,
       "marks": 12,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "Difference between gambling, speculation and investment- Investment and Trading in stock market.",
+          "hours": 1,
+          "topics": [
+            "Difference between gambling",
+            "speculation and investment",
+            "Investment",
+            "and Trading in stock market."
+          ]
+        },
+        {
+          "unitNo": "2",
+          "content": "Pre-requisite to invest in stock Market- Bank Account, Demat Account and Trading account, Demonstration of Opening demat and trading account, BSDA, closing demat and trading account",
+          "hours": 2,
+          "topics": [
+            "Pre",
+            "requisite to invest in stock Market",
+            "Bank Account",
+            "Demat Account",
+            "and Trading account",
+            "Demonstration of Opening demat and trading",
+            "account",
+            "BSDA",
+            "closing demat and trading account"
+          ]
+        },
+        {
+          "unitNo": "3",
+          "content": "KYC documents, CKYC, Power of attorney & DDPI, Nomination 1",
+          "hours": null,
+          "topics": [
+            "KYC documents",
+            "CKYC",
+            "Power of attorney & DDPI",
+            "Nomination 1"
+          ]
+        },
+        {
+          "unitNo": "4",
+          "content": "Modes of investment - Mutual fund & Direct equity 1",
+          "hours": null,
+          "topics": [
+            "Modes of investment",
+            "Mutual fund & Direct equity 1"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Trading- Intra-day trading, swing trading & derivative trading (F& O)- Online trading",
+          "hours": 1,
+          "topics": [
+            "Trading",
+            "Intra",
+            "day trading",
+            "swing trading & derivative trading (F& O)",
+            "Online trading"
+          ]
+        },
+        {
+          "unitNo": "6",
+          "content": "SEBI, Scores 1",
+          "hours": null,
+          "topics": [
+            "SEBI",
+            "Scores 1"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "II",
-      "title": "Primary Market and Secondary Market 7 Types of public issues, Initial Public Offer, Modes of pricing, 8 Application for IPO, ASBA, UPI and offline methods 9 Prospectus, Evaluation of IPO, allotment and listing 10 Investment in secondary market, Stock exchanges and indices 11 Market watch, LTP, OHLC, Upper and lower circuits, volume, Modes of placing orders, types of orders, Demonstration of market watch and order placing. 12 settlement, Contract note, Charges in demat and trading account, AMC, Margin pledge, Leverage, Taxation of stock market investment and trading.",
+      "title": "I Primary Market and Secondary Market",
       "hours": 10,
       "marks": 12,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "7",
+          "content": "Types of public issues, Initial Public Offer, Modes of pricing, 1",
+          "hours": null,
+          "topics": [
+            "Types of public issues",
+            "Initial Public Offer",
+            "Modes of pricing"
+          ]
+        },
+        {
+          "unitNo": "8",
+          "content": "Application for IPO, ASBA, UPI and offline methods 2",
+          "hours": null,
+          "topics": [
+            "Application for IPO",
+            "ASBA",
+            "UPI and offline methods 2"
+          ]
+        },
+        {
+          "unitNo": "9",
+          "content": "Prospectus, Evaluation of IPO, allotment and listing 2",
+          "hours": null,
+          "topics": [
+            "Prospectus",
+            "Evaluation of IPO",
+            "allotment and listing 2"
+          ]
+        },
+        {
+          "unitNo": "10",
+          "content": "Investment in secondary market, Stock exchanges and indices 1",
+          "hours": null,
+          "topics": [
+            "Investment in secondary market",
+            "Stock exchanges and indices 1"
+          ]
+        },
+        {
+          "unitNo": "11",
+          "content": "Market watch, LTP, OHLC, Upper and lower circuits, volume, Modes of placing orders, types of orders, Demonstration of market watch and order placing.",
+          "hours": 2,
+          "topics": [
+            "Market watch",
+            "LTP",
+            "OHLC",
+            "Upper and lower circuits",
+            "volume",
+            "Modes",
+            "of placing orders",
+            "types of orders",
+            "Demonstration of market watch and",
+            "order placing."
+          ]
+        },
+        {
+          "unitNo": "12",
+          "content": "settlement, Contract note, Charges in demat and trading account, AMC, Margin pledge, Leverage, Taxation of stock market investment and trading.",
+          "hours": 2,
+          "topics": [
+            "settlement",
+            "Contract note",
+            "Charges in demat and trading account",
+            "AMC",
+            "Margin pledge",
+            "Leverage",
+            "Taxation of stock market investment",
+            "and trading."
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "III",
-      "title": "Fundamental and Technical Analysis 13 Stock Selection, Security Analysis, Fundamental Analysis – EIC analysis 14 Tools for company analysis- Business of company, promoters holding & pledge, Sales and profit growth, Major liquidity, profitability, leverage, valuation and other Ratios and its interpretations 15 Technical analysis, Basic tools of technical analysis – stock charts (line,bar and Japanese candlestick charts)- Trend and trend reversals, chart patterns, Support and Resistance- Volume, Indicators - Moving averages, Relative Strength Index, Stochastic Oscillators 16 Portfolio, Portfolio diversification & Portfolio revision. 17 Dividend, Taxation on stock market investment and trading.",
+      "title": "II Fundamental and Technical Analysis",
       "hours": 10,
       "marks": 12,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "13",
+          "content": "Stock Selection, Security Analysis, Fundamental Analysis – EIC 2 analysis",
+          "hours": null,
+          "topics": [
+            "Stock Selection",
+            "Security Analysis",
+            "Fundamental Analysis",
+            "EIC 2",
+            "analysis"
+          ]
+        },
+        {
+          "unitNo": "14",
+          "content": "Tools for company analysis- Business of company, promoters holding & pledge, Sales and profit growth, Major liquidity, profitability, leverage, valuation and other Ratios and its interpretations",
+          "hours": 3,
+          "topics": [
+            "Tools for company analysis",
+            "Business of company",
+            "promoters holding",
+            "& pledge",
+            "Sales and profit growth",
+            "Major liquidity",
+            "profitability",
+            "leverage",
+            "valuation and other Ratios and its interpretations"
+          ]
+        },
+        {
+          "unitNo": "15",
+          "content": "Technical analysis, Basic tools of technical analysis – stock charts (line,bar and Japanese candlestick charts)- Trend and trend reversals, chart patterns, Support and Resistance- Volume, Indicators - Moving averages, Relative Strength Index, Stochastic Oscillators",
+          "hours": 3,
+          "topics": [
+            "Technical analysis",
+            "Basic tools of technical analysis",
+            "stock charts",
+            "(line",
+            "bar and Japanese candlestick charts)",
+            "Trend and trend reversals",
+            "chart patterns",
+            "Support and Resistance",
+            "Volume",
+            "Indicators",
+            "Moving",
+            "averages",
+            "Relative Strength Index",
+            "Stochastic Oscillators"
+          ]
+        },
+        {
+          "unitNo": "16",
+          "content": "Portfolio, Portfolio diversification & Portfolio revision. 1",
+          "hours": null,
+          "topics": [
+            "Portfolio",
+            "Portfolio diversification & Portfolio revision. 1"
+          ]
+        },
+        {
+          "unitNo": "17",
+          "content": "Dividend, Taxation on stock market investment and trading. 1",
+          "hours": null,
+          "topics": [
+            "Dividend",
+            "Taxation on stock market investment and trading. 1"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "IV",
-      "title": "Financial Derivatives 18 Stock trading and derivative trading - Trading in future and options – Pre-requisites – types of futures and options 19 Futures and option contracts available in Indian stock exchanges 20 Trading mechanism of futures and options, settlement at expiry, physical settlement and cash settlements 21 Trading strategies in futures and options. Practical demonstration of Trading strategies in futures and options 22 Trading charges, Taxation of derivative trading.",
+      "title": "V Financial Derivatives",
       "hours": 9,
       "marks": 14,
       "isOpenEnded": false,
-      "units": [],
-      "rawContent": ""
+      "units": [
+        {
+          "unitNo": "18",
+          "content": "Stock trading and derivative trading - Trading in future and options – Pre-requisites – types of futures and options",
+          "hours": 2,
+          "topics": [
+            "Stock trading and derivative trading",
+            "Trading in future and options",
+            "Pre",
+            "requisites",
+            "types of futures and options"
+          ]
+        },
+        {
+          "unitNo": "19",
+          "content": "Futures and option contracts available in Indian stock exchanges 1",
+          "hours": null,
+          "topics": [
+            "Futures and option contracts available in Indian stock exchanges 1"
+          ]
+        },
+        {
+          "unitNo": "20",
+          "content": "Trading mechanism of futures and options, settlement at expiry, physical settlement and cash settlements",
+          "hours": 2,
+          "topics": [
+            "Trading mechanism of futures and options",
+            "settlement at expiry",
+            "physical settlement and cash settlements"
+          ]
+        },
+        {
+          "unitNo": "21",
+          "content": "Trading strategies in futures and options. Practical demonstration of Trading strategies in futures and options",
+          "hours": 3,
+          "topics": [
+            "Trading strategies in futures and options. Practical demonstration of",
+            "Trading strategies in futures and options"
+          ]
+        },
+        {
+          "unitNo": "22",
+          "content": "Trading charges, Taxation of derivative trading. 1",
+          "hours": null,
+          "topics": [
+            "Trading charges",
+            "Taxation of derivative trading. 1"
+          ]
+        }
+      ]
     },
     {
       "moduleNo": "V",
-      "title": "Open Ended Module",
+      "title": "Open Ended Module 9",
       "hours": 9,
       "marks": null,
       "isOpenEnded": true,
-      "units": [],
-      "rawContent": "1.Analysis of the risk return of nifty for the last 20 years 2.Demonstration of fundamental analysis by using screener applications 3.Practical assignment on fundamental analysis of selected shares 4.Trading using simulative apps 5. Analysis of the trends of futures and options trading in India."
+      "units": [
+        {
+          "unitNo": "1",
+          "content": "1.Analysis of the risk return of nifty for the last 20 years 2.Demonstration of fundamental analysis by using screener applications 3.Practical assignment on fundamental analysis of selected shares 4.Trading using simulative apps",
+          "hours": null,
+          "topics": [
+            "1.Analysis of the risk return of nifty for the last 20 years",
+            "2.Demonstration of fundamental analysis by using screener",
+            "applications",
+            "3.Practical assignment on fundamental analysis of selected shares",
+            "4.Trading using simulative apps"
+          ]
+        },
+        {
+          "unitNo": "5",
+          "content": "Analysis of the trends of futures and options trading in India.",
+          "hours": null,
+          "topics": [
+            "Analysis of the trends of futures and options trading in India."
+          ]
+        }
+      ]
     }
   ],
-  "practicalComponentsAndActivities": {
-    "openEndedModule": {
-      "moduleNo": "V",
-      "title": "Open Ended Module",
-      "hours": 9,
-      "content": "1.Analysis of the risk return of nifty for the last 20 years 2.Demonstration of fundamental analysis by using screener applications 3.Practical assignment on fundamental analysis of selected shares 4.Trading using simulative apps 5. Analysis of the trends of futures and options trading in India."
-    },
-    "practicumMentions": [],
-    "activities": [
-      "Module V (Open-Ended): 1.Analysis of the risk return of nifty for the last 20 years 2.Demonstration of fundamental analysis by using screener applications 3.Practical assignment on fundamental analysis of selected shares 4.Trading using simulative apps 5. Analysis of the trends of futures and options trading in India."
-    ],
-    "practicalHoursPerWeek": null
-  },
-  "evaluationAndAssessment": {
-    "internalMarks": 25,
-    "externalMarks": 50,
-    "totalMarks": 75,
-    "externalTotalMarksFromTable": null,
-    "moduleMarksBreakdown": [
-      {
-        "moduleNo": "I",
-        "title": "Modul Uni Content e t",
-        "marks": 50
-      },
-      {
-        "moduleNo": "I",
-        "title": "Introduction to Securities Market 1 Difference between gambling, speculation and investment- Investment and Trading in stock market. 2 Pre-requisite to invest in stock Market- Bank Account, Demat Account and Trading account, Demonstration of Opening demat and trading account, BSDA, closing demat and trading account 3 KYC documents, CKYC, Power of attorney & DDPI, Nomination 4 Modes of investment - Mutual fund & Direct equity 5 Trading- Intra-day trading, swing trading & derivative trading (F& O)- Online trading 6 SEBI, Scores",
-        "marks": 12
-      },
-      {
-        "moduleNo": "II",
-        "title": "Primary Market and Secondary Market 7 Types of public issues, Initial Public Offer, Modes of pricing, 8 Application for IPO, ASBA, UPI and offline methods 9 Prospectus, Evaluation of IPO, allotment and listing 10 Investment in secondary market, Stock exchanges and indices 11 Market watch, LTP, OHLC, Upper and lower circuits, volume, Modes of placing orders, types of orders, Demonstration of market watch and order placing. 12 settlement, Contract note, Charges in demat and trading account, AMC, Margin pledge, Leverage, Taxation of stock market investment and trading.",
-        "marks": 12
-      },
-      {
-        "moduleNo": "III",
-        "title": "Fundamental and Technical Analysis 13 Stock Selection, Security Analysis, Fundamental Analysis – EIC analysis 14 Tools for company analysis- Business of company, promoters holding & pledge, Sales and profit growth, Major liquidity, profitability, leverage, valuation and other Ratios and its interpretations 15 Technical analysis, Basic tools of technical analysis – stock charts (line,bar and Japanese candlestick charts)- Trend and trend reversals, chart patterns, Support and Resistance- Volume, Indicators - Moving averages, Relative Strength Index, Stochastic Oscillators 16 Portfolio, Portfolio diversification & Portfolio revision. 17 Dividend, Taxation on stock market investment and trading.",
-        "marks": 12
-      },
-      {
-        "moduleNo": "IV",
-        "title": "Financial Derivatives 18 Stock trading and derivative trading - Trading in future and options – Pre-requisites – types of futures and options 19 Futures and option contracts available in Indian stock exchanges 20 Trading mechanism of futures and options, settlement at expiry, physical settlement and cash settlements 21 Trading strategies in futures and options. Practical demonstration of Trading strategies in futures and options 22 Trading charges, Taxation of derivative trading.",
-        "marks": 14
-      }
-    ],
-    "coEvaluationTools": [
-      "Instructor- created exams / Quiz Practical",
-      "assignments to evaluate companies Exam and",
-      "practical assignment Exam Project",
-      "Exm"
-    ],
-    "evaluationNote": "Governed by 2024-25/evaluation_scheme.json (25 internal + 50 external = 75 total)."
-  },
-  "references": {
-    "prescribed": [],
-    "suggested": [],
-    "all": [
-      "9. Kohn,Meir: Financial Institutions and Markets, Tata McGraw Hill.",
-      "10.BholeL.M: Financial Institutions and Markets, Tata McGraw Hill.",
-      "11.Desai,Vasantha:The Indian Financial System, Himalaya Publishing House.",
-      "12.Machiraju.R.H: Indian Financial System,Vikas Publishing House.",
-      "13.KhanM.Y: Indian Financial System, Tata Mc Graw Hill.",
-      "14.Donald E. Fisher and Ronald J. Jordan: Securities Analysis and Portfolio Management, Prentice Hall, New Delhi.",
-      "15.S.Kevin: Security Analysis and Portfolio Management, PHI Learning",
-      "16.GuptaL.C.:Stock Exchange Trading in India, Society for Capital Market Research and Development, Delhi.",
-      "17.MachiRaju,H.R.:WorkingofStockExchangesinIndia,WileyEasternLtd,NewDelhi.",
-      "18.S.Kevin , Commodity and Financial Derivatives, PHI Learning",
-      "19.John C. Hull and Sankarshan Basu, Options, Futures and other derivatives, Pearson Education India.",
-      "20.NISM-Series-XII: Securities Markets Foundation Certification Examination (Study material of NISM for their certificate course)"
-    ],
-    "sectionHeading": "References"
-  },
-  "source": {
-    "pdfPath": "docs/2025-03-10 14_41_05_syl2198.pdf",
-    "pdfPageStart": 338,
-    "pdfPageEnd": 340,
-    "printedPageStart": 336,
-    "printedPageEnd": 338
-  },
-  "extractionQuality": {
-    "status": "complete",
-    "missingFields": [
-      "courseObjectives (official PDF uses Course Summary)"
-    ],
-    "flags": [
-      {
-        "code": "MODULE_MARKS_SUM_DIFF",
-        "detail": "Sum of module marks (100) != expected external marks (50)"
-      },
-      {
-        "code": "MODULE_WITHOUT_UNITS",
-        "detail": "One or more non-open-ended modules had 0 parsed units."
-      }
-    ],
-    "needsManualReview": true
-  }
+  "references": [
+    "Kohn,Meir: Financial Institutions and Markets, Tata McGraw Hill. 10.BholeL.M: Financial Institutions and Markets, Tata McGraw Hill. 11.Desai,Vasantha:The Indian Financial System, Himalaya Publishing House. 12.Machiraju.R.H: Indian Financial System,Vikas Publishing House. 13.KhanM.Y: Indian Financial System, Tata Mc Graw Hill. 14.Donald E. Fisher and Ronald J. Jordan: Securities Analysis and Portfolio Management, Prentice Hall, New Delhi. 15.S.Kevin: Security Analysis and Portfolio Management, PHI Learning 16.GuptaL.C.:Stock Exchange Trading in India, Society for Capital Market Research and Development, Delhi. 17.MachiRaju,H.R.:WorkingofStockExchangesinIndia,WileyEasternLtd,NewDelhi. 18.S.Kevin , Commodity and Financial Derivatives, PHI Learning 19.John C. Hull and Sankarshan Basu, Options, Futures and other derivatives, Pearson Education India. 20.NISM-Series-XII: Securities Markets Foundation Certification Examination (Study material of NISM for their certificate course)"
+  ],
+  "rawTextExcerpt": "Course Code COM6FS113 (1)\nCourse Title STOCK MARKET INVESTMENT AND TRADING\nType of Course SEC\nSemester VI\nAcademic Level\nCourse Details Credit Lecture per | Tutorial | Practical | Total Hours\nweek | per week | per week\n3 3 45\nPre-requisites It's helpful to have a fundamental understanding of financial concepts\nsuch as stocks, bonds, mutual funds, and basic accounting principles.\nThis includes knowing how to read financial statements and understand\nkey financial ratios.\nCourse | This course aims to equip students with the knowledge, skills, and\nSummary | confidence to navigate the complexities of financial markets and make\ninformed investment decisions. It provides a solid foundation for further\nstudy or a career in finance.\nCourse Outcomes (CO):\nCO CO Statement Cognitive | Knowledge | Evaluation\nLevel* | Category# | Tools used\nCO | Understand the pre-requisites to | U C Instructor-\n1 | invest in securities market | created exams /\nQuiz\nCO | Develop skills to analyse the | Ap P Practical\n2 | intrinsic worth of securities to | assignments to\ninvest in public issues and | evaluate\nsecondary market. | companies\nCO | Analyse the mechanism of trading | An P Exam and\n3 | futures and options in stock | practical\nexchanges | assignment\nExam\nCO | Apply the knowledge in creating | Ap P Project\n4 | an optimum portfolio | Exm\n* - Remember (R), Understand (U), Apply (Ap), Analyse (An), Evaluate (E), Create (C)\n# - Factual Knowledge(F) Conceptual Knowledge (C) Procedural Knowledge (P) Meta\ncognitive Knowledge (M)\nDetailed Syllabus:\nModul | Uni Content Hr Marks\ne | t | s | 50\nI Introduction to Securities Market 7 12\n1 Difference between gambling, speculation and investment- Investment | 1\nand Trading in stock market.\n2 Pre-requisite to invest in stock Market- Bank Account, Demat Account | 2\nand Trading account, Demonstration of Opening demat and trading\naccount, BSDA, closing demat and trading account\n3 KYC documents, CKYC, Power of attorney & DDPI, Nomination 1\n4 Modes of investment - Mutual fund & Direct equity 1\n5 Trading- Intra-day trading, swing trading & derivative trading (F& O)- | 1\nOnline trading\n6 SEBI, Scores 1\nII Primary Market and Secondary Market 10 12\n7 Types of public issues, Initial Public Offer, Modes of pricing, 1\n8 Application for IPO, ASBA, UPI and offline methods 2\n9 Prospectus, Evaluation of IPO, allotment and listing 2\n10 Investment in secondary market, Stock exchanges and indices 1\n11 Market watch, LTP, OHLC, Upper and lower circuits, volume, Modes | 2\nof placing orders, types of orders, Demonstration of market watch and\norder placing.\n12 settlement, Contract note, Charges in demat and trading account, | 2\nAMC, Margin pledge, Leverage, Taxation of stock market investment\nand trading.\nIII Fundamental and Technical Analysis 10 12\n13 Stock Selection, Security Analysis, Fundamental Analysis – EIC 2\nanalysis\n14 Tools for company analysis- Business of company, promoters holding | 3\n& pledge, Sales and profit growth, Major liquidity, profitability,\nleverage, valuation and other Ratios and its interpretations\n15 Technical analysis, Basic tools of technical analysis – stock charts | 3\n(line,bar and Japanese candlestick charts)- Trend and trend reversals,\nchart patterns, Support and Resistance- Volume, Indicators - Moving\naverages, Relative Strength Index, Stochastic Oscillators\n16 Portfolio, Portfolio diversification & Portfolio revision. 1\n17 Dividend, Taxation on stock market investment and trading. 1\nIV Financial Derivatives 9 14\n18 Stock trading and derivative trading - Trading in future and options – | 2\nPre-requisites – types of futures and options\n19 Futures and option contracts available in Indian stock exchanges 1\n20 Trading mechanism of futures and options, settlement at expiry, | 2\nphysical settlement and cash settlements\n21 Trading strategies in futures and options. Practical demonstration of | 3\nTrading strategies in futures and options\n22 Trading charges, Taxation of derivative trading. 1\nV Open Ended Module 9\n1.Analysis of the risk return of nifty for the last 20 years\n2.Demonstration of fundamental analysis by using screener\napplications\n3.Practical assignment on fundamental analysis of selected shares\n4.Trading using simulative apps\n5. Analysis of the trends of futures and options trading in India.\nReferences\n9. Kohn,Meir: Financial Institutions and Markets, Tata McGraw Hill.\n10.BholeL.M: Financial Institutions and Markets, Tata McGraw Hill.\n11.Desai,Vasantha:The Indian Financial System, Himalaya Publishing House.\n12.Machiraju.R.H: Indian Financial System,Vikas Publishing House.\n13.KhanM.Y: Indian Financial System, Tata Mc Graw Hill.\n14.Donald E. Fisher and Ronald J. Jordan: Securities Analysis and Portfolio\nManagement, Prentice Hall, New Delhi.\n15.S.Kevin: Security Analysis and Portfolio Management, PHI Learning\n16.GuptaL.C.:Stock Exchange Trading in India, Society for Capital Market Research\nand Development, Delhi.\n17.MachiRaju,H.R.:WorkingofStockExchangesinIndia,WileyEasternLtd,NewDelhi.\n18.S.Kevin , Commodity and Financial Derivatives, PHI Learning\n19.John C. Hull and Sankarshan Basu, Options, Futures and other derivatives, Pearson\nEducation India.\n20.NISM-Series-XII: Securities Markets Foundation Certification Examination (Study\nmaterial of NISM for their certificate course)",
+  "sourcePdf": "docs/2025-03-10 14_41_05_syl2198.pdf",
+  "pdfPageStart": 338,
+  "pdfPageEnd": 340,
+  "status": "complete",
+  "needsManualReview": false,
+  "reviewFlags": []
 }
