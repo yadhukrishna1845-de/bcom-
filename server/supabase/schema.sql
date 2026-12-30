@@ -1,7 +1,6 @@
 -- ============================================================================
 -- COMMERCIA 4.0 — Campus to Corporate (University of Calicut B.Com Honours)
--- Complete Supabase PostgreSQL Schema + Row Level Security (RLS) Policies
--- Run in: Supabase Dashboard → SQL Editor → New Query → Run
+-- Complete Supabase PostgreSQL Schema + Indexes + Row Level Security (RLS)
 -- ============================================================================
 
 -- 1. Syllabus Versions (strictly isolated: 2024-25 vs 2026-27)
@@ -34,6 +33,7 @@ CREATE TABLE IF NOT EXISTS public.admission_year_mappings (
   updated_by TEXT NOT NULL DEFAULT 'system',
   updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+CREATE INDEX IF NOT EXISTS idx_pg_adm_map_ver ON public.admission_year_mappings(syllabus_version_code);
 
 -- 3. Syllabus Courses (254 verified records: 123 in 2024-25 + 131 in 2026-27)
 CREATE TABLE IF NOT EXISTS public.syllabus_courses (
@@ -87,6 +87,7 @@ CREATE TABLE IF NOT EXISTS public.syllabus_model_papers (
   total_questions INTEGER NOT NULL DEFAULT 0,
   data_json JSONB NOT NULL DEFAULT '{}'::jsonb
 );
+CREATE INDEX IF NOT EXISTS idx_pg_syl_mqp_ver ON public.syllabus_model_papers(version_code, course_code);
 
 -- 6. Career Catalog Tables
 CREATE TABLE IF NOT EXISTS public.departments (
@@ -107,6 +108,7 @@ CREATE TABLE IF NOT EXISTS public.roles (
   min_salary_inr INTEGER NOT NULL DEFAULT 0,
   data_json JSONB NOT NULL DEFAULT '{}'::jsonb
 );
+CREATE INDEX IF NOT EXISTS idx_pg_roles_dept ON public.roles(dept_id);
 
 CREATE TABLE IF NOT EXISTS public.labs (
   id TEXT PRIMARY KEY,
@@ -115,6 +117,7 @@ CREATE TABLE IF NOT EXISTS public.labs (
   estimated_minutes INTEGER NOT NULL DEFAULT 15,
   data_json JSONB NOT NULL DEFAULT '{}'::jsonb
 );
+CREATE INDEX IF NOT EXISTS idx_pg_labs_dept ON public.labs(dept_id);
 
 CREATE TABLE IF NOT EXISTS public.companies (
   id TEXT PRIMARY KEY,
@@ -144,7 +147,7 @@ CREATE TABLE IF NOT EXISTS public.knowledge_chunks (
 );
 CREATE INDEX IF NOT EXISTS idx_pg_knowledge_mod ON public.knowledge_chunks(module, effective_year);
 
--- 8. Portal Users & Preferences (synced from backend Express auth)
+-- 8. Portal Users (non-sensitive profile mirror; password hashes stay on backend SQLite)
 CREATE TABLE IF NOT EXISTS public.portal_users (
   id BIGINT PRIMARY KEY,
   email TEXT NOT NULL UNIQUE,
@@ -188,6 +191,7 @@ CREATE TABLE IF NOT EXISTS public.lesson_progress (
   completed_at TIMESTAMPTZ,
   UNIQUE(user_id, version_code, course_code, module_no, topic_key)
 );
+CREATE INDEX IF NOT EXISTS idx_pg_lesson_prog_user ON public.lesson_progress(user_id, version_code, course_code);
 
 -- 11. Subject Lab Attempts
 CREATE TABLE IF NOT EXISTS public.subject_lab_attempts (
@@ -207,6 +211,7 @@ CREATE TABLE IF NOT EXISTS public.subject_lab_attempts (
   attempt_no INTEGER NOT NULL DEFAULT 1,
   completed_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+CREATE INDEX IF NOT EXISTS idx_pg_subj_lab_user ON public.subject_lab_attempts(user_id, version_code, lab_id);
 
 -- 12. Syllabus Practice Assessments
 CREATE TABLE IF NOT EXISTS public.syllabus_assessments (
@@ -230,6 +235,7 @@ CREATE TABLE IF NOT EXISTS public.syllabus_assessments (
   submitted_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   UNIQUE(user_id, attempt_id)
 );
+CREATE INDEX IF NOT EXISTS idx_pg_syl_assess_user ON public.syllabus_assessments(user_id, version_code, course_code);
 
 -- 13. Assignments & Submissions
 CREATE TABLE IF NOT EXISTS public.assignments (
@@ -264,6 +270,8 @@ CREATE TABLE IF NOT EXISTS public.assignment_submissions (
   submitted_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   reviewed_at TIMESTAMPTZ
 );
+CREATE INDEX IF NOT EXISTS idx_pg_assign_sub_assign ON public.assignment_submissions(assignment_id);
+CREATE INDEX IF NOT EXISTS idx_pg_assign_sub_user ON public.assignment_submissions(user_id);
 
 -- 14. Supplementary Content & Governance Audit Logs
 CREATE TABLE IF NOT EXISTS public.supplementary_content (
@@ -292,9 +300,9 @@ CREATE TABLE IF NOT EXISTS public.syllabus_audit_logs (
 );
 
 -- ============================================================================
--- ROW LEVEL SECURITY (RLS)
--- Backend Express uses SUPABASE_SERVICE_ROLE_KEY (server-side only, bypasses RLS).
--- Public anon key can only read public syllabus/catalog reference tables.
+-- ROW LEVEL SECURITY (RLS) & DATA API GRANTS
+-- Backend Express uses SUPABASE_SERVICE_ROLE_KEY (server-side only).
+-- Public anon/authenticated roles can only read public syllabus/catalog tables.
 -- ============================================================================
 ALTER TABLE public.syllabus_versions ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.admission_year_mappings ENABLE ROW LEVEL SECURITY;
@@ -316,7 +324,8 @@ ALTER TABLE public.assignment_submissions ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.supplementary_content ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.syllabus_audit_logs ENABLE ROW LEVEL SECURITY;
 
--- Public read-only access for official curriculum & catalog reference tables
+GRANT USAGE ON SCHEMA public TO anon, authenticated;
+
 DO $$
 DECLARE tbl TEXT;
 BEGIN
@@ -325,9 +334,10 @@ BEGIN
     'syllabus_modules', 'syllabus_model_papers', 'departments',
     'roles', 'labs', 'companies', 'assignments', 'supplementary_content'
   ] LOOP
+    EXECUTE format('GRANT SELECT ON public.%I TO anon, authenticated', tbl);
     EXECUTE format('DROP POLICY IF EXISTS "public_read_%s" ON public.%I', tbl, tbl);
-    EXECUTE format('CREATE POLICY "public_read_%s" ON public.%I FOR SELECT USING (TRUE)', tbl, tbl);
+    EXECUTE format('CREATE POLICY "public_read_%s" ON public.%I FOR SELECT TO anon, authenticated USING (TRUE)', tbl, tbl);
   END LOOP;
 END $$;
 
--- Private tables: NO public anon policy (accessible only via authenticated backend service_role)
+-- Private tables: NO public anon/authenticated policies (service_role backend only)

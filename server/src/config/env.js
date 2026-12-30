@@ -34,6 +34,8 @@ export function getEnvConfig(overrides = {}) {
     clientOrigin: overrides.clientOrigin ?? (process.env.CLIENT_ORIGIN || "http://localhost:5173").trim(),
     dbPath: overrides.dbPath ?? (process.env.DATABASE_PATH || DEFAULT_DB_PATH).trim(),
     supabaseUrl: overrides.supabaseUrl ?? (process.env.SUPABASE_URL || "").trim(),
+    supabasePublishableKey:
+      overrides.supabasePublishableKey ?? (process.env.SUPABASE_PUBLISHABLE_KEY || "").trim(),
     supabaseAnonKey: overrides.supabaseAnonKey ?? (process.env.SUPABASE_ANON_KEY || "").trim(),
     supabaseServiceRoleKey:
       overrides.supabaseServiceRoleKey ?? (process.env.SUPABASE_SERVICE_ROLE_KEY || "").trim(),
