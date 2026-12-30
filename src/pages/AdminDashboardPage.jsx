@@ -119,13 +119,21 @@ export default function AdminDashboardPage() {
     <div className="mx-auto max-w-7xl space-y-6 px-4 py-8 sm:px-6 sm:py-10">
       <Breadcrumbs items={[{ label: "Home", to: "/" }, { label: "Admin Governance" }]} />
 
-      <div>
-        <h1 className="text-3xl font-black tracking-tight text-[#10122F] dark:text-white">
-          Admin Syllabus Governance Dashboard
-        </h1>
-        <p className="mt-1 text-sm text-[#555B70] dark:text-[#D4D7E5]">
-          Verify official syllabus versions, manage admission-year mappings, inspect cross-version differences, and review extraction flags.
-        </p>
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h1 className="text-3xl font-black tracking-tight text-[#10122F] dark:text-white">
+            Admin Syllabus Governance Dashboard
+          </h1>
+          <p className="mt-1 text-sm text-[#555B70] dark:text-[#D4D7E5]">
+            Verify official syllabus versions, manage admission-year mappings, inspect cross-version differences, and review extraction flags.
+          </p>
+        </div>
+        <Link
+          to="/faculty"
+          className="rounded-xl bg-[#7957F5] px-4 py-2 text-xs font-bold text-white hover:bg-[#6442E2]"
+        >
+          Assess Students 1-by-1 &rarr;
+        </Link>
       </div>
 
       {error && (

@@ -173,6 +173,7 @@ export const assignmentsApi = {
 
 export const facultyApi = {
   getOverview: () => apiRequest("/api/faculty/overview"),
+  getStudentReport: (studentId) => apiRequest(`/api/faculty/students/${encodeURIComponent(studentId)}`),
   createAssignment: (payload) => apiRequest("/api/faculty/assignments", { method: "POST", body: payload }),
   reviewSubmission: (id, payload) =>
     apiRequest(`/api/faculty/submissions/${encodeURIComponent(id)}/review`, { method: "POST", body: payload }),

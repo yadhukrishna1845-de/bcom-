@@ -654,7 +654,7 @@ export function createAcademicService(db, syllabusService) {
     getFacultyOverview() {
       const studentCount = db.prepare("SELECT COUNT(*) AS cnt FROM users WHERE role = 'student'").get()?.cnt || 0;
       const students = db
-        .prepare("SELECT id, display_name, email FROM users WHERE role = 'student' ORDER BY id ASC LIMIT 50")
+        .prepare("SELECT id, display_name, email, primary_track, created_at FROM users WHERE role = 'student' ORDER BY id ASC LIMIT 200")
         .all()
         .map((u) => {
           const prof = this.getProfile(u.id);
@@ -664,16 +664,26 @@ export function createAcademicService(db, syllabusService) {
           const labs = db
             .prepare("SELECT COUNT(DISTINCT lab_id) AS cnt FROM subject_lab_attempts WHERE user_id = ? AND passed = 1")
             .get(u.id);
+          const lessons = db
+            .prepare("SELECT COUNT(*) AS cnt FROM lesson_progress WHERE user_id = ? AND status = 'completed'")
+            .get(u.id);
+          const subs = db
+            .prepare("SELECT COUNT(*) AS cnt FROM assignment_submissions WHERE user_id = ?")
+            .get(u.id);
           return {
             id: u.id,
             displayName: u.display_name,
             email: u.email,
+            primaryTrack: u.primary_track,
+            createdAt: u.created_at,
             admissionYear: prof.admissionYear,
             semester: prof.semester,
             versionCode: prof.syllabusVersionCode,
+            lessonsCompleted: lessons?.cnt || 0,
             assessmentsTaken: assess?.cnt || 0,
-            avgScore: assess?.avg_pct ? Math.round(assess.avg_pct) : null,
-            labsCompleted: labs?.cnt || 0
+            avgScore: assess?.avg_pct != null ? Math.round(assess.avg_pct) : null,
+            labsCompleted: labs?.cnt || 0,
+            submissionsCount: subs?.cnt || 0
           };
         });
 
@@ -682,6 +692,133 @@ export function createAcademicService(db, syllabusService) {
         students,
         assignments: this.listAssignments({}),
         submissions: this.listAllSubmissionsForFaculty()
+      };
+    },
+
+    getStudentDetailedReport(studentId, viewer = null) {
+      const id = Number(studentId);
+      if (!Number.isInteger(id) || id <= 0) {
+        const err = new Error("Invalid student ID.");
+        err.status = 400;
+        err.code = "INVALID_ID";
+        err.isPublic = true;
+        throw err;
+      }
+
+      const user = db
+        .prepare("SELECT id, email, display_name, primary_track, role, created_at, updated_at FROM users WHERE id = ? AND role = 'student'")
+        .get(id);
+      if (!user) {
+        const err = new Error("Student not found.");
+        err.status = 404;
+        err.code = "NOT_FOUND";
+        err.isPublic = true;
+        throw err;
+      }
+
+      const summary = this.getAcademicSummary(id);
+      const verCode = summary.profile.syllabusVersionCode;
+      const lessons = this.listLessonProgress(id, verCode);
+      const labs = this.listSubjectLabHistory(id, verCode);
+      const assessments = this.listAssessments(id, verCode);
+
+      const submissions = db
+        .prepare(
+          `SELECT s.id, s.assignment_id, s.content_text, s.attachment_name, s.status,
+                  s.ai_feedback_text, s.instructor_feedback, s.marks_awarded,
+                  s.submitted_at, s.reviewed_at,
+                  a.title AS assignment_title, a.course_code, a.module_no, a.max_marks, a.version_code
+           FROM assignment_submissions s
+           JOIN assignments a ON a.id = s.assignment_id
+           WHERE s.user_id = ?
+           ORDER BY s.submitted_at DESC`
+        )
+        .all(id)
+        .map((r) => ({
+          id: r.id,
+          assignmentId: r.assignment_id,
+          assignmentTitle: r.assignment_title,
+          courseCode: r.course_code,
+          moduleNo: r.module_no,
+          versionCode: r.version_code,
+          maxMarks: r.max_marks,
+          contentText: r.content_text,
+          attachmentName: r.attachment_name,
+          status: r.status,
+          aiFeedbackText: r.ai_feedback_text,
+          instructorFeedback: r.instructor_feedback,
+          marksAwarded: r.marks_awarded,
+          submittedAt: r.submitted_at,
+          reviewedAt: r.reviewed_at
+        }));
+
+      const careerLabs = db
+        .prepare("SELECT lab_id, lab_name, difficulty, score, accuracy, completion_pct, hints_used, time_taken_sec, completed_at FROM lab_attempts WHERE user_id = ? ORDER BY completed_at DESC LIMIT 30")
+        .all(id);
+
+      const mockExams = db
+        .prepare("SELECT attempt_id, exam_id, exam_name, mode, net_score, max_marks, accuracy_pct, normalized_pct, correct_count, incorrect_count, unattempted_count, submitted_at FROM exam_attempts WHERE user_id = ? ORDER BY submitted_at DESC LIMIT 20")
+        .all(id);
+
+      const recentActivity = db
+        .prepare("SELECT type, entity_id, title, category, score, status, path, timestamp FROM activity_logs WHERE user_id = ? ORDER BY timestamp DESC LIMIT 25")
+        .all(id);
+
+      if (viewer?.id) {
+        db.prepare(
+          `INSERT INTO syllabus_audit_logs (actor_user_id, actor_role, action, target_type, target_id, details_json, created_at)
+           VALUES (?, ?, 'VIEW_STUDENT_REPORT', 'student', ?, ?, ?)`
+        ).run(
+          viewer.id,
+          viewer.role || "faculty",
+          String(id),
+          JSON.stringify({ studentEmail: user.email }),
+          new Date().toISOString()
+        );
+      }
+
+      return {
+        student: {
+          id: user.id,
+          displayName: user.display_name,
+          email: user.email,
+          primaryTrack: user.primary_track,
+          role: user.role,
+          createdAt: user.created_at,
+          updatedAt: user.updated_at
+        },
+        profile: summary.profile,
+        stats: {
+          semesterCourseCount: summary.semesterCourseCount,
+          theoryStats: summary.theoryStats,
+          practicalStats: summary.practicalStats,
+          assessmentStats: {
+            totalTaken: summary.assessmentStats.totalTaken,
+            averagePercentage: summary.assessmentStats.averagePercentage
+          },
+          assignmentStats: summary.assignmentStats,
+          weakCourses: summary.weakCourses,
+          strongCourses: summary.strongCourses,
+          recommendedNextCourse: summary.recommendedNextCourse
+        },
+        lessons: lessons.map((l) => ({
+          courseCode: l.course_code,
+          moduleNo: l.module_no,
+          topicKey: l.topic_key,
+          status: l.status,
+          modeUsed: l.mode_used,
+          languageUsed: l.language_used,
+          revisionCount: l.revision_count,
+          openedAt: l.opened_at,
+          completedAt: l.completed_at
+        })),
+        labAttempts: labs.attempts,
+        labSummary: labs.summary,
+        assessments,
+        submissions,
+        careerLabs,
+        mockExams,
+        recentActivity
       };
     }
   };

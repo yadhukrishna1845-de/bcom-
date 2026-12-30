@@ -181,6 +181,20 @@ export function createAcademicRouter({ academicService, syllabusService, authMid
     }
   );
 
+  router.get(
+    "/faculty/students/:studentId",
+    authMiddleware.requireAuth,
+    authMiddleware.requireRole("faculty", "admin"),
+    (req, res, next) => {
+      try {
+        const report = academicService.getStudentDetailedReport(req.params.studentId, req.user);
+        return res.status(200).json({ success: true, report });
+      } catch (err) {
+        return next(err);
+      }
+    }
+  );
+
   router.post(
     "/faculty/assignments",
     authMiddleware.requireAuth,

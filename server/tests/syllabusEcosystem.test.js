@@ -141,6 +141,23 @@ test("Syllabus Ecosystem: dual versions, strict isolation, academic profile, lab
     const admAdm = await reqJson(baseUrl, "/api/admin/overview", { token: aToken });
     assert.equal(admAdm.status, 200);
 
+    // 7b. Individual student progress drill-down strictly restricted to faculty & admin
+    const studentId = sLogin.data.user.id;
+    const guestStu = await reqJson(baseUrl, `/api/faculty/students/${studentId}`);
+    assert.equal(guestStu.status, 401);
+    const stuStu = await reqJson(baseUrl, `/api/faculty/students/${studentId}`, { token: sToken });
+    assert.equal(stuStu.status, 403);
+    const facStu = await reqJson(baseUrl, `/api/faculty/students/${studentId}`, { token: fToken });
+    assert.equal(facStu.status, 200);
+    assert.equal(facStu.data.report.student.email, "student@commercia.edu");
+    assert.equal("password_hash" in facStu.data.report.student, false);
+    assert.equal(facStu.data.report.stats.theoryStats.completed, 1);
+    assert.equal(facStu.data.report.stats.practicalStats.completed, 1);
+    assert.equal(facStu.data.report.stats.assessmentStats.averagePercentage, 80);
+    const admStu = await reqJson(baseUrl, `/api/faculty/students/${studentId}`, { token: aToken });
+    assert.equal(admStu.status, 200);
+    assert.equal(admStu.data.report.lessons.length, 1);
+
     // 8. Admin verifies 2026-27 mapping
     const verUpd = await reqJson(baseUrl, "/api/admin/admission-mappings", {
       method: "PUT",
