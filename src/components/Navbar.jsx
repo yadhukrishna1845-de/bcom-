@@ -9,25 +9,42 @@ import departments from "../data/departments.json";
 import syllabusData from "../data/syllabus.json";
 import { matchesSyllabusQuery } from "../utils/syllabusHelpers";
 
-const LEARNING_PATHS_QUICK = [
-  { label: "B.Com Honours Syllabus", sub: "Calicut CUFYUGP 2024-25 & 2026-27", to: "/syllabus", pill: "bg-[#D92BEA]" },
-  { label: "Subjects Catalogue", sub: "254 verified version-isolated courses", to: "/subjects", pill: "bg-[#7957F5]" },
-  { label: "Theory Learning", sub: "5 explanation modes + Malayalam support", to: "/theory", pill: "bg-[#15D4D9]" },
-  { label: "Subject Practical Labs", sub: "8 interactive B.Com calculation labs", to: "/practical-labs", pill: "bg-[#F4EC00]" },
-  { label: "Assessment Centre", sub: "Topic tests, module quizzes & mocks", to: "/assessments", pill: "bg-[#7BF2C0]" },
-  { label: "Exam Prep & Model Papers", sub: "61 official PDF model question papers", to: "/exam-prep", pill: "bg-[#C9F77B]" },
-  { label: "Assignment Centre", sub: "Submissions, rubrics & faculty feedback", to: "/assignments", pill: "bg-[#F4EC00]" },
-  { label: "My Academic Progress", sub: "Real-time theory, lab & test analytics", to: "/progress", pill: "bg-[#7957F5]" },
-  { label: "Academic Profile", sub: "Admission batch, semester & language", to: "/profile", pill: "bg-[#15D4D9]" },
-  { label: "3-Tier Practical Labs", sub: "Key-locked Beginner → Advanced", to: "/syllabus/labs", pill: "bg-[#F4EC00]" },
-  { label: "All 10 Departments", sub: "Accounting, Banking, Corporate, Govt & Tech", to: "/departments", pill: "bg-[#7BF2C0]" },
-  { label: "19 Career Practice Labs", sub: "Hands-on ledgers, GST, credit & 3-statement", to: "/labs", pill: "bg-[#15D4D9]" },
-  { label: "26-Company Library", sub: "Banking vs Corporate Ind AS analysis", to: "/companies", pill: "bg-[#C9F77B]" },
-  { label: "15-Q Career Finder", sub: "Weighted commerce career matcher", to: "/career-finder", pill: "bg-[#F4EC00]" },
-  { label: "Faculty Dashboard", sub: "Assignments, grading & student cohort", to: "/faculty", pill: "bg-[#D92BEA]" },
-  { label: "Admin Governance", sub: "Version mapping & extraction audit", to: "/admin", pill: "bg-[#10122F]" },
-  { label: "Career Dashboard", sub: "Track progress, streaks, scores & badges", to: "/dashboard", pill: "bg-[#7957F5]" }
+const LEARNING_PATHS_GROUPS = [
+  {
+    title: "Academic & Syllabus",
+    items: [
+      { label: "B.Com Honours Syllabus", sub: "Calicut CUFYUGP 2024-25 & 2026-27", to: "/syllabus", pill: "bg-[#D92BEA]" },
+      { label: "Subjects Catalogue", sub: "254 verified version-isolated courses", to: "/subjects", pill: "bg-[#7957F5]" },
+      { label: "Theory Learning", sub: "5 explanation modes + Malayalam", to: "/theory", pill: "bg-[#15D4D9]" },
+      { label: "Academic Profile", sub: "Admission batch, semester & language", to: "/profile", pill: "bg-[#15D4D9]" },
+      { label: "My Academic Progress", sub: "Real-time theory, lab & test analytics", to: "/progress", pill: "bg-[#7957F5]" },
+      { label: "Assignment Centre", sub: "Submissions, rubrics & feedback", to: "/assignments", pill: "bg-[#F4EC00]" }
+    ]
+  },
+  {
+    title: "Labs & Exams",
+    items: [
+      { label: "Subject Practical Labs", sub: "8 interactive B.Com calculation labs", to: "/practical-labs", pill: "bg-[#F4EC00]" },
+      { label: "3-Tier Practical Labs", sub: "Key-locked Beginner → Advanced", to: "/syllabus/labs", pill: "bg-[#F4EC00]" },
+      { label: "19 Career Practice Labs", sub: "Ledgers, GST, credit & 3-statement", to: "/labs", pill: "bg-[#15D4D9]" },
+      { label: "Assessment Centre", sub: "Topic tests, module quizzes & mocks", to: "/assessments", pill: "bg-[#7BF2C0]" },
+      { label: "Exam Prep & Model Papers", sub: "61 official PDF model question papers", to: "/exam-prep", pill: "bg-[#C9F77B]" }
+    ]
+  },
+  {
+    title: "Careers & Portals",
+    items: [
+      { label: "All 10 Departments", sub: "Accounting, Banking, Corp, Govt & Tech", to: "/departments", pill: "bg-[#7BF2C0]" },
+      { label: "26-Company Library", sub: "Banking vs Corporate Ind AS analysis", to: "/companies", pill: "bg-[#C9F77B]" },
+      { label: "15-Q Career Finder", sub: "Weighted commerce career matcher", to: "/career-finder", pill: "bg-[#F4EC00]" },
+      { label: "Career Dashboard", sub: "Progress, streaks, scores & badges", to: "/dashboard", pill: "bg-[#7957F5]" },
+      { label: "Faculty Dashboard", sub: "Assignments, grading & student cohort", to: "/faculty", pill: "bg-[#D92BEA]" },
+      { label: "Admin Governance", sub: "Version mapping & extraction audit", to: "/admin", pill: "bg-[#10122F]" }
+    ]
+  }
 ];
+
+const LEARNING_PATHS_QUICK = LEARNING_PATHS_GROUPS.flatMap((g) => g.items);
 
 export default function Navbar() {
   const { state, auth, syncStatus, toggleTheme } = useApp();
@@ -238,25 +255,34 @@ export default function Navbar() {
                 </button>
 
                 {pathsOpen && (
-                  <div className="absolute right-0 top-full z-50 w-80 pt-2">
-                    <div className="rounded-3xl border border-[#080B35]/10 bg-white p-2.5 shadow-[0_20px_50px_rgba(8,11,53,0.14)] dark:border-white/15 dark:bg-[#111648]">
-                      {LEARNING_PATHS_QUICK.map((item) => (
-                        <Link
-                          key={item.to}
-                          to={item.to}
-                          onClick={() => setPathsOpen(false)}
-                          className="group/item flex items-center gap-3 rounded-2xl px-3.5 py-2.5 transition hover:bg-[#F3F4F8] dark:hover:bg-[#171D58]"
-                        >
-                          <span className={`h-3 w-3 shrink-0 rounded-full ${item.pill}`} />
-                          <span className="min-w-0">
-                            <span className="block text-[13px] font-bold text-[#10122F] group-hover/item:text-[#7957F5] dark:text-white dark:group-hover/item:text-[#15D4D9]">
-                              {item.label}
-                            </span>
-                            <span className="block text-[11px] text-[#626879] dark:text-[#D4D7E5]">
-                              {item.sub}
-                            </span>
-                          </span>
-                        </Link>
+                  <div className="absolute left-1/2 top-full z-50 w-[820px] max-w-[calc(100vw-2rem)] -translate-x-1/2 pt-2">
+                    <div className="grid grid-cols-3 gap-3 rounded-3xl border border-[#080B35]/10 bg-white p-4 shadow-[0_24px_60px_rgba(8,11,53,0.16)] dark:border-white/15 dark:bg-[#111648]">
+                      {LEARNING_PATHS_GROUPS.map((group) => (
+                        <div key={group.title} className="min-w-0">
+                          <div className="mb-2 px-2.5 text-[10px] font-black uppercase tracking-wider text-[#7957F5] dark:text-[#15D4D9]">
+                            {group.title}
+                          </div>
+                          <div className="space-y-0.5">
+                            {group.items.map((item) => (
+                              <Link
+                                key={item.to}
+                                to={item.to}
+                                onClick={() => setPathsOpen(false)}
+                                className="group/item flex items-start gap-2.5 rounded-xl px-2.5 py-2 transition hover:bg-[#F3F4F8] dark:hover:bg-[#171D58]"
+                              >
+                                <span className={`mt-1 h-2.5 w-2.5 shrink-0 rounded-full ${item.pill}`} />
+                                <span className="min-w-0">
+                                  <span className="block truncate text-[12.5px] font-bold leading-tight text-[#10122F] group-hover/item:text-[#7957F5] dark:text-white dark:group-hover/item:text-[#15D4D9]">
+                                    {item.label}
+                                  </span>
+                                  <span className="mt-0.5 block truncate text-[10.5px] leading-tight text-[#626879] dark:text-[#D4D7E5]">
+                                    {item.sub}
+                                  </span>
+                                </span>
+                              </Link>
+                            ))}
+                          </div>
+                        </div>
                       ))}
                     </div>
                   </div>
@@ -409,24 +435,33 @@ export default function Navbar() {
                 </div>
 
                 {mobilePathsOpen && (
-                  <div className="space-y-1 px-2 pb-2.5">
-                    {LEARNING_PATHS_QUICK.map((item) => (
-                      <Link
-                        key={`drawer-${item.to}`}
-                        to={item.to}
-                        onClick={() => setMobileOpen(false)}
-                        className="flex min-h-[44px] items-center gap-3 rounded-xl px-3 py-2 text-left transition hover:bg-white dark:hover:bg-[#171D58]"
-                      >
-                        <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${item.pill}`} />
-                        <span className="min-w-0">
-                          <span className="block text-[13px] font-bold text-[#10122F] dark:text-white">
-                            {item.label}
-                          </span>
-                          <span className="block truncate text-[11px] text-[#626879] dark:text-[#D4D7E5]">
-                            {item.sub}
-                          </span>
-                        </span>
-                      </Link>
+                  <div className="space-y-3 px-2 pb-3">
+                    {LEARNING_PATHS_GROUPS.map((group) => (
+                      <div key={`drawer-grp-${group.title}`}>
+                        <div className="mb-1 px-3 text-[10px] font-black uppercase tracking-wider text-[#7957F5] dark:text-[#15D4D9]">
+                          {group.title}
+                        </div>
+                        <div className="grid grid-cols-1 gap-1 sm:grid-cols-2">
+                          {group.items.map((item) => (
+                            <Link
+                              key={`drawer-${item.to}`}
+                              to={item.to}
+                              onClick={() => setMobileOpen(false)}
+                              className="flex min-h-[42px] items-center gap-2.5 rounded-xl px-3 py-1.5 text-left transition hover:bg-white dark:hover:bg-[#171D58]"
+                            >
+                              <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${item.pill}`} />
+                              <span className="min-w-0">
+                                <span className="block truncate text-[12.5px] font-bold text-[#10122F] dark:text-white">
+                                  {item.label}
+                                </span>
+                                <span className="block truncate text-[10.5px] text-[#626879] dark:text-[#D4D7E5]">
+                                  {item.sub}
+                                </span>
+                              </span>
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
                     ))}
                   </div>
                 )}
